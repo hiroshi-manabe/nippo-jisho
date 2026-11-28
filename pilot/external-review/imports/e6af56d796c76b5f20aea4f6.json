@@ -1,0 +1,365 @@
+{
+  "schema": 2,
+  "package_id": "production-f0564-f0565-f0566-4b72a323",
+  "input_manifest_sha256": "3fb09b24f9e8e202a879ed3dab4f6b0fc1ec135194178c6433638333e0062d1d",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro; coordinated visual reviews of all three pages",
+  "pages": {
+    "bnf-f0564": {
+      "first_pass": true,
+      "second_pass": true,
+      "crops_inspected": true,
+      "uncertainties": [
+        "c1-l023: The first letter of abbreviated uru is weak; the surviving type and the ripening-verb forms support retaining uru.",
+        "c2-l019: Retained the apparent printed u in Vromeqi, u, eita. The later qu cross-reference and Japanese morphology motivate the concrete, nonblocking reinspection suggestion.",
+        "c2-l028: Retained the visually acute ó in Vroſóxet; the NINJAL caron form Vrosǒxet is lexical comparison, not authority over the scan."
+      ],
+      "decision_requests": [],
+      "structural_changes": [
+        {
+          "before": [
+            "h1-l001"
+          ],
+          "after": [
+            "h1-l001"
+          ],
+          "reason": "Corrected the running header to the visibly spaced V ANTES DO R.; retained its ID and running-header role."
+        },
+        {
+          "before": [
+            "h2-l001"
+          ],
+          "after": [
+            "h2-l001"
+          ],
+          "reason": "Corrected the second running header from OCR VANTES DO B. to the printed V ANTES DO R.; retained its ID."
+        },
+        {
+          "before": [
+            "c1-l043",
+            "c1-l044"
+          ],
+          "after": [
+            "c1-l043",
+            "c1-l044"
+          ],
+          "reason": "Removed the spurious Vricaituo fragment attached to c1-l043: it duplicates material physically printed on c1-l044. The actual Vricaiuo example is preserved and corrected on c1-l044; c1-l043 contains only Vribataqe. Meloal. No source text is lost and both row IDs remain stable."
+        },
+        {
+          "before": [
+            "u2b-l001"
+          ],
+          "after": [
+            "u2b-l001"
+          ],
+          "reason": "Reclassified provisional bottom furniture as a right-aligned catchword, corrected OCR Vn to the printed Vru-, and changed display markup to ordinary roman type. The fragment anticipates Vruuoi on the following page and is retained under its original ID."
+        }
+      ],
+      "typeface_terms": {
+        "c1-l010": [
+          "Cataguinu"
+        ],
+        "c1-l021": [
+          "Vra"
+        ],
+        "c1-l025": [
+          "Vri, u"
+        ],
+        "c1-l046": [
+          "Vri, u"
+        ],
+        "c2-l015": [
+          "Ca-"
+        ],
+        "c2-l016": [
+          "mi"
+        ],
+        "c2-l031": [
+          "Vromeqi, qu"
+        ]
+      },
+      "suggestions": [
+        {
+          "line_id": "c2-l019",
+          "before": "Vromeqi, u, eita. *Modo de fazer as cou-*",
+          "after": "Vromeqi, qu, eita. *Modo de fazer as cou-*",
+          "reason": "The native scan appears to show u alone, which is retained. The same page's c2-l031 cross-reference prints Vromeqi, qu, and uromeku morphology predicts qu. Reinspect whether a weak q precedes u; apply the alternative only if the printed type supports it, not simply to normalize an apparent compositor omission."
+        }
+      ]
+    },
+    "bnf-f0565": {
+      "first_pass": true,
+      "second_pass": true,
+      "crops_inspected": true,
+      "uncertainties": [
+        "c2-l019: The paper repair obscures the lower part of the first letter in the chosen pão. Its surviving upper form is compatible with p, and the comparison of the mangiùs with bread supports this usable reading; the damage is recorded in the line note.",
+        "c2-l020: The last word is returned only as the secure visible açu. The diagonal repair covers its remaining letters and punctuation, so neither an ending nor a period or abbreviation has been supplied. The sugar sense is contextual and is explained in the note."
+      ],
+      "decision_requests": [],
+      "structural_changes": [
+        {
+          "before": [
+            "h1-l001"
+          ],
+          "after": [
+            "h1-l001"
+          ],
+          "reason": "Corrected the running heading from VANTESDO R. to the visibly spaced V ANTES DO R.; added a native crop for this furniture row."
+        },
+        {
+          "before": [
+            "c1-l018"
+          ],
+          "after": [
+            "c1-l018"
+          ],
+          "reason": "Marked caqu and its gloss as an indented physical continuation of the Vruxiuo example begun on c1-l017; the printed line is not a new flush-left entry."
+        },
+        {
+          "before": [
+            "s1-01-l001"
+          ],
+          "after": [
+            "s1-01-l001"
+          ],
+          "reason": "Corrected the internal section heading to the visibly spaced V ANTES DO S. and supplied its native furniture crop."
+        },
+        {
+          "before": [
+            "c1-l032",
+            "c1-l033"
+          ],
+          "after": [
+            "c1-l033"
+          ],
+          "reason": "The isolated OCR dot at c1-l032 is not a separate printed body row. Restored the enlarged V to VSagui on c1-l033, marked initial=2, and expanded that crop to include the full initial. All genuine headword text is preserved on c1-l033; the removed noise ID and crop contribute no separate text."
+        },
+        {
+          "before": [
+            "c1-l047"
+          ],
+          "after": [
+            "c1-l047"
+          ],
+          "reason": "Marked the Portuguese que não tem corpo continuation as indented, matching the print and its relation to the Vſomuſǒ gloss above."
+        },
+        {
+          "before": [
+            "h2-l001"
+          ],
+          "after": [
+            "h2-l001",
+            "pn-l001"
+          ],
+          "reason": "Separated the upper-right printed page number 289 from the running header, whose OCR had absorbed it as ass. Corrected the heading to V ANTES DO S., retained h2-l001, and assigned the distinct numeral a new page_number zone and pn-l001 crop."
+        },
+        {
+          "before": [
+            "c2-l013"
+          ],
+          "after": [],
+          "reason": "Removed the duplicate OCR fragment Vſ. G: native context shows no independent printed row between Vſu aſagui and Vſuauo. The genuine entries remain intact as c2-l012 and c2-l014, so no body text is lost; the redundant crop was removed."
+        },
+        {
+          "before": [],
+          "after": [
+            "c2-l047a"
+          ],
+          "reason": "Inserted the omitted final physical body row Vſuiro with its full Portuguese definition after c2-l047, using a fresh ID and native crop without renumbering other rows. This entry continues onto the next page."
+        },
+        {
+          "before": [
+            "u2b-l001"
+          ],
+          "after": [
+            "u2b-l001"
+          ],
+          "reason": "Reclassified the former unknown bottom furniture as a catchword, corrected its text from Atẽ, l to the printed italic ¶ Itẽ, and marked it right-aligned. Its native crop shows the continuation cue for the next page rather than a body entry."
+        },
+        {
+          "before": [],
+          "after": [
+            "sig-l001"
+          ],
+          "reason": "Added the previously omitted printed signature d in its own signature zone, with a native crop below column 2."
+        }
+      ],
+      "typeface_terms": {
+        "c1-l020": [
+          "Vruxi"
+        ],
+        "c1-l024": [
+          "Vruxi"
+        ],
+        "c1-l029": [
+          "Vruxi"
+        ],
+        "c1-l031": [
+          "Vruxi"
+        ],
+        "c2-l005": [
+          "Fanas"
+        ],
+        "c2-l010": [
+          "Cha"
+        ],
+        "c2-l019": [
+          "mangiùs"
+        ]
+      },
+      "suggestions": []
+    },
+    "bnf-f0566": {
+      "first_pass": true,
+      "second_pass": true,
+      "crops_inspected": true,
+      "uncertainties": [
+        "c1-l001: The clear printed fula is retained in the pale-colour definition. Its context is a flower named Tçubaqino fana; no modern Portuguese replacement has been inserted.",
+        "c1-l006: Vſumono is chosen despite the severely broken long-s impression, whose detached upper remnant can resemble a dot. Local Vſumi/Vſuyǒ comparators and the supplied NINJAL headword support the reading.",
+        "c1-l017: The diagonal tear obscures the middle of Vtaca. The surviving initial and final traces, the repeated V-taca on the next row and the supplied NINJAL lexical index support the chosen headword.",
+        "c2-l011: The damaged ending appears to print maroburo, retained literally. The contextually expected maroburu is supplied as a nonblocking suggestion for a human judgment of the final type."
+      ],
+      "decision_requests": [],
+      "structural_changes": [
+        {
+          "before": [
+            "h1-l001"
+          ],
+          "after": [
+            "h1-l001"
+          ],
+          "reason": "Corrected the running-header spacing and punctuation from VA NTES.DO T. to the printed V ANTES DO T.; retained its ID and running-header zone."
+        },
+        {
+          "before": [
+            "s1-01-l001"
+          ],
+          "after": [
+            "s1-01-l001"
+          ],
+          "reason": "Restored the complete internal heading V ANTES DO T. from the scan, replacing the truncated OCR heading while retaining its ID and section-heading zone."
+        },
+        {
+          "before": [
+            "c1-l014"
+          ],
+          "after": [
+            "c1-l014"
+          ],
+          "reason": "Marked the roman enlarged initial V in VTa as initial=2. Expanded its crop to include the entire initial across the next physical row; no text was merged."
+        },
+        {
+          "before": [
+            "c1-l034"
+          ],
+          "after": [
+            "c1-l034"
+          ],
+          "reason": "Separated the left-hand Vtaite/Cantor text from the physically far-right parenthesis and ou trocar. using named far-right spans. The displaced words complete the following Vtata gloss but remain on their printed row."
+        },
+        {
+          "before": [
+            "c1-l045"
+          ],
+          "after": [
+            "c1-l045"
+          ],
+          "reason": "Separated the derivative forms from the physically far-right brace and ſa, &c. using named far-right spans. These words complete ca at the end of c1-l046; all text stays in its printed location."
+        },
+        {
+          "before": [
+            "u2b-l001"
+          ],
+          "after": [
+            "u2b-l001"
+          ],
+          "reason": "Identified provisional bottom furniture as the right-aligned catchword Vtçu-, restored its missing u and terminal hyphen, and removed incorrect display-type markup. Replaced the unclassified-furniture zone with a catchword zone and retained the ID."
+        },
+        {
+          "before": [
+            "c1-l007"
+          ],
+          "after": [
+            "c1-l007"
+          ],
+          "reason": "Restored the visible continuation/derivative indentation in the left column; the stable ID, physical row and text order are retained."
+        },
+        {
+          "before": [
+            "c1-l008"
+          ],
+          "after": [
+            "c1-l008"
+          ],
+          "reason": "Restored the visible continuation/derivative indentation in the left column; the stable ID, physical row and text order are retained."
+        },
+        {
+          "before": [
+            "c1-l018"
+          ],
+          "after": [
+            "c1-l018"
+          ],
+          "reason": "Restored the visible continuation/derivative indentation in the left column; the stable ID, physical row and text order are retained."
+        },
+        {
+          "before": [
+            "c1-l021"
+          ],
+          "after": [
+            "c1-l021"
+          ],
+          "reason": "Restored the visible continuation/derivative indentation in the left column; the stable ID, physical row and text order are retained."
+        },
+        {
+          "before": [
+            "c1-l022"
+          ],
+          "after": [
+            "c1-l022"
+          ],
+          "reason": "Restored the visible continuation/derivative indentation in the left column; the stable ID, physical row and text order are retained."
+        },
+        {
+          "before": [
+            "c1-l026"
+          ],
+          "after": [
+            "c1-l026"
+          ],
+          "reason": "Restored the visible continuation/derivative indentation in the left column; the stable ID, physical row and text order are retained."
+        },
+        {
+          "before": [
+            "c1-l029"
+          ],
+          "after": [
+            "c1-l029"
+          ],
+          "reason": "Restored the visible continuation/derivative indentation in the left column; the stable ID, physical row and text order are retained."
+        }
+      ],
+      "typeface_terms": {
+        "c1-l001": [
+          "Tçu-"
+        ],
+        "c1-l002": [
+          "baqino fana"
+        ],
+        "c1-l011": [
+          "Torinoco"
+        ],
+        "c2-l047": [
+          "Vtçurica"
+        ]
+      },
+      "suggestions": [
+        {
+          "line_id": "c2-l011",
+          "before": "xini tauoruru. l, maroburo. *Cair de bru-*",
+          "after": "xini tauoruru. l, maroburu. *Cair de bru-*",
+          "reason": "The abraded final type appears closed and round, giving maroburo, while the neighboring tauoruru supplies a clearer final-u comparator. Japanese maroburu, falling/rolling, fits both the historical verb morphology and Portuguese Cair de bruços. Please judge whether this impression actually prints final u rather than normalizing the retained scan-based o."
+        }
+      ]
+    }
+  }
+}
