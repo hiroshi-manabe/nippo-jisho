@@ -1,0 +1,296 @@
+{
+  "schema": 2,
+  "package_id": "production-f0567-f0568-f0569-4b72a323",
+  "input_manifest_sha256": "7e58533e011f23581e5ab65d7b7757f027fab6e991254cb3a270de4accb76586",
+  "reviewer": "ChatGPT — GPT-6 Astra Pro; three parallel page reviewers with coordinating scan, language, and interchange checks.",
+  "pages": {
+    "bnf-f0567": {
+      "first_pass": true,
+      "second_pass": true,
+      "crops_inspected": true,
+      "uncertainties": [],
+      "decision_requests": [],
+      "structural_changes": [
+        {
+          "before": [
+            "h1-l001"
+          ],
+          "after": [
+            "h1-l001"
+          ],
+          "reason": "Separated the running-header letter V from ANTES to reproduce the visible V ANTES DO T.; the original header ID is retained."
+        },
+        {
+          "before": [
+            "h2-l001"
+          ],
+          "after": [
+            "h2-l001",
+            "pn-l001"
+          ],
+          "reason": "Separated the running header V ANTES DO T. from the independently placed printed page number 290. The OCR a9o. is corrected to 290.; the header retains its original ID and the page number receives a fresh ID in a page_number zone."
+        },
+        {
+          "before": [
+            "c1-l021"
+          ],
+          "after": [
+            "c1-l021"
+          ],
+          "reason": "Encoded the physically displaced opening parenthesis and praya. as named far-right spans after perder. on the same physical row. Praya completes the following shell-entry gloss semantically, but no text has been relocated to another physical line."
+        },
+        {
+          "before": [
+            "s2-01-l001"
+          ],
+          "after": [
+            "s2-01-l001"
+          ],
+          "reason": "Restored the visible word separation V ANTES DO V. in the internal section heading while retaining its ID and section_heading zone."
+        },
+        {
+          "before": [
+            "c2-l033"
+          ],
+          "after": [
+            "c2-l033"
+          ],
+          "reason": "Replaced the OCR paragraph-mark reading with the enlarged opening V of VVa and marked initial=2. The full initial belongs to this row; its crop is expanded to contain its entire two-row extent without moving or removing following text."
+        },
+        {
+          "before": [
+            "u2b-l001"
+          ],
+          "after": [
+            "u2b-l001",
+            "u2b-l001a"
+          ],
+          "reason": "Split the combined provisional bottom furniture into the signature d 2 (original ID) and the far-right italic catchword dalgum (fresh ID). Corrected dalgun. to the visible dalgum and discarded the OCR l that was the right vertical rule; no printed linguistic material is lost."
+        }
+      ],
+      "typeface_terms": {
+        "c2-l043": [
+          "Biǒ-"
+        ],
+        "c2-l044": [
+          "bus"
+        ]
+      },
+      "suggestions": []
+    },
+    "bnf-f0568": {
+      "first_pass": true,
+      "second_pass": true,
+      "crops_inspected": true,
+      "uncertainties": [
+        "c1-l001: Chosen gudão has a weak lower part of d; the surviving tall stroke, roofing context and historical Portuguese warehouse term support it. The line note gives the external lexical reference.",
+        "c1-l014: Retained fioua because an intervening t is not securely visible; fitoua (hito wa) is the concrete contextual alternative recorded in the line note and suggestion.",
+        "c2-l044: Chosen ǒ has a worn short left arm; the rising right arm and clear following ǒta support a caron rather than the baseline circumflex."
+      ],
+      "decision_requests": [],
+      "structural_changes": [
+        {
+          "before": [
+            "h1-l001"
+          ],
+          "after": [
+            "h1-l001"
+          ],
+          "reason": "Restored word separation in the running header V ANTES DO V. from the native scan."
+        },
+        {
+          "before": [
+            "c1-l001"
+          ],
+          "after": [
+            "c1-l001"
+          ],
+          "reason": "Marked the opening continuation as indented, matching its alignment with c1-l002 rather than the left-aligned headwords."
+        },
+        {
+          "before": [
+            "h2-l001"
+          ],
+          "after": [
+            "h2-l001"
+          ],
+          "reason": "Corrected the running header from VAMTES DOX to V ANTES DO X., preserving its stable ID."
+        },
+        {
+          "before": [
+            "s2-01-l001"
+          ],
+          "after": [
+            "s2-01-l001"
+          ],
+          "reason": "Restored word separation in the internal heading V ANTES DO X. above VXacu."
+        },
+        {
+          "before": [
+            "c2-l020"
+          ],
+          "after": [
+            "c2-l020"
+          ],
+          "reason": "Recovered the enlarged initial V misread as a paragraph marker: VXacu. begins the entry, and initial=2 records its two-row span. Expanded its crop vertically to include the complete initial without moving the following line."
+        },
+        {
+          "before": [
+            "u2b-l001"
+          ],
+          "after": [
+            "u2b-l001"
+          ],
+          "reason": "Reclassified provisional bottom furniture as the right-aligned italic catchword tido., correcting OCR tibo. It anticipates f569 opening tido. after the body-line ending ſen-, so it remains furniture and is not duplicated in body text."
+        }
+      ],
+      "typeface_terms": {
+        "c1-l002": [
+          "Cura"
+        ],
+        "c1-l023": [
+          "Tatamis"
+        ],
+        "c1-l026": [
+          "Fune"
+        ],
+        "c1-l027": [
+          "Vye, uru"
+        ],
+        "c1-l039": [
+          "Catana"
+        ],
+        "c1-l040": [
+          "Xi-"
+        ],
+        "c1-l041": [
+          "ru"
+        ],
+        "c1-l045": [
+          "Zaxiqui"
+        ],
+        "c2-l039": [
+          "Vxi"
+        ],
+        "c1-l003": [
+          "Vuagaſa"
+        ],
+        "c1-l046": [
+          "Vuamuxiro"
+        ]
+      },
+      "suggestions": [
+        {
+          "line_id": "c1-l014",
+          "before": "*& principal. ¶* Ano fioua ſôno vuaga-",
+          "after": "*& principal. ¶* Ano fitoua ſôno vuaga-",
+          "reason": "The abraded scan appears to leave fioua, with no secure t between i and o. Fitoua gives hito wa, that person as the topic, matching Aquelle homem in the following Portuguese translation; a human should judge whether traces of t survive."
+        }
+      ]
+    },
+    "bnf-f0569": {
+      "first_pass": true,
+      "second_pass": true,
+      "crops_inspected": true,
+      "uncertainties": [
+        "c1-l001: The vowel in teuo is worn; the local roman e/a comparison and the military expression support e over the OCR a. The chosen teuo is incorporated and explained in the note.",
+        "c1-l027: The second t in totte is abraded; comparison with local t/r shapes and the Japanese phrase supports totte over OCR totre. The chosen form is incorporated and the wear is noted."
+      ],
+      "decision_requests": [],
+      "structural_changes": [
+        {
+          "before": [
+            "h1-l001"
+          ],
+          "after": [
+            "h1-l001"
+          ],
+          "reason": "Corrected the running header from VANPES. DO N. to the printed V ANTES DO X., including its spacing and damaged final letter."
+        },
+        {
+          "before": [
+            "h2-l001"
+          ],
+          "after": [
+            "h2-l001",
+            "pn-l001"
+          ],
+          "reason": "Restored V ANTES DO Y. and separated the printed page number 291. into a page-number zone; no header material is lost."
+        },
+        {
+          "before": [
+            "s2-01-l001"
+          ],
+          "after": [
+            "s2-01-l001"
+          ],
+          "reason": "Restored the internal section heading V ANTES DO Y. with the printed initial V and word spaces."
+        },
+        {
+          "before": [
+            "c2-l022"
+          ],
+          "after": [
+            "c2-l022"
+          ],
+          "reason": "Reidentified the OCR paragraph mark as the enlarged initial V in VYamai and recorded its two-line span; expanded the crop to include the whole initial."
+        },
+        {
+          "before": [
+            "c1-l020"
+          ],
+          "after": [
+            "c1-l020"
+          ],
+          "reason": "Recorded the visible continuation indentation, matching the adjacent explanation of retreat."
+        },
+        {
+          "before": [
+            "c2-l043"
+          ],
+          "after": [
+            "c2-l043"
+          ],
+          "reason": "Recorded the visible indentation of the short continuation completing cou-sa continuada."
+        },
+        {
+          "before": [
+            "c2-l045"
+          ],
+          "after": [
+            "c2-l045"
+          ],
+          "reason": "Recorded the visible indentation of the final body continuation beginning nhor."
+        },
+        {
+          "before": [
+            "u2b-l001"
+          ],
+          "after": [
+            "u2b-l001"
+          ],
+          "reason": "Classified the isolated bottom-right ta. as a catchword, retained its full stop after comparison with local punctuation, and recorded roman type and far-right placement under the same stable ID."
+        },
+        {
+          "before": [],
+          "after": [
+            "sig-l001"
+          ],
+          "reason": "Inserted the omitted printed signature d 3 at the bottom of column 2, separate from the body and catchword."
+        }
+      ],
+      "typeface_terms": {
+        "c1-l044": [
+          "Vxirometai"
+        ],
+        "c2-l030": [
+          "Cubǒ"
+        ],
+        "c2-l041": [
+          "Vye"
+        ]
+      },
+      "suggestions": []
+    }
+  }
+}
