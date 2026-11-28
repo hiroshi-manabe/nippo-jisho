@@ -1,0 +1,445 @@
+{
+  "schema": 2,
+  "package_id": "production-f0552-f0553-f0554-4b72a323",
+  "input_manifest_sha256": "300afcd37bf0859dba30e0d23c90d3ae3b056695695a3db1d612f8815c163336",
+  "reviewer": "ChatGPT / GPT-6 Astra Pro; parallel scan-grounded page reviews with independent package QA.",
+  "pages": {
+    "bnf-f0552": {
+      "first_pass": true,
+      "second_pass": true,
+      "crops_inspected": true,
+      "uncertainties": [
+        "c1-l028: The middle of Vomoiſadame is abraded; the surviving letterforms and the resolve/decide gloss support the returned reading. The line note retains this caveat."
+      ],
+      "decision_requests": [],
+      "structural_changes": [
+        {
+          "before": [
+            "h2-l001"
+          ],
+          "after": [
+            "h2-l001"
+          ],
+          "reason": "Restored the visible spacing in the second running header: V ANTES DO O.; display type and stable ID retained."
+        },
+        {
+          "before": [
+            "c1-l016",
+            "c1-l017"
+          ],
+          "after": [
+            "c1-l016",
+            "c1-l017"
+          ],
+          "reason": "Removed spurious OCR t ou spillover after atras. on the short c1-l016 row. The complete following Vomoinaxi row and its ou remain on c1-l017; no physical text is lost."
+        },
+        {
+          "before": [
+            "c1-l020",
+            "c1-l021"
+          ],
+          "after": [
+            "c1-l020",
+            "c1-l021"
+          ],
+          "reason": "Removed duplicated wrong-row OCR arecer. ou after eſperai. on c1-l020. The actual parecer, ou is retained in full on c1-l021."
+        },
+        {
+          "before": [
+            "c1-l027",
+            "c1-l028"
+          ],
+          "after": [
+            "c1-l027",
+            "c1-l028"
+          ],
+          "reason": "Reassigned the OCR-corrupted Aantar conſioo fragment from c1-l027 to its actual physical row c1-l028, restoring Aſſentar conſigo, with Vomoiſadame. c1-l027 contains only terminarſe totalmente."
+        },
+        {
+          "before": [
+            "c1-l029",
+            "c1-l030"
+          ],
+          "after": [
+            "c1-l029",
+            "c1-l030"
+          ],
+          "reason": "Removed the wrong-row OCR fragment ezar no cora- from c1-l029; it belongs to the complete Deſprezar no cora- gloss retained on c1-l030. Restored c1-l029 as the short ou determinar. continuation."
+        },
+        {
+          "before": [
+            "c1-l031"
+          ],
+          "after": [
+            "c1-l031"
+          ],
+          "reason": "Restored omitted far-right ( and dar. as named mark and word spans on their physical row c1-l031; dar. completes cui- on c1-l032. Expanded the crop upward to contain the full displaced glyphs."
+        },
+        {
+          "before": [
+            "u1b-l001"
+          ],
+          "after": [
+            "u1b-l001"
+          ],
+          "reason": "Reclassified ou amar. from provisional bottom furniture into column-1 body text after c1-l047, where it completes the Vomoitaye gloss. Corrected display styling to the printed italic and continuation indentation; supplied its body crop without renumbering any row."
+        },
+        {
+          "before": [],
+          "after": [
+            "cw-l001"
+          ],
+          "reason": "Inserted the omitted italic bottom-right catchword lho in a catchword zone. It anticipates lho pagar at the opening of f553 and is not duplicate body text."
+        }
+      ],
+      "typeface_terms": {
+        "c1-l041": [
+          "Miaco"
+        ],
+        "c2-l009": [
+          "Fidefiradono"
+        ],
+        "c2-l027": [
+          "Fox."
+        ]
+      },
+      "suggestions": []
+    },
+    "bnf-f0553": {
+      "first_pass": true,
+      "second_pass": true,
+      "crops_inspected": true,
+      "uncertainties": [
+        "c1-l034: The second t in ette is faint but separately visible; the chosen reading replaces ete and is also corroborated by the supplied NINJAL index after independent visual reading.",
+        "c1-l044: The enlarged scan appears to print Estimur, retained in the text. Estimar would fit the infinitive construction and the Japanese sense; a concrete comparison suggestion is supplied.",
+        "c2-l046: principal replaces OCR prencipul. The last vowel is abraded, but its surviving curved remnant supports a; the first vowel reads i. The selected reading matches the whole omoya definition."
+      ],
+      "decision_requests": [],
+      "structural_changes": [
+        {
+          "before": [
+            "h1-l001"
+          ],
+          "after": [
+            "h1-l001"
+          ],
+          "reason": "Restored the visible word separation in the running header, V ANTES DO O.; the header retains its stable ID."
+        },
+        {
+          "before": [
+            "h2-l001"
+          ],
+          "after": [
+            "h2-l001",
+            "pn-l001"
+          ],
+          "reason": "Separated the distinct upper-right page number from the running header. The header is V ANTES DO O.; the numeric furniture reads 281 rather than OCR a81. All source text is accounted for under the retained header ID and new page-number ID."
+        },
+        {
+          "before": [
+            "c1-l043"
+          ],
+          "after": [
+            "c1-l043"
+          ],
+          "reason": "Restored the visible continuation indentation on this physical body row; no text or row has moved."
+        },
+        {
+          "before": [],
+          "after": [
+            "sig-l001"
+          ],
+          "reason": "Added the omitted lowercase roman signature b, visible below column 2. It is page furniture, not an extra body row."
+        },
+        {
+          "before": [
+            "u2b-l001"
+          ],
+          "after": [
+            "u2b-l001"
+          ],
+          "reason": "Reclassified the bottom-right caſa from provisional unclassified furniture to a right-aligned italic catchword, preserving the stable ID. It anticipates caſas at the beginning of the next page and is not an additional body continuation."
+        }
+      ],
+      "typeface_terms": {
+        "c1-l015": [
+          "Sacazzuqui"
+        ],
+        "c1-l017": [
+          "Sacaz-"
+        ],
+        "c1-l018": [
+          "zuqui"
+        ],
+        "c1-l044": [
+          "Xigue-"
+        ],
+        "c1-l045": [
+          "mori",
+          "Feq."
+        ],
+        "c2-l018": [
+          "Tatami"
+        ]
+      },
+      "suggestions": [
+        {
+          "line_id": "c1-l044",
+          "before": "vomonzuru. *Estimur o mandado de Xigue-*",
+          "after": "vomonzuru. *Estimar o mandado de Xigue-*",
+          "reason": "The enlarged scan appears to show u in Estimur, so that reading is retained. Estimar is the expected Portuguese infinitive for respecting or esteeming Shigemori’s command and agrees with Japanese vomonzuru; compare the printed vowel before deciding whether it is u or an abraded a."
+        }
+      ]
+    },
+    "bnf-f0554": {
+      "first_pass": true,
+      "second_pass": true,
+      "crops_inspected": true,
+      "uncertainties": [
+        "c1-l021: The draft Vǒn is retained because a tiny worn mark remains above o, but Von is a concrete alternative supported by megumi, beneficio, and the supplied NINJAL lexical index. The line note and suggestion ask whether the mark is an accent or incidental ink."
+      ],
+      "decision_requests": [],
+      "structural_changes": [
+        {
+          "before": [
+            "h1-l001"
+          ],
+          "after": [
+            "h1-l001"
+          ],
+          "reason": "Corrected the garbled running header to V ANTES DO O. from the native scan; the same stable furniture ID is retained."
+        },
+        {
+          "before": [
+            "h2-l001"
+          ],
+          "after": [
+            "h2-l001"
+          ],
+          "reason": "Corrected the garbled running header to V ANTES DO O. from the native scan; the same stable furniture ID is retained."
+        },
+        {
+          "before": [
+            "c1-l001"
+          ],
+          "after": [
+            "c1-l001"
+          ],
+          "reason": "Restored the visibly indented continuation placement; this is an ordinary continuation row, with its original text and stable ID retained."
+        },
+        {
+          "before": [
+            "c1-l003"
+          ],
+          "after": [
+            "c1-l003"
+          ],
+          "reason": "Restored the visibly indented continuation placement; this is an ordinary continuation row, with its original text and stable ID retained."
+        },
+        {
+          "before": [
+            "c1-l005"
+          ],
+          "after": [
+            "c1-l005"
+          ],
+          "reason": "Restored the visibly indented continuation placement; this is an ordinary continuation row, with its original text and stable ID retained."
+        },
+        {
+          "before": [
+            "c1-l006"
+          ],
+          "after": [
+            "c1-l006"
+          ],
+          "reason": "Restored the visibly indented continuation placement; this is an ordinary continuation row, with its original text and stable ID retained."
+        },
+        {
+          "before": [
+            "c1-l007"
+          ],
+          "after": [
+            "c1-l007"
+          ],
+          "reason": "Restored the visibly indented continuation placement; this is an ordinary continuation row, with its original text and stable ID retained."
+        },
+        {
+          "before": [
+            "c1-l008"
+          ],
+          "after": [
+            "c1-l008"
+          ],
+          "reason": "Restored the visibly indented continuation placement; this is an ordinary continuation row, with its original text and stable ID retained."
+        },
+        {
+          "before": [
+            "c1-l009"
+          ],
+          "after": [
+            "c1-l009"
+          ],
+          "reason": "Restored the visibly indented continuation placement; this is an ordinary continuation row, with its original text and stable ID retained."
+        },
+        {
+          "before": [
+            "c1-l011"
+          ],
+          "after": [
+            "c1-l011"
+          ],
+          "reason": "Restored the visibly indented continuation placement; this is an ordinary continuation row, with its original text and stable ID retained."
+        },
+        {
+          "before": [
+            "c1-l013"
+          ],
+          "after": [
+            "c1-l013"
+          ],
+          "reason": "Restored the visibly indented continuation placement; this is an ordinary continuation row, with its original text and stable ID retained."
+        },
+        {
+          "before": [
+            "c1-l014"
+          ],
+          "after": [
+            "c1-l014"
+          ],
+          "reason": "Restored the visibly indented continuation placement; this is an ordinary continuation row, with its original text and stable ID retained."
+        },
+        {
+          "before": [
+            "c1-l015"
+          ],
+          "after": [
+            "c1-l015"
+          ],
+          "reason": "Restored the visibly indented continuation placement; this is an ordinary continuation row, with its original text and stable ID retained."
+        },
+        {
+          "before": [
+            "c1-l018"
+          ],
+          "after": [
+            "c1-l018"
+          ],
+          "reason": "Restored the visibly indented continuation placement; this is an ordinary continuation row, with its original text and stable ID retained."
+        },
+        {
+          "before": [
+            "c1-l020"
+          ],
+          "after": [
+            "c1-l020"
+          ],
+          "reason": "Restored the visibly indented continuation placement; this is an ordinary continuation row, with its original text and stable ID retained."
+        },
+        {
+          "before": [
+            "c2-l003"
+          ],
+          "after": [
+            "c2-l003"
+          ],
+          "reason": "Restored the visibly indented continuation placement; this is an ordinary continuation row, with its original text and stable ID retained."
+        },
+        {
+          "before": [
+            "c2-l004"
+          ],
+          "after": [
+            "c2-l004"
+          ],
+          "reason": "Restored the visibly indented continuation placement; this is an ordinary continuation row, with its original text and stable ID retained."
+        },
+        {
+          "before": [
+            "c2-l005"
+          ],
+          "after": [
+            "c2-l005"
+          ],
+          "reason": "Restored the visibly indented continuation placement; this is an ordinary continuation row, with its original text and stable ID retained."
+        },
+        {
+          "before": [
+            "c2-l006"
+          ],
+          "after": [
+            "c2-l006"
+          ],
+          "reason": "Restored the visibly indented continuation placement; this is an ordinary continuation row, with its original text and stable ID retained."
+        },
+        {
+          "before": [
+            "c2-l045"
+          ],
+          "after": [
+            "c2-l045"
+          ],
+          "reason": "Removed the provisional continuation indent because the scan places this independent Japanese entry at the ordinary headword margin; the stable ID is unchanged."
+        },
+        {
+          "before": [
+            "c2-l046"
+          ],
+          "after": [
+            "c2-l046"
+          ],
+          "reason": "Removed the provisional continuation indent because the scan places this independent Japanese entry at the ordinary headword margin; the stable ID is unchanged."
+        },
+        {
+          "before": [
+            "u1b-l001"
+          ],
+          "after": [
+            "u1b-l001"
+          ],
+          "reason": "Moved ma couſa. from provisional bottom-left furniture into column 1 as the indented italic continuation of c1-l047 ameſ-. Removed the obsolete empty furniture zone and supplied the native crop. No text or ID is lost."
+        },
+        {
+          "before": [
+            "u2b-l001"
+          ],
+          "after": [
+            "u2b-l001"
+          ],
+          "reason": "Reclassified the isolated bottom-right material as a far-right catchword, corrected OCR m to the visible italic mod., and supplied an optional crop. The original stable ID is retained; no unseen continuation is invented."
+        }
+      ],
+      "typeface_terms": {
+        "c1-l015": [
+          "Vta"
+        ],
+        "c1-l036": [
+          "Yonabe"
+        ],
+        "c1-l040": [
+          "Vonnai"
+        ],
+        "c2-l012": [
+          "Cubo",
+          "Quambacu"
+        ],
+        "c2-l013": [
+          "Tenca"
+        ],
+        "c2-l014": [
+          "Quambacudono"
+        ],
+        "c2-l040": [
+          "Miaco"
+        ]
+      },
+      "suggestions": [
+        {
+          "line_id": "c1-l021",
+          "before": "Vǒn. Megumi. *Beneficio. ¶* Vonuo fô-",
+          "after": "Von. Megumi. *Beneficio. ¶* Vonuo fô-",
+          "reason": "The scan shows a tiny worn mark above o, provisionally retained as the draft caron. The whole entry (Megumi; Beneficio) identifies on, and the supplied NINJAL v202510 lexical index lists Von. Reinspect whether the small mark belongs to a printed accent or incidental ink; apply the unaccented alternative only if the scan supports it."
+        }
+      ]
+    }
+  }
+}
