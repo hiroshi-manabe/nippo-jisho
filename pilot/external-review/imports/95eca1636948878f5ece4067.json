@@ -1,0 +1,195 @@
+{
+  "schema": 2,
+  "package_id": "production-f0555-f0556-f0557-4b72a323",
+  "input_manifest_sha256": "ac8382449f965803fa24f2ff57b3bf91f8ca9d2f485eb5bbd77673fdfb0a3e9d",
+  "reviewer": "ChatGPT (GPT-6 Astra Pro), with three delegated page reviewers and coordinating scan review and package validation.",
+  "pages": {
+    "bnf-f0555": {
+      "first_pass": true,
+      "second_pass": true,
+      "crops_inspected": true,
+      "uncertainties": [
+        "c2-l027: Retained scan-based Bauhos, whose third letter has a u-shaped impression. Banhos (baths) fits both the warm-spring Japanese explanation and caldas; a full-line suggestion records that concrete alternative."
+      ],
+      "decision_requests": [],
+      "structural_changes": [
+        {
+          "before": [
+            "h1-l001"
+          ],
+          "after": [
+            "h1-l001"
+          ],
+          "reason": "Restored the visible word spacing in the running header V ANTES DO O.; the header remains under its original ID."
+        },
+        {
+          "before": [
+            "h2-l001"
+          ],
+          "after": [
+            "h2-l001",
+            "pn-l001"
+          ],
+          "reason": "Separated the right running header from the independently positioned page number 282., correcting OCR 2bz. The header keeps its original ID and visible spacing; the page number receives a fresh ID in its own page_number zone."
+        },
+        {
+          "before": [
+            "u2b-l001"
+          ],
+          "after": [
+            "u2b-l001",
+            "cw-l001"
+          ],
+          "reason": "Split provisional bottom furniture into the printed signature b 2 (retaining u2b-l001) and the right-aligned catchword ¶ Vǒqe (fresh cw-l001). The catchword anticipates Vǒqega nai on f556. The draft final l was the vertical page rule, so no printed text is lost by removing it; ordinary type replaces the blanket display styling."
+        }
+      ],
+      "typeface_terms": {
+        "c1-l011": [
+          "Xaca"
+        ],
+        "c1-l030": [
+          "Taif."
+        ],
+        "c1-l039": [
+          "Catana"
+        ],
+        "c2-l002": [
+          "Catana",
+          "Cu-"
+        ],
+        "c2-l003": [
+          "bǒ"
+        ],
+        "c2-l034": [
+          "Xaca"
+        ],
+        "c2-l040": [
+          "Yacata"
+        ]
+      },
+      "suggestions": [
+        {
+          "line_id": "c2-l027",
+          "before": "Vonxen. Atatacana izzumi. *Bauhos, ou caldas.*",
+          "after": "Vonxen. Atatacana izzumi. *Banhos, ou caldas.*",
+          "reason": "The impression appears to have a u-shaped third letter in Bauhos. Banhos means baths and agrees precisely with onsen, Atatacana izzumi (warm spring), and Portuguese caldas; recheck the printed n/u rather than normalizing the transcription automatically."
+        }
+      ]
+    },
+    "bnf-f0556": {
+      "first_pass": true,
+      "second_pass": true,
+      "crops_inspected": true,
+      "uncertainties": [
+        "c2-l006: Voqibaye retains b. Its right bowl is weak and can look like t (Voqitaye), but the tall ascender, neighboring b types, southwest-wind gloss and subsequently consulted NINJAL entry support the chosen b.",
+        "c2-l038: Retained bu rather than the t-like reading tu. The weak right bowl and tall ascender fit a damaged b; the headword Vorabi, shouting gloss and subsequently consulted NINJAL principal forms support bu."
+      ],
+      "decision_requests": [],
+      "structural_changes": [
+        {
+          "before": [
+            "h1-l001"
+          ],
+          "after": [
+            "h1-l001"
+          ],
+          "reason": "Corrected the running header’s OCR case and missing space from VANTEs DO O. to V ANTES DO O., as printed."
+        },
+        {
+          "before": [
+            "u2b-l001"
+          ],
+          "after": [
+            "u2b-l001"
+          ],
+          "reason": "Reclassified the low right-hand Vori, as the catchword anticipating the next page; preserved its ID and text, changed display markup to ordinary roman type, and represented its far-right placement. No body text was removed."
+        }
+      ],
+      "typeface_terms": {
+        "c1-l041": [
+          "Zaxiqui",
+          "Chano-"
+        ],
+        "c1-l042": [
+          "yu"
+        ]
+      },
+      "suggestions": []
+    },
+    "bnf-f0557": {
+      "first_pass": true,
+      "second_pass": true,
+      "crops_inspected": true,
+      "uncertainties": [
+        "c1-l029: The first letter of ſineri appears uncrossed, so the scan-based reading is retained. The concrete alternative fineri (hineri) would fit the brief folded-letter gloss; it is recorded as a nonblocking suggestion and in the line note.",
+        "c2-l024: Retained forçã from the aligned OCR because a tiny mark is visible over the last a, although its tilde shape is weak. Plain força is the graphic alternative; this does not obstruct the entry’s sense."
+      ],
+      "decision_requests": [],
+      "structural_changes": [
+        {
+          "before": [
+            "h1-l001"
+          ],
+          "after": [
+            "h1-l001"
+          ],
+          "reason": "Restored the visible word separation in the running header V ANTES DO O.; the original header ID is retained."
+        },
+        {
+          "before": [
+            "h2-l001"
+          ],
+          "after": [
+            "h2-l001",
+            "pn-l001"
+          ],
+          "reason": "Separated the printed page number 283. from the column-2 running header, corrected OCR a83., and restored the header word spacing. All original header material is accounted for."
+        },
+        {
+          "before": [
+            "c2-l019"
+          ],
+          "after": [
+            "c2-l019"
+          ],
+          "reason": "Restored the omitted displaced ending (em Iapão. at the far right of the same physical row using ||. It completes the Vorimono gloss on c2-l020 semantically but remains where it is printed; the crop includes both segments."
+        },
+        {
+          "before": [],
+          "after": [
+            "sig-l001"
+          ],
+          "reason": "Inserted the omitted printed signature b 3 below column 2, in a signature zone. No body row is displaced or renumbered."
+        },
+        {
+          "before": [
+            "u2b-l001"
+          ],
+          "after": [
+            "u2b-l001"
+          ],
+          "reason": "Reclassified the provisional bottom furniture as the far-right catchword hũs, changed its unsupported display styling to the printed italic, and retained its stable ID."
+        }
+      ],
+      "typeface_terms": {
+        "c1-l021": [
+          "Chauſu"
+        ],
+        "c1-l034": [
+          "Yax."
+        ],
+        "c1-l043": [
+          "Taif."
+        ]
+      },
+      "suggestions": [
+        {
+          "line_id": "c1-l029",
+          "before": "Voricami. l, ſineri. *Eſcrito, ou carta breue*",
+          "after": "Voricami. l, fineri. *Eſcrito, ou carta breue*",
+          "reason": "The scan appears to show an uncrossed long ſ in ſineri, unlike secure f comparators. Japanese fineri (hineri) would fit the synonym for a brief folded letter sent without being fully sealed. Compare the actual first letter; do not normalize it solely from the meaning."
+        }
+      ]
+    }
+  }
+}
