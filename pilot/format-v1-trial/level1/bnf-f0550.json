@@ -1,0 +1,1372 @@
+{
+  "format": "nippo-level1-page",
+  "format_version": 1,
+  "id": "bnf-f0550",
+  "source": {
+    "repository": "BnF Gallica",
+    "view": "f550",
+    "url": "https://gallica.bnf.fr/ark:/12148/bpt6k852354j/f550.item",
+    "master_sha256": "9c8cbd463b02c67f8e190ceb8a0e397fa86ccc15fc61a922a1bf72893b805713"
+  },
+  "scope": "full_dictionary_text_and_furniture",
+  "review": {
+    "origin": "calamari_v2_machine_provisional",
+    "wikisource_used_for_this_trial": false,
+    "physical_lineation_checked": true,
+    "status": "context_reviewed"
+  },
+  "zones": [
+    {
+      "id": "header-column-1",
+      "kind": "running_header",
+      "label": "Column 1 running header",
+      "lines": [
+        {
+          "id": "h1-l001",
+          "runs": [
+            {
+              "typeface": "display",
+              "text": "V ANTES DO O."
+            }
+          ],
+          "note": "Running header identifying V before O; the scan has separate words V, ANTES, DO and O."
+        }
+      ]
+    },
+    {
+      "id": "column-1",
+      "kind": "column",
+      "label": "Column 1",
+      "note": "After the independent scan reading, headword identifications were compared with the National Institute for Japanese Language and Linguistics, Entry Words Data of Nippojisho v202510, Hideyuki Ohshima with Taichi Aida, CC BY 4.0: https://www2.ninjal.ac.jp/textdb_dataset/en/nipp/index.html. This is a lexical aid, not the source of the diplomatic forms.",
+      "lines": [
+        {
+          "id": "c1-l001",
+          "runs": [
+            {
+              "typeface": "roman",
+              "text": "Vôje."
+            },
+            {
+              "typeface": "italic",
+              "text": " Coſtas grandes à maneira de corcoua."
+            }
+          ],
+          "note": "Ooze describes a large, rounded back resembling a hump; the Portuguese explicitly compares its shape to corcoua. The circumflex and historical spelling are retained."
+        },
+        {
+          "id": "c1-l002",
+          "runs": [
+            {
+              "typeface": "roman",
+              "text": "Vôjegoxi."
+            },
+            {
+              "typeface": "italic",
+              "text": " Alcorcouado, ou alcorcoua."
+            }
+          ],
+          "note": "Oozegoshi means hunchbacked or a hunched back, matching the two Portuguese forms alcorcouado and alcorcoua. This is a separate headword from ooze above."
+        },
+        {
+          "id": "c1-l003",
+          "indent": 1,
+          "runs": [
+            {
+              "typeface": "italic",
+              "text": "¶"
+            },
+            {
+              "typeface": "roman",
+              "text": " Vôjegoxino monogia."
+            },
+            {
+              "typeface": "italic",
+              "text": " He homem"
+            }
+          ],
+          "note": "Oozegoshi no mono ja identifies a hunchbacked person. The visible paragraph mark preceding the example was omitted by the OCR and is restored; the Portuguese predicate continues below."
+        },
+        {
+          "id": "c1-l004",
+          "indent": 1,
+          "runs": [
+            {
+              "typeface": "italic",
+              "text": "alcorcouado."
+            }
+          ],
+          "note": "Alcorcouado completes he homem: he is a hunchbacked man. The short continuation is an independent physical row, not a new entry."
+        },
+        {
+          "id": "c1-l005",
+          "runs": [
+            {
+              "typeface": "roman",
+              "text": "Vôjei."
+            },
+            {
+              "typeface": "italic",
+              "text": " Muita gente."
+            }
+          ],
+          "note": "Oozei is a multitude or many people. The scan supports Muita, whose u was misread as a in the OCR, in agreement with gente."
+        },
+        {
+          "id": "c1-l006",
+          "runs": [
+            {
+              "typeface": "roman",
+              "text": "Vôjen."
+            },
+            {
+              "typeface": "italic",
+              "text": " Meſa del rey."
+            }
+          ],
+          "note": "Oozen denotes the ruler's table or meal, hence mesa del rey. The weak middle vowel of rey is restored from the surviving type and the same royal vocabulary in the following entry."
+        },
+        {
+          "id": "c1-l007",
+          "runs": [
+            {
+              "typeface": "roman",
+              "text": "Vǒji. Teiuono vonco."
+            },
+            {
+              "typeface": "italic",
+              "text": " Filho do rey."
+            }
+          ],
+          "note": "Ooji is explained as the emperor's child, teioo no onko, and translated as the king's son. This royal noun has a caron, distinct from the following verb's circumflex."
+        },
+        {
+          "id": "c1-l008",
+          "runs": [
+            {
+              "typeface": "roman",
+              "text": "Vôji, zuru, ita."
+            },
+            {
+              "typeface": "italic",
+              "text": " Obedecer, ou conformarſe."
+            }
+          ],
+          "note": "Ooji, oozuru, oojita gives principal forms of the verb meaning to comply or conform. The Portuguese infinitives introduce the example on the next row."
+        },
+        {
+          "id": "c1-l009",
+          "indent": 1,
+          "runs": [
+            {
+              "typeface": "italic",
+              "text": "Vt,"
+            },
+            {
+              "typeface": "roman",
+              "text": " Sonofitono zonbunni vôjite."
+            },
+            {
+              "typeface": "italic",
+              "text": " Confor-"
+            }
+          ],
+          "note": "Sono hito no zonbun ni oojite means complying with that person's wishes or opinion. The divided Portuguese conforme begins its corresponding translation; the historical attached particles are retained."
+        },
+        {
+          "id": "c1-l010",
+          "indent": 1,
+          "runs": [
+            {
+              "typeface": "italic",
+              "text": "me ao parecer daquelle homem."
+            }
+          ],
+          "note": "Completes conforme ao parecer daquelle homem, according to that man's judgment. This directly checks the preceding Japanese zonbun construction."
+        },
+        {
+          "id": "c1-l011",
+          "runs": [
+            {
+              "typeface": "roman",
+              "text": "Vôjica. l, Vôxica."
+            },
+            {
+              "typeface": "italic",
+              "text": " Veado macho. A fe-"
+            }
+          ],
+          "note": "Oojika, alternatively ooshika, denotes a male deer. The weak c in the first form is supported by the printed type and its paired xica form; the female term is introduced across the next row."
+        },
+        {
+          "id": "c1-l012",
+          "indent": 1,
+          "runs": [
+            {
+              "typeface": "italic",
+              "text": "meà ſe diz Mega."
+            }
+          ],
+          "note": "Completes the Portuguese statement that the female is called Mega. This Japanese animal name occurs within the Portuguese explanation; the printed grave in meà is retained rather than modernized."
+        },
+        {
+          "id": "c1-l013",
+          "runs": [
+            {
+              "typeface": "roman",
+              "text": "Vǒjit."
+            },
+            {
+              "typeface": "italic",
+              "text": " Tempo, ou dias paßados. ¶"
+            },
+            {
+              "typeface": "roman",
+              "text": " Vǒ-"
+            }
+          ],
+          "note": "Oojit is past time or former days, retaining the historical checked final t. The example repeats the word across the physical division Vǒ-/jitno."
+        },
+        {
+          "id": "c1-l014",
+          "indent": 1,
+          "runs": [
+            {
+              "typeface": "roman",
+              "text": "jitno fǒuonuo vaſururu. S."
+            },
+            {
+              "typeface": "italic",
+              "text": " Eſquecerſe"
+            }
+          ],
+          "note": "Completes the example about forgetting past benefits, as the Portuguese translation below explains. The vowel mark over fǒuon is a downward caron; S. is the roman written-register label before the italic gloss."
+        },
+        {
+          "id": "c1-l015",
+          "indent": 1,
+          "runs": [
+            {
+              "typeface": "italic",
+              "text": "dos beneficios paßados dalgum ſenhor, &c."
+            }
+          ],
+          "note": "Specifies the forgotten benefits as earlier favors received from a lord. It completes the Portuguese translation of the whole Japanese example."
+        },
+        {
+          "id": "c1-l016",
+          "runs": [
+            {
+              "typeface": "roman",
+              "text": "Vǒjǒ. Yuqi vmaruru."
+            },
+            {
+              "typeface": "italic",
+              "text": " Tornar a nacer no ou-"
+            }
+          ],
+          "note": "Oojoo is explained by yuki umaruru, going and being born, then as being born again in the other world. The scan's descender supports j in the headword; the Portuguese outro is divided below."
+        },
+        {
+          "id": "c1-l017",
+          "indent": 1,
+          "runs": [
+            {
+              "typeface": "italic",
+              "text": "tro mundo. Item, ſaluarſe, ou ir ao paraiſo de"
+            }
+          ],
+          "note": "Completes outro mundo, then gives salvation or going to paradise as an explanatory religious sense. The owner of that paradise follows on the next line."
+        },
+        {
+          "id": "c1-l018",
+          "indent": 1,
+          "runs": [
+            {
+              "typeface": "italic",
+              "text": "Amida como cuidão os gentios."
+            }
+          ],
+          "note": "Amida names the Buddhist figure whose paradise is meant; the compilers qualify the account as what non-Christian believers hold. The term is embedded in Portuguese prose, and the text preserves the source's perspective."
+        },
+        {
+          "id": "c1-l019",
+          "runs": [
+            {
+              "typeface": "roman",
+              "text": "Vǒjǒ."
+            },
+            {
+              "typeface": "italic",
+              "text": " Corte del rey. i, Miaco."
+            }
+          ],
+          "note": "This separate oojoo entry means the royal court or capital and is equated with Miyako. It is not a continuation of the preceding Buddhist rebirth entry despite the identical visible vowel marks."
+        },
+        {
+          "id": "c1-l020",
+          "runs": [
+            {
+              "typeface": "roman",
+              "text": "Vǒjǒnin."
+            },
+            {
+              "typeface": "italic",
+              "text": " Peßoa que ſe ſaluou, ou foi ao reino"
+            }
+          ],
+          "note": "Oojoonin is a person who has attained the rebirth described above. The Portuguese describes someone saved or gone to a kingdom, whose name follows below."
+        },
+        {
+          "id": "c1-l021",
+          "indent": 1,
+          "runs": [
+            {
+              "typeface": "italic",
+              "text": "de Amida."
+            }
+          ],
+          "note": "Amida completes the kingdom destination. The name is part of the Portuguese explanation and retains its printed typography."
+        },
+        {
+          "id": "c1-l022",
+          "runs": [
+            {
+              "typeface": "roman",
+              "text": "Vǒjǒno ſoquai."
+            },
+            {
+              "typeface": "italic",
+              "text": " Saluarſe. Vt,"
+            },
+            {
+              "typeface": "roman",
+              "text": " Vǒjǒno"
+            }
+          ],
+          "note": "Oojoo no sokwai concerns the wish for rebirth, glossed as attaining salvation. The following example repeats the phrase and specifies its fulfillment."
+        },
+        {
+          "id": "c1-l023",
+          "indent": 1,
+          "runs": [
+            {
+              "typeface": "roman",
+              "text": "ſoquaiuo toguru."
+            },
+            {
+              "typeface": "italic",
+              "text": " Idem."
+            }
+          ],
+          "note": "Sokwai wo toguru completes oojoo no sokwai wo toguru, fulfilling the aspiration for rebirth. Idem refers back to the preceding salvation gloss."
+        },
+        {
+          "id": "c1-l024",
+          "runs": [
+            {
+              "typeface": "roman",
+              "text": "Vômacu."
+            },
+            {
+              "typeface": "italic",
+              "text": " Grandes cortinas que poem ao derre-"
+            }
+          ],
+          "note": "Oomaku denotes large curtains or screens. The Portuguese begins explaining where they are placed, with derredor divided across the next row."
+        },
+        {
+          "id": "c1-l025",
+          "indent": 1,
+          "runs": [
+            {
+              "typeface": "italic",
+              "text": "dor nas bordas das embarcações, ou no arra-"
+            }
+          ],
+          "note": "Completes derredor and places the large curtains around ships' sides or in an encampment. The final arra- continues into arrayal below."
+        },
+        {
+          "id": "c1-l026",
+          "indent": 1,
+          "runs": [
+            {
+              "typeface": "italic",
+              "text": "yal, &c."
+            }
+          ],
+          "note": "Yal completes arrayal, the camp setting for the screens. The brevity does not make it furniture or a catchword."
+        },
+        {
+          "id": "c1-l027",
+          "runs": [
+            {
+              "typeface": "roman",
+              "text": "Vomana."
+            },
+            {
+              "typeface": "italic",
+              "text": " Peixe. Palaura de molheres."
+            }
+          ],
+          "note": "Omana is fish, identified as women's language. The register statement belongs to the historical dictionary and is preserved without expanding it into a modern sociolinguistic claim."
+        },
+        {
+          "id": "c1-l028",
+          "runs": [
+            {
+              "typeface": "roman",
+              "text": "Vomanaca."
+            },
+            {
+              "typeface": "italic",
+              "text": " Secretas. Palaura de molheres."
+            }
+          ],
+          "note": "Omanaka is a women's expression for privies, rendered by Portuguese secretas. It is a separate entry from the fish term above."
+        },
+        {
+          "id": "c1-l029",
+          "runs": [
+            {
+              "typeface": "roman",
+              "text": "Vomauari. l, vocazu."
+            },
+            {
+              "typeface": "italic",
+              "text": " Palaura de molheres,"
+            }
+          ],
+          "note": "Omawari, alternatively okazu, is identified as women's language. The definition below concerns the variety or abundance of dishes."
+        },
+        {
+          "id": "c1-l030",
+          "indent": 1,
+          "runs": [
+            {
+              "typeface": "italic",
+              "text": "Variedade, ou copia de iguarias. ¶"
+            },
+            {
+              "typeface": "roman",
+              "text": " Voma-"
+            }
+          ],
+          "note": "Variety or abundance of dishes supplies the food sense of omawari and okazu. The example begins by dividing omawari after Voma-."
+        },
+        {
+          "id": "c1-l031",
+          "indent": 1,
+          "runs": [
+            {
+              "typeface": "roman",
+              "text": "uari. l, vocazuga nǒte meiuacugia."
+            },
+            {
+              "typeface": "italic",
+              "text": " Não"
+            }
+          ],
+          "note": "Completes omawari, or okazu ga noote meiwaku ja: the lack of dishes is a trouble. The reduced noote form and the printed spacing are retained; the Portuguese negative begins the translation."
+        },
+        {
+          "id": "c1-l032",
+          "indent": 1,
+          "runs": [
+            {
+              "typeface": "italic",
+              "text": "auer muitas iguarias, he pena, & deſgoſto."
+            }
+          ],
+          "note": "Not having many dishes is a distress or annoyance. The scan supports muitas rather than OCR maitas, matching both the preceding abundance gloss and the Japanese example."
+        },
+        {
+          "id": "c1-l033",
+          "runs": [
+            {
+              "typeface": "roman",
+              "text": "Vome, eta, ete."
+            },
+            {
+              "typeface": "italic",
+              "text": " Verbo defect. Ter pejo. &"
+            }
+          ],
+          "note": "Ome, ometa, omete is marked a defective verb, meaning to feel shame or hesitation. The scan supports contiguous defect. and pejo rather than the OCR's split abbreviation and pojo."
+        },
+        {
+          "id": "c1-l034",
+          "indent": 1,
+          "runs": [
+            {
+              "typeface": "italic",
+              "text": "medo, ou arreceo. Vt,"
+            },
+            {
+              "typeface": "roman",
+              "text": " Vomezu, vocuxe-"
+            }
+          ],
+          "note": "Fear or apprehension completes the gloss. Omezu and the divided okusezu form negatives, preparing the fearless-attack example below."
+        },
+        {
+          "id": "c1-l035",
+          "indent": 1,
+          "runs": [
+            {
+              "typeface": "roman",
+              "text": "zu cacaru."
+            },
+            {
+              "typeface": "italic",
+              "text": " Arremeter ſem pejo, nẽ medo."
+            }
+          ],
+          "note": "Completes omezu, okusezu kakaru: to charge without shame or fear. The Portuguese pejo has j, not the OCR's long-s reading peſo; this agrees with the preceding gloss."
+        },
+        {
+          "id": "c1-l036",
+          "runs": [
+            {
+              "typeface": "roman",
+              "text": "Vǒmei."
+            },
+            {
+              "typeface": "italic",
+              "text": " Mandado del Rey."
+            }
+          ],
+          "note": "Oomei is the ruler's command. The caron distinguishes this noun from the following oo- form glossed as obeying."
+        },
+        {
+          "id": "c1-l037",
+          "runs": [
+            {
+              "typeface": "roman",
+              "text": "Vômei. i, meini vôzuru."
+            },
+            {
+              "typeface": "italic",
+              "text": " Obedecer ao mã-"
+            }
+          ],
+          "note": "Vômei is explained by mei ni oozuru, obeying a command. The weak final i of the headword is supported by the repeated example below. The last type of vôzuru is damaged: u fits the Japanese verb and surviving upright remnant, but vôzuri remains a visual alternative."
+        },
+        {
+          "id": "c1-l038",
+          "indent": 1,
+          "runs": [
+            {
+              "typeface": "italic",
+              "text": "dado dalgum ſenhor. Vt,"
+            },
+            {
+              "typeface": "roman",
+              "text": " Vômei degozaru."
+            }
+          ],
+          "note": "Completes mandado dalgum senhor, a lord's command, then gives oomei de gozaru. The scan supports dado rather than OCR da lo, and the example's final i rather than t."
+        },
+        {
+          "id": "c1-l039",
+          "indent": 1,
+          "runs": [
+            {
+              "typeface": "italic",
+              "text": "Obedecer ao que manda o ſenhor."
+            }
+          ],
+          "note": "The Portuguese explains the example as obeying what the lord commands. This confirms the obedience sense of oomei and its mei ni oozuru paraphrase."
+        },
+        {
+          "id": "c1-l040",
+          "runs": [
+            {
+              "typeface": "roman",
+              "text": "Vomeqi, qu, eita."
+            },
+            {
+              "typeface": "italic",
+              "text": " Bradar, Vt,"
+            },
+            {
+              "typeface": "roman",
+              "text": " Futaco-"
+            }
+          ],
+          "note": "Omeki, omeku, omeita gives the verb to shout or cry aloud. Futako- begins futakoye, two calls, on the next line; eita retains the historical principal part."
+        },
+        {
+          "id": "c1-l041",
+          "indent": 1,
+          "runs": [
+            {
+              "typeface": "roman",
+              "text": "ye micoye fodo vomecareta."
+            },
+            {
+              "typeface": "italic",
+              "text": " Deu duas,"
+            }
+          ],
+          "note": "Completes futakoye mikoye hodo omekareta, giving two or three cries. The Portuguese number is duas, not OCR doas, and matches the Japanese counting expressions."
+        },
+        {
+          "id": "c1-l042",
+          "indent": 1,
+          "runs": [
+            {
+              "typeface": "italic",
+              "text": "ou tres brados."
+            }
+          ],
+          "note": "Three cries completes the alternative number begun with duas above. It remains a short continuation within the omeku example."
+        },
+        {
+          "id": "c1-l043",
+          "runs": [
+            {
+              "typeface": "roman",
+              "text": "Vomeq ſaqebi, bu, ſaqenda."
+            },
+            {
+              "typeface": "italic",
+              "text": " Gritar alto."
+            }
+          ],
+          "note": "The compound combines crying out with sakebu, to shout loudly. The scan supports Vomeq without a secure following i. Vomeqi is a concrete alternative suggested by the preceding verb and the NINJAL compound headword, but the missing vowel is not silently supplied to the diplomatic text."
+        },
+        {
+          "id": "c1-l044",
+          "runs": [
+            {
+              "typeface": "roman",
+              "text": "Vome vometo."
+            },
+            {
+              "typeface": "italic",
+              "text": " Adu. Modo de ſe rencer, ou"
+            }
+          ],
+          "note": "Ome ometo describes a craven or intimidated manner. The scan appears to print rencer, which is retained. Render, to surrender or yield, is a concrete alternative fitting the following sujeitar com medo and the later translation como rendido; the scan does not securely establish a d."
+        },
+        {
+          "id": "c1-l045",
+          "indent": 1,
+          "runs": [
+            {
+              "typeface": "italic",
+              "text": "ſujeitar com medo, ou pejo. Vt,"
+            },
+            {
+              "typeface": "roman",
+              "text": " Vome vo-"
+            }
+          ],
+          "note": "Submitting with fear or shame completes the adverb's explanation. The repeated ome ometo is divided between vo- and meto in the example."
+        },
+        {
+          "id": "c1-l046",
+          "indent": 1,
+          "runs": [
+            {
+              "typeface": "roman",
+              "text": "meto inareta."
+            },
+            {
+              "typeface": "italic",
+              "text": " Tornouſe com medo, & ver-"
+            }
+          ],
+          "note": "Ome ometo inareta describes returning or withdrawing fearfully and shamefacedly. The Portuguese vergonha is divided across the next physical row."
+        },
+        {
+          "id": "c1-l047",
+          "indent": 1,
+          "runs": [
+            {
+              "typeface": "italic",
+              "text": "gonha. ¶"
+            },
+            {
+              "typeface": "roman",
+              "text": " Yano fitotçuuomo i-aqezu"
+            }
+          ],
+          "note": "Completes vergonha, then starts a literary example: without shooting even a single arrow. The negative i-akezu and the particle sequence are retained as printed; the quotation continues in column two."
+        }
+      ]
+    },
+    {
+      "id": "header-column-2",
+      "kind": "running_header",
+      "label": "Column 2 running header",
+      "lines": [
+        {
+          "id": "h2-l001",
+          "runs": [
+            {
+              "typeface": "display",
+              "text": "V ANTES DO O."
+            }
+          ],
+          "note": "The second-column running header repeats the same V-before-O section; ANTES is one word."
+        }
+      ]
+    },
+    {
+      "id": "column-2",
+      "kind": "column",
+      "label": "Column 2",
+      "lines": [
+        {
+          "id": "c2-l001",
+          "indent": 1,
+          "runs": [
+            {
+              "typeface": "roman",
+              "text": "vome vometo coſo touoxiqere, &c. Taif."
+            }
+          ],
+          "note": "Continues the preceding column's example: he let him pass in a craven or fearful manner. The citation label Taif. is retained literally; koso and the historical ending -kere belong to the quoted Japanese syntax."
+        },
+        {
+          "id": "c2-l002",
+          "indent": 1,
+          "runs": [
+            {
+              "typeface": "italic",
+              "text": "Lib. 37. Sem lhe atirar nem hũa ſo ſeta, o dei-"
+            }
+          ],
+          "note": "Book 37 is followed by the Portuguese rendering: without shooting even one arrow at him, he let him pass. Deixou is divided after dei- across the next row."
+        },
+        {
+          "id": "c2-l003",
+          "indent": 1,
+          "runs": [
+            {
+              "typeface": "italic",
+              "text": "xou paßar como rendido, ou com algum medo."
+            }
+          ],
+          "note": "Completes deixou passar and renders ome ometo as subdued or afraid. This contextual translation explains the quoted action rather than supplying a new headword."
+        },
+        {
+          "id": "c2-l004",
+          "runs": [
+            {
+              "typeface": "roman",
+              "text": "Vominamexi."
+            },
+            {
+              "typeface": "italic",
+              "text": " Hũa erua, ou flor aßi chama-"
+            }
+          ],
+          "note": "Vominamexi names an herb or flower. The printed historical form includes me before xi; its Portuguese gloss supplies a color below without requiring a modern botanical identification."
+        },
+        {
+          "id": "c2-l005",
+          "indent": 1,
+          "runs": [
+            {
+              "typeface": "italic",
+              "text": "da amarela."
+            }
+          ],
+          "note": "Completes chamada, then describes this flower as yellow. The short line belongs to the same plant definition."
+        },
+        {
+          "id": "c2-l006",
+          "runs": [
+            {
+              "typeface": "roman",
+              "text": "Vômine."
+            },
+            {
+              "typeface": "italic",
+              "text": " Serra dos"
+            },
+            {
+              "typeface": "roman",
+              "text": " Y"
+            },
+            {
+              "typeface": "italic",
+              "text": "amabuxis no reino de"
+            }
+          ],
+          "note": "Oomine is a mountain of the yamabushi, placed in Yamato on the next row. Yamabuxis is a Japanese term within Portuguese prose; the aligned mixed type, roman Y followed by italic lowercase, is preserved after comparison with the surrounding italic words."
+        },
+        {
+          "id": "c2-l007",
+          "indent": 1,
+          "runs": [
+            {
+              "typeface": "roman",
+              "text": "Yamato."
+            }
+          ],
+          "note": "Yamato completes the location of Mount Oomine. A weak but visible a after Y corrects OCR Ymato; the name is part of the preceding Portuguese location phrase."
+        },
+        {
+          "id": "c2-l008",
+          "runs": [
+            {
+              "typeface": "roman",
+              "text": "Vômizzu."
+            },
+            {
+              "typeface": "italic",
+              "text": " Grande enchente de agoa."
+            }
+          ],
+          "note": "Oomizu denotes a great flood or inundation. The doubled z and historical Portuguese agoa are preserved rather than modernized."
+        },
+        {
+          "id": "c2-l009",
+          "runs": [
+            {
+              "typeface": "roman",
+              "text": "Vomoburi."
+            },
+            {
+              "typeface": "italic",
+              "text": " Modo, ou aparencia do roſto com"
+            }
+          ],
+          "note": "Omoburi denotes the appearance or expression of the face. The Portuguese definition continues by specifying emotions that can affect it."
+        },
+        {
+          "id": "c2-l010",
+          "indent": 1,
+          "runs": [
+            {
+              "typeface": "italic",
+              "text": "algũ affeito de alegria, triſteza, &c. ¶"
+            },
+            {
+              "typeface": "roman",
+              "text": " Vo-"
+            }
+          ],
+          "note": "Joy, sadness, and other feelings qualify the facial expression. The scan joins algũ, correcting an OCR-inserted internal space; Vo- starts the repeated headword in an example."
+        },
+        {
+          "id": "c2-l011",
+          "indent": 1,
+          "runs": [
+            {
+              "typeface": "roman",
+              "text": "moburino yoi fitogia."
+            },
+            {
+              "typeface": "italic",
+              "text": " He homem aga-"
+            }
+          ],
+          "note": "Completes omoburi no yoi hito ja, a person with a pleasing expression. The corresponding Portuguese adjective agasalhador is divided below."
+        },
+        {
+          "id": "c2-l012",
+          "indent": 1,
+          "runs": [
+            {
+              "typeface": "italic",
+              "text": "ſalhador, ou de bom ſembrante."
+            }
+          ],
+          "note": "Completes agasalhador and adds having a good countenance. The two Portuguese descriptions explain the welcoming or pleasant impression of the Japanese example."
+        },
+        {
+          "id": "c2-l013",
+          "runs": [
+            {
+              "typeface": "roman",
+              "text": "Vomocagi."
+            },
+            {
+              "typeface": "italic",
+              "text": " Eſtibordo. i, Parte direita eſtã-"
+            }
+          ],
+          "note": "Omokaji denotes starboard. Parte direita gives the right-hand side; the visible r corrects OCR Pante, and estando is divided onto the next row."
+        },
+        {
+          "id": "c2-l014",
+          "indent": 1,
+          "runs": [
+            {
+              "typeface": "italic",
+              "text": "do virado pera aproa."
+            }
+          ],
+          "note": "Completes estando virado pera aproa: the right side while facing the bow. This fixes the orientation meant by the nautical term."
+        },
+        {
+          "id": "c2-l015",
+          "runs": [
+            {
+              "typeface": "roman",
+              "text": "Vomocague."
+            },
+            {
+              "typeface": "italic",
+              "text": " Ideas, ou figuras que ſe repre-"
+            }
+          ],
+          "note": "Omokage denotes images or figures presenting themselves in the imagination. The headword's m was split into in by OCR; the scan and the following explanation support Vomocague."
+        },
+        {
+          "id": "c2-l016",
+          "indent": 1,
+          "runs": [
+            {
+              "typeface": "italic",
+              "text": "ſentão na imaginação."
+            }
+          ],
+          "note": "Completes que se representão na imaginação: the figures present themselves in the imagination. The historical Portuguese spelling closes the mental-image definition."
+        },
+        {
+          "id": "c2-l017",
+          "runs": [
+            {
+              "typeface": "roman",
+              "text": "Vomochi."
+            },
+            {
+              "typeface": "italic",
+              "text": " Modo, ou geſto do rabo do caualo"
+            }
+          ],
+          "note": "Omochi here concerns the carriage or position of a horse's tail. The animal context distinguishes this entry from unrelated modern words of similar sound."
+        },
+        {
+          "id": "c2-l018",
+          "indent": 1,
+          "runs": [
+            {
+              "typeface": "italic",
+              "text": "quando o menea, ou tem direito, &c. ¶"
+            },
+            {
+              "typeface": "roman",
+              "text": " Vo-"
+            }
+          ],
+          "note": "The tail may be moved or held straight; the example begins the repeated omochi form across the line break. The paragraph marker separates explanation from illustration."
+        },
+        {
+          "id": "c2-l019",
+          "indent": 1,
+          "runs": [
+            {
+              "typeface": "roman",
+              "text": "mochino yoi vma."
+            },
+            {
+              "typeface": "italic",
+              "text": " Caualo que tem o rabo"
+            }
+          ],
+          "note": "Completes omochi no yoi uma, a horse with good tail carriage. The Portuguese relative clause continues below; there is no secure comma after rabo at the right rule."
+        },
+        {
+          "id": "c2-l020",
+          "indent": 1,
+          "runs": [
+            {
+              "typeface": "italic",
+              "text": "quieto, & direito."
+            }
+          ],
+          "note": "The tail is held still and straight. These adjectives complete the criterion of good carriage in the preceding horse example."
+        },
+        {
+          "id": "c2-l021",
+          "runs": [
+            {
+              "typeface": "roman",
+              "text": "Vomocuſa."
+            },
+            {
+              "typeface": "italic",
+              "text": " Sardas do roſto."
+            }
+          ],
+          "note": "Omokusa is glossed as freckles on the face. The long s in the Japanese headword and Portuguese roſto are retained from the aligned reading."
+        },
+        {
+          "id": "c2-l022",
+          "runs": [
+            {
+              "typeface": "roman",
+              "text": "Vomodaca."
+            },
+            {
+              "typeface": "italic",
+              "text": " Erua aßi chamada q̃ nace na agoa."
+            }
+          ],
+          "note": "Omodaka names a plant growing in water. The abbreviated q̃ and the historical Portuguese nace and agoa are preserved as printed."
+        },
+        {
+          "id": "c2-l023",
+          "runs": [
+            {
+              "typeface": "roman",
+              "text": "Vomofayui."
+            },
+            {
+              "typeface": "italic",
+              "text": " P. O ter vergonha, ou pejo na-"
+            }
+          ],
+          "note": "Omohayui describes embarrassment or bashfulness before people. The P. label precedes a definition whose natural qualifier is divided after na-."
+        },
+        {
+          "id": "c2-l024",
+          "indent": 1,
+          "runs": [
+            {
+              "typeface": "italic",
+              "text": "tural diante de gente, &c."
+            }
+          ],
+          "note": "Completes natural, specifying shame or embarrassment in the presence of others. The first vowel of tural corrects OCR taral."
+        },
+        {
+          "id": "c2-l025",
+          "indent": 1,
+          "runs": [
+            {
+              "typeface": "roman",
+              "text": "Vomofayǔ."
+            }
+          ],
+          "note": "Omohayuu is the adverbial form accompanying omohayui. The final letter is u with a caron, not the OCR's o; the repeated stem and Japanese morphology check the visible type."
+        },
+        {
+          "id": "c2-l026",
+          "indent": 1,
+          "runs": [
+            {
+              "typeface": "roman",
+              "text": "Vomofayuſa."
+            }
+          ],
+          "note": "Omohayusa is the corresponding abstract noun, bashfulness or embarrassment. The weak a is recovered from the repeated omohayu- stem and surviving type; this is a separate physical form line."
+        },
+        {
+          "id": "c2-l027",
+          "runs": [
+            {
+              "typeface": "roman",
+              "text": "Vomofayuguena. i, Vomofayui."
+            }
+          ],
+          "note": "Omohayugena is equated with omohayui, describing an embarrassed or bashful appearance. Both forms remain roman; the synonym after i is not part of Portuguese running prose."
+        },
+        {
+          "id": "c2-l028",
+          "runs": [
+            {
+              "typeface": "roman",
+              "text": "Vomogai."
+            },
+            {
+              "typeface": "italic",
+              "text": " Cabeçadas do cabreſto do caualo."
+            }
+          ],
+          "note": "Omogai denotes the head straps of a horse's halter. The Portuguese plural cabeçadas describes the equipment, retaining the source's historical spelling."
+        },
+        {
+          "id": "c2-l029",
+          "runs": [
+            {
+              "typeface": "roman",
+              "text": "Vǒmǒgatoqi."
+            },
+            {
+              "typeface": "italic",
+              "text": " Hora mà, ou de ruim agouro,"
+            }
+          ],
+          "note": "Vǒmǒgatoqi denotes an unlucky hour, particularly an evening time associated here with learning to write. Hora corrects OCR Itora from the visible capital H. Both marked vowels are retained; the second caron's left arm is worn, so it can resemble an acute, but the scan does not justify replacing the aligned caron."
+        },
+        {
+          "id": "c2-l030",
+          "indent": 1,
+          "runs": [
+            {
+              "typeface": "italic",
+              "text": "principalmente no aprender a eſcreuer na hoa"
+            }
+          ],
+          "note": "The gloss singles out learning to write at the evening hour specified next. At the right edge the scan appears to print hoa, with no secure r; hora is the concrete contextual alternative, but the visible shorter spelling is retained."
+        },
+        {
+          "id": "c2-l031",
+          "indent": 1,
+          "runs": [
+            {
+              "typeface": "italic",
+              "text": "da tarde, como cuidão alguns gentios."
+            }
+          ],
+          "note": "The time is late afternoon or evening, described as unlucky according to some non-Christian believers. This supplies the context for the preceding ominous-hour entry."
+        },
+        {
+          "id": "c2-l032",
+          "runs": [
+            {
+              "typeface": "roman",
+              "text": "Vomoi."
+            },
+            {
+              "typeface": "italic",
+              "text": " Couſa peſada. ¶ Item, Couſa grã-"
+            }
+          ],
+          "note": "Omoi first means physically heavy, then figuratively great or serious. The scan restores Item and grã-, whose abbreviation mark is retained before the next line completes the word."
+        },
+        {
+          "id": "c2-l033",
+          "indent": 1,
+          "runs": [
+            {
+              "typeface": "italic",
+              "text": "de, ou graue falando de couſas incorporeas."
+            }
+          ],
+          "note": "Completes grande and explains the figurative sense as serious or grave when speaking of immaterial things. The following sin example illustrates that extension."
+        },
+        {
+          "id": "c2-l034",
+          "indent": 1,
+          "runs": [
+            {
+              "typeface": "italic",
+              "text": "Vt,"
+            },
+            {
+              "typeface": "roman",
+              "text": " Vomoi toga."
+            },
+            {
+              "typeface": "italic",
+              "text": " Graue peccado."
+            }
+          ],
+          "note": "Omoi toga means a grave offense or sin, directly matched by grave peccado. This example belongs to the adjective omoi, not the following noun for thoughts."
+        },
+        {
+          "id": "c2-l035",
+          "indent": 1,
+          "runs": [
+            {
+              "typeface": "roman",
+              "text": "Vomô."
+            },
+            {
+              "typeface": "italic",
+              "text": " Adu."
+            }
+          ],
+          "note": "Omoo is the adverbial form of omoi. The visible upward circumflex corrects OCR Vomǒ; Adu. is the Portuguese grammatical label."
+        },
+        {
+          "id": "c2-l036",
+          "indent": 1,
+          "runs": [
+            {
+              "typeface": "roman",
+              "text": "Vomoſa."
+            }
+          ],
+          "note": "Omosa is the abstract noun weight or heaviness associated with omoi. The scan presents the stem and suffix as one word; the OCR's internal space is removed."
+        },
+        {
+          "id": "c2-l037",
+          "runs": [
+            {
+              "typeface": "roman",
+              "text": "Vomoi."
+            },
+            {
+              "typeface": "italic",
+              "text": " Penſamento, ou cuidados de amor, ou"
+            }
+          ],
+          "note": "This separate omoi is thought or emotional concern, including love. Its noun meaning differs from the homographic heavy adjective above."
+        },
+        {
+          "id": "c2-l038",
+          "indent": 1,
+          "runs": [
+            {
+              "typeface": "italic",
+              "text": "triſteza, ou de outro qualquer affeito. Item,"
+            }
+          ],
+          "note": "Sadness and other affections complete the list of thoughts or concerns. The visible damaged e and double-f forms support triſteza and affeito, rather than OCR gaps within those words."
+        },
+        {
+          "id": "c2-l039",
+          "indent": 1,
+          "runs": [
+            {
+              "typeface": "italic",
+              "text": "Deſejo, ou vontade. Vt,"
+            },
+            {
+              "typeface": "roman",
+              "text": " Vomoino ma-"
+            }
+          ],
+          "note": "A further sense is desire or will. Omoi no ma- begins the example omoi no mama ni naru across the next physical row."
+        },
+        {
+          "id": "c2-l040",
+          "indent": 1,
+          "runs": [
+            {
+              "typeface": "roman",
+              "text": "mani naru."
+            },
+            {
+              "typeface": "italic",
+              "text": " Soceder conforme ao deſejo,"
+            }
+          ],
+          "note": "Completes omoi no mama ni naru, things happening according to one's wishes. Deſejo corrects the OCR's c for e and agrees with the immediately preceding desire gloss."
+        },
+        {
+          "id": "c2-l041",
+          "indent": 1,
+          "runs": [
+            {
+              "typeface": "italic",
+              "text": "& vontade. ¶"
+            },
+            {
+              "typeface": "roman",
+              "text": " Vomoino foca."
+            },
+            {
+              "typeface": "italic",
+              "text": " Fora"
+            }
+          ],
+          "note": "Completes the wish-and-will gloss, then gives omoi no hoka, beyond expectation. The scan supports no rather than OCR ne, fitting the Japanese phrase and the following Portuguese explanation."
+        },
+        {
+          "id": "c2-l042",
+          "indent": 1,
+          "runs": [
+            {
+              "typeface": "italic",
+              "text": "do que ſe cuidaua. ¶"
+            },
+            {
+              "typeface": "roman",
+              "text": " Vomoiga tçumoru."
+            }
+          ],
+          "note": "Completes beyond what had been expected, then introduces omoi ga tsumoru, thoughts or cares accumulating. Damaged g and tçu were misrecognized as p and a paragraph mark; the surviving type and the accumulation gloss support the restored phrase."
+        },
+        {
+          "id": "c2-l043",
+          "indent": 1,
+          "runs": [
+            {
+              "typeface": "italic",
+              "text": "Crecerem, & acumularenſe os cuidados de"
+            }
+          ],
+          "note": "Explains omoi ga tsumoru as cares growing and accumulating. The scan appears to have n before long ſ in acumularenſe, and that spelling is preserved rather than regularized to acumularemſe. The emotional source of the cares follows below."
+        },
+        {
+          "id": "c2-l044",
+          "indent": 1,
+          "runs": [
+            {
+              "typeface": "italic",
+              "text": "amor, ou triſteza, &c. ¶"
+            },
+            {
+              "typeface": "roman",
+              "text": " Vomoini"
+            }
+          ],
+          "note": "Love or sadness supplies the source of the accumulating cares. Omoi ni begins the next Japanese expression for being overwhelmed by them; triſteza restores the weak e lost by OCR."
+        },
+        {
+          "id": "c2-l045",
+          "indent": 1,
+          "runs": [
+            {
+              "typeface": "roman",
+              "text": "fuxixizzumu."
+            },
+            {
+              "typeface": "italic",
+              "text": " Estar como afogado, ou"
+            }
+          ],
+          "note": "Completes omoi ni fushishizumu, sinking under grief or care. Portuguese afogado, drowned or overwhelmed, corrects OCR afovado and fits the Japanese sinking image."
+        },
+        {
+          "id": "c2-l046",
+          "indent": 1,
+          "runs": [
+            {
+              "typeface": "italic",
+              "text": "doente de cuidados, penſamentos ſaudades,"
+            }
+          ],
+          "note": "Adds being sick with cares, thoughts, and longing. The source's sparse punctuation and spelling are preserved; this continues the emotional-state gloss."
+        },
+        {
+          "id": "c2-l047",
+          "indent": 1,
+          "runs": [
+            {
+              "typeface": "italic",
+              "text": "&c. ¶"
+            },
+            {
+              "typeface": "roman",
+              "text": " Vomoini cogaruru."
+            },
+            {
+              "typeface": "italic",
+              "text": " Inflam"
+            }
+          ],
+          "note": "Omoi ni kogaruru means burning with longing. The Portuguese word beginning Inflam continues on the following page; the bottom-right marſe repeats that continuation as a catchword. No terminal hyphen is securely visible after Inflam."
+        }
+      ]
+    },
+    {
+      "id": "bottom-furniture-column-2",
+      "kind": "catchword",
+      "label": "Column 2 catchword",
+      "lines": [
+        {
+          "id": "u2b-l001",
+          "runs": [
+            {
+              "typeface": "italic",
+              "text": "marſe",
+              "placement": "far-right"
+            }
+          ],
+          "note": "Italic catchword repeating the next page’s opening marſe, the continuation of Inflam. It sits below the body at the right edge; the original stable ID is preserved."
+        }
+      ]
+    }
+  ]
+}

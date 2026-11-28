@@ -1,0 +1,222 @@
+{
+  "schema": 2,
+  "package_id": "production-f0549-f0550-f0551-4b72a323",
+  "input_manifest_sha256": "65f906a9d89128dab94e0213483e5c7d90a93b57caef1551ff19d4359af55b8d",
+  "reviewer": "OpenAI GPT-6 Astra Pro; coordinated parallel page reviews with independent cross-checks; 2026-11-28",
+  "pages": {
+    "bnf-f0549": {
+      "first_pass": true,
+      "second_pass": true,
+      "crops_inspected": true,
+      "uncertainties": [
+        "c1-l016: Feqi- is retained because the enlarged capital has the middle bar of F. Teqi- would fit the following enemies gloss and the later Teqi example; a concrete suggestion records that alternative without emending the print.",
+        "c2-l018: Ada. appears to be printed, although the entry is adverbial and Adu. is the expected grammatical abbreviation. The apparent printed form is retained and the concrete alternative is suggested.",
+        "c2-l044: The headword accent is partly lost, leaving one slash. The aligned OCR Vôjacuna is retained provisionally; Vǒjacuna is the concrete alternative supported by the clear caron in the same line’s example. The weakened mark does not prevent use of the entry."
+      ],
+      "decision_requests": [],
+      "structural_changes": [
+        {
+          "before": [
+            "h1-l001"
+          ],
+          "after": [
+            "h1-l001"
+          ],
+          "reason": "Restored the visible word separation in the running header, V ANTES DO O.; no body text moved."
+        },
+        {
+          "before": [
+            "h2-l001"
+          ],
+          "after": [
+            "h2-l001",
+            "pn-l001"
+          ],
+          "reason": "Separated the page number wrongly merged into the second running header. The header reads V ANTES DO O.; the independent printed number is 279., correcting the OCR fragment z9. All furniture content is retained in its own zone."
+        },
+        {
+          "before": [],
+          "after": [
+            "sig-l001"
+          ],
+          "reason": "Inserted the omitted printed signature a 3 in a signature zone at the foot of the second column; it is not running body text."
+        },
+        {
+          "before": [],
+          "after": [
+            "cw-l001"
+          ],
+          "reason": "Inserted the omitted bottom-right catchword Vôje. in a catchword zone. It anticipates the first headword of the next supplied page f550 and is not part of the final body gloss."
+        }
+      ],
+      "typeface_terms": {},
+      "suggestions": [
+        {
+          "line_id": "c1-l016",
+          "before": "Voifarai, ǒ, ǒta. *Botar de ſi. Vt,* Feqi-",
+          "after": "Voifarai, ǒ, ǒta. *Botar de ſi. Vt,* Teqi-",
+          "reason": "The native scan appears to print an F-shaped capital, including a middle bar, so Feqi- is retained. Teqi- would mean enemy and fit Botar aos inimigos on the next row as well as the later Teqiuo example; review whether this is a printed F or a damaged T."
+        },
+        {
+          "line_id": "c2-l018",
+          "before": "Voivoini. *Ada. Hũa couſa apos outra.*",
+          "after": "Voivoini. *Adu. Hũa couſa apos outra.*",
+          "reason": "The enlarged final letter in the abbreviation appears to be a, so Ada. is retained. Adu. would fit the adverb oioini and the definition one thing after another; review the printed abbreviation without automatically normalizing it."
+        },
+        {
+          "line_id": "c2-l044",
+          "before": "Vôjacuna. *Idem. Vt,* Vǒjacuna coto na-",
+          "after": "Vǒjacuna. *Idem. Vt,* Vǒjacuna coto na-",
+          "reason": "Only one diagonal arm of the headword accent survives clearly, so the aligned OCR circumflex is retained provisionally. A caron would agree with the same entry’s clearly printed Vǒjacuna example and adjacent Vǒjacu headword; compare the damaged printed mark rather than regularizing it from pronunciation."
+        }
+      ]
+    },
+    "bnf-f0550": {
+      "first_pass": true,
+      "second_pass": true,
+      "crops_inspected": true,
+      "uncertainties": [
+        "c1-l037: The final type in vôzuru is damaged. The Japanese construction meini vôzuru supports u, which is incorporated; the scan remnant can also resemble i (vôzuri).",
+        "c1-l043: Retained apparent Vomeq; Vomeqi is the concrete compound-form alternative recorded in the line note and suggestion.",
+        "c1-l044: Retained apparent rencer; render fits yielding or surrender and is supplied as a suggestion, without overriding the visible c-like type.",
+        "c2-l029: Retained the aligned second caron in Vǒmǒgatoqi; its worn left arm can resemble an acute (Vǒmógatoqi), but there is insufficient positive evidence to replace the caron.",
+        "c2-l030: Retained apparent hoa at the right edge. Hora is the concrete contextual alternative recorded in the line note and suggestion."
+      ],
+      "decision_requests": [],
+      "structural_changes": [
+        {
+          "before": [
+            "h1-l001"
+          ],
+          "after": [
+            "h1-l001"
+          ],
+          "reason": "Corrected running-header word separation from VANTESDO O. to V ANTES DO O. using the scan; retained the same ID and display type."
+        },
+        {
+          "before": [
+            "h2-l001"
+          ],
+          "after": [
+            "h2-l001"
+          ],
+          "reason": "Corrected running-header word separation from VAN TES DO O. to V ANTES DO O. using the scan; retained the same ID and display type."
+        },
+        {
+          "before": [
+            "u2b-l001"
+          ],
+          "after": [
+            "u2b-l001"
+          ],
+          "reason": "Reclassified the provisional bottom-furniture zone as a catchword, corrected mar to marſe, changed display to observed italic type, and placed the line at the far right. It repeats the following page opening and is not body text. Preserved its ID and supplied an optional native-pixel crop."
+        }
+      ],
+      "typeface_terms": {
+        "c1-l012": [
+          "Mega"
+        ],
+        "c1-l018": [
+          "Amida"
+        ],
+        "c1-l021": [
+          "Amida"
+        ],
+        "c2-l001": [
+          "Taif."
+        ],
+        "c2-l006": [
+          "Yamabuxis"
+        ],
+        "c2-l007": [
+          "Yamato"
+        ]
+      },
+      "suggestions": [
+        {
+          "line_id": "c1-l043",
+          "before": "Vomeq ſaqebi, bu, ſaqenda. *Gritar alto.*",
+          "after": "Vomeqi ſaqebi, bu, ſaqenda. *Gritar alto.*",
+          "reason": "The scan appears to end the first component at q, so Vomeq is retained. Vomeqi fits the preceding omeku verb and the NINJAL compound entry for omekisakebu, making a missing or worn i worth checking."
+        },
+        {
+          "line_id": "c1-l044",
+          "before": "Vome vometo. *Adu. Modo de ſe rencer, ou*",
+          "after": "Vome vometo. *Adu. Modo de ſe render, ou*",
+          "reason": "The scan appears to show rencer, without a secure d ascender. Render (to surrender or yield) fits sujeitar com medo in the continuation and como rendido in the following-column quotation."
+        },
+        {
+          "line_id": "c2-l030",
+          "before": "*principalmente no aprender a eſcreuer na hoa*",
+          "after": "*principalmente no aprender a eſcreuer na hora*",
+          "reason": "The right-edge print appears to show hoa and does not securely reveal r. Hora (hour) fits the opening Hora mà and the continuation da tarde; it remains an alternative for human comparison."
+        }
+      ]
+    },
+    "bnf-f0551": {
+      "first_pass": true,
+      "second_pass": true,
+      "crops_inspected": true,
+      "uncertainties": [
+        "c1-l007: Taixetui is retained because the scan shows a u-shaped type; Taixetni would fit taisetsu ni and the Portuguese Amar. The complete-line alternative is supplied in suggestions and explained in the note.",
+        "c2-l047: The open final glyph in triſtezac looks like c; triſtezas is the contextually expected alternative if the type is a damaged short s. The complete-line alternative is supplied in suggestions and explained in the note."
+      ],
+      "decision_requests": [],
+      "structural_changes": [
+        {
+          "before": [
+            "h1-l001"
+          ],
+          "after": [
+            "h1-l001"
+          ],
+          "reason": "Corrected the running header to the printed spaced V ANTES DO O., including capital S; preserved its stable ID."
+        },
+        {
+          "before": [
+            "h2-l001"
+          ],
+          "after": [
+            "h2-l001",
+            "pn-l001"
+          ],
+          "reason": "Separated the printed page number 280. from the right running header into a page_number zone, retaining h2-l001 for the corrected V ANTES DO O. header and accounting for all original header material."
+        },
+        {
+          "before": [
+            "u2b-l001"
+          ],
+          "after": [
+            "u2b-l001"
+          ],
+          "reason": "Reclassified the isolated lower-right ou à, as an italic, far-right catchword, corrected OCR ou d. from the enlarged scan, and removed the superseded bootstrap note. No body text was removed."
+        }
+      ],
+      "typeface_terms": {
+        "c2-l024": [
+          "Sacazzuqui"
+        ],
+        "c2-l027": [
+          "Sacaz-"
+        ],
+        "c2-l028": [
+          "zuqui"
+        ]
+      },
+      "suggestions": [
+        {
+          "line_id": "c1-l007",
+          "before": "*dades. ¶* Taixetui vomô. *Amar. ¶* Vre-",
+          "after": "*dades. ¶* Taixetni vomô. *Amar. ¶* Vre-",
+          "reason": "The scan appears to show u in Taixetui, so that reading is retained. Taixetni would give the expected Japanese taisetsu ni in the phrase meaning to hold dear, matching Portuguese Amar; check whether the apparent u could be a damaged n rather than normalize from grammar alone."
+        },
+        {
+          "line_id": "c2-l047",
+          "before": "Vomoijini. *O morrer de paixão, & triſtezac*",
+          "after": "Vomoijini. *O morrer de paixão, & triſtezas*",
+          "reason": "The final printed type is open and c-like, so the scan-based triſtezac is retained. Portuguese triſtezas would fit dying of passion and sorrows and agree with Japanese omoijini; check whether the final type is a worn short s, rather than dropping it or supplying a line-end hyphen."
+        }
+      ]
+    }
+  }
+}
