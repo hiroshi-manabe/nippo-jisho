@@ -1,0 +1,258 @@
+{
+  "schema": 2,
+  "package_id": "production-f0561-f0562-f0563-4b72a323",
+  "input_manifest_sha256": "fa0b5360ddce1cbac493c060660236ce16c07bd6b6e536cb359eacfb28dbd319",
+  "reviewer": "ChatGPT — GPT-6 Astra Pro; parallel page reviews with coordinating scan and consistency checks.",
+  "pages": {
+    "bnf-f0561": {
+      "first_pass": true,
+      "second_pass": true,
+      "crops_inspected": true,
+      "uncertainties": [
+        "c1-l007: Retained portar because its heavily inked terminal glyph remains r-like in the scan. The concrete alternative portas would give the expected confinement phrase between doors; see the line note and nonblocking suggestion."
+      ],
+      "decision_requests": [],
+      "suggestions": [
+        {
+          "line_id": "c1-l007",
+          "before": "*foge tomalo como entre portar.*",
+          "after": "*foge tomalo como entre portas.*",
+          "reason": "The scan appears to show an r-like terminal glyph and the aligned reading portar is therefore retained. Portas would mean being caught as between doors and fits Vottçume and the pursuit context better; a human should check whether the printed terminal is actually s."
+        }
+      ],
+      "structural_changes": [
+        {
+          "before": [
+            "h1-l001"
+          ],
+          "after": [
+            "h1-l001"
+          ],
+          "reason": "Restored the scan-visible word separation in the running header: V ANTES DO O."
+        },
+        {
+          "before": [
+            "h2-l001"
+          ],
+          "after": [
+            "h2-l001",
+            "pn-l001"
+          ],
+          "reason": "Separated the printed page number 285. from the running header into its page-number zone; restored V ANTES DO O. spacing without discarding any printed content."
+        },
+        {
+          "before": [
+            "c1-l046"
+          ],
+          "after": [
+            "c1-l046"
+          ],
+          "reason": "Marked peßoa nobre. as the indented continuation of the preceding Vouaxi definition, matching its physical placement."
+        },
+        {
+          "before": [
+            "u2b-l001"
+          ],
+          "after": [
+            "c2-l046a",
+            "sig-l001",
+            "u2b-l001"
+          ],
+          "reason": "Split the conflated provisional footer into the italic body continuation honrada. in column 2, the roman lowercase signature c, and the far-right catchword Vôxe-. The original ID is retained on the catchword; all physical material is accounted for and OCR readings bontada/C/Vǒxe are corrected from the native scan."
+        }
+      ],
+      "typeface_terms": {
+        "c1-l003": [
+          "Zaxiqui"
+        ],
+        "c1-l040": [
+          "Feiq."
+        ],
+        "c2-l023": [
+          "Anaje"
+        ],
+        "c2-l024": [
+          "Vo-"
+        ],
+        "c2-l025": [
+          "xeari, u, atta."
+        ]
+      }
+    },
+    "bnf-f0562": {
+      "first_pass": true,
+      "second_pass": true,
+      "crops_inspected": true,
+      "uncertainties": [
+        "c1-l016: Retained printed poßoa: enlarged scan appears to show o rather than expected e in peßoa. The following hõrada uses the same italic h form as nearby honrada; no semantic modernization applied.",
+        "c2-l046: Applied uru rather than baseline eru after comparing the abraded first vowel with neighboring e forms; its left stem, lower curve, and faint right stem support u. The damaged right stem remains a nonblocking visual caveat.",
+        "u2b-l001: Retained the legible catchword der ar. The tight gutter obscures any possible following mark, so no speculative letters or hyphen were added. The next supplied scan is not the immediately following leaf."
+      ],
+      "suggestions": [],
+      "decision_requests": [],
+      "structural_changes": [
+        {
+          "before": [
+            "h1-l001"
+          ],
+          "after": [
+            "h1-l001"
+          ],
+          "reason": "Corrected running-header spacing and case to the visible display text V ANTES DO O.; no page number inferred from mirrored verso bleed-through."
+        },
+        {
+          "before": [],
+          "after": [
+            "c1-l044a"
+          ],
+          "reason": "Inserted the omitted physical body row neuo voſu. Idem. ¶ Socuiuo voſu. after c1-l044, with matching native crop and continuation indentation. It completes Fu-neuo voſu and supplies the rice-paste example explained by c1-l045–046. Later stable IDs are unchanged."
+        },
+        {
+          "before": [
+            "h2-l001"
+          ],
+          "after": [
+            "h2-l001"
+          ],
+          "reason": "Corrected running-header word separation to visible V ANTES DO O. while preserving display typography and the existing stable ID."
+        },
+        {
+          "before": [
+            "u2b-l001"
+          ],
+          "after": [
+            "u2b-l001"
+          ],
+          "reason": "Moved provisional unclassified bottom furniture into a catchword zone, retaining legible der ar, changing its typeface from display to printed italic and adding far-right placement plus a native crop. The isolated line is outside the running body and continues the divided po- in the final body line."
+        }
+      ],
+      "typeface_terms": {}
+    },
+    "bnf-f0563": {
+      "first_pass": true,
+      "second_pass": true,
+      "crops_inspected": true,
+      "uncertainties": [],
+      "suggestions": [],
+      "decision_requests": [],
+      "structural_changes": [
+        {
+          "before": [
+            "h1-l001"
+          ],
+          "after": [
+            "h1-l001"
+          ],
+          "reason": "Restored the word spaces in the running header V ANTES DO R. from the scan."
+        },
+        {
+          "before": [
+            "h2-l001"
+          ],
+          "after": [
+            "h2-l001",
+            "pn-l001"
+          ],
+          "reason": "Separated printed page number 288. from the running header, restored the header words and final page-number stop, and placed the number in a page_number zone. No printed material is discarded."
+        },
+        {
+          "before": [
+            "s1-01-l001"
+          ],
+          "after": [
+            "s1-01-l001"
+          ],
+          "reason": "Restored the word spaces in the internal section heading V ANTES DO R."
+        },
+        {
+          "before": [
+            "c1-l020"
+          ],
+          "after": [
+            "c1-l020"
+          ],
+          "reason": "Recovered the enlarged V attached to Ra., replacing OCR’s false paragraph mark with VRa.; marked the initial as spanning two physical rows and extended its crop to include the complete initial."
+        },
+        {
+          "before": [
+            "c1-l018",
+            "c1-l019",
+            "c1-l023",
+            "c1-l024",
+            "c1-l025",
+            "c1-l026",
+            "c1-l027",
+            "c1-l028",
+            "c1-l029",
+            "c1-l031",
+            "c1-l032",
+            "c1-l034",
+            "c1-l035",
+            "c1-l036",
+            "c1-l038",
+            "c1-l039",
+            "c1-l040",
+            "c1-l041",
+            "c1-l042",
+            "c1-l043",
+            "c1-l045"
+          ],
+          "after": [
+            "c1-l018",
+            "c1-l019",
+            "c1-l023",
+            "c1-l024",
+            "c1-l025",
+            "c1-l026",
+            "c1-l027",
+            "c1-l028",
+            "c1-l029",
+            "c1-l031",
+            "c1-l032",
+            "c1-l034",
+            "c1-l035",
+            "c1-l036",
+            "c1-l038",
+            "c1-l039",
+            "c1-l040",
+            "c1-l041",
+            "c1-l042",
+            "c1-l043",
+            "c1-l045"
+          ],
+          "reason": "Restored the visible first-level indentation of these continuation rows in column 1; each retains its text and stable physical-row ID."
+        },
+        {
+          "before": [
+            "c2-l048"
+          ],
+          "after": [
+            "c2-l048"
+          ],
+          "reason": "Removed an OCR-invented leading paragraph mark; the final body row begins directly with the Vrarani headword."
+        },
+        {
+          "before": [
+            "u2b-l001"
+          ],
+          "after": [
+            "u2b-l001"
+          ],
+          "reason": "Reclassified the detached bottom-right Vrava- as a catchword, restored its ordinary roman type and far-right placement, and removed the obsolete provisional-furniture zone note."
+        }
+      ],
+      "typeface_terms": {
+        "c1-l023": [
+          "Vre"
+        ],
+        "c2-l003": [
+          "Cami",
+          "Tçumabarami"
+        ],
+        "c2-l044": [
+          "Feiq."
+        ]
+      }
+    }
+  }
+}
