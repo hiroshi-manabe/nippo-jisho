@@ -41,7 +41,7 @@ Lexical coverage was checked after independent scan reading against Entry Words 
 | `c1-l023` | &emsp;to. *Couſa dagora, ou breue, & q̃ logo paßa.* |  |
 | `c1-l024` | Tôzai. Figaxi, nixi. *Leste, & Oeſte.* |  |
 | `c1-l025` | &emsp;*¶* Tôzai nanbocu. *Leste, Oeſte, Nor-* |  |
-| `c1-l026` | &emsp;*te, & Sul. ¶* Tôzaini chiſô ſuru. i, *Fa-* |  |
+| `c1-l026` | &emsp;*te, & Sul. ¶* Tôzaini chiſô ſuru. *i*, *Fa-* |  |
 | `c1-l027` | &emsp;*zer muito agaſalhado mouẽdoſe de cà pera là.* |  |
 | `c1-l028` | Tozama. *Fora, ou couſa de fora que não he de* |  |
 | `c1-l029` | &emsp;*dentro, ou familiar. ¶* Tozamano fito, |  |
@@ -55,7 +55,7 @@ Lexical coverage was checked after independent scan reading against Entry Words 
 | `c1-l037` | &emsp;*às Teras dos Bonzos a aprender aler, & eſcre-* |  |
 | `c1-l038` | &emsp;*uer, & quando os pais os tirão da Tera que or* |  |
 | `c1-l039` | &emsp;*dinariamente he depois de 3. annos, diz ſe,* |  |
-| `c1-l040` | &emsp;Gueſan ſuru. i, *Sair da Tera onde aprendião* |  |
+| `c1-l040` | &emsp;Gueſan ſuru. *i*, *Sair da Tera onde aprendião* |  |
 | `c1-l041` | &emsp;*aler, & eſcreuer. ¶ Item, Ir à Tera, ou* |  |
 | `c1-l042` | &emsp;*varela qual quer outra gente.* |  |
 | `c1-l043` | Tôzan. Figaxi yama. *Monte do Oriente, ou* |  |
@@ -127,10 +127,10 @@ Lexical coverage was checked after independent scan reading against Entry Words 
 | `c2-l022` | &emsp;*to he furtar não o faço. ¶* Yomiua yome |  |
 | `c2-l023` | &emsp;domo, gatten xenu. *Quanto a ler leo, por* |  |
 | `c2-l024` | &emsp;*em não entendo. Iunta tambẽ esta particula aos* |  |
-| `c2-l025` | &emsp;*participios ſignifica,* Naraba, l, cotoua. *Vt,* |  |
+| `c2-l025` | &emsp;*participios ſignifica,* Naraba, l, cotoua. *Vt* |  |
 | `c2-l026` | &emsp;Fitobitouo tatazumaxeteua buſata gia. *Fa* |  |
-| `c2-l027` | &emsp;*zer eſperar em pè os homẽs à porta he falta.* |  |
-| `c2-l028` | Va. Yau raguru. *Mas vſaſe ſempre com,* Xi, |  |
+| `c2-l027` | &emsp;*zer eſperar em pè os homẽs á porta he falta.* |  |
+| `c2-l028` | Va. Yauaraguru. *Mas vſaſe ſempre com,* Xi, |  |
 | `c2-l029` | &emsp;ſuru. *Declarar, ou interpretar noutra lingua.* |  |
 | `c2-l030` | Va. Ienxǔno coſocu. *Pontos de meditação* |  |
 | `c2-l031` | &emsp;*que dão os Ienxùs.* |  |
@@ -139,11 +139,11 @@ Lexical coverage was checked after independent scan reading against Entry Words 
 | `c2-l034` | Vabi, uru, ita. *Pedir miſericordia, ou ro-* |  |
 | `c2-l035` | &emsp;*gar. ¶ Item, Entristecerſe. ¶ Itẽ, Iũ* |  |
 | `c2-l036` | &emsp;*to à raiz de outros verbos, Fazer com difficul-* |  |
-| `c2-l037` | &emsp;*dade o que ſignifica o verbo a que ſe ajunta. Vt,* |  |
+| `c2-l037` | &emsp;*dade o que ſignifica o verbo aque ſe ajunta. Vt,* |  |
 | `c2-l038` | &emsp;Fitouo tazzune vaburu. *Buſcar alguem cõ* |  |
 | `c2-l039` | &emsp;*trabalho. ¶* Machivaburu. *Eſperar com* |  |
 | `c2-l040` | &emsp;*difficuldade, ou pena. ¶* Vabita teide goza- |  |
-| `c2-l041` | &emsp;ru. *Mostras, & maneira de hum estarpobre.* |  |
+| `c2-l041` | &emsp;ru. *Mostras, & maneira de hum estar pobre.* |  |
 
 ## Printed signature
 
