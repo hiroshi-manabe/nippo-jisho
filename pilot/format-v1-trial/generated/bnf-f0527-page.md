@@ -30,7 +30,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l014` | &emsp;*dor, ou recompenſar outro o que hum não po-* |  |
 | `c1-l015` | &emsp;*de pagar. ¶ Item aliquindo, Pagar as di* |  |
 | `c1-l016` | &emsp;*uidas proprias, ſed non tam propriè.* |  |
-| `c1-l017` | *V*aqinichi. *Atalho, ou caminho ſecreto.* |  |
+| `c1-l017` | *V*aqimichi. *Atalho, ou caminho ſecreto.* |  |
 | `c1-l018` | Vaqinô. l, vaqino nô. *Vide,* Vaqi. |  |
 | `c1-l019` | Vaqino ca. *Fedor, ou ruim cheiro dos ſouacos.* |  |
 | `c1-l020` | Vaqino ita. *Armas das ilhargas, ou lados.* |  |
@@ -59,7 +59,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l043` | &emsp;*cas. No Cami ſe diz,* Varacongǒ. |  |
 | `c1-l044` | Varabe. *Minino.* |  |
 | `c1-l045` | Varabi. *Hũas eruas que ſe comem.* |  |
-| `c1-l046` | Varacongǒ. *Vide,* Varabaqimono. |  |
+| `c1-l046` | *V*aracongǒ. *Vide,* Varabaqimono. |  |
 | `c1-l047` | Varagi. *Meliùs,* Varanzzu. *Certos çapatos* |  |
 
 ## Column 2 running header
@@ -117,7 +117,7 @@ The running header visibly prints ATES without an N or a secure nasal abbreviati
 | `c2-l041` | Varedaqe. *Bambu fendido, ou rachado.* |  |
 | `c2-l042` | Varemocǒ. *Hũa roſa, ou fula que nace de hũa* |  |
 | `c2-l043` | &emsp;*erua. Item, Ameſma erua.* |  |
-| `c2-l044` | Varera. *Nos, ou eu.* |  |
+| `c2-l044` | Varera. *Nos, ou* e*u.* |  |
 | `c2-l045` | Varetaqe. *Bambu fendido, ou rachado.* |  |
 | `c2-l046` | Vareto. *Por mim meſmo, ou eu. ¶ Item,* |  |
 | `c2-l047` | &emsp;*Por ſi meſmo, ou tu, &c. ou por ſi meſmo.* |  |

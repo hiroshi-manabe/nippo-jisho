@@ -40,7 +40,7 @@ Lexical aid consulted after scan reading: Entry Words Data of Nippojisho, NINJAL
 | `c1-l022` | Varifu. *Hũa parte da mutra que ſe faz em* |  |
 | `c1-l023` | &emsp;*dous papeis, ou em duas meas canas pera de-* |  |
 | `c1-l024` | &emsp;*pois ſe ſaber ſe reſponde hũa a outra. ¶* Va- |  |
-| `c1-l025` | &emsp;rifuga vǒta. *Quadrarhũa ametade da mu-* |  |
+| `c1-l025` | &emsp;rifuga vǒta. *Quadrar hũa ametade da mu-* |  |
 | `c1-l026` | &emsp;*tra com a outra.* |  |
 | `c1-l027` | Varigo. *Comer leue, & facil que ſe leua pera* |  |
 | `c1-l028` | &emsp;*o caminho como algũs Mochis, &c. propria-* |  |
@@ -60,7 +60,7 @@ Lexical aid consulted after scan reading: Entry Words Data of Nippojisho, NINJAL
 | `c1-l042` | Varitçuqe, uru, eta. *Vide,* Variate, tçuru. |  |
 | `c1-l043` | Varǒ. l, ſumitçubono cugui. *Preguinho a* |  |
 | `c1-l044` | &emsp;*que ſe amarra a linha do carpinteiro.* |  |
-| `c1-l045` | Varobe. *Minino.* |  |
+| `c1-l045` | Varǒbe. *Minino.* |  |
 | `c1-l046` | Varubire, ruru, eta. *Mostrar alguem couar-* |  |
 | `c1-l047` | &emsp;*dia. Vt,* Iromo fenjezu varubireta tei- |  |
 
@@ -100,7 +100,7 @@ Lexical aid consulted after scan reading: Entry Words Data of Nippojisho, NINJAL
 | `c2-l024` | &emsp;*no Zaxiqui.* |  |
 | `c2-l025` | Vaſameqi, u, eita. *Modo de eſtar, ou falar* |  |
 | `c2-l026` | &emsp;*com viueza, alegria, &c. ou de fazer eſtrõ-* |  |
-| `c2-l027` | &emsp;*do, & alucroço.* |  |
+| `c2-l027` | &emsp;*do, & aluoroço.* |  |
 | `c2-l028` | Vasô. l, Vasôga. *Palaura com que chamão* |  |
 | `c2-l029` | &emsp;*a algum Bonzo por tu, abatendoo, ou ameaçã* |  |
 | `c2-l030` | &emsp;*doo, &c.* |  |
@@ -108,17 +108,17 @@ Lexical aid consulted after scan reading: Entry Words Data of Nippojisho, NINJAL
 | `c2-l032` | Vaſure gatami. *Lembrança, ou couſa que ſe* |  |
 | `c2-l033` | &emsp;*deixa pera memoria.* |  |
 | `c2-l034` | Vaſureguſa. *Erua aßi chamada. ¶ Item,* |  |
-| `c2-l035` | &emsp;*Eſquecimento apud poetas.* |  |
+| `c2-l035` | &emsp;*Eſque cimento apud poetas.* |  |
 | `c2-l036` | Vaſſarito. *Adu. Modo de ſe aluoroçar, ou* |  |
 | `c2-l037` | &emsp;*feſtejar algũa couſa.* |  |
 | `c2-l038` | Vaſſocu. *Modo de trazer o montante, ou ca-* |  |
 | `c2-l039` | &emsp;*tana a tira collo. Vt,* Tachi vaſſocuni ca- |  |
 | `c2-l040` | &emsp;qete. *Põdo o montãte, ou eſpada atira collo.* |  |
-| `c2-l041` | Vata. l, *minùs proprie.* Mauata. *Borra.* |  |
+| `c2-l041` | Vata. l, *minùs proprie,* Mauata. *Borra.* |  |
 | `c2-l042` | &emsp;*¶* Qiuata. l, Momenuata. *Algodão.* |  |
 | `c2-l043` | Vata. *Tripas.* |  |
 | `c2-l044` | Vataboxi. *Couſa feita de borra pera cubrira* |  |
-| `c2-l045` | &emsp;*cabeça: como pano de cabeça, ou como man-* |  |
+| `c2-l045` | &emsp;*cabeça, como pano de cabeça, ou como man-* |  |
 | `c2-l046` | &emsp;*telhinha.* |  |
 | `c2-l047` | Vataca. *Certo peixe de rio aßi chamado.* |  |
 

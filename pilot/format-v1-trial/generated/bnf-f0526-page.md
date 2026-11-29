@@ -14,7 +14,7 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `c1-l001` | Vanare, *meliùs,* Vuanari. *Manceba de ho-* |  |
+| `c1-l001` | *V*anare, *meliùs, V*uanari. *Manceba de ho-* |  |
 | `c1-l002` | &emsp;*mem caſado. Palaura de que vſa algũa gente* |  |
 | `c1-l003` | &emsp;*baixa de Ximo: a propria palaura he Vuanari.* |  |
 | `c1-l004` | Vanbaco. *Caixa em q̃ metem eſcudelas de arroz.* |  |
@@ -32,7 +32,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l016` | &emsp;*traquinada, &c. Vt,* Vappato vamequ. |  |
 | `c1-l017` | Vaqe. Amaru iy. *Arroz que ſobeja. ¶ I-* |  |
 | `c1-l018` | &emsp;*tem, Outra qualquer couſa de comer q̃ ſobeja.* |  |
-| `c1-l019` | Vaqe, ru, eta. *Diuidir, ou apartar. Vt,* |  |
+| `c1-l019` | Vaqe, ru, eta. D*iuidir, ou apartar. Vt,* |  |
 | `c1-l020` | &emsp;Ninjuuo vaquru. *Diuidir a gente. ¶ Cõ-* |  |
 | `c1-l021` | &emsp;*munmente ſe ajunta eſte verbo às raizes de al-* |  |
 | `c1-l022` | &emsp;*guns outros. Vt,* Mǒxi vaquru. *Dizer* |  |
@@ -51,7 +51,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l035` | &emsp;*tida por outro.* |  |
 | `c1-l036` | Vaqedori. *Quinhão que cada hum toma porſi.* |  |
 | `c1-l037` | &emsp;*¶* Vaqedoriuo ſuru. *Repartir, ou tomar* |  |
-| `c1-l038` | &emsp;*cada hum porſi ſeu quinhão.* |  *(eruas.* |
+| `c1-l038` | &emsp;*cada hum por ſi ſeu quinbão.* |  *(eruas.* |
 | `c1-l039` | Vaqeide, uru, eta. *Sair como dãtre matos, ou* |  |
 | `c1-l040` | Vaqeiri, ru, itta. *Entrar, ou romper por en-* |  |
 | `c1-l041` | &emsp;*tre gente, matos, &c. ¶* Teqino naca- |  |
@@ -78,17 +78,17 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l004` | &emsp;*mo por antre as eruas, ou matos.* |  |
 | `c2-l005` | Vaqi. *De baixo do braço, ou ſouaco. ¶ Itẽ,* |  |
 | `c2-l006` | &emsp;*No Ximo, A pos algũa couſa, ou de pois de a-* |  |
-| `c2-l007` | &emsp;*cabar algũa couſa, &c. Vt,* Danguino va- |  |
-| `c2-l008` | &emsp;qi. l, gomiſſano vaqi. *Depois da prega-* |  |
+| `c2-l007` | &emsp;*cabar algũa couſa, &c. Vt, D*anguino va- |  |
+| `c2-l008` | &emsp;qi. l, gomiſſano vaqi. *Depois da prèga-* |  |
 | `c2-l009` | &emsp;*ção, miſſa, &c. ¶* Vaqidachino mizzu. |  |
 | `c2-l010` | &emsp;*Agoa que da pellos ſouacos.* |  |
 | `c2-l011` | Vaqi. *Repreſentador da obra, ou o que ſae di-* |  |
 | `c2-l012` | &emsp;*ante das figuras no auto a dar razão do que ſe* |  |
 | `c2-l013` | &emsp;*ha de repreſentar. ¶* Vaqinô. l, vaqino |  |
-| `c2-l014` | &emsp;nô. *Primeiro acto em que começão a repreſe-* |  |
+| `c2-l014` | &emsp;nô. P*rimeiro acto em que começão a repreſẽ-* |  |
 | `c2-l015` | &emsp;*tar a hiſtoria dalgum auto, ou tragedia.* |  |
 | `c2-l016` | Vaqi, qu, aita. *Serrar madeira. Vt,* Qiuo |  |
-| `c2-l017` | &emsp;vaqu. X. *No Camiſe diz,* Qiuo fiqu. l, |  |
+| `c2-l017` | &emsp;vaqu. *X. No Cami ſe diz,* Qiuo fiqu. l, |  |
 | `c2-l018` | &emsp;fiqi vaquru. *¶ Item, apud poetas, Per-* |  |
 | `c2-l019` | &emsp;*ceber, ou entender. Vt,* Vaqucatamo nai. |  |
 | `c2-l020` | &emsp;*Não entender, ou não ter modo pera diſcernir,* |  |
@@ -101,7 +101,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l027` | Vaqiagari, u, atta. l, vaqitachi, u. *Feruer* |  |
 | `c2-l028` | &emsp;*a agoa em burbulhoẽs.* |  |
 | `c2-l029` | Vaqiaqenoſode. *No Ximo ſe diz Furiſode.* |  |
-| `c2-l030` | &emsp;*Mangas com aberturas dos Quimoens dos mi-* |  |
+| `c2-l030` | &emsp;M*angas com aberturas dos Quimoens dos mi-* |  |
 | `c2-l031` | &emsp;*ninos.* |  |
 | `c2-l032` | Vaqibaſami, u, da. *Leuar algũa couſa ſobra-* |  |
 | `c2-l033` | &emsp;*çada. ¶* Tachiuo vaqibaſamu. *Leuar* |  |
