@@ -23,7 +23,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l007` | &emsp;*uião de fazer.* |  |
 | `c1-l008` | Vacun. *O declarar, ou traduzir as palauras* |  |
 | `c1-l009` | &emsp;*Chinas, & cobitas em palauras brandas de* |  |
-| `c1-l010` | &emsp;*Iapão. ¶* Vacunni tenzuru. *Por ſinais,* |  |
+| `c1-l010` | &emsp;I*apão. ¶* Vacunni tenzuru. *Por ſinais,* |  |
 | `c1-l011` | &emsp;*ou letras às palauras da China pera ſe ler em* |  |
 | `c1-l012` | &emsp;*lingua branda de Iapão. ¶* Vacunni yo- |  |
 | `c1-l013` | &emsp;mu. *Ler as letras Chinas com palauras brã-* |  |
@@ -42,12 +42,12 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l026` | Vadan. *Treguas, ou pazes. ¶* Vadanni |  |
 | `c1-l027` | &emsp;naru. *Fazerenſe pazes, ou fazerenſe a-* |  |
 | `c1-l028` | &emsp;*mizades entre os que erão contrarios.* |  |
-| `c1-l029` | Vadano fara. *P.* i, Vmi. *Mar.* |  |
-| `c1-l030` | Vdatçu. Vmi. *P. Idem.* |  |
-| `c1-l031` | Vafon. *O traduzir em lingua de Iapão: palaura* |  |
+| `c1-l029` | Vadano fara. *P. i*, Vmi. *Mar.* |  |
+| `c1-l030` | Vadatçu. Vmi. *P. Idem.* |  |
+| `c1-l031` | *V*afon. *O traduzir em lingua de Iapão: palaura* |  |
 | `c1-l032` | &emsp;*compoſta, & vſada na Igreja.* |  |
 | `c1-l033` | Vaga. *Eu. ¶ Item, Aliquãdo minùs pro-* |  |
-| `c1-l034` | &emsp;*priè.* Tu*. ¶* Vagamono. *Couſa minha,* |  |
+| `c1-l034` | &emsp;*priè. T*u*. ¶* Vagamono. *Couſa minha,* |  |
 | `c1-l035` | &emsp;*ou tua.* |  |
 | `c1-l036` | Vagami. *Eu meſmo, ou minùs propriè, Tu* |  |
 | `c1-l037` | &emsp;*meſmo.* |  |
@@ -83,10 +83,10 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l003` | Vagǒ. Yauaracanivǒ. *Ajuntamento, ou vnião,* |  |
 | `c2-l004` | &emsp;*ou miſtura. ¶* Xidai vagǒno yexin. *Cor-* |  |
 | `c2-l005` | &emsp;*po humano compoſto dos quatro elementos vni-* |  |
-| `c2-l006` | &emsp;*dos.* Anima, xiqitai vagǒ ſuru. *V-* |  |
+| `c2-l006` | &emsp;*dos.* Anima, xiqitai *v*agǒ ſuru. *V-* |  |
 | `c2-l007` | &emsp;*nirſe a alma, & o corpo como forma, & ma-* |  |
 | `c2-l008` | &emsp;*teria. ¶ Permet. Fazerſe amigo cõ alguem.* |  |
-| `c2-l009` | Vago. *Palaura de Iapão.* |  |
+| `c2-l009` | Va*g*o. *Palaura de Iapão.* |  |
 | `c2-l010` | Vagoje. *Vos, abaixando hum pouco a peßoa cõ* |  |
 | `c2-l011` | &emsp;*quem ſe fala.* |  |
 | `c2-l012` | Vagon. *Inſtrumento muſico como rabeca.* |  |
@@ -101,7 +101,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l021` | &emsp;irouo toru. *Tomar peitas. ¶* Vaironi |  |
 | `c2-l022` | &emsp;fuqeru. l, mezzuru. *Ser ſobornado, ou* |  |
 | `c2-l023` | &emsp;*leuado das peitas. ¶ V*aironi yotte ficu- |  |
-| `c2-l024` | &emsp;jiuo riniſuru. *Por peitas, ou intereße juſti-* |  |
+| `c2-l024` | &emsp;jiuo riniſuru. P*or peitas, ou intereße juſti-* |  |
 | `c2-l025` | &emsp;*ficar a demanda injuſta.* |  |
 | `c2-l026` | Vaita. *Vento Noroeſte, ou qualquer outro que* |  |
 | `c2-l027` | &emsp;*venta entre dous rumos principaes.* |  |
@@ -109,7 +109,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l029` | &emsp;*da falando alto, &c.* Vameqi ſaqebu. |  |
 | `c2-l030` | &emsp;*Bradar. ¶* Vameqi ſǒdô ſuru. *Bradar,* |  |
 | `c2-l031` | &emsp;*& fazer traquinada, & reboliço.* |  |
-| `c2-l032` | Van. Tamabuchino aruuo yǔ nari. *Hũa* |  |
+| `c2-l032` | Van. *T*amabuchino aruuo yǔ nari. *Hũa* |  |
 | `c2-l033` | &emsp;*laya de eſcudelas de pao vruxadas que tem hũ* |  |
 | `c2-l034` | &emsp;*vinco, ou maneira de debrum pollas bordas de* |  |
 | `c2-l035` | &emsp;*cima ao derredor. ¶* Xǒjiuan. *Eſcude-* |  |

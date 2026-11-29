@@ -24,7 +24,7 @@ Lexical identifications were checked after independent scan reading against Entr
 | `c1-l006` | Vabixij. *Estar, ou ſer pobre, & miſerauel,* |  |
 | `c1-l007` | &emsp;*ou triste, & ſolitario.* |  |
 | `c1-l008` | &emsp;Vabixiſa. Vabixǔ. |  |
-| `c1-l009` | Vabizuqi. *Inclinado a chanyu de poucos pe-* |  |
+| `c1-l009` | Vabizuqi. *Inclinado a Chanyu de poucos pe-* |  |
 | `c1-l010` | &emsp;*trechos, & cobitos, ou pobres paredes, &c.* |  |
 | `c1-l011` | Vaca. *Verſos, ou cantigas de Iapão.* |  |
 | `c1-l012` | Vacaba. *Folhas nouas de aruores, & eruas.* |  |
@@ -63,7 +63,7 @@ Lexical identifications were checked after independent scan reading against Entr
 | `c1-l045` | Vacamuxa. *Soldado mancebo.* |  |
 | `c1-l046` | Vacan. *Verſo de Iapão, & verſo da China q̃* |  |
 | `c1-l047` | &emsp;*ſe chama,* Xi. |  |
-| `c1-l048` | Vacana. *Folhasde nabos que ſe colhe, ou comẽ* |  |
+| `c1-l048` | Vacana. *Folhasde nabos que ſe colhẽ, ou comẽ* |  |
 
 ## Column 2 running header
 
@@ -80,7 +80,7 @@ Lexical identifications were checked after independent scan reading against Entr
 | `c2-l003` | Vacane. *Raizes tenras de golfão. Vt,* Fa- |  |
 | `c2-l004` | &emsp;ſuno vacane. *Idem. As mais nouas, &* |  |
 | `c2-l005` | &emsp;*tenras ſe chamão,* Fai. *E as ordinarias, &* |  |
-| `c2-l006` | &emsp;*ja groſsas ſe chamão,* Faſu. |  |
+| `c2-l006` | &emsp;*ja großas ſe chamão,* Faſu. |  |
 | `c2-l007` | Vacaqi. *Aruore noua.* |  |
 | `c2-l008` | Vacare, ruru, eta. *Apartarſe, ou diuidirſe.* |  |
 | `c2-l009` | &emsp;*¶* Voya, tçuma, co nadoni vacaruru. |  |
@@ -105,13 +105,13 @@ Lexical identifications were checked after independent scan reading against Entr
 | `c2-l028` | &emsp;*&c. Vt,* Yuuo vacaſu. *Não ſe dirà,* Miz- |  |
 | `c2-l029` | &emsp;zuuo vacaſu. |  |
 | `c2-l030` | Vacaxu. *Mancebos. ¶ Item, Moço de* |  |
-| `c2-l031` | &emsp;*que alguem vſa mal acrecentando lhe algua pa-* |  |
+| `c2-l031` | &emsp;*que alguem vſa mal acrecentando lhe algũa pa-* |  |
 | `c2-l032` | &emsp;*laura. Vt,* Sono fitono vacaxu. *O cõ-* |  |
 | `c2-l033` | &emsp;*plice deße homem.* |  |
-| `c2-l034` | Vacayagui, gu, ida. *Brotarem as aruores,* |  |
+| `c2-l034` | Vacayagui, gu, ida. *Brotarem as aruores.* |  |
 | `c2-l035` | &emsp;*¶ Item, per met. Remoçar como quando hũ* |  |
 | `c2-l036` | &emsp;*velho ſe vestiſe de nouo, &c. ¶* Fitono |  |
-| `c2-l037` | &emsp;qi, l, cocoroga vacayagu. *Moſtrar ani* |  |
+| `c2-l037` | &emsp;qi, l, cocoroga vacayagu. *Moſtrar ani-* |  |
 | `c2-l038` | &emsp;*mo, & brio de mancebo. ¶* Mizzuga va- |  |
 | `c2-l039` | &emsp;cayagu. *Ser agoa noua. i, do anno nouo.* |  |
 | `c2-l040` | Vacayeda. *Ramo nouo, ou tenro.* |  |
