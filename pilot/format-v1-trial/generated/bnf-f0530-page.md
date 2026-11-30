@@ -57,12 +57,12 @@ Lexical checkpoint after independent scan reading: NINJAL, Hideyuki Ohshima and 
 | `c1-l039` | vbucaje. *Doença de ar que dà à criança em* |  |
 | `c1-l040` | &emsp;*nacendo. ¶* Vbucajeuo fiqu. *Dar eſte* |  |
 | `c1-l041` | &emsp;*ar à criança.* |  |
-| `c1-l042` | Vbucami. l, *poiùs,* Vbuno cami. *Cami do* |  |
+| `c1-l042` | Vbucami. l, *potiùs,* Vbuno cami. *Cami do* |  |
 | `c1-l043` | &emsp;*nacimento dos gentios que he como ſeu Anjo* |  |
 | `c1-l044` | &emsp;*da guarda.* |  |
 | `c1-l045` | Vbucami. *Cabello com que as crianças nacem* |  |
 | `c1-l046` | &emsp;*antes delho troſquiarem, ou raparem.* |  |
-| `c1-l047` | Vbucaſa. l, vbugaſa., vbuxe. *Bustellas* |  |
+| `c1-l047` | Vbucaſa. l, vbugaſa. l, vbuxe. *Bustellas* |  |
 
 ## Column 2 running header
 
