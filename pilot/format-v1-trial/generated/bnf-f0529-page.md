@@ -18,12 +18,12 @@ Lexical cross-checks use Entry Words Data of Nippojisho, NINJAL, Hideyuki Ohshim
 | --- | --- | --- |
 | `c1-l001` | Vataco. *Veſtido feito todo de borra tirando as* |  |
 | `c1-l002` | &emsp;*bordas, & debruns.* |  |
-| `c1-l003` | Vatacuxi. *Eu. ¶* Vye, vatacuxi. *Se-* |  |
+| `c1-l003` | Vatacuxi. *Eu. ¶* Vye, v*a*tacuxi. *Se-* |  |
 | `c1-l004` | &emsp;*nhor, & criados, ou ſenhor, & eu. ¶* Va- |  |
 | `c1-l005` | &emsp;tacuxina cotouo yǔ. *Dizer couſas propri-* |  |
 | `c1-l006` | &emsp;*as, ou de ſua opinião que não tem autoridade,* |  |
 | `c1-l007` | &emsp;*nem valor em pubrico.* |  |
-| `c1-l008` | Vatagami. l, Vatanome. *Fios de borra que* |  |
+| `c1-l008` | Vata*g*ami. l, Vatanome. *Fios de borra que* |  |
 | `c1-l009` | &emsp;*ſaem pollo veſtido. ¶* Vatagami. l, Va- |  |
 | `c1-l010` | &emsp;tano mega deta. *Sairem os fios da borra po-* |  |
 | `c1-l011` | &emsp;*llo veſtidoralo, ou delgado.* |  |
@@ -37,7 +37,7 @@ Lexical cross-checks use Entry Words Data of Nippojisho, NINJAL, Hideyuki Ohshim
 | `c1-l019` | &emsp;*de lhe tirar em as tripas pera o fazer duras mui-* |  |
 | `c1-l020` | &emsp;*to tempo, porque ſe não corrompa. Vt,* Vata- |  |
 | `c1-l021` | &emsp;gomiuo ſuru. |  |
-| `c1-l022` | Vataito. *Fio de berra. ¶ Itẽ aliquando,* |  |
+| `c1-l022` | Vataito. *Fio de berra. ¶* I*tẽ aliquando,* |  |
 | `c1-l023` | &emsp;*Seda branda, ou cozida: poſto que mais corrẽ-* |  |
 | `c1-l024` | &emsp;*te he,* Tçuqeito, l, Neriguri. |  |
 | `c1-l025` | Vatamaxi. *Mudãça pera a caſa noua. ¶* Va- |  |
@@ -52,7 +52,7 @@ Lexical cross-checks use Entry Words Data of Nippojisho, NINJAL, Hideyuki Ohshim
 | `c1-l034` | Vatari. *Paſſagem. Vt,* Vatariuo ſuru. |  |
 | `c1-l035` | Vatariai, yǒ, yǒta. *Encontrarenſe os q̃ paſ-* |  |
 | `c1-l036` | &emsp;*são: mas mais propriamente ſe diz dos inimi-* |  |
-| `c1-l037` | &emsp;*gos que ſe encontrão, & ferem hus aos outros.* |  |
+| `c1-l037` | &emsp;*gos que ſe encontrão, & ferem hũs aos outros.* |  |
 | `c1-l038` | &emsp;*Vt,* Teqini vatariyǒ. |  |
 | `c1-l039` | Vatariauaxe, ſuru, eta. *Idem.* |  |
 | `c1-l040` | Vataridate. *Rodela leue, & meneauel de que* |  |
@@ -94,7 +94,7 @@ Lexical cross-checks use Entry Words Data of Nippojisho, NINJAL, Hideyuki Ohshim
 | `c2-l011` | &emsp;*rir hum a outro.* |  |
 | `c2-l012` | Vataxibune. *Barca de paſſagem.* |  |
 | `c2-l013` | Vataxigane. *Vide* Vataxi. |  |
-| `c2-l014` | Vataximori. *Bar queiro da paßagem.* |  |
+| `c2-l014` | Vataximori. *Barqueiro da paßagem.* |  |
 | `c2-l015` | Vatazuqin. *Barrete de borra.* |  |
 | `c2-l016` | Vatô. Cataru caxira. i, Ienxǔno coſocu. |  |
 | `c2-l017` | &emsp;*Pontos de meditação dos Ienxùs.* |  |
@@ -116,17 +116,17 @@ Lexical cross-checks use Entry Words Data of Nippojisho, NINJAL, Hideyuki Ohshim
 | `c2-l033` | &emsp;¶ Vayacuna cuni. *Reino de mà gente.* |  |
 | `c2-l034` | Vayauayato. *Adu. Modo de fazer traqui-* |  |
 | `c2-l035` | &emsp;*nada, ou ſoar com eſtrondo.* |  |
-| `c2-l036` | Vaye. Qegare. *Sujidade. ¶* Yaye- |  |
+| `c2-l036` | Vaye. *Q*egare. *Sujidade. ¶* Vaye- |  |
 | `c2-l037` | &emsp;fujǒ. *Idem.* |  |
-| `c2-l038` | Vayo. i, Ichimi. *O vnirſe, ou fzerenſe as* |  |
+| `c2-l038` | Vayo. i, Ichimi. *O vnirſe, ou fazerenſe as* |  |
 | `c2-l039` | &emsp;*amizades, & pazes. Vt,* Vayoni naru. |  |
 | `c2-l040` | Vaza. *Obra.* |  |
 | `c2-l041` | Vazan. Yauaracani vttayuru *Accuſação.* |  |
-| `c2-l042` | &emsp;*¶* Vazanna mono. *Peßa que anda accu-* |  |
-| `c2-l043` | &emsp;*ſando os outros, ou dizem o mal delles por di* |  |
-| `c2-l044` | &emsp;*uerſas partes, ou peßoa e ruim condição, ou* |  |
+| `c2-l042` | &emsp;*¶* Vazanna mono. *Peßoa que anda accu-* |  |
+| `c2-l043` | &emsp;*ſando os outros, ou dizendo mal delles por di* |  |
+| `c2-l044` | &emsp;*uerſas partes, ou peßoa de ruim condição, ou* |  |
 | `c2-l045` | &emsp;*maos bofes.* |  |
-| `c2-l046` | Vazato. *Adu. D propoſito, ou àcinte.* |  |
+| `c2-l046` | Vazato. *Adu. De propoſito, ou àcinte.* |  |
 | `c2-l047` | Vazauai. *Males, & trabalhos.* |  |
 
 ## Printed gathering signature
