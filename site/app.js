@@ -476,10 +476,14 @@ function decorateSelectionCards() {
       card.setAttribute('aria-pressed', String(selectedLeaves.has(page.leaf)));
       card.classList.toggle('selected', selectedLeaves.has(page.leaf));
     }
+    const submission = state.submissions[page.page_id] || storageJSON(submissionStorageKey(page));
+    const status = submission?.status;
     if (count || reviewed) {
-      const status = state.submissions[page.page_id]?.status || storageJSON(submissionStorageKey(page))?.status;
       const label = count ? `${count} local change${count === 1 ? '' : 's'}` : 'Reviewed · no changes';
       card.querySelector('.card-copy').insertAdjacentHTML('beforeend', `<span class="card-state local-changes-label">● ${label}${status === 'submitted' ? ' · Submitted' : ''}</span>`);
+    } else if (status === 'submitted' && Number.isInteger(submission.no_change_issue_count)
+        && (page.corrections.issues_applied || 0) <= submission.no_change_issue_count) {
+      card.querySelector('.card-copy').insertAdjacentHTML('beforeend', '<span class="card-state">Submitted · no changes</span>');
     }
   }
 }
@@ -495,7 +499,7 @@ function submissionStorageKey(page) { return `nippo-submission:${page.page_id}`;
 function saveWorkspace(page) {
   for (const edit of Object.values(state.edits[page.page_id] || {})) normalizeSavedTildeMarkers(edit);
   localStorage.setItem(editStorageKey(page), JSON.stringify({schema: WORKSPACE_SCHEMA, transcription_version: page.transcription_version, edits: state.edits[page.page_id], dismissed_suggestions: [...(state.suggestionDismissals[page.page_id] || [])]}));
-  localStorage.setItem(submissionStorageKey(page), JSON.stringify({schema: WORKSPACE_SCHEMA, transcription_version: page.transcription_version, status: state.submissions[page.page_id].status, reviewed_no_changes: Boolean(state.submissions[page.page_id].reviewed_no_changes)}));
+  localStorage.setItem(submissionStorageKey(page), JSON.stringify({schema: WORKSPACE_SCHEMA, transcription_version: page.transcription_version, ...state.submissions[page.page_id]}));
 }
 
 function suggestionDismissalKey(line, kind) {
@@ -696,6 +700,7 @@ function loadPageWorkspace(page) {
   state.submissions[page.page_id] = {
     status: storedSubmission?.reviewed_no_changes && !reviewedNoChanges ? 'draft' : status,
     reviewed_no_changes: reviewedNoChanges,
+    no_change_issue_count: storedSubmission?.no_change_issue_count,
   };
   state.workspacesLoaded.add(page.page_id);
   const currentLines = pageLineMap(page);
@@ -739,7 +744,7 @@ function pageSubmission(page) {
   return state.submissions[page.page_id];
 }
 
-function persistSubmission(page, status) {
+function persistSubmission(page, status, noChangeIssueCount = pageSubmission(page).no_change_issue_count) {
   if (status === 'submitted') {
     resetReviewVisits(page);
     window.NippoPageTimer?.reset(page.page_id);
@@ -749,7 +754,11 @@ function persistSubmission(page, status) {
     const {reconciled, orphaned} = reconcileEdits(page, pageEdits(page));
     state.edits[page.page_id] = {...reconciled, ...orphaned};
   }
-  state.submissions[page.page_id] = {status, reviewed_no_changes: status === 'submitted' ? false : Boolean(pageSubmission(page).reviewed_no_changes)};
+  state.submissions[page.page_id] = {
+    status,
+    reviewed_no_changes: status === 'submitted' ? false : Boolean(pageSubmission(page).reviewed_no_changes),
+    no_change_issue_count: status === 'draft' ? undefined : noChangeIssueCount,
+  };
   saveWorkspace(page);
   updateSubmitBar();
 }
@@ -1653,8 +1662,8 @@ function markSubmissionOpened(pages, batch, payload) {
     const record = records.find(record => record.page === page.view);
     const messages = Object.fromEntries((record?.changes || []).filter(change => change.message).map(change => [change.line, change.message]));
     localStorage.setItem(`nippo-submission-messages:${page.page_id}`, JSON.stringify(messages));
+    persistSubmission(page, 'awaiting', record?.reviewed_no_changes ? (page.corrections.issues_applied || 0) : null);
   }
-  for (const page of pages) persistSubmission(page, 'awaiting');
   const confirmations = storageJSON('nippo-submission-confirmations-v1') || [];
   confirmations.push({pageIds: pages.map(page => page.page_id), views: pages.map(page => page.view), batch});
   localStorage.setItem('nippo-submission-confirmations-v1', JSON.stringify(confirmations));

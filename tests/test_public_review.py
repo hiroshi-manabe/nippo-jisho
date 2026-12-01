@@ -333,7 +333,7 @@ assert.equal(label({processed: true, commentary_review: {completed_at: '2026-09-
         document = (ROOT / "site" / "index.html").read_text(encoding="utf-8")
         self.assertIn("function styledVisualDiff(line, after)", app)
         self.assertIn("renderStyledSlice(line.runs", app)
-        self.assertIn("persistSubmission(page, 'awaiting')", app)
+        self.assertIn("persistSubmission(page, 'awaiting', record?.reviewed_no_changes", app)
         self.assertIn("persistSubmission(state.currentPage, 'submitted')", app)
         self.assertIn("Did you submit the GitHub Issue?", document)
         self.assertIn("Submit again", document)
