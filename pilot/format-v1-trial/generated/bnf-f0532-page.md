@@ -55,7 +55,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l039` | &emsp;*pao, ou cana.* |  |
 | `c1-l040` | Vchicata. *Molher de homem ordinario, caſada.* |  |
 | `c1-l041` | Vchicayexi, ſu, eita. *Virar de baixo pe-* |  |
-| `c1-l042` | &emsp;*rà cima.* |  |
+| `c1-l042` | &emsp;*ra cima.* |  |
 | `c1-l043` | Vchichigaye, yuru, eta. *Darſe hum a ou-* |  |
 | `c1-l044` | &emsp;*tro com Catana, ou montante, ou matarenſe.* |  |
 | `c1-l045` | &emsp;*¶ Itẽ, Atraueſar hũa couſa ſobre outra como a* |  |
@@ -79,7 +79,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l005` | &emsp;Vchicomu. *Estar metido no interior, &* |  |
 | `c2-l006` | &emsp;*coração dalguem. Vt,* Sono fitoni vchicô- |  |
 | `c2-l007` | &emsp;da. *Terſe feito hũa couſa, ou muito amigo,* |  |
-| `c2-l008` | &emsp;*& intimo dalguem. ¶* Z ifôuo bacuchi |  |
+| `c2-l008` | &emsp;*& intimo dalguem. ¶* Zaifôuo bacuchi |  |
 | `c2-l009` | &emsp;ni vchicomu. *Iugar, ou meter no jogo o* |  |
 | `c2-l010` | &emsp;*fato, & a fazenda.* |  |
 | `c2-l011` | Vchicoroxi, ſu, oita. *Matar às pancadas,* |  |
@@ -106,7 +106,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l032` | &emsp;ninjuuo vchidaſu. *Botar fora, ou darmostras* |  |
 | `c2-l033` | &emsp;*da gẽte de guerra. ¶ Itẽ, Ganhar, ou auerjugã* |  |
 | `c2-l034` | &emsp;*do, &c. Vt,* Ano fitoua bacuchide tacarauo |  |
-| `c2-l035` | &emsp;vchidaita. *Aquelle homẽ com o jogo dosda-* |  |
+| `c2-l035` | &emsp;vchidaita. *Aquelle homẽ com o jogo dos da-* |  |
 | `c2-l036` | &emsp;*dos ganhou fato, ou fazenda.* |  |
 | `c2-l037` | Vchido. *Aparte da Catana com que ſe corta, q̃* |  |
 | `c2-l038` | &emsp;*he entre o meo, & o cabo.* |  |
