@@ -1,0 +1,277 @@
+{
+  "schema": 2,
+  "package_id": "production-f0558-f0559-f0560-4b72a323",
+  "input_manifest_sha256": "a829c8ef25ffd63ab81bf1b16bda69d0c1e17d01bf08ed316be6d46d4ca8700f",
+  "reviewer": "ChatGPT GPT-6 Astra Pro — parallel scan-grounded page reviewers using the same model, with root integration, cross-page checks, and independent comparison of difficult readings.",
+  "pages": {
+    "bnf-f0558": {
+      "first_pass": true,
+      "second_pass": true,
+      "crops_inspected": true,
+      "uncertainties": [
+        "c2-l007: Retained scan/OCR cita, whose first letter appears c-like; oita is the expected historical past form and the supplied NINJAL reading. The exact alternative is recorded as a nonblocking suggestion and in the line note.",
+        "c2-l019: Retained per- because the weak printed vowel appears e-like; par- would produce parte, fitting the separation of fish bones from flesh. The exact alternative is recorded as a nonblocking suggestion and in the line note."
+      ],
+      "decision_requests": [],
+      "structural_changes": [
+        {
+          "before": [
+            "h1-l001"
+          ],
+          "after": [
+            "h1-l001"
+          ],
+          "reason": "Restored the visible word separation in the running header: V ANTES DO O.; the header remains in its original zone."
+        },
+        {
+          "before": [
+            "u2b-l001"
+          ],
+          "after": [
+            "u2b-l001"
+          ],
+          "reason": "The provisional bold c is a misrecognition of the italic right-aligned catchword dor,. Corrected the furniture text, moved the same ID from unclassified bottom furniture to the catchword zone, applied right alignment, and supplied its observed native-image crop. It anticipates the continuation of vea-dor on the next page, not an additional body row."
+        }
+      ],
+      "suggestions": [
+        {
+          "line_id": "c2-l007",
+          "before": "Voroxi, ſu, cita. *Abaixar, ou por em bai-*",
+          "after": "Voroxi, ſu, oita. *Abaixar, ou por em bai-*",
+          "reason": "The first glyph of the past form appears open and c-like in this scan, so cita is retained. The historical inflection of Voroxi, ſu and the supplied NINJAL headword give oita; a damaged right side of o could explain the visible shape. Check what is printed rather than modernizing the verb."
+        },
+        {
+          "line_id": "c2-l019",
+          "before": "*bas as partes a carne, & deixando a hũa per-*",
+          "after": "*bas as partes a carne, & deixando a hũa par-*",
+          "reason": "The abraded vowel after p appears e-like, so the scan/OCR per- is retained. Parte, divided par-/te, is the contextually expected word for setting the fish bones to one side and also occurs clearly in the nearby explanation; an abraded a remains a concrete alternative."
+        }
+      ],
+      "typeface_terms": {
+        "c1-l044": [
+          "Cami"
+        ],
+        "c2-l016": [
+          "Namaſu"
+        ]
+      }
+    },
+    "bnf-f0559": {
+      "first_pass": true,
+      "second_pass": true,
+      "crops_inspected": true,
+      "uncertainties": [
+        "c1-l009: The scan appears to print Voſinǒ with a dotted i; retained. Voſanǒ is the contextually expected adverb of Voſanai and is recorded as a concrete nonblocking suggestion.",
+        "c1-l027: The expected r in força is not securely visible in the worn gap. The baseline fo ça is retained; força is offered for direct human comparison.",
+        "c2-l014: The scan appears to print uaſu with an open u-shaped first sort. Retained despite the coherent alternative naſu in osore wo nasu.",
+        "pn-l001: The first printed numeral looks like 5, giving 584, although the surrounding folio sequence and supplied headword locations indicate 284. The apparent printed anomaly is preserved."
+      ],
+      "decision_requests": [],
+      "structural_changes": [
+        {
+          "before": [
+            "h1-l001"
+          ],
+          "after": [
+            "h1-l001"
+          ],
+          "reason": "Restored visible word separation in the first running header: V ANTES DO O.; the original header ID is preserved."
+        },
+        {
+          "before": [
+            "h2-l001"
+          ],
+          "after": [
+            "h2-l001",
+            "pn-l001"
+          ],
+          "reason": "Separated the independently placed page number from the second running header, restored header word separation, and read the numeral as the apparent printed 584. All visible material is preserved under the retained header ID and fresh page-number ID; the expected folio number 284 is explained in its note."
+        },
+        {
+          "before": [
+            "c1-l016"
+          ],
+          "after": [
+            "c1-l016"
+          ],
+          "reason": "Restored the visible continuation indentation for paßo, ou caminho eſtreito.; no text moved or omitted."
+        },
+        {
+          "before": [
+            "c2-l008"
+          ],
+          "after": [
+            "c2-l008"
+          ],
+          "reason": "Restored the visible continuation indentation in the Voſoracuua explanation; no text moved or omitted."
+        },
+        {
+          "before": [
+            "c2-l011"
+          ],
+          "after": [
+            "c2-l011"
+          ],
+          "reason": "Restored the visible continuation indentation and added the omitted detached hyphen-like mark at the far right of this same physical row, using a named mark span. The mark is not relocated to the preceding le, although it likely relates to the le/tra division."
+        },
+        {
+          "before": [
+            "u2b-l001"
+          ],
+          "after": [
+            "u2b-l001"
+          ],
+          "reason": "Reclassified the provisional bottom furniture as the catchword Vǒte., aligned it at the far right, and recorded its ordinary roman type rather than OCR display type. It anticipates f560 and is not additional body text; the original ID is retained."
+        }
+      ],
+      "suggestions": [
+        {
+          "line_id": "c1-l009",
+          "before": "Voſinǒ. *Aduer.*",
+          "after": "Voſanǒ. *Aduer.*",
+          "reason": "The scan appears to show a dotted i in Voſinǒ. Voſanǒ would be the adverbial form of the immediately preceding Voſanai and matches the supplied NINJAL headword; compare the actual i/a sort rather than normalizing automatically."
+        },
+        {
+          "line_id": "c1-l027",
+          "before": "*mar por fo ça.*",
+          "after": "*mar por força.*",
+          "reason": "The scan leaves a worn blank between fo and ça, with no secure complete r, so fo ça is retained. Força completes tomar por força and agrees with Forçando above; a human could determine whether a surviving r can be read."
+        },
+        {
+          "line_id": "c2-l014",
+          "before": "*Temer muito. ¶* Voſoreuo uaſu. *Idem.*",
+          "after": "*Temer muito. ¶* Voſoreuo naſu. *Idem.*",
+          "reason": "The first sort appears open at the top and joined below, like u, so uaſu remains in the transcription. Naſu would yield osore wo nasu, a coherent fear expression consistent with Temer muito and Idem, and warrants direct comparison of the printed u/n."
+        }
+      ],
+      "typeface_terms": {
+        "c2-l037": [
+          "Voſuyeno mono"
+        ],
+        "c2-l042": [
+          "Xiru"
+        ]
+      }
+    },
+    "bnf-f0560": {
+      "first_pass": true,
+      "second_pass": true,
+      "crops_inspected": true,
+      "uncertainties": [
+        "c1-l018: The final o in Votoguiriſo has only a faint upper trace, without a secure two-arm caron. The unmarked scan-based form is retained; the supplied NINJAL Votoguirisǒ gives the concrete marked-vowel alternative but does not establish this copy’s typography.",
+        "c1-l035: Votonaxiyacani is chosen from the wide abraded glyph after Voto, with a left stem and faint lower-right remnants consistent with n. The OCR r remains possible if those remnants are damage; the note explains the positive but incomplete evidence and the adjoining yakana form.",
+        "u1b-l001: The bottom continuation appears to print noço, with an n-like first consonant. It is retained as is noço.; moço is the concrete contextual alternative in the definition of the younger brother’s wife and is supplied as an exact whole-line suggestion.",
+        "c2-l030: The open sort in laucres looks c-like, so the aligned OCR reading is retained. Lauores would give the coherent red ornamental-work meaning; it is recorded as a whole-line suggestion rather than silently replacing the apparent print.",
+        "c2-l038: Viſitar includes a very faint separate curved stem between V and ſ, read as worn i. Vſitar remains possible if that trace is damage; the complete visiting-or-sending-messages meaning and the source trace are explained in the note."
+      ],
+      "decision_requests": [],
+      "structural_changes": [
+        {
+          "before": [
+            "h2-l001"
+          ],
+          "after": [
+            "h2-l001"
+          ],
+          "reason": "Restored visible word separation in the second running header, V ANTES DO O.; the header retains its stable ID and display typography."
+        },
+        {
+          "before": [
+            "c1-l015"
+          ],
+          "after": [
+            "c1-l015"
+          ],
+          "reason": "Replaced the garbled OCR tail with the visible brace and displaced diz, Vototoxi. at the far right of this physical row, using named mark and word spans. This continuation belongs logically to No Cami ſe in c1-l016 but stays in its printed position; the crop was expanded upward to contain the full displaced material."
+        },
+        {
+          "before": [
+            "c1-l033"
+          ],
+          "after": [
+            "c1-l033"
+          ],
+          "reason": "Recorded the second form Votonaxǔ. as a far-right segment of the same physical row. The first form and its indentation remain in place, and no text is moved to another row."
+        },
+        {
+          "before": [
+            "c1-l036",
+            "c1-l037"
+          ],
+          "after": [
+            "c1-l036"
+          ],
+          "reason": "Merged two OCR records of the single physical nilmente. row, retaining that continuation and the far-right (mar outros. in c1-l036 with named spans. The latter completes to- in c1-l038. c1-l037 was only a duplicate of nilmente., so deleting its row and crop loses no independent printed material."
+        },
+        {
+          "before": [
+            "c1-l046"
+          ],
+          "after": [
+            "c1-l046"
+          ],
+          "reason": "Recovered the omitted far-right (moço. on the same physical row as Vototoi. Antontem., using named mark and word spans. It logically finishes mais in the next siblings entry but is not relocated; the crop was expanded upward to contain its full glyphs."
+        },
+        {
+          "before": [
+            "u1b-l001"
+          ],
+          "after": [
+            "u1b-l001"
+          ],
+          "reason": "Moved the provisional bottom furniture is noço. into column 1 as the indented italic body continuation of ma- in c1-l048. Removed the now-empty provisional furniture zone, retained the original ID and scan-based wording, corrected its display-type misclassification, and supplied its native body crop."
+        },
+        {
+          "before": [
+            "c2-l045",
+            "c2-l046"
+          ],
+          "after": [
+            "c2-l045"
+          ],
+          "reason": "Removed the extra OCR record c2-l046, which repeats damaged material from the one physical zuuariuo ſuru varambeno chiuo nomica- row already preserved as c2-l045. Its duplicate crop was removed; the genuine following nuru. row remains c2-l047, so no printed text is lost."
+        },
+        {
+          "before": [
+            "u2b-l001"
+          ],
+          "after": [
+            "u2b-l001"
+          ],
+          "reason": "Reclassified provisional bottom furniture as the far-right catchword Vottate, in ordinary roman type, restoring its visible trailing comma. The original ID is preserved, the catchword remains separate from body text, and an optional native crop is supplied."
+        }
+      ],
+      "suggestions": [
+        {
+          "line_id": "u1b-l001",
+          "before": "*is noço.*",
+          "after": "*is moço.*",
+          "reason": "The scan’s worn initial consonant looks n-like, giving noço. Moço would complete mais moço and fits the definition of ototoyome as the younger brother’s wife; compare whether a damaged m can actually be read rather than normalizing the word automatically."
+        },
+        {
+          "line_id": "c2-l030",
+          "before": "*gũas roſas, ou laucres de vermelho.*",
+          "after": "*gũas roſas, ou lauores de vermelho.*",
+          "reason": "The printed sort appears open like c, so laucres remains in the transcription. Lauores means ornamental work and fits the red decoration on the garment; a worn o could explain the c-like appearance and warrants direct comparison."
+        }
+      ],
+      "typeface_terms": {
+        "c1-l015": [
+          "Vototoxi"
+        ],
+        "c1-l016": [
+          "Cami"
+        ],
+        "c1-l024": [
+          "Fiacuxos"
+        ],
+        "c2-l027": [
+          "Zaxiqui"
+        ],
+        "c2-l028": [
+          "Coſondes"
+        ]
+      }
+    }
+  }
+}
