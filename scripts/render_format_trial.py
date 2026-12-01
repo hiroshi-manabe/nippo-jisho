@@ -93,10 +93,12 @@ def validate_page(page: dict, path: Path) -> dict[str, dict]:
                     raise TrialFormatError(
                         f"{path}:{line_id}: run {index} has line_span without a layout"
                     )
-            span_ids = [run["span_id"] for run in runs if "span_id" in run]
-            if any(not isinstance(span_id, str) or not span_id for span_id in span_ids):
+            span_ids = [run.get("span_id") for run in runs]
+            if any("span_id" in run and (not isinstance(run["span_id"], str) or not run["span_id"]) for run in runs):
                 raise TrialFormatError(f"{path}:{line_id}: invalid named span")
-            if len(span_ids) != len(set(span_ids)):
+            span_starts = [span_id for i, span_id in enumerate(span_ids)
+                           if span_id and (i == 0 or span_id != span_ids[i - 1])]
+            if len(span_starts) != len(set(span_starts)):
                 raise TrialFormatError(f"{path}:{line_id}: invalid or duplicate named span")
             ref = f"{page_id}:{line_id}"
             lines[ref] = line
@@ -115,11 +117,11 @@ def line_text(
         raise TrialFormatError(f"{line['id']}: cannot select both runs and a named span")
     if selected_span is not None:
         matches = [run for run in runs if run.get("span_id") == selected_span]
-        if len(matches) != 1:
+        if not matches:
             raise TrialFormatError(
                 f"{line['id']}: named span {selected_span!r} does not resolve uniquely"
             )
-        return matches[0]["text"]
+        return "".join(run["text"] for run in matches)
     if selected_runs is None:
         return "".join(run["text"] for run in runs)
     pieces: list[str] = []

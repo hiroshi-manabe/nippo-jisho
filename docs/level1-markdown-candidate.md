@@ -115,6 +115,8 @@ Named spans are optional and should remain rare. The six-page adoption corpus ne
 
 This preserves the mark and displaced word independently without asserting their meaning. The existing compatibility check can refer to `c1-l037@mark` or `c1-l037@word`, but such later use is not the reason ordinary lines carry IDs.
 
+A label names the entire cell, not a single typeface run. Use normal inline markup inside it: `|| {word}*diz,* Vototoxi.` is one labelled cell containing italic and roman text. A label may appear only once per physical line.
+
 The production simulation reused the same syntax without modification:
 
 ```markdown

@@ -31,8 +31,24 @@ class Level1MarkdownTests(unittest.TestCase):
             with self.subTest(text=text):
                 self.assertEqual(module.parse_cell(text, Path('example.md'), 1),
                                  [{'typeface': 'italic', 'text': expected, 'span_id': 'word'}])
-        with self.assertRaisesRegex(module.Level1MarkdownError, 'exactly one typeface run'):
-            module.parse_cell('{word}*dado.* S.', Path('example.md'), 1)
+    def test_mixed_typeface_labelled_cell_round_trips(self):
+        module = load_module()
+        page = module.parse_markdown(next(SOURCE.glob('*.md')))
+        line = next(line for zone in page["zones"] for line in zone["lines"])
+        cell = '{word}*diz,* Vototoxi.'
+        runs = module.parse_cell(cell, Path('example.md'), 1)
+        self.assertEqual(runs, [
+            {'typeface': 'italic', 'text': 'diz,', 'span_id': 'word'},
+            {'typeface': 'roman', 'text': ' Vototoxi.', 'span_id': 'word'},
+        ])
+        line["runs"] = [{"typeface": "roman", "text": "Before."}] + [
+            {**run, "placement": "far-right"} for run in runs]
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "page.md"
+            exported = module.export_markdown(page)
+            self.assertIn(f"Before. || {cell}", exported)
+            path.write_text(exported, encoding="utf-8")
+            self.assertEqual(module.parse_markdown(path), page)
 
     def test_json_writer_preserves_semantically_identical_bytes(self):
         module = load_module()

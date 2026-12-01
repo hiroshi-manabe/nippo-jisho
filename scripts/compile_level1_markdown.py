@@ -120,9 +120,8 @@ def parse_cell(text: str, path: Path, line_number: int) -> list[dict]:
         visible_runs = [run for run in runs if run['text'].strip()]
         if len(runs) > 1 and len(visible_runs) == 1:
             runs = [{**visible_runs[0], 'text': ''.join(run['text'] for run in runs)}]
-        if len(runs) != 1:
-            raise fail(path, line_number, "a labelled cell must contain exactly one typeface run")
-        runs[0]["span_id"] = span_id
+        for run in runs:
+            run["span_id"] = span_id
     return runs
 
 
@@ -189,7 +188,6 @@ def parse_markdown(path: Path) -> dict:
     current_zone = None
     line_ids: set[str] = set()
     line_records: dict[str, dict] = {}
-    span_ids: set[tuple[str, str]] = set()
     for line_number, line in enumerate(lines[metadata_end + 1 :], start=metadata_end + 2):
         if not line:
             continue
@@ -245,8 +243,14 @@ def parse_markdown(path: Path) -> dict:
         if flag == ">>":
             for run in runs:
                 run["placement"] = "far-right"
+        span_ids = set()
         for cell in cells[1:]:
             cell_runs = parse_cell(cell, path, line_number)
+            span_id = cell_runs[0].get("span_id")
+            if span_id:
+                if span_id in span_ids:
+                    raise fail(path, line_number, f"duplicate span id {span_id!r}")
+                span_ids.add(span_id)
             for run in cell_runs:
                 run["placement"] = "far-right"
             runs.extend(cell_runs)
@@ -264,12 +268,6 @@ def parse_markdown(path: Path) -> dict:
             }
             remainder = first["text"][1:]
             runs[:1] = [initial_run] + ([{**first, "text": remainder}] if remainder else [])
-        for run in runs:
-            if "span_id" in run:
-                key = (line_id, run["span_id"])
-                if key in span_ids:
-                    raise fail(path, line_number, f"duplicate span id {run['span_id']!r}")
-                span_ids.add(key)
         record["runs"] = runs
         current_zone.setdefault("lines", []).append(record)
         line_records[line_id] = record
@@ -358,12 +356,18 @@ def export_markdown(page: dict) -> str:
                 content = "".join(styled_text(run) for run in far)
             else:
                 content = "".join(styled_text(run) for run in normal)
+                previous_span = None
                 for run in far:
                     label = f"{{{run['span_id']}}}" if "span_id" in run else ""
                     rendered = styled_text(run)
-                    if not label:
+                    if label and label == previous_span:
+                        content += rendered
+                    elif not label:
                         rendered = rendered.lstrip(" ")
-                    content += f" || {label}{rendered}"
+                        content += f" || {rendered}"
+                    else:
+                        content += f" || {label}{rendered}"
+                    previous_span = label
             output.append(f"[{line['id']}{flag}{initial_flag}] {content}")
             if line.get("note"):
                 note_lines = line["note"].replace("\r\n", "\n").replace("\r", "\n").split("\n")
