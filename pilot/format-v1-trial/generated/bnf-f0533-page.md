@@ -14,8 +14,8 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `c1-l001` | &emsp;*lhas, &c. ¶* Zaxiqiuo vchifarǒ. *Var* |  |
-| `c1-l002` | &emsp;*rer, & alimpar o* Zaxiqui. *¶* Tçuyuuo |  |
+| `c1-l001` | &emsp;*lhas, &c. ¶* Zaxiqiuo vchifarǒ. *Var-* |  |
+| `c1-l002` | &emsp;*rer, & alimpar o Zaxiqui*. *¶* Tçuyuuo |  |
 | `c1-l003` | &emsp;vchi farǒte touoru. *Paßar ſacudindo o* |  |
 | `c1-l004` | &emsp;*orualho do caminho.* |  |
 | `c1-l005` | Vchifare, uru, eta. *Eſtar algum lugar deſa-* |  |
@@ -45,7 +45,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l029` | &emsp;*co arcada, que ſe leua na cinta com algum co-* |  |
 | `c1-l030` | &emsp;*mer dentro.* |  |
 | `c1-l031` | Vchigaye. *O que ſe dà em troco de outra couſa* |  |
-| `c1-l032` | &emsp;*principalmente em campos, ou terras.* X. |  |
+| `c1-l032` | &emsp;*principalmente em campos, ou terras. X.* |  |
 | `c1-l033` | Vchigaye bucuro. i, Vchigaye. *Bolſa, ou* |  |
 | `c1-l034` | &emsp;*ſaco onde ſe mete aquela caixa, ou boceta com* |  |
 | `c1-l035` | &emsp;*comer dentro como fazem os ſoldados, ou os* |  |
@@ -116,7 +116,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l042` | Vchinabicaxi, ſu, aita. *Inclinar, ou dobrar* |  |
 | `c2-l043` | &emsp;*como faz o vento às eruas, ou ramos. ¶ Itẽ,* |  |
 | `c2-l044` | &emsp;*Render, ou fazer ſujeitar. Vt,* Sono xei |  |
-| `c2-l045` | &emsp;xichifiacu yoqi cocuchiǔuo vchinabicaxi. |  |
+| `c2-l045` | &emsp;xichifiacu yoqi cocuchǔuo vchinabicaxi. |  |
 | `c2-l046` | &emsp;*&c.* Taif. *L. 36. Eſſa gente que era ſete-* |  |
 | `c2-l047` | &emsp;*centos, ou mais fazendo ſujeitar, & render* |  |
 
