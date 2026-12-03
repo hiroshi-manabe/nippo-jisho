@@ -16,7 +16,7 @@ Scope: `full_dictionary_text_and_furniture`
 | --- | --- | --- |
 | `c1-l001` | &emsp;*der a todos os do Reino.* |  |
 | `c1-l002` | Vchinabiqi, qu, ita. *Inclinarſe, ou dobrarſe* |  |
-| `c1-l003` | &emsp;*como eruas, ramos, &c. com o vento. ¶ Itẽ.* |  |
+| `c1-l003` | &emsp;*como eruas, ramos, &c. com o vento. ¶ Itẽ,* |  |
 | `c1-l004` | &emsp;*Inclinarſe, ou rẽderſe o coração, & võtade de* |  |
 | `c1-l005` | &emsp;*alguem. Vt,* Cocoroga vchinabiqu. |  |
 | `c1-l006` | Vchinamidagumi, u, uda. *Arraſarenſe os* |  |
@@ -55,12 +55,12 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l039` | Vchiſoi, ô, ôta. *Estar muito apegado, ou* |  |
 | `c1-l040` | &emsp;*junto a alguem.* |  |
 | `c1-l041` | Vchitçugai, ǒ, ǒta. *Por a frecha no arco.* |  |
-| `c1-l042` | &emsp;*Vt,* Yumito yauo vchitçugǒ. *Idem.* |  |
+| `c1-l042` | &emsp;*Vt,* Yumito yauo vchitçugǒ. I*dem.* |  |
 | `c1-l043` | Vchitçuqena. *Couſa de atreuimento, ou deſa-* |  |
 | `c1-l044` | &emsp;*tentada. ¶* Vchitçuqena cotonaredo- |  |
 | `c1-l045` | &emsp;mo, goyǒuo mǒsǒzu. *Ainda que ſeja* |  |
 | `c1-l046` | &emsp;*muita liberdade, ou atreuimento pedirei hũa* |  |
-| `c1-l047` | &emsp;*merce, ou graça.* |  |
+| `c1-l047` | &emsp;*mercè, ou graça.* |  |
 | `c1-l048` | Vchitçuqeni. *Adu.* |  |
 
 ## Column 2 running header

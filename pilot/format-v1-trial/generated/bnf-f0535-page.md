@@ -27,7 +27,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l011` | Vchivouoi. *Couſa com que ſe cobre outra, co-* |  |
 | `c1-l012` | &emsp;*mo pano de tumba, &c.* |  |
 | `c1-l013` | Vchivouoi, uô, ôta. *Cobrir per cima. Vt,* |  |
-| `c1-l014` | &emsp;Vyeniua nantonǒ catabirauo vchivouô e, |  |
+| `c1-l014` | &emsp;Vyeniua nantonǒ catabirauo vchivouôte, |  |
 | `c1-l015` | &emsp;&c. Mon. *Cubrindo por cima com hũa Ca-* |  |
 | `c1-l016` | &emsp;*tabira de maneira que ninguem repare, ou co-* |  |
 | `c1-l017` | &emsp;*mo que não he couſa de importancia.* |  |
@@ -39,7 +39,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l023` | &emsp;*¶ Itẽ, Laminazinha de criſtal, prata, &c.* |  |
 | `c1-l024` | &emsp;*que poem nos perfumadores, per a ſobre eſta la-* |  |
 | `c1-l025` | &emsp;*mina, ou folha queimar algũa aguila, ou ca-* |  |
-| `c1-l026` | &emsp;*lamba, &c.* |  |
+| `c1-l026` | &emsp;*lambà, &c.* |  |
 | `c1-l027` | Vchixiuore, ruru, eta. *Murcharſe como fo-* |  |
 | `c1-l028` | &emsp;*lhas, flores, &c.* |  |
 | `c1-l029` | Vchixizzumari, ru, atta. *Eſtar tudo muito* |  |
@@ -72,12 +72,12 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `c2-l001` | Vcogui. *Aruore aßi chamada, cuia raiz ſer-* |  |
+| `c2-l001` | Vcogui. *Aruore aßi chamada, cuja raiz ſer-* |  |
 | `c2-l002` | &emsp;*ue de mezinha, & as folhas de Ayemono, &* |  |
 | `c2-l003` | &emsp;*o pao ſerue pera fazer vinho cozido com elle.* |  |
-| `c2-l004` | Vcqi. l, qiut. i, Qino tçumaru coto. *Aba-* |  |
+| `c2-l004` | Vcqi. l, qiut. i, *Q*ino tçumaru coto. *Aba-* |  |
 | `c2-l005` | &emsp;*famento, ou a perto do coração. ¶* Vcqi- |  |
-| `c2-l006` | &emsp;uoſanzuru. l, faraſu. *Deſabafar o coração.* |  |
+| `c2-l006` | &emsp;uoſanzuru. *l*, faraſu. *Deſabafar o coração.* |  |
 | `c2-l007` | Vde. *Braços. ¶* Vdeno foneuo miſuru. |  |
 | `c2-l008` | &emsp;*Moſtrar hum quanto pode com ſeu braço.* |  |
 | `c2-l009` | Vdebone. *Oßos do braço.* |  |
@@ -105,20 +105,20 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l031` | &emsp;*mo fora ſe chama* Vdo*: & depois que ſae* |  |
 | `c2-l032` | &emsp;*fora da terra algum tanto, ſe chama* Dojen. |  |
 | `c2-l033` | &emsp;*& depois de crecida,* Xica. |  |
-| `c2-l034` | Vdomi, u, ǒda. *Mugir o boy, ou vaca.* X. B. |  |
+| `c2-l034` | Vdomi, u, ǒda. *Mugir o boy, ou vaca. X. B.* |  |
 | `c2-l035` | Vdon. *Certa laya de comer como pastas muito* |  |
-| `c2-l036` | &emsp;*delgadas de maſa de trigo cozidas a maneira* |  |
+| `c2-l036` | &emsp;*delgadas de maßa de trigo cozidas a maneira* |  |
 | `c2-l037` | &emsp;*de letria, ou Quirimugui.* |  |
 | `c2-l038` | Vdondǒfu. *Tǒfus feitos, & concertados pera* |  |
 | `c2-l039` | &emsp;*comer como Vdon.* |  |
 | `c2-l040` | Vdongue. *Flor aßi chamada muito rara.* |  |
-| `c2-l041` | V, fi, cu, nǒ. Vrei, canaximi, curuximi, |  |
+| `c2-l041` | V, fi, cu, nǒ. Vrei, *c*anaximi, curuximi, |  |
 | `c2-l042` | &emsp;nayamu. *Tristeza, trabalho, & afflição.* |  |
 | `c2-l043` | Vfu. *Certa dignidade. Vt,* Vfu, Safu. i, |  |
 | `c2-l044` | &emsp;Vdaijin, Sadaijin. *Dignidades que tem ſeu* |  |
 | `c2-l045` | &emsp;*lugar à mão direita, & eſquerda do* Dairi*.* |  |
-| `c2-l046` | Vgachi, tçu, atta. *Abrir, ou eſcaruar como* |  |
-| `c2-l047` | &emsp;*agoa que choa, & caua a terra. ¶* Fanauo |  |
+| `c2-l046` | Vgachi, tçu, at*t*a. *Abrir, ou eſcaruar como* |  |
+| `c2-l047` | &emsp;*agoa que choue, & caua a terra. ¶* Fanauo |  |
 
 ## Printed page number
 
