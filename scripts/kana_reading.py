@@ -28,7 +28,7 @@ NASAL = {"ã": "a", "ĩ": "i", "ũ": "u", "ẽ": "e", "õ": "o"}
 # ẽ (U+1EBD) lies outside the Latin ranges above; keep all supported nasal
 # vowels in a word instead of splitting e.g. Fẽbẽ into F and b.
 TOKEN_LETTERS = r"[A-Za-zÀ-žǍ-ǔſç" + "".join(NASAL) + r"]"
-TOKEN_RE = re.compile(rf"(?<!{TOKEN_LETTERS})[Vv]-[Ii](?!{TOKEN_LETTERS})|{TOKEN_LETTERS}+")
+TOKEN_RE = re.compile(rf"(?<!{TOKEN_LETTERS})[Vv]-[Ii]{TOKEN_LETTERS}*|{TOKEN_LETTERS}+")
 
 
 def normalized(value: str) -> str:
@@ -55,9 +55,9 @@ def transliterate_token(token: str) -> str | None:
     if not token or key in LABELS:
         return None
     # Both spellings of ui are attested; the hyphen makes the hiatus explicit.
-    if key in {"vi", "v-i"}:
+    if key == "vi":
         return "ウイ"
-    text = normalized(token).replace("ſ", "s")
+    text = key.replace("ſ", "s")
     # Capital I also supplies J before other vowels (Iacǒno, Iun, Iô).
     # Preserve the established vowel forms Ie, Iua (i-wa), and Iuo (i-wo).
     # Iui is consonantal, as in Iuiqi (juiki) and Iuit (juit).
@@ -74,8 +74,9 @@ def transliterate_token(token: str) -> str | None:
     )
     if capital_consonantal_i or text.startswith("ii") or initial_ie_before_consonant:
         text = "j" + text[1:]
-    output: list[str] = []
-    index = 0
+    explicit_ui = text.startswith("v-i")
+    output: list[str] = ["ウイ"] if explicit_ui else []
+    index = 3 if explicit_ui else 0
     while index < len(text):
         orthographic_u_after_g = False
         doubled_z = False

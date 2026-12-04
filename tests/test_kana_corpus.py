@@ -13,6 +13,12 @@ class KanaCorpusTests(unittest.TestCase):
                 self.assertEqual(transliterate_token(token), 'ウイ')
                 self.assertEqual(phrase_hint(f'{token}.'), f'{token}/ウイ')
 
+    def test_word_initial_ui_hyphen_stays_inside_headword(self):
+        for token in ('V-icamuri', 'v-icamuri'):
+            with self.subTest(token=token):
+                self.assertEqual(transliterate_token(token), 'ウイカムリ')
+                self.assertEqual(phrase_hint(f'{token}.'), f'{token}/ウイカムリ')
+
     def test_voi_is_japanese_not_a_label(self):
         for token in ('Voi', 'voi'):
             self.assertEqual(transliterate_token(token), 'オイ')
