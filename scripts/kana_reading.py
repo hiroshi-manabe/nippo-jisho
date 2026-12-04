@@ -27,7 +27,8 @@ MARKED = {
 NASAL = {"ã": "a", "ĩ": "i", "ũ": "u", "ẽ": "e", "õ": "o"}
 # ẽ (U+1EBD) lies outside the Latin ranges above; keep all supported nasal
 # vowels in a word instead of splitting e.g. Fẽbẽ into F and b.
-TOKEN_RE = re.compile(r"[A-Za-zÀ-žǍ-ǔſç" + "".join(NASAL) + r"]+")
+TOKEN_LETTERS = r"[A-Za-zÀ-žǍ-ǔſç" + "".join(NASAL) + r"]"
+TOKEN_RE = re.compile(rf"(?<!{TOKEN_LETTERS})[Vv]-[Ii](?!{TOKEN_LETTERS})|{TOKEN_LETTERS}+")
 
 
 def normalized(value: str) -> str:
@@ -53,6 +54,9 @@ def transliterate_token(token: str) -> str | None:
     key = normalized(token)
     if not token or key in LABELS:
         return None
+    # Both spellings of ui are attested; the hyphen makes the hiatus explicit.
+    if key in {"vi", "v-i"}:
+        return "ウイ"
     text = normalized(token).replace("ſ", "s")
     # Capital I also supplies J before other vowels (Iacǒno, Iun, Iô).
     # Preserve the established vowel forms Ie, Iua (i-wa), and Iuo (i-wo).
