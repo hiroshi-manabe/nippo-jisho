@@ -29,7 +29,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l013` | Vgixǒ. *Idem.* |  |
 | `c1-l014` | Vgixujǒ. *Idem.* |  |
 | `c1-l015` | Vgo. Ameno nochi. *Depois de chouer.* |  |
-| `c1-l016` | Vgocaxi, ſu, ai a. *Abalar, ou fazer bulir* |  |
+| `c1-l016` | Vgocaxi, ſu, aita. *Abalar, ou fazer bulir* |  |
 | `c1-l017` | &emsp;*algũa couſa. ¶* Toqino coye tenchiuo v- |  |
 | `c1-l018` | &emsp;gocaſu. *A grita dos ſoldados parece que a-* |  |
 | `c1-l019` | &emsp;*balaua o ceo, & terra. ¶* Cocorouo v- |  |
@@ -53,7 +53,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l038` | &emsp;*o botão de fogo, ou amadurecer, & fazer* |  |
 | `c1-l039` | &emsp;*materia.* |  *(ao roxinol.* |
 | `c1-l041` | Vgu iſu. *Paßarinho aßi chamado ſemelhante* |  |
-| `c1-l042` | Vgu iſuno ſode. *P.* i, Vaqiaqeno ſede. |  |
+| `c1-l042` | Vgu iſuno ſode. *P.* i, Vaqiaqeno ſode. |  |
 | `c1-l043` | &emsp;*Mãgas que tem hũas aberturas como as dos* |  |
 | `c1-l044` | &emsp;*Quimões de moços pequenos.* |  |
 | `c1-l045` | Vguramochi. *Toupeira.* |  |
@@ -110,7 +110,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l026` | &emsp;*ſentido. ¶* Vjǒ, fijǒ. *Couſas ſenſitiuas,* |  |
 | `c2-l027` | &emsp;*& inſenſitiuas, ou ſem vida, & ſentido.* |  |
 | `c2-l028` | Vju. *Hũa eſpecie de laranjas que chamão,* Micã. |  |
-| `c2-l029` | Vjuqit. *Melius. Idem.* |  |
+| `c2-l029` | Vjuqit. *Meliùs.* I*dem.* |  |
 
 ## Column 2 internal heading
 
