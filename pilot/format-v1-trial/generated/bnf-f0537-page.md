@@ -18,7 +18,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l002` | &emsp;*os cabelos o caualo. ¶* Vmauo tçucurô. |  |
 | `c1-l003` | &emsp;*Curar ao caualo ſangrandoo, &c. ¶* Vma- |  |
 | `c1-l004` | &emsp;uo fayamuru. *Dar de eſporas ao caualo, ou* |  |
-| `c1-l005` | &emsp;*fazelo ir de preßa. ¶* Vmauo tatçuru. *Por* |  |
+| `c1-l005` | &emsp;*fazelo ir depreßa. ¶* Vmauo tatçuru. *Por* |  |
 | `c1-l006` | &emsp;*o caualo na estrebaria. ¶* Vmauo fadaqu- |  |
 | `c1-l007` | &emsp;ru, l, coxirayuru. *Almofaçar o caualo.* |  |
 | `c1-l008` | &emsp;*¶* Vmaga agaru. *Porſe o caualo em ge-* |  |
@@ -28,7 +28,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l012` | &emsp;*ualgar. ¶* T*ç*uqevma. *Caualo que tem* |  |
 | `c1-l013` | &emsp;*eſta manha. ¶* Vmaga noquru. *Afaſ* |  |
 | `c1-l014` | &emsp;*tarſe o caualo pera não deixar ſubir o caualeiro.* |  |
-| `c1-l015` | &emsp;*¶* Noqevma. *Caualo que tem esta manha* |  |
+| `c1-l015` | &emsp;*¶* Noqevma. *Caualo que tem esta manha.* |  |
 | `c1-l016` | &emsp;*¶* Vmaga ſoramu. *Aleuantar o caualo a* |  |
 | `c1-l017` | &emsp;*cabeça, & abanala pera derrubar o que vai em* |  |
 | `c1-l018` | &emsp;*cima. ¶* Vmaga vchicomu. l, vchicô |  |
@@ -44,7 +44,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l028` | Vmadaqei. *Ser o caualo brioſo, ou que logo* |  |
 | `c1-l029` | &emsp;*ſe encreſpa, ou rincha vendo a outros. ¶* V- |  |
 | `c1-l030` | &emsp;madaqei vmagia. *He caualo brioſo, &c.* |  |
-| `c1-l031` | Vmafada. *Esteira großa, & branda que poẽ* |  |
+| `c1-l031` | Vmafada. *Esteira großa, & brãnda que poẽ* |  |
 | `c1-l032` | &emsp;*de baixo da ſela do caualo.* |  |
 | `c1-l033` | Vmafiqi. *Almocreue, ou moço que leua o* |  |
 | `c1-l034` | &emsp;*caualo pollo cabreſto, ou pollas rideas.* |  |
@@ -55,11 +55,11 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l039` | Vmaguxi. *Pentem com que penteão a coma* |  |
 | `c1-l040` | &emsp;*do caualo.* |  |
 | `c1-l041` | Vmai. *Couſa gostoſa, ou ſabroſa.* |  |
-| `c1-l042` | &emsp;Vmaſi . |  |
+| `c1-l042` | &emsp;Vmaſa. |  |
 | `c1-l043` | &emsp;Vmǒ. |  |
-| `c1-l044` | Vmaſacari. *Melius,* Vmazacari. *Lamaçel: ou* |  |
+| `c1-l044` | Vmaſacari. *Meliùs,* Vmazacari. *Lamaçel, ou* |  |
 | `c1-l045` | &emsp;*atoleiro por onde cuſtumão paßar os caualos dei* |  |
-| `c1-l046` | &emsp;*xãdo huas couas, ou poças em que todos metẽ* |  |
+| `c1-l046` | &emsp;*xãdo hũas couas, ou poças em que todos metẽ* |  |
 
 ## Column 2 running header
 
