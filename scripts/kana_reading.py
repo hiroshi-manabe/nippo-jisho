@@ -108,12 +108,13 @@ def transliterate_token(token: str) -> str | None:
             output.extend((ROWS["w"][INDEX[following[0]]], following[1]))
             index += 2
             continue
-        if text.startswith(("nua", "nuo"), index):
+        if text.startswith(("nua", "nuo", "nuǒ"), index):
             # In forms such as ``Quǒguenuo``, the n closes the preceding
             # Japanese word and ``uo`` is the following particle: -n-uo,
             # not the syllables nu-o. But nu + ua/uo keeps its own vowel:
             # Inuuo = inu-uo, not in-u-uo. Do not extend this boundary
-            # rule to nui: Nui (sewing) is nu-i, not n-ui.
+            # rule to nui: Nui (sewing) is nu-i, not n-ui. Long uǒ
+            # uses the same boundary in Vn-uǒ and Cun-uǒ.
             output.append("ン")
             index += 1
             continue

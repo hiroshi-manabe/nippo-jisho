@@ -63,7 +63,8 @@ class KanaCorpusTests(unittest.TestCase):
         for token, expected in [('Nui', 'ヌイ'), ('Nuiague', 'ヌイアゲ'),
                                 ('Nuiauaxe', 'ヌイアワセ'), ('nue', 'ヌエ'),
                                 ('nuu', 'ヌウ'), ('Quǒguenuo', 'クオゥゲンヲ'),
-                                ('Riunua', 'リウンワ'), ('Inuuo', 'イヌヲ')]:
+                                ('Riunua', 'リウンワ'), ('Inuuo', 'イヌヲ'),
+                                ('Vnuǒ', 'ウンヲゥ'), ('Cunuǒ', 'クンヲゥ')]:
             with self.subTest(token=token):
                 self.assertEqual(transliterate_token(token), expected)
 
