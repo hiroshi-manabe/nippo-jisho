@@ -39,12 +39,12 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l023` | &emsp;*ſtos de varanda, ponte, &c.* |  |
 | `c1-l024` | Vobi. *Cingidouro. ¶* Vobiuo toqu. *De-* |  |
 | `c1-l025` | &emsp;*ſatar afita, ou cingidouro.* Vobiuo ſuru. |  |
-| `c1-l026` | &emsp;*Cingirſe. ¶* Vobiuo cumu. *Fazer cin-* |  |
+| `c1-l026` | &emsp;*Cingirſe. ¶* Vobiuo cumu. F*azer cin-* |  |
 | `c1-l027` | &emsp;*gidouro como quem faz trança. ¶* Vobi- |  |
 | `c1-l028` | &emsp;uo vtçu. *Fazer cingidouro como quem faz* |  |
 | `c1-l029` | &emsp;*cordão.* |  |
 | `c1-l030` | Vobiuo voru. *Tecer cingidouro.* |  |
-| `c1-l031` | Vobinauoxi. i, Fibo, l, fimo vo toxi. *O dei-* |  |
+| `c1-l031` | Vobinauoxi. i, Fibo, *l*, fimo votoxi. *O dei-* |  |
 | `c1-l032` | &emsp;*xar de atar o cingidouro detras como cuſtumão* |  |
 | `c1-l033` | &emsp;*os mininos ate os noue annos.* |  |
 | `c1-l034` | Vobicaxi, ſu, ita. *Eſpantar a alguem com* |  |
@@ -72,7 +72,7 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `c2-l001` | &emsp;*que tem, ou està com orualho.* P. |  |
+| `c2-l001` | &emsp;*que tem, ou està com orualho. P.* |  |
 | `c2-l002` | Vobitori. *Cordão, ou fita do montante.* |  |
 | `c2-l003` | Vobixi. *Cinta, ou lugar do cinto, ou cingi-* |  |
 | `c2-l004` | &emsp;*douro. ¶* Vobixino touorini faremono- |  |
@@ -90,7 +90,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l016` | Vǒbô. Vǒno nori. *i, Leis, ou ordenaçoens do* |  |
 | `c2-l017` | Vobore, ru, eta. *Afogarſe na agoa, ou* |  |
 | `c2-l018` | &emsp;*verſe em aperto de baixo dagoa. Vt,* |  |
-| `c2-l019` | &emsp;Mizzuni voboruru. |  |
+| `c2-l019` | &emsp;*M*izzuni voboruru. |  |
 | `c2-l020` | Vôbori. l, vôfori. *Grande caua.* |  |
 | `c2-l021` | Voboro. l, voborona. *Couſa que eſcaſamẽ-* |  |
 | `c2-l022` | &emsp;*te ſe vè, ou couſa enneuoada.* |  |
