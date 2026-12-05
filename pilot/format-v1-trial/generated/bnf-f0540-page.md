@@ -42,11 +42,11 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l026` | Vnofanacudaxi. *Chuua do Xiguachi.* |  |
 | `c1-l027` | Vnofanavodoxi. *Certa tecidura de armas que* |  |
 | `c1-l028` | &emsp;*tem aparencia desta flor a cima dita.* |  |
-| `c1-l029` | Vnome, tacanome. *Olhos muito velozes co* |  |
+| `c1-l029` | Vnome, taca*n*ome. *Olhos muito velozes co* |  |
 | `c1-l030` | &emsp;*mo de coruo marinho, & falcão.* |  |
 | `c1-l031` | Vnomi. *Vt,* Vnomiuo ſuru. *Engulir ſem* |  |
 | `c1-l032` | &emsp;*mastigar.* |  |
-| `c1-l033` | Vnoqe. *Cabellos de lebre pera pinceis, ou pe-* |  |
+| `c1-l033` | Vno qe. *Cabellos de lebre pera pinceis, ou pe-* |  |
 | `c1-l034` | &emsp;*nas de Iapão. ¶* Vno qeno ſaqi fodomo |  |
 | `c1-l035` | &emsp;chigauanu. *Não diſcrepar nẽ faltar nada.* |  |
 | `c1-l036` | Vnotori. *Coruo marinho.* |  |
@@ -73,23 +73,23 @@ Scope: `full_dictionary_text_and_furniture`
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c2-l001` | &emsp;*depende avida, & ſentidos humanos. ¶* Vn- |  |
-| `c2-l002` | &emsp;qiuo fanuru. i, Cubiuo qiru. *Cortar a* |  |
+| `c2-l002` | &emsp;qiuo fanu*r*u. i, Cubiuo qiru. *Cortar a* |  |
 | `c2-l003` | &emsp;*cabeça, ou tirar avida a alguem.* |  |
 | `c2-l004` | Vnqi. Atatacana qi. *Tempo quente.* |  |
 | `c2-l005` | Vnqiacu. i, Axij cha. *Ruim Cha. Vt,* |  |
 | `c2-l006` | &emsp;Vnqiacuuo mǒſǒzu. *Quero vos conui-* |  |
 | `c2-l007` | &emsp;*dar com hum Cha ruim.* |  |
-| `c2-l008` | Vnqina. *Eſtar o tempo quente, eu calmoſo.* |  |
+| `c2-l008` | Vnqina. *Eſtar o tempo quente,  ou calmoſo.* |  |
 | `c2-l009` | Vnqini. *Adu.* |  |
 | `c2-l010` | Vnrai. Cumo, icazzuchi. *Nuuem, & tro-* |  |
 | `c2-l011` | &emsp;*uão. S.* |  |
-| `c2-l012` | Vnrin. Cumono fayaxi. *Nuuens altas mul-* |  |
+| `c2-l012` | Vnrin. Cumono fay*a*xi. *Nuuens altas mul-* |  |
 | `c2-l013` | &emsp;*tiplicadas hũas ſobre outras.* |  |
 | `c2-l014` | Vnriǔcacu. *Certo Zaxiqui del rey da China.* |  |
 | `c2-l015` | Vnsô. Facobi vocuru. *Fazer leuar, ou vir* |  |
 | `c2-l016` | &emsp;*de carreto. ¶* Vnsô baibaino tçu. *Por-* |  |
 | `c2-l017` | &emsp;*to que he eſcala de varias mercadorias.* |  |
-| `c2-l018` | Vn vn. i, *Dizem: palaura com que ſe acaba* |  |
+| `c2-l018` | Vn vn. *i*, *Dizem: palaura com que ſe acaba* |  |
 | `c2-l019` | &emsp;*algũa clauſula de liuro, ou eſcritura.* |  |
 | `c2-l020` | Vnuǒ. *O interior dalgũa couſa: ainda que ſe* |  |
 | `c2-l021` | &emsp;*eſcreue aßi, pronuncia ſe* Vnnǒ. *Vide ſuprà.* |  |

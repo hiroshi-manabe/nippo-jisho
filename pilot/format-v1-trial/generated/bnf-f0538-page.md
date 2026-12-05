@@ -18,11 +18,11 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l002` | &emsp;*mundo.* |  |
 | `c1-l003` | Vmaretçuqi, qu, ita. *Nacer, ou ter algũa* |  |
 | `c1-l004` | &emsp;*couſa natural. ¶* Vmaretçuita catagui- |  |
-| `c1-l005` | &emsp;gia. *He cuſtume natural, ou com que naceo.* |  |
+| `c1-l005` | &emsp;*g*ia. *He cuſtume natural, ou com que naceo.* |  |
 | `c1-l006` | &emsp;*¶* Donni. l, riconni vmaret*ç*uqu. *Na-* |  |
 | `c1-l007` | &emsp;*cer naturalmente paruo, ou diſcreto.* |  |
 | `c1-l008` | Vmaretçuqi. *Natureza, ou natural. ¶* V- |  |
-| `c1-l009` | &emsp;maretçuqino yoi. l, varui fito. *Homem* |  |
+| `c1-l009` | &emsp;maretçuqino yoi. *l*, varui fito. *Homem* |  |
 | `c1-l010` | &emsp;*de bom, ou ruim natural.* |  |
 | `c1-l011` | Vmarevochi, uru, ita. *Nacer: palaura com* |  |
 | `c1-l012` | &emsp;*que declarão o tempo, em que hum nace logo* |  |
@@ -51,7 +51,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l035` | &emsp;*pera pelejar.* |  |
 | `c1-l036` | Vmazacuri. *Couas, ou poças que nos caminhos* |  |
 | `c1-l037` | &emsp;*de lama deixão as beſtas quando paßão.* |  |
-| `c1-l038` | Vmazoroye. *O aiuntar, ou fazer gente de ca-* |  |
+| `c1-l038` | Vmazoroye. *O ajuntar, ou fazer gente de ca-* |  |
 | `c1-l039` | &emsp;*uallo: pouco vſado.* |  |
 | `c1-l040` | Vmazume. *Molher eſteril, ou que não pare.* |  |
 | `c1-l041` | Vmazuqi. *Peßoa inclinada a cauallos.* |  |
@@ -116,7 +116,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l042` | Vmiari. *Hũa cinta de pao que fica mais ale-* |  |
 | `c2-l043` | &emsp;*uantada no arção da ſella. ¶* Vmiarino |  |
 | `c2-l044` | &emsp;cura. *Sella que tem eſta cinta, ou taboa.* |  |
-| `c2-l045` | &emsp;*¶* Vminaxino cura. *Aque a não tem.* |  |
+| `c2-l045` | &emsp;*¶* Vminaxino cura. *A que a não tem.* |  |
 | `c2-l046` | Vmibata. *Borda do mar.* |  |
 | `c2-l047` | Vmidaqe. *Certo mariſco do mar comprido como* |  |
 | `c2-l048` | &emsp;*canudoſinhos brancos.* |  |

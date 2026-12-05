@@ -69,7 +69,7 @@ Lexical coverage was cross-checked after the independent scan reading against En
 | `c1-l040` | Vnagaxi, ſu. l, fure vnagaſu. *Apregoar,* |  |
 | `c1-l041` | &emsp;*ou dar rebate, & auiſo.* |  *(chamar, &c.* |
 | `c1-l042` | Vnagaxi. *O q̃ tem este officio de apregoar, ou* |  |
-| `c1-l043` | Vnagui. *Inguia.* |  *(dez, ou 12.*P. |
+| `c1-l043` | Vnagui. *Inguia.* |  *(dez, ou 12.P.* |
 | `c1-l044` | Vnaico. *Minino de dous, & tres annos atè* |  |
 | `c1-l045` | Vnaidori. i, Fototoguiſu. *Hum certo paſ-* |  |
 
@@ -85,7 +85,7 @@ Lexical coverage was cross-checked after the independent scan reading against En
 | --- | --- | --- |
 | `c2-l001` | &emsp;*ſaro que canta triste no verão.* |  |
 | `c2-l002` | Vnaimatçu. *Pinheirinho que começa a cre-* |  |
-| `c2-l003` | &emsp;*cer.* P. |  |
+| `c2-l003` | &emsp;*cer. P.* |  |
 | `c2-l004` | Vnaji. *Fio do lombo entre os dous ombros.* |  |
 | `c2-l005` | Vname. i, Mevji. *Vaca.* |  |
 | `c2-l006` | Vnatare, ruru, eta. *Abaixarſe, ou inclinar-* |  |
@@ -101,7 +101,7 @@ Lexical coverage was cross-checked after the independent scan reading against En
 | `c2-l016` | Vnbut. l, *potiùs,* Vnmot. Atatacana mono. |  |
 | `c2-l017` | &emsp;*Quentura, ou couſa quente.* |  |
 | `c2-l018` | Vnca. Cumo, caſumi. *Nuuens, & neuoa,* |  |
-| `c2-l019` | &emsp;*ou vapores. ¶ Item, Couſa muita em quã-* |  |
+| `c2-l019` | &emsp;*ou vapores. ¶* I*tem, Couſa muita em quã-* |  |
 | `c2-l020` | &emsp;*tidade como gente de guerra. Vt,* Teqiua |  |
 | `c2-l021` | &emsp;vncano gotocu miyeta. *Aparecerão os ini* |  |
 | `c2-l022` | &emsp;*migos como nuuens, ou vapores. i, em gran-* |  |
