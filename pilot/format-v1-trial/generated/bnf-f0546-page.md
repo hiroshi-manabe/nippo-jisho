@@ -17,7 +17,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l001` | Vocute. *Arroz que vem muito tarde, ou ſe-* |  |
 | `c1-l002` | &emsp;*ſega tarde. ¶* Vaxe, vocute. *Arroz* |  |
 | `c1-l003` | &emsp;*temporão, & ſorodeo.* |  |
-| `c1-l004` | Vocuteda. *Varzeas q̃ vem com oarroz tarde.* |  |
+| `c1-l004` | Vocuteda. *Varzeas q̃ vem com o arroz tarde.* |  |
 | `c1-l005` | Vocuxi, ſuru, xita. *Ser timido, & couarde.* |  |
 | `c1-l006` | Vocuxǒ. Iyeno vye. *Encima da caſa, ou ſo-* |  |
 | `c1-l007` | &emsp;*bre a caſa. S.* |  |
@@ -29,11 +29,11 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l013` | Vôdacu. *Conſentir, & aprouar algũa couſa. S.* |  |
 | `c1-l014` | Vǒdai. *Idades paßadas, ou tempo antiguo.* |  |
 | `c1-l015` | Vodai. i, mexi. *Arroz cozido.* |  |
-| `c1-l016` | Vôdaico. i, Vôqina taico. *Tamboril grande,* |  |
+| `c1-l016` | Vôdaico. i, Vôqina taico. T*amboril grande,* |  |
 | `c1-l017` | &emsp;*ou tambor.* |  |
 | `c1-l018` | Vodaigai. *Colher com que tirão o arroz co-* |  |
 | `c1-l019` | &emsp;*zido da panella. No Ximo ſe diz* Iygai. |  |
-| `c1-l020` | Vǒdaiqi. Vǒno youo xiruſu. i, *Hiſtorias, ou* |  |
+| `c1-l020` | Vǒdaiqi. Vǒno youo xiruſu. *i*, *Hiſtorias, ou* |  |
 | `c1-l021` | &emsp;*cronicas dos Reys.* |  |
 | `c1-l022` | Vǒdan. *Doença de tericia.* |  |
 | `c1-l023` | Vôdaqe. *Cume de ſerra alta, ou monte.* |  |
@@ -76,7 +76,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l002` | Vǒdo. *Material de tinta amarela.* |  |
 | `c2-l003` | Vǒdo. *Terras, ou reinos da coroa, ou juriſdi-* |  |
 | `c2-l004` | &emsp;*ção del Rey.* |  |
-| `c2-l005` | Vǒdoco. *Traue grande, ou tirante que ſe a-* |  |
+| `c2-l005` | Vôdoco. *Traue grande, ou tirante que ſe a-* |  |
 | `c2-l006` | &emsp;*traueſa entre as* Faxiras *de baixo do ſolhado* |  |
 | `c2-l007` | &emsp;*da caſa pera mais fortificar o edificio.* |  |
 | `c2-l008` | Vodomeqi, qu, eita. *Ter medo, ou eſpan-* |  |

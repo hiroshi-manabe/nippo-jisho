@@ -21,7 +21,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l005` | &emsp;Vocubucaſa. |  |
 | `c1-l006` | &emsp;Vocubucǒ. |  |
 | `c1-l007` | Vocubucana. *Couſa muito ſecreta, ou interior.* |  |
-| `c1-l008` | &emsp;*Vt,* Vocubucana tocoro, l, zaxiqi. *Lu-* |  |
+| `c1-l008` | &emsp;*Vt,* Vocubucana *t*ocoro, l, zaxiqi. *Lu-* |  |
 | `c1-l009` | &emsp;*gar, ou camara ſecreta, ou que eſtà muito dẽ-* |  |
 | `c1-l010` | &emsp;*tro, & interior.* |  |
 | `c1-l011` | Vocubucani. *Adu. Secretamente, ou no in* |  |
@@ -37,7 +37,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l021` | Vocugoma. i, Vocu vma. *Caualo do Vǒxù.* |  |
 | `c1-l022` | Vocunen. *Profundo penſamento, ou profunda* |  |
 | `c1-l023` | &emsp;*cõſideração.* |  |
-| `c1-l024` | Vocuracaxi, ſu, ita. *Aſoberbar alguem des-* |  |
+| `c1-l024` | *V*ocuracaxi, ſu, ita. *Aſoberbar alguem des-* |  |
 | `c1-l025` | &emsp;*eſtimandoo, ou com palauras aſperas, &* |  |
 | `c1-l026` | &emsp;*riſpidas deitar de ſi a outro, & não dar por* |  |
 | `c1-l027` | &emsp;*ſuas razoẽs, &c. Vt,* Fitouo vocuracaſu. |  |
