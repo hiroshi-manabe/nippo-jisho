@@ -32,11 +32,11 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l016` | Vocoribi. l, furuibi. *Dia da ſeção de febre,* |  |
 | `c1-l017` | &emsp;*das terçãas, ou quartãas.* |  |
 | `c1-l018` | Vocoritachi, tçu, atta. *Aleuantarſe, ou a-* |  |
-| `c1-l019` | &emsp;*cenderſe como fogo. Vt,* Fiua iqiyacari vo- |  |
+| `c1-l019` | &emsp;*cenderſe como fogo. Vt,* Fiua iqiyacani vo- |  |
 | `c1-l020` | &emsp;coritatçu. *Aleuantarſe, ou acenderſe bem* |  |
 | `c1-l021` | &emsp;*o fogo de caruão.* |  |
 | `c1-l022` | Vocotari, ru, atta. *Faltar, ou deſcuidarſe ẽ* |  |
-| `c1-l023` | &emsp;*algũa couſa. ¶* Yacuni voco aru. *Fal-* |  |
+| `c1-l023` | &emsp;*algũa couſa. ¶* Yacuni vocotaru. *Fal-* |  |
 | `c1-l024` | &emsp;*tar em ſeu officio. ¶* Oracio, l, quannen |  |
 | `c1-l025` | &emsp;ni vocotaru. *Faltar na oração, ou me-* |  |
 | `c1-l026` | &emsp;*ditação.* |  |
@@ -44,7 +44,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l028` | &emsp;tarimo nǒ jenuo tçutomuru. *Exercitar a* |  |
 | `c1-l029` | &emsp;*virtude diligentemente, & ſem faltar.* |  |
 | `c1-l030` | Vocoxi, ſu, oita. *Eſpertar. Vt,* Neitta |  |
-| `c1-l031` | &emsp;monouo vocoſu. *Eſpertar ao que dorme-* |  |
+| `c1-l031` | &emsp;monouo vocoſu. *Eſpertar ao que dorme.* |  |
 | `c1-l032` | &emsp;*¶ Item, Acender, ou excitar. Vt,* Fiuo |  |
 | `c1-l033` | &emsp;vocoſu. *Acender fogo de caruão. ¶* A- |  |
 | `c1-l034` | &emsp;cùnenuo vocoſu. *Virem a alguem ruins* |  |
@@ -80,7 +80,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l006` | &emsp;*he,* Voidaxi, l, voidaxino cane. |  |
 | `c2-l007` | Vocoxigome. *Arroz feito como pinhoada.* |  |
 | `c2-l008` | Vocoxitate, tçuru, teta. *Aleuantar direito* |  |
-| `c2-l009` | &emsp;*o que estaua cahido no chão. Vt,* Fuxitaru |  |
+| `c2-l009` | &emsp;*o que estaua cahido no chão. Vt, F*uxitaru |  |
 | `c2-l010` | &emsp;faxirauo ocoxitatçuru. *Aleuantar direi-* |  |
 | `c2-l011` | &emsp;*ta a columna que estaua deitada. ¶ Item,* |  |
 | `c2-l012` | &emsp;*Eſpertar. Vt,* Yoifuxite itauo vocoxita |  |
@@ -88,8 +88,8 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l014` | Vocqe. *Erua aßi chamada.* |  |
 | `c2-l015` | Vocqi. Vocu ſuru qi. *Medo, ou couardia,* |  |
 | `c2-l016` | &emsp;*inuſitatum.* |  |
-| `c2-l017` | Vocqiǒ. Sacaiuo coyuru. *Opaſar os limites* |  |
-| `c2-l018` | &emsp;*dalgũ chão ẽtrãdo pello do vizinho. Vt,* Vocqiǒ |  |
+| `c2-l017` | Vocqiǒ. Sacaiuo coyuru. *Opaſſar os limites* |  |
+| `c2-l018` | &emsp;*dalgũ chão ẽtrãdo pello dovizinho. Vt,* Vocqiǒ |  |
 | `c2-l019` | &emsp;sǒron. *Perfia, ou contenda ſobre traſpaßar* |  |
 | `c2-l020` | &emsp;*os limites do chão.* |  |
 | `c2-l021` | Vocqua. *Diuida que hũ tem por pagar. ¶* Voc- |  |
@@ -101,7 +101,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l027` | &emsp;*cujo coração ſe não entende. ¶* Fumino vo- |  |
 | `c2-l028` | &emsp;cu. *O cabo da carta,* l, Fumino vocuga- |  |
 | `c2-l029` | &emsp;qi. *Idem. ¶* Vocuſoco nǒ monouo- |  |
-| `c2-l030` | &emsp;yǔ. i, *Dizer tudo ſem encobrir nada. ¶* Vo- |  |
+| `c2-l030` | &emsp;yǔ. *i*, *Dizer tudo ſem encobrir nada. ¶* Vo- |  |
 | `c2-l031` | &emsp;cu ſocono nai fito. *Homem claro que diz* |  |
 | `c2-l032` | &emsp;*tudo ſimpleſmente.* |  |
 | `c2-l033` | Vocu. *Couardia. Mas não ſe vſa por ſi, ſe não* |  |

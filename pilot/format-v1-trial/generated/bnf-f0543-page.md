@@ -36,14 +36,14 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l020` | Vochicaſanari, ru, atta. *Caindo acrecentar-* |  |
 | `c1-l021` | &emsp;*ſe, ou cairem huns ſobre outros. ¶* Tani- |  |
 | `c1-l022` | &emsp;no xitamizzumo vochicaſanaru. *Tambem* |  |
-| `c1-l023` | &emsp;*asagoas dos valles crecião. ¶ Item, Crecer,* |  |
+| `c1-l023` | &emsp;*as agoas dos valles crecião. ¶ Item, Crecer,* |  |
 | `c1-l024` | &emsp;*& multiplicarſe a gente que vai fugindo da* |  |
 | `c1-l025` | &emsp;*batalha.* |  |
 | `c1-l026` | Vochichiri, ru, itta. *Caindo eſpalharſe como* |  |
 | `c1-l027` | &emsp;*folhas. ¶ Item, Fugirem muitos eſpalha-* |  |
 | `c1-l028` | &emsp;*dos, ou por diuerſas partes.* |  |
 | `c1-l029` | Vochicochi. Touoi, chicai. *Longe, & per-* |  |
-| `c1-l030` | &emsp;*to.* P. *¶* Vchicochino fito. *Homẽs* |  |
+| `c1-l030` | &emsp;*to. P. ¶* Vchicochino fito. *Homẽs* |  |
 | `c1-l031` | &emsp;*de longe, & de perto.* |  |
 | `c1-l032` | Vochicochibito. *O meſmo que,* Vochicochi- |  |
 | `c1-l033` | &emsp;no fito. |  |
@@ -60,7 +60,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l044` | &emsp;*¶ Item, Acabar de eſpirar, ou morrer.* |  |
 | `c1-l045` | Vochima. *Caſa, ou camara de hum de grao* |  |
 | `c1-l046` | &emsp;*mais baixa.* |  |
-| `c1-l047` | Vochimarubi, bu, ôda. *Cair redondono chão.* |  |
+| `c1-l047` | Vochimarubi, bu, ôda. *Cair redondo no chão.* |  |
 
 ## Column 2 running header
 
@@ -92,7 +92,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l018` | Vochitodomari, ru, atta. *Caindo deterſe.* |  |
 | `c2-l019` | Vochivouoi, ô, ôta. *Caindo nuuem, &c.* |  |
 | `c2-l020` | &emsp;*cobrir a algũa couſa. ¶* Sorani cumo fito- |  |
-| `c2-l021` | &emsp;mura ideqite, funeni vochi vcuoite, &c. |  |
+| `c2-l021` | &emsp;mura ideqite, funeni vochi vouoite, &c. |  |
 | `c2-l022` | &emsp;Fox. *Lib. 2. Aparecendo hũa nuuem nos* |  |
 | `c2-l023` | &emsp;*ares, eſtendeoſe ſobre a Fune.* |  |
 | `c2-l024` | Vochiuxe, uru, eta. *Fugindo da guerra, ou* |  |
@@ -105,7 +105,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l031` | Vǒcô. i, Teiuǒ. *Senhor rey.* |  |
 | `c2-l032` | Vǒco. *Pao cõ que leuão algũa couſa à pinga.* |  |
 | `c2-l033` | Vocobito. *Moços, ou homens menos que deſpo-* |  |
-| `c2-l034` | &emsp;*ras do Cubǒ, ou* Y*acata.* |  |
+| `c2-l034` | &emsp;*ras do Cubǒ, ou Yacata.* |  |
 | `c2-l035` | Vocoje. *Peixe do mar aſi chamado, cuja eſpi-* |  |
 | `c2-l036` | &emsp;*nha picando faz inchar, & doer muito.* |  |
 | `c2-l037` | Voconai. *Ceremonia, ou celebridade, officio,* |  |
