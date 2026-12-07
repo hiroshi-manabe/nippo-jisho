@@ -32,7 +32,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l016` | &emsp;*pretos.* |  |
 | `c1-l017` | Vofaxita. *Hum certo grao de molheresinferio-* |  |
 | `c1-l018` | &emsp;*res que ſeruem a algum ſenhor.* |  |
-| `c1-l019` | Vǒfen. Yuqi, cayeru. *Oir, & vir, ou conti-* |  |
+| `c1-l019` | Vǒfen. Yuqi, cayeru. *O ir, & vir, ou conti-* |  |
 | `c1-l020` | &emsp;*nuar indo, & vindo. Vt,* Vǒfen ſuru. |  |
 | `c1-l021` | Vofin. l, vofiru. *O eſpertar, ou aleuantarſe* |  |
 | `c1-l022` | &emsp;*de dormir peßoa nobre. Vt,* Iza vofin are, |  |
@@ -40,11 +40,11 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l024` | &emsp;*palaura de molheres.* |  |
 | `c1-l025` | Vofire. *Rabo, & guelras, ou eſpadana do* |  |
 | `c1-l026` | &emsp;*peixe. ¶* Vofireuo tçuqete monouo yǔ |  |
-| `c1-l027` | &emsp;fitogia. *Per met. He homem que acrecenta.* |  |
+| `c1-l027` | &emsp;fitogia. *Per met. He homem que acrecenta,* |  |
 | `c1-l028` | &emsp;*& orna o que diz com palauras, &c.* |  |
 | `c1-l029` | Vofiru. *Vide,* Vofin. |  |
 | `c1-l030` | Vofiyaxi. *Agoa fria: palaura de molheres q̃* |  |
-| `c1-l031` | &emsp;*vſão falando de ſeu ſenhor, ou de outra peſſoa* |  |
+| `c1-l031` | &emsp;*vſão falando de ſeu ſenhor, ou de outra peßoa* |  |
 | `c1-l032` | &emsp;*honrada.* |  |
 | `c1-l033` | Vofiye. *Vestido de Iapão feito de linho canemo,* |  |
 | `c1-l034` | Vofotaqi. *Olauar o corpo com agoa quente* |  |
@@ -53,11 +53,11 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l037` | &emsp;*Cami que faz com que não ſe eſcalde, nẽ quei-* |  |
 | `c1-l038` | &emsp;*me. Vt,* Vofotaqiuo ſuru. |  |
 | `c1-l039` | Vofuru. *Couſa velha como veſtido que o ſenhor* |  |
-| `c1-l040` | &emsp;*dà a algum criado. ¶* Vofuruuo cudaſaruru. |  |
+| `c1-l040` | &emsp;*dá a algum criado. ¶* Vofuruuo cudaſaruru. |  |
 | `c1-l041` | &emsp;*Dar o ſenhor algum vestido velho. Palaura de* |  |
 | `c1-l042` | &emsp;*molheres.* |  |
 | `c1-l043` | Vôgami. *Nome de viuua honrada: palaura cõ* |  |
-| `c1-l044` | &emsp;*que ſua gente a chama ou outra igual.* |  |
+| `c1-l044` | &emsp;*que ſua gente a chama, ou outra igual.* |  |
 | `c1-l045` | Vogami, u, ǒda. *Venerar, ou adorar.* |  |
 | `c1-l046` | Vogamiguiri. l, vogamivchi. *Modo de cor-* |  |
 | `c1-l047` | &emsp;*tar cõ ambas as mãos dalto abaixo, como quem* |  |
@@ -85,25 +85,25 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l011` | Vǒgui, l, Vocugui. *Couſa interior, & pro-* |  |
 | `c2-l012` | &emsp;*funda, como materia dalgum liuro alta, &* |  |
 | `c2-l013` | &emsp;*profunda.* |  |
-| `c2-l014` | Vôguibone. *Paozinhos, ou caninhas do abano.* |  |
-| `c2-l015` | Vogui nagaxi. *Beǒbus, q̃ tẽ abanos pintados.* |  |
+| `c2-l014` | Vǒguibone. *Paozinhos, ou caninhas do abano.* |  |
+| `c2-l015` | Vǒgui nagaxi. *Beǒbus, q̃ tẽ abanos pintados.* |  |
 | `c2-l016` | Voguinoi, nô, ôta. *Refazer, ou reparar* |  |
 | `c2-l017` | &emsp;*como forças gaſtadas, &c. Vt,* Chicara. l, |  |
-| `c2-l018` | &emsp;Qiuo voguinô. *Refazer as forças, ou eſ-* |  |
+| `c2-l018` | &emsp;*Q*iuo voguinô. *Refazer as forças, ou eſ-* |  |
 | `c2-l019` | &emsp;*piritos vitaes. Itẽ, Remendar, ou coſer algũa* |  |
-| `c2-l020` | &emsp;*couſa rota, ou descoſida. Vt,* Qirumono- |  |
+| `c2-l020` | &emsp;*couſa rota, ou descoſida. Vt, Q*irumono- |  |
 | `c2-l021` | &emsp;uo voguinô. *¶ Item permet.* Vchiuano ya- |  |
 | `c2-l022` | &emsp;buretauo voguinô. *Concertar, ou com-* |  |
 | `c2-l023` | &emsp;*por dalgũa maneira os criados, ou gente, que* |  |
-| `c2-l023a` | &emsp;*està de baixo do meſmo ſenhor por estar deſuni-* |  |
+| `c2-l023a` | &emsp;*estâ de baixo do meſmo ſenhor por estar deſuni-* |  |
 | `c2-l024` | &emsp;*da, & quebrada na amizade.* |  |
 | `c2-l025` | Vǒguiǒ. Yocotauari yuqu. *Ir por caminhos* |  |
 | `c2-l026` | &emsp;*atraueſados ſem ir pello caminho direito.* |  |
 | `c2-l027` | &emsp;*¶ Item permet. Obras peruerſas, & deſenca-* |  |
-| `c2-l028` | &emsp;*minhadas, ou fora de toda a lei, & razão.* |  |
+| `c2-l028` | &emsp;*minhadas, ou fora de toda a ley, & razão.* |  |
 | `c2-l029` | &emsp;*¶* Vǒguiǒna fito. *Homem deſencami-* |  |
 | `c2-l030` | &emsp;*nhado, ou deſordenado na vida, & cuſtumes.* |  |
-| `c2-l031` | Vǒguiô. Teiuǒno xiuaza. *Obras, ou couſas* |  |
+| `c2-l031` | Vǒguiô. *T*eiuǒno xiuaza. *Obras, ou couſas* |  |
 | `c2-l032` | &emsp;*que ordena o rey.* |  |
 | `c2-l033` | Voguirona. *Peßoa, que com palauras artifi-* |  |
 | `c2-l034` | &emsp;*cioſas, & mentiras ſe louua, & gaba, & pro-* |  |

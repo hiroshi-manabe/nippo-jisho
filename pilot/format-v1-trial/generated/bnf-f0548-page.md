@@ -20,7 +20,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l004` | Vogori, ru, otta. *Enſoberbecerſe, ou moſtrar* |  |
 | `c1-l005` | &emsp;*ſoberba, & arrogancia. Vt,* Vogoru mo- |  |
 | `c1-l006` | &emsp;noua fiſaxicarazu. *O q̃ ſe enſoberbece não* |  |
-| `c1-l007` | &emsp;*dura muito. ¶* Ientocuni vogoru. *En-* |  |
+| `c1-l007` | &emsp;*dura muito. ¶* Ientocuni *v*ogoru. *En-* |  |
 | `c1-l008` | &emsp;*ſoberbecerſe com os doens, ou virtudes.* |  |
 | `c1-l009` | Vogori. *Soberba, ou arrogancia.* |  |
 | `c1-l010` | Vogoſoca. l, vogoſocana. *Vt,* Vogoſo- |  |
@@ -74,23 +74,23 @@ Scope: `full_dictionary_text_and_furniture`
 | --- | --- | --- |
 | `c2-l001` | &emsp;*Imitar. Vt,* Ienninno atouo vô. *Imitar,* |  |
 | `c2-l002` | &emsp;*ou ſeguir as piſadas dos ſantos.* |  |
-| `c2-l003` | Voi, o, ôta. *Ter, ou leuar algũa couſa às* |  |
+| `c2-l003` | Voi, ô, ôta. *Ter, ou leuar algũa couſa às* |  |
 | `c2-l004` | &emsp;*coſtas. Vt,* Niuo vô. *Leuar fato às coſ-* |  |
 | `c2-l005` | &emsp;*tas. ¶ Item, Deuer. Vt,* Fiacumeuo |  |
-| `c2-l006` | &emsp;vô. *Deuer cem mazes. ¶ Item, Rece.* |  |
+| `c2-l006` | &emsp;vô. *Deuer cem mazes. ¶ Item, Rece-* |  |
 | `c2-l007` | &emsp;*ber, ou ſer lhe imposto algum crime. Vt,* To- |  |
-| `c2-l008` | &emsp;gauo vô. *¶* Teuo vô. *Ser ferido, ou* |  |
+| `c2-l008` | &emsp;gauo vô. *¶ T*euo vô. *Ser ferido, ou* |  |
 | `c2-l009` | &emsp;*receber ferida.* |  |
 | `c2-l010` | Voi, vôru, l, voyuru, voyeta. *Nace-* |  |
 | `c2-l011` | &emsp;*rem cabelos, ou eruas, raminhos nouos, ou* |  |
 | `c2-l012` | &emsp;*brotarem os cornos do animal, &c.* |  |
 | `c2-l013` | Voibore. l, foreqe. *Velhice de homem que* |  |
-| `c2-l014` | &emsp;*ja caduca.* |  |
+| `c2-l014` | &emsp;j*a caduca.* |  |
 | `c2-l015` | Voibara. *O cortar a bariga depois do ſenhor* |  |
 | `c2-l016` | &emsp;*morrer. Vt,* Voibarauo qiru. |  |
 | `c2-l017` | Voicaje. l, voite. *Vento a popa. ¶* Voi- |  |
 | `c2-l018` | &emsp;cajeni macaxete faxiru. *Nauegar, ou* |  |
-| `c2-l019` | &emsp;*correr com vento apopa.* |  |
+| `c2-l019` | &emsp;*correr com vento a popa.* |  |
 | `c2-l020` | Voicaqe, uru, eta. *Ir no alcance. Vt,* Fi- |  |
 | `c2-l021` | &emsp;to, l, xixiuo voicaquru. *Ir apos alguẽ,* |  |
 | `c2-l022` | &emsp;*ou apos algum veado, ou porco.* |  |
