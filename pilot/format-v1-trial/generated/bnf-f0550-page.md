@@ -29,7 +29,7 @@ After the independent scan reading, headword identifications were compared with 
 | `c1-l011` | Vôjica. l, Vôxica. *Veado macho. A fe-* |  |
 | `c1-l012` | &emsp;*meà ſe diz Mega.* |  |
 | `c1-l013` | Vǒjit. *Tempo, ou dias paßados. ¶* Vǒ- |  |
-| `c1-l014` | &emsp;jitno fǒuonuo vaſururu. S. *Eſquecerſe* |  |
+| `c1-l014` | &emsp;jitno fǒuonuo vaſururu. *S. Eſquecerſe* |  |
 | `c1-l015` | &emsp;*dos beneficios paßados dalgum ſenhor, &c.* |  |
 | `c1-l016` | Vǒjǒ. Yuqi vmaruru. *Tornar a nacer no ou-* |  |
 | `c1-l017` | &emsp;*tro mundo. Item, ſaluarſe, ou ir ao paraiſo de* |  |
@@ -62,7 +62,7 @@ After the independent scan reading, headword identifications were compared with 
 | `c1-l044` | Vome vometo. *Adu. Modo de ſe rencer, ou* |  |
 | `c1-l045` | &emsp;*ſujeitar com medo, ou pejo. Vt,* Vome vo- |  |
 | `c1-l046` | &emsp;meto inareta. *Tornouſe com medo, & ver-* |  |
-| `c1-l047` | &emsp;*gonha. ¶* Yano fitotçuuomo i-aqezu |  |
+| `c1-l047` | &emsp;*gonha. ¶* Yano fitotçuuomo icaqezu |  |
 
 ## Column 2 running header
 
@@ -75,7 +75,7 @@ After the independent scan reading, headword identifications were compared with 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c2-l001` | &emsp;vome vometo coſo touoxiqere, &c. Taif. |  |
-| `c2-l002` | &emsp;*Lib. 37. Sem lhe atirar nem hũa ſo ſeta, o dei-* |  |
+| `c2-l002` | &emsp;*Lib. 37. Sem lhe atirar nem hũa ſò ſeta, o dei-* |  |
 | `c2-l003` | &emsp;*xou paßar como rendido, ou com algum medo.* |  |
 | `c2-l004` | Vominamexi. *Hũa erua, ou flor aßi chama-* |  |
 | `c2-l005` | &emsp;*da amarela.* |  |

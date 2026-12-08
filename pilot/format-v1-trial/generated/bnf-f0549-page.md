@@ -31,7 +31,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l015` | Voifanaxi, ſu, aita. *Idem.* |  |
 | `c1-l016` | Voifarai, ǒ, ǒta. *Botar de ſi. Vt,* Feqi- |  |
 | `c1-l017` | &emsp;uo voifarǒ. *Botar aos inimigos. ¶* Fai- |  |
-| `c1-l018` | &emsp;uo voifarǒ. *Enxotar as moſcas.* |  |
+| `c1-l018` | &emsp;uo v*o*ifarǒ. *Enxotar as moſcas.* |  |
 | `c1-l019` | Voigo. *Sobrinho: falando de peßoa honrada.* |  |
 | `c1-l020` | Voiire, uru, eta. *Meter enxotando como paſ-* |  |
 | `c1-l021` | &emsp;*ſaros, ou leuando diante como animaes, &c.* |  |
@@ -50,7 +50,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l034` | Voinoqe, ru, eta. *Afaſtar a alguem por* |  |
 | `c1-l035` | &emsp;*força, ou botar deſi.* |  |
 | `c1-l036` | Voiqi. *Pao, ou aruore velha.* |  |
-| `c1-l037` | Vo ira. l, ira. *Ortigas.* X. |  |
+| `c1-l037` | Vo ira. l, ira. *Ortigas. X.* |  |
 | `c1-l038` | Voiracu. *P. i, Prazeres de velho.* |  |
 | `c1-l039` | Voiſagari. *Cabelos que ha na parte traſeira do* |  |
 | `c1-l040` | &emsp;*peſcoço.* |  |
