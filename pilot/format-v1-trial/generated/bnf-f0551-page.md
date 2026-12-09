@@ -26,7 +26,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l010` | &emsp;*ſi conforme à ſignificação de varios adjectiuos* |  |
 | `c1-l011` | &emsp;*ou aduerbios com que ſe ajunta, tem diuerſos* |  |
 | `c1-l012` | &emsp;*ſentidos.* |  |
-| `c1-l013` | Vomoiai, yǒ, yǒta. *Amarſe entreſi. Vt,* |  |
+| `c1-l013` | Vomoiai, yǒ, yǒta. *Amarſe entre ſi. Vt,* |  |
 | `c1-l014` | &emsp;Tagaini vomoiyǒ. *Idem.* |  |
 | `c1-l015` | Vomoi amari, ru, atta. *Amar muito, ou af-* |  |
 | `c1-l016` | &emsp;*fligirſe muito cõ amor, ou cuidados, & triſteza* |  |
@@ -59,7 +59,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l043` | &emsp;Zonbunuo vomoicayuru. |  |
 | `c1-l044` | Vomoicayeri, ru, etta. *Tornar ater o pri-* |  |
 | `c1-l045` | &emsp;*meiro parecer, ou mudar o parecer.* |  |
-| `c1-l046` | Vomoicogare, ruru, eta. *Inflammarſe, ou* |  |
+| `c1-l046` | Vomoicogare, ruru, eta. I*nflammarſe, ou* |  |
 | `c1-l047` | &emsp;*estar aceſo com grande amor, ou ſaudades.* |  |
 
 ## Column 2 running header

@@ -31,7 +31,7 @@ Lexical cross-check: NINJAL, Entry Words Data of Nippojisho, version 202510, dev
 | `c1-l013` | &emsp;*ſe virà agora, ou não virà alguem, o que fa-* |  |
 | `c1-l014` | &emsp;*rà, ou como lhe irà, &c. Item, Ter amor,* |  |
 | `c1-l015` | &emsp;*& amizade ja habituada, ou dalgũ tempo* |  |
-| `c1-l016` | &emsp;*atras.* |  |
+| `c1-l016` | &emsp;*a tras.* |  |
 | `c1-l017` | Vomoinaxi, ſu, ita. *Fazer de conta, ou* |  |
 | `c1-l018` | &emsp;*ter peraſi. Vt,* Gozatta yǒni vomoinaite |  |
 | `c1-l019` | &emsp;mataxerarei. *Fazendo de conta que veo* |  |
@@ -57,11 +57,11 @@ Lexical cross-check: NINJAL, Entry Words Data of Nippojisho, version 202510, dev
 | `c1-l039` | Vomoitachi, tçu, atta. *Cuidar, ou reuoluer* |  |
 | `c1-l040` | &emsp;*no penſamento. ¶* Q iǒye noborǒto vo- |  |
 | `c1-l041` | &emsp;moi tatçu. *Cuido de ir ao Miaco.* |  |
-| `c1-l042` | Vomoitacumi, u, ũda. *Conſiderar, & para-* |  |
+| `c1-l042` | Vomoitacumi, *u*, ũda. *Conſiderar, & para-* |  |
 | `c1-l043` | &emsp;*fuſar no penſamento.* |  |
 | `c1-l044` | Vomoitagaye, ru, eta. *Cuidar, ou imagi-* |  |
 | `c1-l045` | &emsp;*nar hũa couſa por outra, ou errar na conſidera-* |  |
-| `c1-l046` | &emsp;*ção, ou imaginação dalgua couſa.* |  |
+| `c1-l046` | &emsp;*ção, ou imaginação dalgũa couſa.* |  |
 | `c1-l047` | Vomoitaye, ru, eta. *Deixar ja de cuidar,* |  |
 | `u1b-l001` | &emsp;*ou amar.* |  |
 
@@ -83,7 +83,7 @@ Lexical cross-check: NINJAL, Entry Words Data of Nippojisho, version 202510, dev
 | `c2-l006` | Vomoitçuqi, u, ita. *Affeiçoarſe. ¶* Cu- |  |
 | `c2-l007` | &emsp;niǔdoua mina Fidefira dononi vomoi tçu |  |
 | `c2-l008` | &emsp;qu. *Todos os do reino ſe affeiçoão, & tem a-* |  |
-| `c2-l009` | &emsp;*mor a Fidefiradono. ¶* Teqini vomoitçu- |  |
+| `c2-l009` | &emsp;*mor a Fidefiradono. ¶ T*eqini vomoitçu- |  |
 | `c2-l010` | &emsp;qu. *Inclinarſe, ou affeiçoarſe à parte dos i-* |  |
 | `c2-l011` | &emsp;*nimigos.* |  |
 | `c2-l012` | Vomoitçurane, uru, eta. *Cuidar, ou conſi-* |  |
@@ -112,7 +112,7 @@ Lexical cross-check: NINJAL, Entry Words Data of Nippojisho, version 202510, dev
 | `c2-l035` | &emsp;*& perplexo.* |  |
 | `c2-l036` | Vomoivomoi. *Segundo o que cada hum quer,* |  |
 | `c2-l037` | &emsp;*ou cuida. Vt,* Vomoivomoino idetachi. |  |
-| `c2-l038` | &emsp;*Trajo vario à arte, & modo de cada hũ* |  |
+| `c2-l038` | &emsp;*Trajo vario à arte, & modo de cada hũ.* |  |
 | `c2-l039` | Vomoivoqi, u, oita. *Ter algũa couſa no pẽ-* |  |
 | `c2-l040` | &emsp;*ſamento pera dizer como à hora da morte, &c.* |  |
 | `c2-l041` | &emsp;*Vt,* Vomoivoqucotoga araba, tadaima mǒ- |  |
