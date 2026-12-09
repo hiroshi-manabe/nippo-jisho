@@ -19,9 +19,9 @@ Lexical cross-check: NINJAL, Entry Words Data of Nippojisho, version 202510, dev
 | `c1-l001` | &emsp;*lho pagar a ſeu tempo, &c.* |  |
 | `c1-l002` | Vomoixiri, ru, itta. *Cair na conta, ou alem-* |  |
 | `c1-l003` | &emsp;*brarſe. Vt,* Macotoni ſorega ſaigotoua |  |
-| `c1-l004` | &emsp;nochini vomoixirarete gozatta. *Depois* |  |
+| `c1-l004` | &emsp;nochini vomo*i*xirarete gozatta. *Depois* |  |
 | `c1-l005` | &emsp;*cahio na conta que aquela hora era a da morte.* |  |
-| `c1-l006` | Vomoiyari, ru, atta. *Cuidar, ou comjeiturar* |  |
+| `c1-l006` | *V*omoiyari, ru, atta. *Cuidar, ou comjeiturar* |  |
 | `c1-l007` | &emsp;*o que paßa em outra parte, ou o que farà al-* |  |
 | `c1-l008` | &emsp;*guem, &c.* |  |
 | `c1-l009` | Vomoiyori, ru, otta. *Vir ao penſamento, ou* |  |
@@ -50,7 +50,7 @@ Lexical cross-check: NINJAL, Entry Words Data of Nippojisho, version 202510, dev
 | `c1-l032` | Vômon. l, daimon. *Porta grande da rua.* |  |
 | `c1-l033` | Vomonaya. *P. O ter vergonha, ou pejo.* |  |
 | `c1-l034` | Vomoneri, ru, ette. *Verb. defect. Fazer* |  |
-| `c1-l035` | &emsp;*agaſalhado, & moſtrar amor. ¶ Itẽ, cõ-* |  |
+| `c1-l035` | &emsp;*agaſalhado, & moſtrar amor. ¶ Itẽ, Cõ-* |  |
 | `c1-l036` | &emsp;*temporizar com alguem, ou fazer por lhe não* |  |
 | `c1-l037` | &emsp;*dar no coração. S.* |  |
 | `c1-l038` | Vomoni. *Peſo, ou carga peſada. ¶* Core- |  |
@@ -59,7 +59,7 @@ Lexical cross-check: NINJAL, Entry Words Data of Nippojisho, version 202510, dev
 | `c1-l041` | Vomonji. *Grande letra.* |  |
 | `c1-l042` | Vomonji, zuru, ita. *Ter em grande estima* |  |
 | `c1-l043` | &emsp;*algũa couſa. ¶* Xiguemoriga mei uoba |  |
-| `c1-l044` | &emsp;vomonzuru. *Estimur o mandado de Xigue-* |  |
+| `c1-l044` | &emsp;vo*m*onzuru. *Estimur o mandado de Xigue-* |  |
 | `c1-l045` | &emsp;*mori, &c.* Feq. *Lib. 1.* |  |
 | `c1-l046` | Vomori. *Peſo como de relogio, balança, &c.* |  |
 | `c1-l047` | Vomori, ru, otta. *Irſe agrauando a doença.* |  |
@@ -83,7 +83,7 @@ Lexical cross-check: NINJAL, Entry Words Data of Nippojisho, version 202510, dev
 | `c2-l001` | &emsp;*Vt,* Yamaiga vomoru. |  |
 | `c2-l002` | Vomôſama. *Aprazer, ou à vontade. Vt,* |  |
 | `c2-l003` | &emsp;Vomôſamani yamaſuru. *Eſpancar bem,* |  |
-| `c2-l004` | &emsp;*ou à vontade.* |  |
+| `c2-l004` | &emsp;*ou á vontade.* |  |
 | `c2-l005` | Vomotai. *Couſa peſada.* |  |
 | `c2-l006` | &emsp;Vomotaſa. |  |
 | `c2-l007` | &emsp;Vomotǒ. |  |
@@ -91,7 +91,7 @@ Lexical cross-check: NINJAL, Entry Words Data of Nippojisho, version 202510, dev
 | `c2-l009` | &emsp;furu. *Bulir a cabeça como quãdo hũ diz de não.* |  |
 | `c2-l010` | &emsp;*¶* Vomotemo furazu mucǒ. *Fazer rosto a* |  |
 | `c2-l011` | &emsp;*alguem, ou encontrarſe ſem medo, nem repug-* |  |
-| `c2-l012` | &emsp;*nancia com alguem. ¶ Item, Frontaria, où* |  |
+| `c2-l012` | &emsp;*nancia com alguem. ¶ Item, Frontaria, ou* |  |
 | `c2-l013` | &emsp;*dianteira da caſa. ¶ Item, O direito do* |  |
 | `c2-l014` | &emsp;*veſtido contrario do aueſo, ou o meſmo pano q̃* |  |
 | `c2-l015` | &emsp;*ſerue na parte ſuperficial do vestido. ¶* Vo- |  |
@@ -126,7 +126,7 @@ Lexical cross-check: NINJAL, Entry Words Data of Nippojisho, version 202510, dev
 | `c2-l044` | &emsp;*eße homem que ſe và de boa maneira que ſe não* |  |
 | `c2-l045` | &emsp;*tome, nem altere, &c.* |  |
 | `c2-l046` | Vomoya. *Caſa principal onde o ſenhor, ou do* |  |
-| `c2-l047` | &emsp;*no dò chão, &c. està em reſpeito de outras* |  |
+| `c2-l047` | &emsp;*no do chão, &c. està em reſpeito de outras* |  |
 
 ## Printed signature
 
