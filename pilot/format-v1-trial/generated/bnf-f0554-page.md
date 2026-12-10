@@ -36,14 +36,14 @@ Lexical cross-check: NINJAL, Entry Words Data of Nippojisho, version 202510, dev
 | `c1-l018` | &emsp;*nada de veados.* |  |
 | `c1-l019` | Vomoxi. *Mißo: palaura de molheres falan-* |  |
 | `c1-l020` | &emsp;*do com reſpeito dalguem.* |  |
-| `c1-l021` | Vǒn. Megumi. *Beneficio. ¶* Vonuo fô- |  |
+| `c1-l021` | Von. Megumi. *Beneficio. ¶* Vonuo fô- |  |
 | `c1-l022` | &emsp;zuru. *Pagar, ou retribuir os beneficios.* |  |
 | `c1-l023` | &emsp;*¶* Von, l, Vonxǒuo atayuru, l, fodo- |  |
 | `c1-l024` | &emsp;coſu, l, qiſuru. *Fazer merces. ¶* Von- |  |
 | `c1-l025` | &emsp;uo cǒmuru. *Receber beneficios. ¶* Von- |  |
 | `c1-l026` | &emsp;uo xicaquru. *Fazer beneficios, ou prouocar* |  |
 | `c1-l027` | &emsp;*com beneficios a alguem. ¶* Vonuo qiru |  |
-| `c1-l028` | &emsp;*Receber merces. ¶* Sonatano vonuo qi- |  |
+| `c1-l028` | &emsp;*Receber merces. ¶* Sonatan*o* v*o*nuo qi- |  |
 | `c1-l029` | &emsp;nu. *Não tenho que vos agradecer, ou não vos* |  |
 | `c1-l030` | &emsp;*deuo nada. ¶* Vonuo xiru. *Ser grato,* |  |
 | `c1-l031` | &emsp;*ou conhecer os beneficios. ¶* Vonuo xira- |  |
@@ -51,12 +51,12 @@ Lexical cross-check: NINJAL, Entry Words Data of Nippojisho, version 202510, dev
 | `c1-l033` | &emsp;vonni xicaquru. *Fazer algum beneficio a* |  |
 | `c1-l034` | &emsp;*alguem moſtrando lhe que lhofaz.* |  |
 | `c1-l035` | Vonabe. *Trabalho que ſe faz de noite à can-* |  |
-| `c1-l036` | &emsp;*dea: mas a propria palaura he* Y*onabe.* |  |
+| `c1-l036` | &emsp;*dea: mas a propria palaura he Yonabe.* |  |
 | `c1-l037` | Vonagadori. *Hum paßaro de rabo muito* |  |
 | `c1-l038` | &emsp;*comprido.* |  |
 | `c1-l039` | Vonago. *Molher.* |  |
 | `c1-l040` | Von-ai. *Poſto q̃ ſe pronuncia Vonnai. A-* |  |
-| `c1-l041` | &emsp;*mizade, ou amor de pay, & filhos, ou de ca-* |  |
+| `c1-l041` | &emsp;*mizade, ou amor de pay, & filbos, ou de ca-* |  |
 | `c1-l042` | &emsp;*ſados. ¶* Von-aino vacare. *Aparta-* |  |
 | `c1-l043` | &emsp;*mento do amor dos pais, & filhos, ou da-* |  |
 | `c1-l044` | &emsp;*molher, & marido com a morte. ¶* Von- |  |
@@ -90,7 +90,7 @@ Lexical cross-check: NINJAL, Entry Words Data of Nippojisho, version 202510, dev
 | `c2-l013` | &emsp;*Tenca fora a algum conuite. Vt,* Quambacu |  |
 | `c2-l014` | &emsp;ſama vonaride gozaru. *Ir Quambacudono* |  |
 | `c2-l015` | &emsp;*a algum conuite.* |  |
-| `c2-l016` | Vonbin. l, vonbinna. i, vodayacana. *Couſa* |  |
+| `c2-l016` | Vonbin. l, vonbinna. *i*, vodayacana. *Couſa* |  |
 | `c2-l017` | &emsp;*quieta, & pacifica. Vt,* Vonbinna fito. |  |
 | `c2-l018` | &emsp;*Homem pacifico, & quieto.* |  |
 | `c2-l019` | &emsp;Vonbinni. |  |
@@ -109,7 +109,7 @@ Lexical cross-check: NINJAL, Entry Words Data of Nippojisho, version 202510, dev
 | `c2-l032` | Vondori. *Macho entre as aues.* |  |
 | `c2-l033` | Vongacu. l, quanguen. *Canto, ou muſica* |  |
 | `c2-l034` | &emsp;*juntamente com inſtrumentos muſicos. ¶* Võ- |  |
-| `c2-l035` | &emsp;gacuuo ſôſuru. *Fazer eſta muſica, ou* |  |
+| `c2-l035` | &emsp;gacuuo ſôſuru. *Fazer esta muſica, ou* |  |
 | `c2-l036` | &emsp;*deſcante.* |  |
 | `c2-l037` | Vongan. Nicoyacana cauo. *Roſto alegre,* |  |
 | `c2-l038` | &emsp;*& apraziuel.* |  |

@@ -25,7 +25,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l009` | Vonjǒ. i, Coye. *Voz, ou vozes.* |  |
 | `c1-l010` | Vonju. *Vt,* Vonjucai. *Hũ dos preceitos* |  |
 | `c1-l011` | &emsp;*de Xaca que he não beber vinho.* |  |
-| `c1-l012` | Vonmit. Fiſocani cacuſu. *Segredo. ¶* Võ- |  |
+| `c1-l012` | Vonmit. Fiſocani cacuſu. S*egredo. ¶* Võ- |  |
 | `c1-l013` | &emsp;mitni monouo yǔ. *Dizer algũa couſa* |  |
 | `c1-l014` | &emsp;*em ſegredo.* |  |
 | `c1-l015` | Vonna. *Molher.* |  |
@@ -117,7 +117,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l037` | Vonyǒno cami. *Idem.* |  |
 | `c2-l038` | Vonzo. *Certo vestido que ſerue de cobertor, ou* |  |
 | `c2-l039` | &emsp;*cama de noite.* |  |
-| `c2-l040` | Vonzǒxi. *Filho de* Y*acata, ou de ſõr grande.* |  |
+| `c2-l040` | Vonzǒxi. *Filho de Yacata, ou de ſor̃ grande.* |  |
 | `c2-l041` | Vonzui. i, Mizzuuo nomu. *O beber agoa. S.* |  |
 | `c2-l042` | Voppanaxi, ſu, aita. *Soltar, ou largar como* |  |
 | `c2-l043` | &emsp;*caualo, ou besta. Vt,* Vmauo voppanaſu. |  |
