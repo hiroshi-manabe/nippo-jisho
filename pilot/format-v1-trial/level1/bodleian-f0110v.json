@@ -12,8 +12,8 @@
   "review": {
     "origin": "calamari_v2_machine_provisional",
     "wikisource_used_for_this_trial": false,
-    "physical_lineation_checked": false,
-    "status": "visual_draft"
+    "physical_lineation_checked": true,
+    "status": "context_reviewed"
   },
   "zones": [
     {
@@ -25,28 +25,8 @@
           "id": "c1-l001",
           "runs": [
             {
-              "typeface": "roman",
-              "text": "F ANT"
-            },
-            {
-              "typeface": "italic",
-              "text": "E"
-            },
-            {
-              "typeface": "roman",
-              "text": "SD"
-            },
-            {
-              "typeface": "italic",
-              "text": "O"
-            },
-            {
-              "typeface": "roman",
-              "text": " V"
-            },
-            {
-              "typeface": "italic",
-              "text": "."
+              "typeface": "display",
+              "text": "F ANTES DO V."
             }
           ]
         }
@@ -63,13 +43,14 @@
           "runs": [
             {
               "typeface": "roman",
-              "text": "cacara."
+              "text": "cacaru."
             },
             {
               "typeface": "italic",
-              "text": " Pilejar, ou acometer ſerindo ſem"
+              "text": " Pelejar, ou acometer ferindo ſem"
             }
-          ]
+          ],
+          "note": "Cacaru completes the preceding qire: the gloss describes pressing the attack."
         },
         {
           "id": "c1-l003",
@@ -79,7 +60,8 @@
               "typeface": "italic",
               "text": "medo, & ſem virar o rosto."
             }
-          ]
+          ],
+          "note": "Medo and virar o rosto explain the absence of fear and of turning away."
         },
         {
           "id": "c1-l004",
@@ -90,21 +72,14 @@
             },
             {
               "typeface": "italic",
-              "text": " Verba deſe"
+              "text": " Verb. defect."
             },
             {
               "typeface": "roman",
-              "text": "c"
-            },
-            {
-              "typeface": "italic",
-              "text": "te i,"
-            },
-            {
-              "typeface": "roman",
-              "text": " Furǔ natta."
+              "text": " i, Furǔ natta."
             }
-          ]
+          ],
+          "note": "Furi here concerns age. Verb. defect. and Furǔ natta identify a defective verb, not a verb for shaking."
         },
         {
           "id": "c1-l005",
@@ -114,7 +89,8 @@
               "typeface": "italic",
               "text": "Eſtar, ou ſer velha a couſa. Vſaſe ordinariamẽ"
             }
-          ]
+          ],
+          "note": "Velha agrees with couſa; ordinariamẽ continues to the next line."
         },
         {
           "id": "c1-l006",
@@ -128,7 +104,8 @@
               "typeface": "roman",
               "text": " Cotofu-"
             }
-          ]
+          ],
+          "note": "Preterito and gerundio specify the restricted forms. Cotofu- begins the example."
         },
         {
           "id": "c1-l007",
@@ -142,7 +119,8 @@
               "typeface": "italic",
               "text": " He couſa ja velha, & antigua."
             }
-          ]
+          ],
+          "note": "Cotofurita describes the thing as already old. The particle written gia is part of cotogia."
         },
         {
           "id": "c1-l008",
@@ -155,7 +133,8 @@
               "typeface": "italic",
               "text": " Aleuantar o pè, mão,"
             }
-          ]
+          ],
+          "note": "Furiague is raising a limb. The weak verb is Aleuantar, with the same stem as line 13."
         },
         {
           "id": "c1-l009",
@@ -177,7 +156,8 @@
               "typeface": "roman",
               "text": " Ca-"
             }
-          ]
+          ],
+          "note": "Te and axi supply hand and foot as examples before the first syllable of Catana."
         },
         {
           "id": "c1-l010",
@@ -185,13 +165,14 @@
           "runs": [
             {
               "typeface": "roman",
-              "text": "taniuo furiguru."
+              "text": "tanauo furiaguru."
             },
             {
               "typeface": "italic",
               "text": " Remangar da eſpada"
             }
-          ]
+          ],
+          "note": "Tanauo completes Catanauo; the raised object is a sword. Compare the more distinct furiaguru above."
         },
         {
           "id": "c1-l011",
@@ -199,17 +180,18 @@
           "runs": [
             {
               "typeface": "italic",
-              "text": "nus. ¶"
+              "text": "nua. ¶"
             },
             {
               "typeface": "roman",
-              "text": " Cuuouo furiaguete miru."
+              "text": " Cauouo furiaguete miru."
             },
             {
               "typeface": "italic",
               "text": " A-"
             }
-          ]
+          ],
+          "note": "Nua describes the unsheathed sword. I read Cauouo for the object in the next example; the a is nearly lost but the gloss names the face."
         },
         {
           "id": "c1-l012",
@@ -219,7 +201,8 @@
               "typeface": "italic",
               "text": "leuantãdo o roſto ver."
             }
-          ]
+          ],
+          "note": "Leuantãdo continues A-; the action is looking with one's face raised."
         },
         {
           "id": "c1-l013",
@@ -232,7 +215,8 @@
               "typeface": "italic",
               "text": " Olhar aleuantando o"
             }
-          ]
+          ],
+          "note": "Furiauonoqi (furi + auonoqi) is looking upwards; the a follows an independent i."
         },
         {
           "id": "c1-l014",
@@ -242,7 +226,8 @@
               "typeface": "italic",
               "text": "rosto pera cima."
             }
-          ]
+          ],
+          "note": "Pera cima specifies where the face is turned."
         },
         {
           "id": "c1-l015",
@@ -253,9 +238,10 @@
             },
             {
               "typeface": "italic",
-              "text": " Cair a chuua ſa bre algũa"
+              "text": " Cair a chuua ſobre algũa"
             }
-          ]
+          ],
+          "note": "Furicacari now refers to rain falling on a thing; the o of ſobre is weak."
         },
         {
           "id": "c1-l016",
@@ -265,7 +251,8 @@
               "typeface": "italic",
               "text": "couſa. ¶ Item, Permet. A maneira"
             }
-          ]
+          ],
+          "note": "Permet. extends the image of rainfall to misfortunes."
         },
         {
           "id": "c1-l017",
@@ -275,7 +262,8 @@
               "typeface": "italic",
               "text": "de chuua cairem, ou virem males, & tormen"
             }
-          ]
+          ],
+          "note": "Males begins the list of troubles that can befall someone like rain."
         },
         {
           "id": "c1-l018",
@@ -287,9 +275,10 @@
             },
             {
               "typeface": "roman",
-              "text": " Nangui, xinrǒ funi"
+              "text": " Nangui, xinrǒ furi"
             }
-          ]
+          ],
+          "note": "Nangui and xinrǒ correspond to the troubles. The r of furi is very faint."
         },
         {
           "id": "c1-l019",
@@ -299,20 +288,22 @@
               "typeface": "roman",
               "text": "cacaru yǒni qitaru."
             }
-          ]
+          ],
+          "note": "Cacaru completes furi cacaru, followed by the comparison yǒni qitaru."
         },
         {
           "id": "c1-l020",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Furi cacani."
+              "text": "Furi cacari."
             },
             {
               "typeface": "italic",
               "text": " Feição, geito, ou modo da peſſoa."
             }
-          ]
+          ],
+          "note": "Furi cacari has a printed space and is nominal: a person's appearance or bearing."
         },
         {
           "id": "c1-l021",
@@ -323,9 +314,10 @@
             },
             {
               "typeface": "italic",
-              "text": " Agoar, ou botar auoa."
+              "text": " Agoar, ou botar agoa."
             }
-          ]
+          ],
+          "note": "Furicaqe describes sprinkling. The weak g of agoa also occurs in the neighbouring glosses."
         },
         {
           "id": "c1-l022",
@@ -335,7 +327,8 @@
               "typeface": "italic",
               "text": "¶ Itẽ, Impor algũa couſa a alguẽ por ſe liurar"
             }
-          ]
+          ],
+          "note": "The next sense is to shift a burden onto someone else to free oneself."
         },
         {
           "id": "c1-l023",
@@ -345,7 +338,8 @@
               "typeface": "italic",
               "text": "aſi. ¶ Itẽ, Botar algũa couſa ſobre outra."
             }
-          ]
+          ],
+          "note": "Botar ... ſobre outra restates the notion of casting one thing over another."
         },
         {
           "id": "c1-l024",
@@ -359,7 +353,8 @@
               "typeface": "roman",
               "text": " Teqini mixirarejito midaregamiuo ca"
             }
-          ]
+          ],
+          "note": "Teqini mixirarejito describes evading recognition by enemies; midaregami is loosened hair."
         },
         {
           "id": "c1-l025",
@@ -371,9 +366,10 @@
             },
             {
               "typeface": "italic",
-              "text": " Lib. q. Pera"
+              "text": " Lib. 4. Pera"
             }
-          ]
+          ],
+          "note": "Ca-mini specifies placement, followed by furicaqete. The citation is Taif. Lib. 4, with a crossing stroke through the numeral."
         },
         {
           "id": "c1-l026",
@@ -383,7 +379,8 @@
               "typeface": "italic",
               "text": "q̃ não foße conhecido dos inimigos, botou ſo-"
             }
-          ]
+          ],
+          "note": "The Portuguese purpose clause confirms the negative intention of the Japanese example."
         },
         {
           "id": "c1-l027",
@@ -391,9 +388,10 @@
           "runs": [
             {
               "typeface": "italic",
-              "text": "vre a cabeça os cabelos ſoltos, & empeçados."
+              "text": "bre a cabeça os cabelos ſoltos, & empeçados."
             }
-          ]
+          ],
+          "note": "Bre continues ſo-: the hair was let down over the head. Empeçados describes its tangled state."
         },
         {
           "id": "c1-l028",
@@ -406,7 +404,8 @@
               "typeface": "italic",
               "text": " Tomar algũa couſa"
             }
-          ]
+          ],
+          "note": "Furicatague combines movement with shouldering or carrying a thing."
         },
         {
           "id": "c1-l029",
@@ -416,7 +415,8 @@
               "typeface": "italic",
               "text": "às coſtas, ou aos ombros meneandoa."
             }
-          ]
+          ],
+          "note": "Coſtas and ombros distinguish back and shoulders as supports."
         },
         {
           "id": "c1-l030",
@@ -429,7 +429,8 @@
               "typeface": "italic",
               "text": " Virarſe bulindo."
             }
-          ]
+          ],
+          "note": "Furicayeri is turning round in motion, hence bulindo."
         },
         {
           "id": "c1-l031",
@@ -442,7 +443,8 @@
               "typeface": "italic",
               "text": " Hũ certo comer feito de agoas mortas."
             }
-          ]
+          ],
+          "note": "Furico names a food. I leave the unusual agoas mortas as printed."
         },
         {
           "id": "c1-l032",
@@ -455,7 +457,8 @@
               "typeface": "italic",
               "text": " Aclarar o tempo de pois"
             }
-          ]
+          ],
+          "note": "Furifare pairs rain with clearing up. De pois is spaced in the gloss."
         },
         {
           "id": "c1-l033",
@@ -465,20 +468,22 @@
               "typeface": "italic",
               "text": "de chouer."
             }
-          ]
+          ],
+          "note": "De chouer completes the condition: after rain."
         },
         {
           "id": "c1-l034",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Curifayete."
+              "text": "Furifayete."
             },
             {
               "typeface": "italic",
               "text": " P. Não ſe vſa mais que no ge"
             }
-          ]
+          ],
+          "note": "Furifayete has a faint capital F. The note limits its use to the gerund."
         },
         {
           "id": "c1-l035",
@@ -486,7 +491,7 @@
           "runs": [
             {
               "typeface": "italic",
-              "text": "rũ ſio. Vt,"
+              "text": "rũdio. Vt,"
             },
             {
               "typeface": "roman",
@@ -496,7 +501,8 @@
               "typeface": "italic",
               "text": " Ir de pro-"
             }
-          ]
+          ],
+          "note": "Rũdio continues ge without a definite hyphen. Furifayete yuqu means going deliberately."
         },
         {
           "id": "c1-l036",
@@ -506,7 +512,8 @@
               "typeface": "italic",
               "text": "poſito a algũa parte."
             }
-          ]
+          ],
+          "note": "Poſito completes pro-, with the destination left unspecified."
         },
         {
           "id": "c1-l037",
@@ -517,7 +524,7 @@
             },
             {
               "typeface": "italic",
-              "text": " Meliàs,"
+              "text": " Meliùs,"
             },
             {
               "typeface": "roman",
@@ -527,7 +534,8 @@
               "typeface": "italic",
               "text": " Tope-"
             }
-          ]
+          ],
+          "note": "Furigami refers to a horse's forelock; Meliùs recommends Furino cami."
         },
         {
           "id": "c1-l038",
@@ -537,7 +545,8 @@
               "typeface": "italic",
               "text": "te do caualo."
             }
-          ]
+          ],
+          "note": "Te completes Topete. Caualo is the same animal as in the longer entry below."
         },
         {
           "id": "c1-l039",
@@ -550,20 +559,22 @@
               "typeface": "italic",
               "text": " Região do ar."
             }
-          ]
+          ],
+          "note": "Fǔrin is equated to Fǔdai as a region of air. Both initials have the long vowel."
         },
         {
           "id": "c1-l040",
           "runs": [
             {
               "typeface": "roman",
-              "text": "ſurino cami."
+              "text": "Furino cami."
             },
             {
               "typeface": "italic",
               "text": " Topete do caualo, ou cabelos da"
             }
-          ]
+          ],
+          "note": "Furino cami repeats the preferred expression for a horse's forelock."
         },
         {
           "id": "c1-l041",
@@ -573,7 +584,8 @@
               "typeface": "italic",
               "text": "teſta do caualo."
             }
-          ]
+          ],
+          "note": "Teſta specifies the hair at the forehead."
         },
         {
           "id": "c1-l042",
@@ -586,7 +598,8 @@
               "typeface": "italic",
               "text": " Couſa inſperada, ou repentina."
             }
-          ]
+          ],
+          "note": "Furio means something sudden or unforeseen; compare the next two forms."
         },
         {
           "id": "c1-l043",
@@ -599,7 +612,8 @@
               "typeface": "italic",
               "text": " Idem."
             }
-          ]
+          ],
+          "note": "Furiona adds na to the preceding stem without changing the gloss."
         },
         {
           "id": "c1-l044",
@@ -612,33 +626,36 @@
               "typeface": "italic",
               "text": " Adu."
             }
-          ]
+          ],
+          "note": "Furioni has adverbial ni and is labelled Adu."
         },
         {
           "id": "c1-l045",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Fǔ riocu. Cajeno chicara."
+              "text": "Fǔriocu. Cajeno chicara."
             },
             {
               "typeface": "italic",
-              "text": " Força do verto."
+              "text": " Força do vento."
             }
-          ]
+          ],
+          "note": "Fǔriocu is paraphrased by Cajeno chicara, the force of the wind. The n of vento is worn."
         },
         {
           "id": "c1-l046",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Furiqiri, u, ita."
+              "text": "Furiqiri, u, itta."
             },
             {
               "typeface": "italic",
               "text": " Deſapegar, ou ſacudir de ſi."
             }
-          ]
+          ],
+          "note": "Furiqiri means shaking something off. A remnant of the first t supports itta."
         },
         {
           "id": "c1-l047",
@@ -650,13 +667,14 @@
             },
             {
               "typeface": "roman",
-              "text": " Furiqitte iyato môſu."
+              "text": " Furiqitte iyato mǒſu."
             },
             {
               "typeface": "italic",
               "text": " Dizer de não re-"
             }
-          ]
+          ],
+          "note": "Furiqitte iyato mǒſu is saying no emphatically. The caron is distinct."
         },
         {
           "id": "c1-l048",
@@ -664,9 +682,10 @@
           "runs": [
             {
               "typeface": "italic",
-              "text": "ſalutamente. ¶ Itẽ, Queb ar algũa couſa"
+              "text": "ſolutamente. ¶ Itẽ, Quebrar algũa couſa"
             }
-          ]
+          ],
+          "note": "Re-ſolutamente completes the adverb. Quebrar opens a second meaning across the gutter."
         }
       ]
     },
@@ -679,28 +698,8 @@
           "id": "c2-l001",
           "runs": [
             {
-              "typeface": "roman",
-              "text": "F ANT"
-            },
-            {
-              "typeface": "italic",
-              "text": "E"
-            },
-            {
-              "typeface": "roman",
-              "text": "SD"
-            },
-            {
-              "typeface": "italic",
-              "text": "O"
-            },
-            {
-              "typeface": "roman",
-              "text": " V"
-            },
-            {
-              "typeface": "italic",
-              "text": "."
+              "typeface": "display",
+              "text": "F ANTES DO V."
             }
           ]
         }
@@ -719,7 +718,8 @@
               "typeface": "italic",
               "text": "como funda, &c. q̃ hum meneacõ as mãos."
             }
-          ]
+          ],
+          "note": "The second object is a sling. The compressed meneacõ can be read menea cõ, moving it with the hands."
         },
         {
           "id": "c2-l003",
@@ -730,9 +730,10 @@
             },
             {
               "typeface": "italic",
-              "text": " Mangas ab rtas como cuſtu-"
+              "text": " Mangas abertas como cuſtu-"
             }
-          ]
+          ],
+          "note": "Furiſode concerns open sleeves. The X. label stands between head and definition."
         },
         {
           "id": "c2-l004",
@@ -740,17 +741,10 @@
           "runs": [
             {
               "typeface": "italic",
-              "text": "mão trazer os meninoo nos"
-            },
-            {
-              "typeface": "roman",
-              "text": " Q"
-            },
-            {
-              "typeface": "italic",
-              "text": "imoens. Mell"
+              "text": "mão trazer os meninos nos Qimoens. Meli-"
             }
-          ]
+          ],
+          "note": "Children wear them on Qimoens; the capital Q has a prominent tail."
         },
         {
           "id": "c2-l005",
@@ -758,13 +752,14 @@
           "runs": [
             {
               "typeface": "italic",
-              "text": "ùs."
+              "text": "ùs,"
             },
             {
               "typeface": "roman",
               "text": " Vaqi aqeno ſode."
             }
-          ]
+          ],
+          "note": "Meli-ùs recommends Vaqi aqeno ſode, sleeves open at the side."
         },
         {
           "id": "c2-l006",
@@ -777,7 +772,8 @@
               "typeface": "italic",
               "text": " Botar fora algũa cou-"
             }
-          ]
+          ],
+          "note": "Furiſute means casting something away, with the tçuru ending."
         },
         {
           "id": "c2-l007",
@@ -793,9 +789,10 @@
             },
             {
               "typeface": "italic",
-              "text": " Botur, ou"
+              "text": " Botar, ou"
             }
-          ]
+          ],
+          "note": "Acuuo supplies evil as the object; the Portuguese clause continues below."
         },
         {
           "id": "c2-l008",
@@ -805,7 +802,8 @@
               "typeface": "italic",
               "text": "ſacudir fora os pecados."
             }
-          ]
+          ],
+          "note": "Pecados specifies sins as what is cast off."
         },
         {
           "id": "c2-l009",
@@ -818,7 +816,8 @@
               "typeface": "italic",
               "text": " Chouendo neue acumu-"
             }
-          ]
+          ],
+          "note": "Furitçumi describes snow falling and collecting on the ground."
         },
         {
           "id": "c2-l010",
@@ -832,7 +831,8 @@
               "typeface": "roman",
               "text": " Niuacani yuqiga furitçunde,"
             }
-          ]
+          ],
+          "note": "Niuacani marks suddenness in the example; furitçunde is the connective form."
         },
         {
           "id": "c2-l011",
@@ -846,7 +846,8 @@
               "typeface": "italic",
               "text": "."
             }
-          ]
+          ],
+          "note": "Tani and mine are valley and peak, indistinguishable in the snow. Fab. closes the quotation."
         },
         {
           "id": "c2-l012",
@@ -856,7 +857,8 @@
               "typeface": "italic",
               "text": "Chouendo muita neue de repente não ſe diſtin-"
             }
-          ]
+          ],
+          "note": "Muita neue de repente confirms the intensity and suddenness."
         },
         {
           "id": "c2-l013",
@@ -866,7 +868,8 @@
               "typeface": "italic",
               "text": "guião os vales dos outeiros."
             }
-          ]
+          ],
+          "note": "The continuation guião finishes diſtinguião: valleys cannot be distinguished from hills."
         },
         {
           "id": "c2-l014",
@@ -879,7 +882,8 @@
               "typeface": "italic",
               "text": " Idem."
             }
-          ]
+          ],
+          "note": "Furitçumori has the same meaning, with the inflection ru, otta."
         },
         {
           "id": "c2-l015",
@@ -892,7 +896,8 @@
               "typeface": "italic",
               "text": " Chouer ſem ceßar,"
             }
-          ]
+          ],
+          "note": "Furitçuzzuqi is continuous rainfall, with the double z distinct after tçu."
         },
         {
           "id": "c2-l016",
@@ -902,7 +907,8 @@
               "typeface": "italic",
               "text": "ou continuadamente."
             }
-          ]
+          ],
+          "note": "Continuadamente paraphrases ſem ceßar."
         },
         {
           "id": "c2-l017",
@@ -913,9 +919,10 @@
             },
             {
               "typeface": "italic",
-              "text": " Certo Tala quinho de que v-"
+              "text": " Certo Tabaquinho de que v-"
             }
-          ]
+          ],
+          "note": "Furitçuzzumi is a small drum. The b in Tabaquinho is abraded."
         },
         {
           "id": "c2-l018",
@@ -925,20 +932,22 @@
               "typeface": "italic",
               "text": "ſão os meninos."
             }
-          ]
+          ],
+          "note": "The verb v-ſão attaches to meninos: children use the drum."
         },
         {
           "id": "c2-l019",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Furiǔ."
+              "text": "Fǔriǔ."
             },
             {
               "typeface": "italic",
-              "text": " Couſa apraziuel, & gracioſa à viſto"
+              "text": " Couſa apraziuel, & gracioſa à vista"
             }
-          ]
+          ],
+          "note": "Fǔriǔ here is visual elegance. Both carons can be made out."
         },
         {
           "id": "c2-l020",
@@ -952,7 +961,8 @@
               "typeface": "roman",
               "text": " Fǔriǔna"
             }
-          ]
+          ],
+          "note": "Veſtido galante illustrates the pleasing appearance, followed by Fǔriǔna."
         },
         {
           "id": "c2-l021",
@@ -960,7 +970,7 @@
           "runs": [
             {
               "typeface": "roman",
-              "text": "cotǒ."
+              "text": "coto."
             },
             {
               "typeface": "italic",
@@ -968,13 +978,14 @@
             },
             {
               "typeface": "roman",
-              "text": " Furiǔno yo fito."
+              "text": " Fǔriǔno yo fito."
             },
             {
               "typeface": "italic",
               "text": " Ho-"
             }
-          ]
+          ],
+          "note": "Coto completes the adjectival example. Fǔriǔno yo fito applies the quality to a person."
         },
         {
           "id": "c2-l022",
@@ -982,9 +993,10 @@
           "runs": [
             {
               "typeface": "italic",
-              "text": "men que em algũa couſa como no Srajo, &co"
+              "text": "men que em algũa couſa como no trajo, &c."
             }
-          ]
+          ],
+          "note": "Men completes Ho-. The damaged trajo means dress, consistent with the example above."
         },
         {
           "id": "c2-l023",
@@ -992,22 +1004,24 @@
           "runs": [
             {
               "typeface": "italic",
-              "text": "he ſingular, & apraziuel à viſa."
+              "text": "he ſingular, & apraziuel à vista."
             }
-          ]
+          ],
+          "note": "Singular and apraziuel characterize that distinctive look."
         },
         {
           "id": "c2-l024",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Furiǔ, l. furiǔ."
+              "text": "Furiǔ, l, fǔriǔ."
             },
             {
               "typeface": "italic",
-              "text": " Dança com varias figuras."
+              "text": " Dança com varias figuras,"
             }
-          ]
+          ],
+          "note": "Furiǔ and fǔriǔ here refer to dances or pageants. Only the second has a mark on its first u."
         },
         {
           "id": "c2-l025",
@@ -1017,7 +1031,8 @@
               "typeface": "italic",
               "text": "& farſas, ou qualquer dança porque nella"
             }
-          ]
+          ],
+          "note": "Farſas adds dramatic performances alongside the figures of the dance."
         },
         {
           "id": "c2-l026",
@@ -1027,7 +1042,8 @@
               "typeface": "italic",
               "text": "ha ſempre couſas apraziueis, &c."
             }
-          ]
+          ],
+          "note": "The explanation invokes the pleasing things found in such a performance."
         },
         {
           "id": "c2-l027",
@@ -1042,13 +1058,14 @@
             },
             {
               "typeface": "roman",
-              "text": " Furiù monji."
+              "text": " Furiǔ monji."
             },
             {
               "typeface": "italic",
               "text": " Não"
             }
-          ]
+          ],
+          "note": "Furiǔ is now explained by Tatezu, not the preceding noun. Monji gives the context of written characters."
         },
         {
           "id": "c2-l028",
@@ -1056,22 +1073,24 @@
           "runs": [
             {
               "typeface": "italic",
-              "text": "ter deuer com a leira."
+              "text": "ter deuer com a letra."
             }
-          ]
+          ],
+          "note": "Ter deuer com a letra depends on the negative Não above. Letra has a faint cross stroke."
         },
         {
           "id": "c2-l029",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Furiuotoxi, ſu, cita."
+              "text": "Furiuotoxi, ſu, oita."
             },
             {
               "typeface": "italic",
               "text": " Sacudir, ou deitar"
             }
-          ]
+          ],
+          "note": "Furiuotoxi is shaking or throwing something down. The past oita has a faint left curve."
         },
         {
           "id": "c2-l030",
@@ -1079,9 +1098,10 @@
           "runs": [
             {
               "typeface": "italic",
-              "text": "em batxo com a mão, &c."
+              "text": "em baixo com a mão, &c."
             }
-          ]
+          ],
+          "note": "Em baixo supplies direction and com a mão the instrument."
         },
         {
           "id": "c2-l031",
@@ -1094,7 +1114,8 @@
               "typeface": "italic",
               "text": " Ceßar de chouer."
             }
-          ]
+          ],
+          "note": "Furiyami is the rain ceasing, distinct from the wind ceasing at Fuqiyami."
         },
         {
           "id": "c2-l032",
@@ -1111,7 +1132,8 @@
               "typeface": "roman",
               "text": " Furizunbaide v-"
             }
-          ]
+          ],
+          "note": "Furizunbai is the sling named funda in the first row of this column."
         },
         {
           "id": "c2-l033",
@@ -1123,22 +1145,24 @@
             },
             {
               "typeface": "italic",
-              "text": " A tiras com funda."
+              "text": " A tirar com funda."
             }
-          ]
+          ],
+          "note": "Tçu completes v-tçu, to shoot or cast with the sling."
         },
         {
           "id": "c2-l034",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Furǒ. Voixezu. i. Toxi yorani coto."
+              "text": "Furǒ. Voixezu. i, Toxi yoranu coto."
             },
             {
               "typeface": "italic",
               "text": " Não"
             }
-          ]
+          ],
+          "note": "Furǒ denotes not ageing. Voixezu and Toxi yoranu coto are parallel negatives; the u is weak."
         },
         {
           "id": "c2-l035",
@@ -1148,7 +1172,8 @@
               "typeface": "italic",
               "text": "enuelhecer: mas não ſe vſa ſò porſi ſe não des-"
             }
-          ]
+          ],
+          "note": "The usage note warns that this is not used in isolation."
         },
         {
           "id": "c2-l036",
@@ -1166,7 +1191,8 @@
               "typeface": "italic",
               "text": " Não enue-"
             }
-          ]
+          ],
+          "note": "Furǒ fuxi pairs not ageing with not dying."
         },
         {
           "id": "c2-l037",
@@ -1180,7 +1206,8 @@
               "typeface": "roman",
               "text": " Furǒfuxino curai."
             }
-          ]
+          ],
+          "note": "Lhecer completes enue-. The next expression adds no curai."
         },
         {
           "id": "c2-l038",
@@ -1190,7 +1217,8 @@
               "typeface": "italic",
               "text": "Eſtado de immortalidade."
             }
-          ]
+          ],
+          "note": "Immortalidade is the state just described."
         },
         {
           "id": "c2-l039",
@@ -1207,7 +1235,8 @@
               "typeface": "roman",
               "text": " Fu-"
             }
-          ]
+          ],
+          "note": "Furo here has no marked o; the definition specifies baths inside the house."
         },
         {
           "id": "c2-l040",
@@ -1225,7 +1254,8 @@
               "typeface": "roman",
               "text": " Furo-"
             }
-          ]
+          ],
+          "note": "Fu-roni iru means entering the bath. Another phrase opens at the right rule."
         },
         {
           "id": "c2-l041",
@@ -1243,7 +1273,8 @@
               "typeface": "roman",
               "text": " Fu-"
             }
-          ]
+          ],
+          "note": "Furo-uo taqu refers to heating the bath water, followed by the first syllable of Furoga."
         },
         {
           "id": "c2-l042",
@@ -1257,7 +1288,8 @@
               "typeface": "italic",
               "text": " Eſtarem os banhos"
             }
-          ]
+          ],
+          "note": "Tatçu and tatta contrast present and past in describing a bath being ready."
         },
         {
           "id": "c2-l043",
@@ -1267,7 +1299,8 @@
               "typeface": "italic",
               "text": "a ponto com agoa quente, & a caſa dos ba-"
             }
-          ]
+          ],
+          "note": "The water should be hot. Ba- begins the second reference to the baths."
         },
         {
           "id": "c2-l044",
@@ -1275,9 +1308,10 @@
           "runs": [
             {
               "typeface": "italic",
-              "text": "nhos quente com o baſo, que cae do caldeirão."
+              "text": "nhos quente com o bafo, que cae do caldeirão."
             }
-          ]
+          ],
+          "note": "Bafo is vapour from the cauldron warming the room. The shape also resembles baſo; compare the clearer bafo in the same sense at 111r, c1-l005."
         },
         {
           "id": "c2-l045",
@@ -1297,9 +1331,10 @@
             },
             {
               "typeface": "roman",
-              "text": " Firoaga"
+              "text": " Furoaga"
             }
-          ]
+          ],
+          "note": "Furoagari means leaving the bath and recurs at the end, without a clear hyphen."
         },
         {
           "id": "c2-l046",
@@ -1313,7 +1348,8 @@
               "typeface": "italic",
               "text": " Conuite que ſe faz de pois de"
             }
-          ]
+          ],
+          "note": "Rino ties the preceding word to furumai, an invitation after bathing."
         },
         {
           "id": "c2-l047",
@@ -1321,9 +1357,10 @@
           "runs": [
             {
               "typeface": "italic",
-              "text": "ſair dos bachos."
+              "text": "ſair dos banhos."
             }
-          ]
+          ],
+          "note": "Banhos is damaged in the middle, but confirmed by the same expression on line 45."
         },
         {
           "id": "c2-l048",
@@ -1334,40 +1371,25 @@
             },
             {
               "typeface": "italic",
-              "text": " Fogão vinho, ou ſogareiro do ch"
-            },
-            {
-              "typeface": "roman",
-              "text": "a"
-            },
-            {
-              "typeface": "italic",
-              "text": "n"
-            },
-            {
-              "typeface": "roman",
-              "text": "cqu"
-            },
-            {
-              "typeface": "italic",
-              "text": "."
+              "text": " Fogão zinho, ou fogareiro do chanoyu."
             }
-          ]
+          ],
+          "note": "Fùro now names a small brazier for chanoyu. The mark on the u is a short descending stroke, unlike the caron in Fǔrin."
         }
       ]
     },
     {
-      "id": "bottom-furniture-column-2",
-      "kind": "unclassified_furniture",
-      "label": "Provisional bottom furniture, column 2",
-      "note": "OCR bootstrap retained this material without assigning a final page role.",
+      "id": "catchword",
+      "kind": "catchword",
+      "label": "Catchword",
       "lines": [
         {
           "id": "c2-l049",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Furo"
+              "text": "Furo",
+              "placement": "far-right"
             }
           ]
         }
