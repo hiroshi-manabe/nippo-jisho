@@ -15,7 +15,7 @@ status: context_reviewed
 
 ## header-column-1 [running_header] Column 1 running header
 
-[c1-l001] F ANTES DO I.
+[c1-l001] **F ANTES DO I.**
 
 ## column-1 [column] Column 1
 
@@ -116,7 +116,7 @@ status: context_reviewed
 
 ## header-column-2 [running_header] Column 2 running header
 
-[c2-l001] F ANTES DO I.
+[c2-l001] **F ANTES DO I.**
 
 ## column-2 [column] Column 2
 
@@ -217,4 +217,4 @@ status: context_reviewed
 
 ## catchword [catchword] Catchword
 
-[c2-l049] *eſcul-*
+[c2-l049 >>] *eſcul-*

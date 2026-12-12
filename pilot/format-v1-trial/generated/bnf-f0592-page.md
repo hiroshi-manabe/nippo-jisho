@@ -45,8 +45,8 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l029` | Xinayacana. *Couſa, ou peßoa branda, & facil.* |  |
 | `c1-l030` | &emsp;*¶ Item, Peßoa airoſa, & de boas feições,* |  |
 | `c1-l031` | &emsp;*ou compoſtura.* |  |
-| `c1-l032` |  | Xinayacani. |
-| `c1-l033` |  | Xinayacaſa. |
+| `c1-l032` | &emsp;Xinayacani. |  |
+| `c1-l033` | &emsp;Xinayacaſa. |  |
 | `c1-l034` | Xinbachi. *Meliùs,* Xinbat. *Vide infrà.* |  |
 | `c1-l035` | Xinbat. i, Caminobachi. *Caſtigo dos camis.* |  |
 | `c1-l036` | &emsp;*Vt,* Xinbat meǒbat. *O meſmo.* |  |

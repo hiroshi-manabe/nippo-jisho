@@ -8,7 +8,7 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `c1-l001` | F ANTES DO I. |  |
+| `c1-l001` | **F ANTES DO I.** |  |
 
 ## Column 1
 
@@ -66,7 +66,7 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `c2-l001` | F ANTES DO I. |  |
+| `c2-l001` | **F ANTES DO I.** |  |
 
 ## Column 2
 
@@ -124,4 +124,4 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `c2-l049` | *eſcul-* |  |
+| `c2-l049` |  | *eſcul-* |
