@@ -12,8 +12,8 @@
   "review": {
     "origin": "calamari_v2_machine_provisional",
     "wikisource_used_for_this_trial": false,
-    "physical_lineation_checked": false,
-    "status": "visual_draft"
+    "physical_lineation_checked": true,
+    "status": "context_reviewed"
   },
   "zones": [
     {
@@ -25,20 +25,8 @@
           "id": "c1-l001",
           "runs": [
             {
-              "typeface": "roman",
-              "text": "XANT"
-            },
-            {
-              "typeface": "italic",
-              "text": "E"
-            },
-            {
-              "typeface": "roman",
-              "text": "SD"
-            },
-            {
-              "typeface": "italic",
-              "text": "O O."
+              "typeface": "display",
+              "text": "X ANTES DO O."
             }
           ]
         }
@@ -48,19 +36,21 @@
       "id": "column-1",
       "kind": "column",
       "label": "Column 1",
+      "note": "Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https://www2.ninjal.ac.jp/textdb_dataset/en/nipp/index.html), NINJAL; Hideyuki Ohshima and Taichi Aida; version 202510; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The transcription and review notes are based on this page’s scan; the index is a lexical aid.",
       "lines": [
         {
           "id": "c1-l002",
           "runs": [
             {
               "typeface": "roman",
-              "text": "xǒfeô."
+              "text": "Xǒfeô."
             },
             {
               "typeface": "italic",
               "text": " Renunciar, ou deixar o officio."
             }
-          ]
+          ],
+          "note": "The catchword on 310r anticipates this verb of relinquishing office; the opening row has a clear caron."
         },
         {
           "id": "c1-l003",
@@ -73,20 +63,22 @@
               "typeface": "italic",
               "text": " Cerca, & parede."
             }
-          ]
+          ],
+          "note": "Caqi and cabe correspond to the fence and wall of the gloss."
         },
         {
           "id": "c1-l004",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Xutǒ. Moromorono cata."
+              "text": "Xofǒ. Moromorono cata."
             },
             {
               "typeface": "italic",
               "text": " Todas as partes."
             }
-          ]
+          ],
+          "note": "The index supports Xofǒ for all directions, although the faint final vowel could read Xofo as in the example."
         },
         {
           "id": "c1-l005",
@@ -104,7 +96,8 @@
               "typeface": "italic",
               "text": " Todos os reinos, & par-"
             }
-          ]
+          ],
+          "note": "The paired forms extend the sense to all kingdoms and parts of the world."
         },
         {
           "id": "c1-l006",
@@ -114,7 +107,8 @@
               "typeface": "italic",
               "text": "tes do mundo."
             }
-          ]
+          ],
+          "note": "Par-tes is completed with do mundo, giving the example a universal scope."
         },
         {
           "id": "c1-l007",
@@ -127,7 +121,8 @@
               "typeface": "italic",
               "text": " Todas as leys."
             }
-          ]
+          ],
+          "note": "The circumflex distinguishes the similar compound for all laws."
         },
         {
           "id": "c1-l008",
@@ -138,9 +133,10 @@
             },
             {
               "typeface": "italic",
-              "text": " Ortginal."
+              "text": " Original."
             }
-          ]
+          ],
+          "note": "Maſaxij fon and Fonjo are paired explanations for an original."
         },
         {
           "id": "c1-l009",
@@ -153,7 +149,8 @@
               "typeface": "italic",
               "text": " Principio da conuerſão."
             }
-          ]
+          ],
+          "note": "The gloss locates this at the beginning of conversion."
         },
         {
           "id": "c1-l010",
@@ -166,7 +163,8 @@
               "typeface": "italic",
               "text": " Grude feito com farinha"
             }
-          ]
+          ],
+          "note": "The repeated nori is a paste specified by its flour."
         },
         {
           "id": "c1-l011",
@@ -176,20 +174,22 @@
               "typeface": "italic",
               "text": "de trigo."
             }
-          ]
+          ],
+          "note": "Wheat is named as the source of that flour."
         },
         {
           "id": "c1-l012",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Xôfù. Matçu caje."
+              "text": "Xôfû. Matçu caje."
             },
             {
               "typeface": "italic",
               "text": " Vento que dà nos pinhei-"
             }
-          ]
+          ],
+          "note": "Matçu caje describes the wind in pines; both vowels in the headword carry circumflexes."
         },
         {
           "id": "c1-l013",
@@ -201,9 +201,10 @@
             },
             {
               "typeface": "roman",
-              "text": " Xǒfù raguet. Ma-"
+              "text": " Xôfû raguet. Ma-"
             }
-          ]
+          ],
+          "note": "Pinhei-ros completes the description of the sound. Raguet introduces a paired poetic image."
         },
         {
           "id": "c1-l014",
@@ -217,7 +218,8 @@
               "typeface": "italic",
               "text": " Vento que dà nos"
             }
-          ]
+          ],
+          "note": "Ma-tçu caje is joined to the moon amid ivy, tçutano tçuqi."
         },
         {
           "id": "c1-l015",
@@ -225,9 +227,10 @@
           "runs": [
             {
               "typeface": "italic",
-              "text": "pinõciros, & lũa que aparece entre a era."
+              "text": "pinheiros; & lũa que aparece entre a era."
             }
-          ]
+          ],
+          "note": "The gloss repeats the pines and describes the moon appearing among the ivy."
         },
         {
           "id": "c1-l016",
@@ -238,22 +241,24 @@
             },
             {
               "typeface": "italic",
-              "text": " Homem que corra cenha."
+              "text": " Homem que corta lenha."
             }
-          ]
+          ],
+          "note": "Without the final accent, Xôfu is a woodcutter, also called Qicori."
         },
         {
           "id": "c1-l017",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Xofu. Cajeni yabururu."
+              "text": "Xǒfǔ. Cajeni yabururu."
             },
             {
               "typeface": "italic",
               "text": " Doença cauſada"
             }
-          ]
+          ],
+          "note": "The Japanese explanation invokes wind, the cause attributed to this illness in the dictionary."
         },
         {
           "id": "c1-l018",
@@ -263,20 +268,22 @@
               "typeface": "italic",
               "text": "do vento."
             }
-          ]
+          ],
+          "note": "Do vento completes the stated cause, not a separate entry for wind."
         },
         {
           "id": "c1-l019",
           "runs": [
             {
               "typeface": "roman",
-              "text": "xôga. Chijſaqi caua."
+              "text": "Xôga. Chijſaqi caua."
             },
             {
               "typeface": "italic",
               "text": " Pequeno rio, ou ribeira."
             }
-          ]
+          ],
+          "note": "Chijſaqi modifies river, giving a small stream or brook."
         },
         {
           "id": "c1-l020",
@@ -289,20 +296,22 @@
               "typeface": "italic",
               "text": " Gingibre freſco."
             }
-          ]
+          ],
+          "note": "The caron here distinguishes fresh ginger from the preceding stream."
         },
         {
           "id": "c1-l021",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Xôgacu."
+              "text": "Xǒgacu."
             },
             {
               "typeface": "italic",
-              "text": " Fazerſe Fotoque conforme acopinião"
+              "text": " Fazerſe Fotoque conforme a opinião"
             }
-          ]
+          ],
+          "note": "Fazerſe Fotoque expresses becoming a Buddha. The source introduces an attribution."
         },
         {
           "id": "c1-l022",
@@ -312,7 +321,8 @@
               "typeface": "italic",
               "text": "dos gentios."
             }
-          ]
+          ],
+          "note": "The compiler’s term gentios assigns the belief to others."
         },
         {
           "id": "c1-l023",
@@ -325,7 +335,8 @@
               "typeface": "italic",
               "text": " Todas as ſciẽ-"
             }
-          ]
+          ],
+          "note": "Moromorono gacu expands the shorter-vowel entry as all the sciences."
         },
         {
           "id": "c1-l024",
@@ -337,13 +348,14 @@
             },
             {
               "typeface": "roman",
-              "text": " Xogacuni taſuru."
+              "text": " Xogacuni taſſuru."
             },
             {
               "typeface": "italic",
               "text": " Eſ-"
             }
-          ]
+          ],
+          "note": "Letters complete the range of learning; taſſuru introduces the idea of mastery."
         },
         {
           "id": "c1-l025",
@@ -353,7 +365,8 @@
               "typeface": "italic",
               "text": "tar perfeito, & conſumado em todas as ſcien-"
             }
-          ]
+          ],
+          "note": "Eſ-tar perfeito and conſumado emphasize thorough accomplishment."
         },
         {
           "id": "c1-l026",
@@ -363,20 +376,22 @@
               "typeface": "italic",
               "text": "cias, & letras."
             }
-          ]
+          ],
+          "note": "The divided ſcien-cias and letras repeat the subjects of that mastery."
         },
         {
           "id": "c1-l027",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Xogacu. Fajimete marabu."
+              "text": "Xogacu. Fajimete manabu."
             },
             {
               "typeface": "italic",
               "text": " Começar a eſtu-"
             }
-          ]
+          ],
+          "note": "Fajimete manabu shifts to the beginning of study."
         },
         {
           "id": "c1-l028",
@@ -390,7 +405,8 @@
               "typeface": "roman",
               "text": " Xogacuno fi-"
             }
-          ]
+          ],
+          "note": "Eſtu-dar is paired with learning letters. Fi- begins the word for a person."
         },
         {
           "id": "c1-l029",
@@ -404,7 +420,8 @@
               "typeface": "italic",
               "text": " Homem que começa aprender, ou eſtudar."
             }
-          ]
+          ],
+          "note": "Fi-to names the learner who is just beginning."
         },
         {
           "id": "c1-l030",
@@ -419,9 +436,10 @@
             },
             {
               "typeface": "roman",
-              "text": " Fitouo xôgai ſuru."
+              "text": " Fitouo xǒgai ſuru."
             }
-          ]
+          ],
+          "note": "The first Xǒgai enters a verbal expression with ſuru and the object Fitouo."
         },
         {
           "id": "c1-l031",
@@ -431,20 +449,22 @@
               "typeface": "italic",
               "text": "Matar aalguem."
             }
-          ]
+          ],
+          "note": "The one-word definition gains an explicit object in the Portuguese example."
         },
         {
           "id": "c1-l032",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Xǒgai. Iqeru caguini."
+              "text": "Xǒgai. Iqeru caguiri."
             },
             {
               "typeface": "italic",
-              "text": " Vida. i, O eſpaçoda"
+              "text": " Vida. i, O eſpaço da"
             }
-          ]
+          ],
+          "note": "The homograph denotes a lifetime. The faint r in caguiri is supported by the expression for the limit of life."
         },
         {
           "id": "c1-l033",
@@ -462,7 +482,8 @@
               "typeface": "italic",
               "text": " Em quanto hũ"
             }
-          ]
+          ],
+          "note": "Xǒgaino aida specifies the interval of a person’s life."
         },
         {
           "id": "c1-l034",
@@ -476,7 +497,8 @@
               "typeface": "roman",
               "text": " Xǒgaini caqete."
             }
-          ]
+          ],
+          "note": "Viue and tem vida restate living before the new phrase Xǒgaini caqete."
         },
         {
           "id": "c1-l035",
@@ -488,9 +510,10 @@
             },
             {
               "typeface": "italic",
-              "text": " Fazer alũa couſa ain-"
+              "text": " Fazer algũa couſa ain-"
             }
-          ]
+          ],
+          "note": "Inochini caqete gives a parallel form using the word for life."
         },
         {
           "id": "c1-l036",
@@ -500,20 +523,22 @@
               "typeface": "italic",
               "text": "da que lhe cuſte a vida."
             }
-          ]
+          ],
+          "note": "Ain-da introduces the concession that doing the thing may cost one’s life."
         },
         {
           "id": "c1-l037",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Xǒgaiù."
+              "text": "Xǒgaſu."
             },
             {
               "typeface": "italic",
               "text": " Certa laya de vinagre com gingibre"
             }
-          ]
+          ],
+          "note": "The ginger of Xǒga above returns in the name of a kind of vinegar."
         },
         {
           "id": "c1-l038",
@@ -523,7 +548,8 @@
               "typeface": "italic",
               "text": "moido, que ſerue como de ſalſa pera comer ou-"
             }
-          ]
+          ],
+          "note": "The ginger is ground and the mixture serves as a condiment."
         },
         {
           "id": "c1-l039",
@@ -533,20 +559,22 @@
               "typeface": "italic",
               "text": "tras couſas."
             }
-          ]
+          ],
+          "note": "Ou-tras couſas completes the reference to foods eaten with it."
         },
         {
           "id": "c1-l040",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Xoxi. i, Foſomichi."
+              "text": "Xôgi. i, Foſomichi."
             },
             {
               "typeface": "italic",
-              "text": " Caminho, ou rua eſtrãi-"
+              "text": " Caminho, ou rua eſtrei-"
             }
-          ]
+          ],
+          "note": "Foſomichi is a narrow road or street."
         },
         {
           "id": "c1-l041",
@@ -554,9 +582,14 @@
           "runs": [
             {
               "typeface": "italic",
-              "text": "ta, a que chamão no Miaco cõgi."
+              "text": "ta, a que chamão no Miaco"
+            },
+            {
+              "typeface": "roman",
+              "text": " Côgi."
             }
-          ]
+          ],
+          "note": "Eſtrei-ta is completed before the equivalent Côgi used in Miaco."
         },
         {
           "id": "c1-l042",
@@ -569,20 +602,22 @@
               "typeface": "italic",
               "text": " Minina."
             }
-          ]
+          ],
+          "note": "Voſanai vonna explains Minina as a young girl."
         },
         {
           "id": "c1-l043",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Xogiqi. Maſaxǔ ſugunari."
+              "text": "Xǒgiqi. Maſaxǔ ſugunari."
             },
             {
               "typeface": "italic",
               "text": " Simplicidade,"
             }
-          ]
+          ],
+          "note": "Maſaxǔ ſugunari introduces simplicity and straightforwardness."
         },
         {
           "id": "c1-l044",
@@ -592,7 +627,8 @@
               "typeface": "italic",
               "text": "& inteireza."
             }
-          ]
+          ],
+          "note": "Inteireza adds integrity to the preceding gloss."
         },
         {
           "id": "c1-l045",
@@ -605,33 +641,36 @@
               "typeface": "italic",
               "text": " Simples, & recto."
             }
-          ]
+          ],
+          "note": "The form with na applies the description simple and upright."
         },
         {
           "id": "c1-l046",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Xogiù."
+              "text": "Xogiǔ."
             },
             {
               "typeface": "italic",
-              "text": " O pimeiro grao."
+              "text": " O primeiro grao."
             }
-          ]
+          ],
+          "note": "The first Xogiǔ denotes the initial grade or rank."
         },
         {
           "id": "c1-l047",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Xogiù. Suminocoro."
+              "text": "Xogiǔ. Sumidocoro."
             },
             {
               "typeface": "italic",
               "text": " Lugar onde ſe habita,"
             }
-          ]
+          ],
+          "note": "Sumidocoro gives the place of residence. The separate headword at 231a11 confirms the faint d after Sumi."
         },
         {
           "id": "c1-l048",
@@ -641,7 +680,8 @@
               "typeface": "italic",
               "text": "ou mora."
             }
-          ]
+          ],
+          "note": "Mora is the second Portuguese verb for dwelling there."
         }
       ]
     },
@@ -654,24 +694,8 @@
           "id": "c2-l001",
           "runs": [
             {
-              "typeface": "roman",
-              "text": "X ANT"
-            },
-            {
-              "typeface": "italic",
-              "text": "E"
-            },
-            {
-              "typeface": "roman",
-              "text": "SD"
-            },
-            {
-              "typeface": "italic",
-              "text": "O O"
-            },
-            {
-              "typeface": "roman",
-              "text": "."
+              "typeface": "display",
+              "text": "X ANTES DO O."
             }
           ]
         }
@@ -691,9 +715,10 @@
             },
             {
               "typeface": "italic",
-              "text": " Batega que tangem quando inuoiã o no"
+              "text": " Batega que tangem quando inuocão o no-"
             }
-          ]
+          ],
+          "note": "The compiler describes sounding a metal basin during an invocation."
         },
         {
           "id": "c2-l003",
@@ -703,7 +728,8 @@
               "typeface": "italic",
               "text": "me de Amida."
             }
-          ]
+          ],
+          "note": "No-me is completed before Amida, the name invoked."
         },
         {
           "id": "c2-l004",
@@ -716,20 +742,22 @@
               "typeface": "italic",
               "text": " Antes, & depois."
             }
-          ]
+          ],
+          "note": "Fajime nochi gives the contrast before and after."
         },
         {
           "id": "c2-l005",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Xôgo. Varai cararu."
+              "text": "Xôgo. Varai cataru."
             },
             {
               "typeface": "italic",
-              "text": " Dito, ou pratica gracio"
+              "text": " Dito, ou pratica gracio-"
             }
-          ]
+          ],
+          "note": "Varai cataru points to a humorous saying or conversation."
         },
         {
           "id": "c2-l006",
@@ -739,7 +767,8 @@
               "typeface": "italic",
               "text": "ſa pera fazer rir, & alegrar."
             }
-          ]
+          ],
+          "note": "Gracio-ſa describes talk intended to amuse and cheer."
         },
         {
           "id": "c2-l007",
@@ -750,9 +779,10 @@
             },
             {
               "typeface": "italic",
-              "text": " Inſtabilidade da vida, & eſta"
+              "text": " Inſtabilidade da vida, & eſta-"
             }
-          ]
+          ],
+          "note": "The phrase concerns instability in life and one’s circumstances."
         },
         {
           "id": "c2-l008",
@@ -760,9 +790,10 @@
           "runs": [
             {
               "typeface": "italic",
-              "text": "do do homem que ora tem proſperidade, ora tra"
+              "text": "do do homem que ora tem proſperidade, ora tra-"
             }
-          ]
+          ],
+          "note": "The first do ends eſta-do. Prosperity alternates with hardship."
         },
         {
           "id": "c2-l009",
@@ -772,7 +803,8 @@
               "typeface": "italic",
               "text": "balhos, & pobreza, &c. ¶ Itẽ, Cada"
             }
-          ]
+          ],
+          "note": "Tra-balhos and poverty close this sense before a separate explanation."
         },
         {
           "id": "c2-l010",
@@ -780,9 +812,10 @@
           "runs": [
             {
               "typeface": "italic",
-              "text": "ſilaba deſtas he nome de hũa maneira de plſo"
+              "text": "ſillaba deſtas he nome de hũa maneira de pulſo"
             }
-          ]
+          ],
+          "note": "The text treats each syllable as the name of a kind of pulse."
         },
         {
           "id": "c2-l011",
@@ -800,7 +833,8 @@
               "typeface": "italic",
               "text": " he o"
             }
-          ]
+          ],
+          "note": "Four seasons frame this historical explanation; Xô begins the list."
         },
         {
           "id": "c2-l012",
@@ -808,7 +842,7 @@
           "runs": [
             {
               "typeface": "italic",
-              "text": "pulſo da prima vere."
+              "text": "pulſo da prima vera."
             },
             {
               "typeface": "roman",
@@ -818,7 +852,8 @@
               "typeface": "italic",
               "text": " Do Outono."
             }
-          ]
+          ],
+          "note": "Spring is assigned to Xô and autumn to Gǒ."
         },
         {
           "id": "c2-l013",
@@ -826,21 +861,22 @@
           "runs": [
             {
               "typeface": "roman",
-              "text": "Fu."
+              "text": "Fu,"
             },
             {
               "typeface": "italic",
-              "text": " Hedo eſto."
+              "text": " He do eſtio."
             },
             {
               "typeface": "roman",
-              "text": " Chin."
+              "text": " Chin,"
             },
             {
               "typeface": "italic",
               "text": " O do inuerno."
             }
-          ]
+          ],
+          "note": "Fu and Chin complete the seasonal sequence with summer and winter."
         },
         {
           "id": "c2-l014",
@@ -853,7 +889,8 @@
               "typeface": "italic",
               "text": " Luſtro, ou ornato."
             }
-          ]
+          ],
+          "note": "Cazari cazaru gives the sense of splendor or ornament."
         },
         {
           "id": "c2-l015",
@@ -869,9 +906,10 @@
             },
             {
               "typeface": "italic",
-              "text": " Omar."
+              "text": " Ornar."
             }
-          ]
+          ],
+          "note": "The example adds ſuru to express adorning. The caron of the headword is not apparent here."
         },
         {
           "id": "c2-l016",
@@ -884,7 +922,8 @@
               "typeface": "italic",
               "text": " Eſ-"
             }
-          ]
+          ],
+          "note": "Writing things and drawing pictures are paired in the two Japanese phrases."
         },
         {
           "id": "c2-l017",
@@ -902,7 +941,8 @@
               "typeface": "italic",
               "text": " Qua-"
             }
-          ]
+          ],
+          "note": "Eſ-creuer and pintar translate that pair. Qinqi extends the list to four."
         },
         {
           "id": "c2-l018",
@@ -910,9 +950,10 @@
           "runs": [
             {
               "typeface": "italic",
-              "text": "tro arter. ſ. de tanger inſtrumentos muſicos, de"
+              "text": "tro artes. ſ. de tanger inſtrumentos muſicos, de"
             }
-          ]
+          ],
+          "note": "Qua-tro counts the arts, beginning with playing musical instruments."
         },
         {
           "id": "c2-l019",
@@ -922,7 +963,8 @@
               "typeface": "italic",
               "text": "jugar o Go, de eſcreuer, & pintar."
             }
-          ]
+          ],
+          "note": "Playing Go, writing and painting complete the four arts."
         },
         {
           "id": "c2-l020",
@@ -935,7 +977,8 @@
               "typeface": "italic",
               "text": " Primeira lũa, ou mes do anno."
             }
-          ]
+          ],
+          "note": "Xǒguachi denotes the first moon or month of the year."
         },
         {
           "id": "c2-l021",
@@ -948,7 +991,8 @@
               "typeface": "italic",
               "text": " Cabeça dos la-"
             }
-          ]
+          ],
+          "note": "The gloss identifies the person at the head of a group named below."
         },
         {
           "id": "c2-l022",
@@ -958,7 +1002,8 @@
               "typeface": "italic",
               "text": "uradores."
             }
-          ]
+          ],
+          "note": "La-uradores specifies the farmers under this head."
         },
         {
           "id": "c2-l023",
@@ -971,7 +1016,8 @@
               "typeface": "italic",
               "text": " Todos os de-"
             }
-          ]
+          ],
+          "note": "Without the vowel mark, Xoguan corresponds to Moromorono negai, all desires."
         },
         {
           "id": "c2-l024",
@@ -987,17 +1033,10 @@
             },
             {
               "typeface": "italic",
-              "text": " i"
-            },
-            {
-              "typeface": "roman",
-              "text": ","
-            },
-            {
-              "typeface": "italic",
-              "text": " Deſejo."
+              "text": " i, Deſejo."
             }
-          ]
+          ],
+          "note": "The first translation is plural. Negǒ tocoro is glossed in the singular."
         },
         {
           "id": "c2-l025",
@@ -1010,7 +1049,8 @@
               "typeface": "italic",
               "text": " Primeira lũa, ou mes do anno."
             }
-          ]
+          ],
+          "note": "The shorter form Xǒguat repeats the first-month definition."
         },
         {
           "id": "c2-l026",
@@ -1023,7 +1063,8 @@
               "typeface": "italic",
               "text": " Impedimento, ou eſtor-"
             }
-          ]
+          ],
+          "note": "Sauari gives the sense of an impediment or hindrance."
         },
         {
           "id": "c2-l027",
@@ -1039,9 +1080,10 @@
             },
             {
               "typeface": "italic",
-              "text": " Fazer impedi."
+              "text": " Fazer impedi-"
             }
-          ]
+          ],
+          "note": "Eſtor-uo completes the noun before naſu makes a verbal expression."
         },
         {
           "id": "c2-l028",
@@ -1049,9 +1091,10 @@
           "runs": [
             {
               "typeface": "italic",
-              "text": "mento, ou impedir, ou eftoruar."
+              "text": "mento, ou impedir, ou eſtoruar."
             }
-          ]
+          ],
+          "note": "Impedi-mento is paraphrased with the verbs for preventing and hindering."
         },
         {
           "id": "c2-l029",
@@ -1064,7 +1107,8 @@
               "typeface": "italic",
               "text": " Todas as artes,"
             }
-          ]
+          ],
+          "note": "Moromorono guei extends the definition to all the arts."
         },
         {
           "id": "c2-l030",
@@ -1072,16 +1116,17 @@
           "runs": [
             {
               "typeface": "italic",
-              "text": "& babilidades."
+              "text": "& habilidades."
             }
-          ]
+          ],
+          "note": "The Portuguese adds practical abilities."
         },
         {
           "id": "c2-l031",
           "runs": [
             {
               "typeface": "roman",
-              "text": "xôguen."
+              "text": "Xôguen."
             },
             {
               "typeface": "italic",
@@ -1091,7 +1136,8 @@
               "typeface": "roman",
               "text": " Xô-"
             }
-          ]
+          ],
+          "note": "The gloss describes a slight improvement in health."
         },
         {
           "id": "c2-l032",
@@ -1105,7 +1151,8 @@
               "typeface": "italic",
               "text": " Ter algũa melhoria"
             }
-          ]
+          ],
+          "note": "Xô-guenuo takes either yeru or vru in the example."
         },
         {
           "id": "c2-l033",
@@ -1115,7 +1162,8 @@
               "typeface": "italic",
               "text": "na doença."
             }
-          ]
+          ],
+          "note": "Na doença places the improvement in the course of an illness."
         },
         {
           "id": "c2-l034",
@@ -1126,9 +1174,10 @@
             },
             {
               "typeface": "italic",
-              "text": " Os meſei"
+              "text": " Os meſes"
             }
-          ]
+          ],
+          "note": "Natçuno atçui jibun identifies the hot part of summer."
         },
         {
           "id": "c2-l035",
@@ -1136,22 +1185,24 @@
           "runs": [
             {
               "typeface": "italic",
-              "text": "mais calmoſos do Estio."
+              "text": "mais calmoſos do Eſtio."
             }
-          ]
+          ],
+          "note": "The gloss singles out the hottest months."
         },
         {
           "id": "c2-l036",
           "runs": [
             {
               "typeface": "roman",
-              "text": "xǒgui. Tadaxij gui."
+              "text": "Xǒgui. Tadaxij gui."
             },
             {
               "typeface": "italic",
               "text": " Primor, & policia, ou"
             }
-          ]
+          ],
+          "note": "The first Xǒgui concerns excellence and refinement in an art."
         },
         {
           "id": "c2-l037",
@@ -1159,13 +1210,14 @@
           "runs": [
             {
               "typeface": "italic",
-              "text": "oproprio, & intimo de cada arte. Vt,"
+              "text": "o proprio, & intimo de cada arte. Vt,"
             },
             {
               "typeface": "roman",
               "text": " Xǒgui-"
             }
-          ]
+          ],
+          "note": "The gloss further specifies what is intrinsic to each art."
         },
         {
           "id": "c2-l038",
@@ -1179,7 +1231,8 @@
               "typeface": "italic",
               "text": " Faltar em algũa couſa deſtas."
             }
-          ]
+          ],
+          "note": "Xǒgui-ni chigǒ concerns falling short in one of those respects."
         },
         {
           "id": "c2-l039",
@@ -1194,13 +1247,14 @@
             },
             {
               "typeface": "roman",
-              "text": " xǒguiuo ſaſu."
+              "text": " Xǒguiuo ſaſu."
             },
             {
               "typeface": "italic",
               "text": " Iu-"
             }
-          ]
+          ],
+          "note": "The next homograph is the board game, with ſaſu as the verb for playing."
         },
         {
           "id": "c2-l040",
@@ -1208,7 +1262,7 @@
           "runs": [
             {
               "typeface": "italic",
-              "text": "gar ao enxidrez. ¶"
+              "text": "gar ao enxadrez. ¶"
             },
             {
               "typeface": "roman",
@@ -1218,7 +1272,8 @@
               "typeface": "italic",
               "text": " Peça"
             }
-          ]
+          ],
+          "note": "Iu-gar completes playing, then vma denotes one piece."
         },
         {
           "id": "c2-l041",
@@ -1236,7 +1291,8 @@
               "typeface": "italic",
               "text": " O tabo-"
             }
-          ]
+          ],
+          "note": "Ban is the board as distinct from the single piece."
         },
         {
           "id": "c2-l042",
@@ -1246,7 +1302,8 @@
               "typeface": "italic",
               "text": "leiro do enxadrez."
             }
-          ]
+          ],
+          "note": "Tabo-leiro completes the Portuguese name of the game board."
         },
         {
           "id": "c2-l043",
@@ -1259,7 +1316,8 @@
               "typeface": "italic",
               "text": " O ir derrubando hũa peça do"
             }
-          ]
+          ],
+          "note": "The compound introduces a chain of toppling game pieces."
         },
         {
           "id": "c2-l044",
@@ -1269,7 +1327,8 @@
               "typeface": "italic",
               "text": "enxadrez a outra vezinha, & aquella a outra,"
             }
-          ]
+          ],
+          "note": "One piece knocks down its neighbor, which knocks down the next."
         },
         {
           "id": "c2-l045",
@@ -1277,9 +1336,10 @@
           "runs": [
             {
               "typeface": "italic",
-              "text": "& aßias de mais que eſtão aleuantadas."
+              "text": "& aßi as de mais que eſtão aleuantadas."
             }
-          ]
+          ],
+          "note": "The chain continues through the pieces still standing."
         },
         {
           "id": "c2-l046",
@@ -1290,9 +1350,10 @@
             },
             {
               "typeface": "italic",
-              "text": " Cadeiraraſa, ou qualquer outro aſſẽto."
+              "text": " Cadeira raſa, ou qualquer outro aſſẽto."
             }
-          ]
+          ],
+          "note": "This Xǒgui denotes a low chair or, more generally, a seat."
         },
         {
           "id": "c2-l047",
@@ -1305,7 +1366,8 @@
               "typeface": "italic",
               "text": " Todas as"
             }
-          ]
+          ],
+          "note": "Moromorono voconai introduces the full range of actions."
         },
         {
           "id": "c2-l048",
@@ -1313,28 +1375,29 @@
           "runs": [
             {
               "typeface": "italic",
-              "text": "obras, & cxeroidios morues. Vt,"
+              "text": "obras, & exercicios moraes. Vt,"
             },
             {
               "typeface": "roman",
               "text": " Ninguẽno"
             }
-          ]
+          ],
+          "note": "The example continues from Ninguẽno to xoguiǒua on 311r; the short catchword anticipates its first four letters."
         }
       ]
     },
     {
-      "id": "bottom-furniture-column-2",
-      "kind": "unclassified_furniture",
-      "label": "Provisional bottom furniture, column 2",
-      "note": "OCR bootstrap retained this material without assigning a final page role.",
+      "id": "catchword",
+      "kind": "catchword",
+      "label": "Catchword",
       "lines": [
         {
           "id": "c2-l049",
           "runs": [
             {
               "typeface": "roman",
-              "text": "e-"
+              "text": "xogu",
+              "placement": "far-right"
             }
           ]
         }
