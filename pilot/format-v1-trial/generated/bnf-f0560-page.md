@@ -31,7 +31,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l015` | &emsp;*do Rey.* |  *{diz,* Vototoxi. |
 | `c1-l016` | Votodoxi. *Agora ha dous annos. No Cami ſe* |  |
 | `c1-l017` | Votogai. *Queixo de baixo.* |  |
-| `c1-l018` | Votoguiriſo. *Hũa certa erua.* |  |
+| `c1-l018` | Votoguiriſǒ. *Hũa certa erua.* |  |
 | `c1-l019` | Votome. l, Votomeco. *Peßoa que baila, ou* |  |
 | `c1-l020` | &emsp;*dança com hum certo atauio, & caraminhola* |  |
 | `c1-l021` | &emsp;*na cabeça. ¶* Amauotome. *Peßoa que* |  |
@@ -53,7 +53,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l038` | Votori. *Paßaro que poem por negaça pera to-* |  |
 | `c1-l039` | Vôtori. *Paßaro grande.* |  |
 | `c1-l040` | Votori, ru, otta. *Empeyorar, ou ficar inferior.* |  |
-| `c1-l041` | Votori maſarj. *O ſer inferior, & leuar a-* |  |
+| `c1-l041` | Votori maſari. *O ſer inferior, & leuar a-* |  |
 | `c1-l042` | &emsp;*uentaiem.* |  |
 | `c1-l043` | Votoroye, uru, eta. *Ir empeyorando como* |  |
 | `c1-l044` | &emsp;*na ſaude, ou no eſtado, fazenda, &c.* |  |
@@ -61,7 +61,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l046` | Vototoi. *Antontem.* |  *(moço.* |
 | `c1-l047` | Vototoi. *Dous Irmãos, mais velho, & mais* |  |
 | `c1-l048` | Vototoyome. *Cunhada molher do irmão ma-* |  |
-| `u1b-l001` | &emsp;*is noço.* |  |
+| `u1b-l001` | &emsp;*is moço.* |  |
 
 ## Column 2 running header
 
@@ -74,7 +74,7 @@ Scope: `full_dictionary_text_and_furniture`
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c2-l001` | Votouoxi. *Buracos por õde ſe mete algũa cor-* |  |
-| `c2-l002` | &emsp;*da como ha nos pès dalgũas caixas, ou em cu-* |  |
+| `c2-l002` | &emsp;*da como ha nos pès dalgũas caixas, ou em Ca-* |  |
 | `c2-l003` | &emsp;*uãgos, &c.* |  |
 | `c2-l004` | Votoxi, ſu, oita. *Derrubar de alto. ¶* Na- |  |
 | `c2-l005` | &emsp;midauo votoſu. *Chorar. ¶* Xucqeuo |  |
@@ -102,7 +102,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l027` | &emsp;*Zaxiqui.* |  |
 | `c2-l028` | Votoxiire. *Hũa laya de Coſondes, ou veſtidos* |  |
 | `c2-l029` | &emsp;*de ſeda que tem o campo dazul claro, com al-* |  |
-| `c2-l030` | &emsp;*gũas roſas, ou laucres de vermelho.* |  |
+| `c2-l030` | &emsp;*gũas roſas, ou lauores de vermelho.* |  |
 | `c2-l031` | Votoxiire, uru, eta. *Lançando em baixo a* |  |
 | `c2-l032` | &emsp;*couſa metella dentro.* |  |
 | `c2-l033` | Votoxitçuqe, uru, eta. *Aßentar conſigo,* |  |

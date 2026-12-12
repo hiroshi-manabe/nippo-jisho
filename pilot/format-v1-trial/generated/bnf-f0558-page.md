@@ -45,7 +45,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l029` | &emsp;Voroyoi coto. *Couſa que não he muito boa,* |  |
 | `c1-l030` | &emsp;*ou mal feita.* X. |  |
 | `c1-l031` | Voroca. l, Vorocana. *Couſa imperfeita, ou* |  |
-| `c1-l032` | &emsp;*chamboada. ¶* Vorocana fito. *Homem* |  |
+| `c1-l032` | &emsp;*chamboada, ¶* Vorocana fito. *Homem* |  |
 | `c1-l033` | &emsp;*chamboado, ou imperfeito, & deſcuidado.* |  |
 | `c1-l034` | &emsp;*¶ Item, Couſa de pouco ſaber, & engenho.* |  |
 | `c1-l035` | &emsp;*¶* Vorocana fito. *Homem rude, ou igno-* |  |
@@ -78,11 +78,11 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l004` | &emsp;ni ſuru. *Tratar a alguem com deſcuido, &* |  |
 | `c2-l005` | &emsp;*deſamor, não ſe lembrãdo delle, nem o viſitan-* |  |
 | `c2-l006` | &emsp;*do, &c.* |  |
-| `c2-l007` | Voroxi, ſu, cita. *Abaixar, ou por em bai-* |  |
+| `c2-l007` | Voroxi, ſu, oita. *Abaixar, ou por em bai-* |  |
 | `c2-l008` | &emsp;*xo algũa couſa. Vt,* Niuo voroſu. *Deſcar-* |  |
 | `c2-l009` | &emsp;*regar, ou deſembarcar fato. ¶* Caxirauo |  |
 | `c2-l010` | &emsp;voroſu. *Rapar a cabeça a primeira vez.* |  |
-| `c2-l011` | &emsp;*¶* Couo voroſu. *Botar a molhera crian-* |  |
+| `c2-l011` | &emsp;*¶* Couo voroſu. *Botar a molher a crian-* |  |
 | `c2-l012` | &emsp;*ça fora de tempo matandoa, &c. ¶* Fouo |  |
 | `c2-l013` | &emsp;voroſu. *Amainar a vela. ¶* Vuouo |  |
 | `c2-l014` | &emsp;voroſu. *Eſcalar o peixe de maneira que fiquẽ* |  |

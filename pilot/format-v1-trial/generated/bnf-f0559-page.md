@@ -22,7 +22,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l006` | &emsp;*mininos.* |  |
 | `c1-l007` | Voſanago. *Minino deſeis, tè ſete annos.* |  |
 | `c1-l008` | Voſanai. *Couſa do minino, ou de pouca idade.* |  |
-| `c1-l009` | Voſinǒ. *Aduer.* |  |
+| `c1-l009` | Voſanǒ. *Aduer.* |  |
 | `c1-l010` | Voſanaxij. *Couſa de mininos. ¶* Voſana- |  |
 | `c1-l011` | &emsp;xij cotouo yǔ. *Dizer couſas de mininos.* |  |
 | `c1-l012` | Voſaqi. *Ponta, ou cabeça do monte, ou ſerra.* |  |
@@ -40,7 +40,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l024` | &emsp;*que tem as telhas do telhado de taboas pera que* |  |
 | `c1-l025` | &emsp;*não voem com o vento.* |  |
 | `c1-l026` | Voſayetori, ru, otta. *Forçando tomar, ou to-* |  |
-| `c1-l027` | &emsp;*mar por fo ça.* |  |
+| `c1-l027` | &emsp;*mar por força.* |  |
 | `c1-l028` | Voſayevoqi, u, ita. *Impedir, ou deter alguẽ,* |  |
 | `c1-l029` | &emsp;*ou algũa couſa em quanto ſe não julga, ou re-* |  |
 | `c1-l030` | &emsp;*ſolue algum embaraço, ou demanda que ha* |  |
