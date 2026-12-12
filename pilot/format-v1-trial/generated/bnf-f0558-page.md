@@ -43,7 +43,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l027` | &emsp;*animaes, vacas, &c.* |  |
 | `c1-l028` | Voro. *Adu. Mal, ou imperfeitamente. Vt,* |  |
 | `c1-l029` | &emsp;Voroyoi coto. *Couſa que não he muito boa,* |  |
-| `c1-l030` | &emsp;*ou mal feita.* X. |  |
+| `c1-l030` | &emsp;*ou mal feita. X.* |  |
 | `c1-l031` | Voroca. l, Vorocana. *Couſa imperfeita, ou* |  |
 | `c1-l032` | &emsp;*chamboada, ¶* Vorocana fito. *Homem* |  |
 | `c1-l033` | &emsp;*chamboado, ou imperfeito, & deſcuidado.* |  |
@@ -89,11 +89,11 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l015` | &emsp;*a hũa parte as eſpinhas, & ſustancia a outra pe* |  |
 | `c2-l016` | &emsp;*ra ſe concertar como Namaſu, ou picado, &c.* |  |
 | `c2-l017` | &emsp;*¶* Iuouo ſanmai voroxini ſuru. *Eſcalar,* |  |
-| `c2-l018` | &emsp;*ou cortar o peixe desta maneira tirandolhe dam-* |  |
-| `c2-l019` | &emsp;*bas as partes a carne, & deixando a hũa per-* |  |
+| `c2-l018` | &emsp;*ou cortar o peixe desta maneira tirando lhe dam-* |  |
+| `c2-l019` | &emsp;*bas as partes a carne, & deixando a hũa par-* |  |
 | `c2-l020` | &emsp;*te as eſpinhas. ¶* Daicon, vaſabi nado- |  |
 | `c2-l021` | &emsp;uo voroſu. *Ralar rabão, & outra fruita* |  |
-| `c2-l022` | &emsp;*que requeima, &c. ¶* Qedamonono |  |
+| `c2-l022` | &emsp;*que requeima, &c. ¶ Q*edamonono |  |
 | `c2-l023` | &emsp;xiſocuuo voroſu. *Fazer em quartos o ani-* |  |
 | `c2-l024` | &emsp;*mal. ¶* Icariuo voroſu. *Ancorar.* |  |
 | `c2-l025` | &emsp;*¶* Yamayori cajega fuqi voroſu. *Ventar* |  |
