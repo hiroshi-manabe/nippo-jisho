@@ -48,7 +48,7 @@ status: context_reviewed
 
 ## column-1-part-2 [column] Column 1, part 2
 
-[c1-l015] Sǒ. Sayǔ. *Parte eſquerda, & direita.*
+[c1-l015 initial=2] Sǒ. Sayǔ. *Parte eſquerda, & direita.*
 [c1-l015 note] The enlarged S begins Sǒ; Sayǔ identifies left and right as on 222v.
 [c1-l016 >] *¶ Item, Nouas, ou recado.*
 [c1-l016 note] News or a message forms a second sense.
