@@ -12,8 +12,8 @@
   "review": {
     "origin": "calamari_v2_machine_provisional",
     "wikisource_used_for_this_trial": false,
-    "physical_lineation_checked": false,
-    "status": "visual_draft"
+    "physical_lineation_checked": true,
+    "status": "context_reviewed"
   },
   "zones": [
     {
@@ -25,20 +25,8 @@
           "id": "c1-l001",
           "runs": [
             {
-              "typeface": "roman",
-              "text": "X ANT"
-            },
-            {
-              "typeface": "italic",
-              "text": "E"
-            },
-            {
-              "typeface": "roman",
-              "text": "S D"
-            },
-            {
-              "typeface": "italic",
-              "text": "O O."
+              "typeface": "display",
+              "text": "X ANTES DO O."
             }
           ]
         }
@@ -54,13 +42,14 @@
           "runs": [
             {
               "typeface": "roman",
-              "text": "Xicocu. Moromotono cuni."
+              "text": "Xococu. Moromorono cuni."
             },
             {
               "typeface": "italic",
               "text": " Todos os reinos."
             }
-          ]
+          ],
+          "note": "Moromorono makes cuni collective: all kingdoms."
         },
         {
           "id": "c1-l003",
@@ -73,7 +62,8 @@
               "typeface": "italic",
               "text": " Reino onde hum"
             }
-          ]
+          ],
+          "note": "Vmareta cuni describes a person’s country of birth."
         },
         {
           "id": "c1-l004",
@@ -83,20 +73,22 @@
               "typeface": "italic",
               "text": "naceo."
             }
-          ]
+          ],
+          "note": "Naceo supplies the verb for being born."
         },
         {
           "id": "c1-l005",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Xǒcocu. Chijſaqi cuni."
+              "text": "Xôcocu. Chijſaqi cuni."
             },
             {
               "typeface": "italic",
               "text": " Pequeno reino."
             }
-          ]
+          ],
+          "note": "The upward accent distinguishes a small kingdom from the preceding entry. Chijſaqi confirms the sense."
         },
         {
           "id": "c1-l006",
@@ -109,7 +101,8 @@
               "typeface": "italic",
               "text": " O primeiro"
             }
-          ]
+          ],
+          "note": "Fajime supplies the notion of an initial offering."
         },
         {
           "id": "c1-l007",
@@ -119,7 +112,8 @@
               "typeface": "italic",
               "text": "vinho, & Sacana que ſe traz à meſa, ou ao"
             }
-          ]
+          ],
+          "note": "The first wine and accompanying Sacana are brought to the table or another location."
         },
         {
           "id": "c1-l008",
@@ -127,9 +121,10 @@
           "runs": [
             {
               "typeface": "italic",
-              "text": "zaxiqui."
+              "text": "Zaxiqui."
             }
-          ]
+          ],
+          "note": "The italic Zaxiqui names the room offered as the alternative to the table."
         },
         {
           "id": "c1-l009",
@@ -142,7 +137,8 @@
               "typeface": "italic",
               "text": " Hũa eſpecie de pao cheiroſo como agui-"
             }
-          ]
+          ],
+          "note": "A fragrant wood is compared to the kind named across agui- and la."
         },
         {
           "id": "c1-l010",
@@ -152,7 +148,8 @@
               "typeface": "italic",
               "text": "la, ou calamba. ¶ Item, A raiz do pi-"
             }
-          ]
+          ],
+          "note": "Aguila and calamba are the comparisons. Item begins a second sense concerning a root."
         },
         {
           "id": "c1-l011",
@@ -162,7 +159,8 @@
               "typeface": "italic",
               "text": "nheiro."
             }
-          ]
+          ],
+          "note": "Nheiro completes pinheiro, identifying the pine as the tree."
         },
         {
           "id": "c1-l012",
@@ -175,7 +173,8 @@
               "typeface": "italic",
               "text": " Todos os ſentidos."
             }
-          ]
+          ],
+          "note": "Roccon supplies a synonym for the senses taken as a whole."
         },
         {
           "id": "c1-l013",
@@ -188,7 +187,8 @@
               "typeface": "italic",
               "text": " Todos os"
             }
-          ]
+          ],
+          "note": "Moromorono again gives the sense of all, this time modifying curuximi."
         },
         {
           "id": "c1-l014",
@@ -198,7 +198,8 @@
               "typeface": "italic",
               "text": "tormentos."
             }
-          ]
+          ],
+          "note": "Tormentos names the sufferings meant by curuximi."
         },
         {
           "id": "c1-l015",
@@ -215,7 +216,8 @@
               "typeface": "roman",
               "text": " Xocu ſuru."
             }
-          ]
+          ],
+          "note": "Here Xocu denotes food. Adding ſuru gives the act of eating."
         },
         {
           "id": "c1-l016",
@@ -225,7 +227,8 @@
               "typeface": "italic",
               "text": "Comer."
             }
-          ]
+          ],
+          "note": "Comer translates the verb in the preceding example."
         },
         {
           "id": "c1-l017",
@@ -238,7 +241,8 @@
               "typeface": "italic",
               "text": " Officios da republica, ou reino."
             }
-          ]
+          ],
+          "note": "Another Xocu concerns offices in a state or kingdom."
         },
         {
           "id": "c1-l018",
@@ -248,20 +252,22 @@
               "typeface": "italic",
               "text": "¶ Item, Officios mecanicos."
             }
-          ]
+          ],
+          "note": "Mechanical trades are added as a further sense of office or occupation."
         },
         {
           "id": "c1-l019",
           "runs": [
             {
               "typeface": "roman",
-              "text": "xǒcu."
+              "text": "Xǒcu."
             },
             {
               "typeface": "italic",
               "text": " A ſolfa, & os pontos que ſe poem pera"
             }
-          ]
+          ],
+          "note": "The accented form refers to musical notation and the points used with it."
         },
         {
           "id": "c1-l020",
@@ -271,7 +277,8 @@
               "typeface": "italic",
               "text": "diuiſam da letra."
             }
-          ]
+          ],
+          "note": "The points mark divisions in the words of the text."
         },
         {
           "id": "c1-l021",
@@ -284,7 +291,8 @@
               "typeface": "italic",
               "text": " Candea."
             }
-          ]
+          ],
+          "note": "Raſſocu is the synonym given for a candle."
         },
         {
           "id": "c1-l022",
@@ -293,7 +301,8 @@
               "typeface": "roman",
               "text": "Xocubucu. l, xocufucu. i, Cuimono, qi-"
             }
-          ]
+          ],
+          "note": "Two pronunciations are followed by an explanation pairing food with clothing."
         },
         {
           "id": "c1-l023",
@@ -307,7 +316,8 @@
               "typeface": "italic",
               "text": " Comer, & veſtido."
             }
-          ]
+          ],
+          "note": "Rumono completes qirumono, the clothing half of the pair."
         },
         {
           "id": "c1-l024",
@@ -320,7 +330,8 @@
               "typeface": "italic",
               "text": " Comer, ou couſa de"
             }
-          ]
+          ],
+          "note": "Cuimono glosses Xocubut as food or something eaten."
         },
         {
           "id": "c1-l025",
@@ -330,7 +341,8 @@
               "typeface": "italic",
               "text": "comer."
             }
-          ]
+          ],
+          "note": "This second comer completes the phrase for a thing to eat."
         },
         {
           "id": "c1-l026",
@@ -343,7 +355,8 @@
               "typeface": "italic",
               "text": " No meo do comer."
             }
-          ]
+          ],
+          "note": "Xocuno vchi situates an event in the course of a meal."
         },
         {
           "id": "c1-l027",
@@ -353,20 +366,22 @@
               "typeface": "italic",
               "text": "i, em quanto ſe come."
             }
-          ]
+          ],
+          "note": "The italic restatement specifies the time while one is eating."
         },
         {
           "id": "c1-l028",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Xocudai. i. Raſſocuno dai."
+              "text": "Xocudai. i, Raſſocuno dai."
             },
             {
               "typeface": "italic",
               "text": " Caſtiçal."
             }
-          ]
+          ],
+          "note": "Dai gives the stand for the candle named by Raſſocu, hence a candlestick."
         },
         {
           "id": "c1-l029",
@@ -379,7 +394,8 @@
               "typeface": "italic",
               "text": " Depois de comer."
             }
-          ]
+          ],
+          "note": "Nochi places this expression after the meal."
         },
         {
           "id": "c1-l030",
@@ -392,17 +408,8 @@
               "typeface": "italic",
               "text": " Tecedeira de ſeda."
             }
-          ]
-        },
-        {
-          "id": "c1-l031",
-          "indent": 1,
-          "runs": [
-            {
-              "typeface": "roman",
-              "text": "[unreadable]"
-            }
-          ]
+          ],
+          "note": "Vori fime denotes a woman who weaves silk."
         },
         {
           "id": "c1-l032",
@@ -412,7 +419,8 @@
               "typeface": "italic",
               "text": "¶ Item, Hũa das duas eſtrelas que chamão"
             }
-          ]
+          ],
+          "note": "The other sense is astronomical, one of a pair of stars."
         },
         {
           "id": "c1-l033",
@@ -424,9 +432,10 @@
             },
             {
               "typeface": "italic",
-              "text": " junto da via lictea, nas quaeo fingẽ"
+              "text": " junto da via lactea, nas quaes fingẽ"
             }
-          ]
+          ],
+          "note": "The upright Tanabata names the stars near the Milky Way. The following verb introduces an account attributed to poets."
         },
         {
           "id": "c1-l034",
@@ -434,9 +443,10 @@
           "runs": [
             {
               "typeface": "italic",
-              "text": "os Poẽtas Chinas que ſe cõuerterão duas tecedei"
+              "text": "os Poëtas Chinas que ſe cõuerterão duas tecedei"
             }
-          ]
+          ],
+          "note": "The account ascribed to Chinese poets concerns two weavers transformed into those stars. Two dots stand over e in Poëtas."
         },
         {
           "id": "c1-l035",
@@ -446,7 +456,8 @@
               "typeface": "italic",
               "text": "ras que eſtauão ſuſpenſas vendo a lũa."
             }
-          ]
+          ],
+          "note": "Ras completes tecedeiras. The weavers are described as absorbed in watching the moon."
         },
         {
           "id": "c1-l036",
@@ -459,20 +470,22 @@
               "typeface": "italic",
               "text": " Antes de comer."
             }
-          ]
+          ],
+          "note": "Mexino maye means before eating, a counterpart to Xocugo."
         },
         {
           "id": "c1-l037",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Xicujen. Tomoxibino maye."
+              "text": "Xocujen. Tomoxibino maye."
             },
             {
               "typeface": "italic",
               "text": " Diante da"
             }
-          ]
+          ],
+          "note": "The same headword now has a spatial meaning, in front of a light."
         },
         {
           "id": "c1-l038",
@@ -482,7 +495,8 @@
               "typeface": "italic",
               "text": "candea."
             }
-          ]
+          ],
+          "note": "Candea supplies the light in front of which something stands."
         },
         {
           "id": "c1-l039",
@@ -495,7 +509,8 @@
               "typeface": "italic",
               "text": " Couſa de comer."
             }
-          ]
+          ],
+          "note": "This Xocuji is simply something to eat."
         },
         {
           "id": "c1-l040",
@@ -508,7 +523,8 @@
               "typeface": "italic",
               "text": " Todos os ſerui-"
             }
-          ]
+          ],
+          "note": "A second Xocuji denotes the full range of duties or services."
         },
         {
           "id": "c1-l041",
@@ -516,9 +532,10 @@
           "runs": [
             {
               "typeface": "italic",
-              "text": "ços qie os criados fazem por mandado dos ſe-"
+              "text": "ços que os criados fazem por mandado dos ſe-"
             }
-          ]
+          ],
+          "note": "Servants perform these duties at someone’s command."
         },
         {
           "id": "c1-l042",
@@ -528,7 +545,8 @@
               "typeface": "italic",
               "text": "nhores."
             }
-          ]
+          ],
+          "note": "Nhores completes ſenhores, the masters giving the orders."
         },
         {
           "id": "c1-l043",
@@ -541,7 +559,8 @@
               "typeface": "italic",
               "text": " Goſto que ſe acha"
             }
-          ]
+          ],
+          "note": "The paraphrase Xocuno agiuai denotes the taste of food."
         },
         {
           "id": "c1-l044",
@@ -559,7 +578,8 @@
               "typeface": "italic",
               "text": " Cou-"
             }
-          ]
+          ],
+          "note": "The example with aru mono applies the noun to something having flavour."
         },
         {
           "id": "c1-l045",
@@ -567,22 +587,24 @@
           "runs": [
             {
               "typeface": "italic",
-              "text": "ſagoſtoſa."
+              "text": "ſa goſtoſa."
             }
-          ]
+          ],
+          "note": "The end of Couſa and the adjective goſtoſa describe a tasty thing."
         },
         {
           "id": "c1-l046",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Xocanicu."
+              "text": "Xocunicu."
             },
             {
               "typeface": "italic",
               "text": " Carne queſe come."
             }
-          ]
+          ],
+          "note": "Meat for eating. Que and ſe are set very close together."
         },
         {
           "id": "c1-l047",
@@ -593,9 +615,10 @@
             },
             {
               "typeface": "italic",
-              "text": " Oficial mecanico."
+              "text": " Official mecanico."
             }
-          ]
+          ],
+          "note": "The person practising one of the mechanical trades is an artisan."
         },
         {
           "id": "c1-l048",
@@ -608,7 +631,8 @@
               "typeface": "italic",
               "text": " Força, & vir-"
             }
-          ]
+          ],
+          "note": "Chicara gives the idea of strength derived from food."
         },
         {
           "id": "c1-l049",
@@ -618,7 +642,8 @@
               "typeface": "italic",
               "text": "tude que dà o comer."
             }
-          ]
+          ],
+          "note": "Tude finishes virtude; it is eating that confers this strength."
         }
       ]
     },
@@ -631,24 +656,8 @@
           "id": "c2-l001",
           "runs": [
             {
-              "typeface": "roman",
-              "text": "X ANT"
-            },
-            {
-              "typeface": "italic",
-              "text": "E"
-            },
-            {
-              "typeface": "roman",
-              "text": "S D"
-            },
-            {
-              "typeface": "italic",
-              "text": "O O. 310"
-            },
-            {
-              "typeface": "roman",
-              "text": "."
+              "typeface": "display",
+              "text": "X ANTES DO O. 310."
             }
           ]
         }
@@ -670,7 +679,8 @@
               "typeface": "italic",
               "text": " O comer muito,"
             }
-          ]
+          ],
+          "note": "Xocuni fuqeru describes excessive indulgence in eating."
         },
         {
           "id": "c2-l003",
@@ -678,13 +688,14 @@
           "runs": [
             {
               "typeface": "italic",
-              "text": "ou fer goloſo, & comilão. ¶"
+              "text": "ou ſer goloſo, & comilão. ¶"
             },
             {
               "typeface": "roman",
               "text": " Xocutanna"
             }
-          ]
+          ],
+          "note": "Two words for gluttony are followed by an example using the adjective in na."
         },
         {
           "id": "c2-l004",
@@ -698,7 +709,8 @@
               "typeface": "italic",
               "text": " Homem que come muito, goloſo, &"
             }
-          ]
+          ],
+          "note": "Fito completes the description of a person who eats excessively."
         },
         {
           "id": "c2-l005",
@@ -708,20 +720,22 @@
               "typeface": "italic",
               "text": "gargantão."
             }
-          ]
+          ],
+          "note": "Gargantão adds another expressive word for a glutton."
         },
         {
           "id": "c2-l006",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Xocuxet. i, xintori."
+              "text": "Xocuxet. i, Xintori."
             },
             {
               "typeface": "italic",
               "text": " Tiſouras de eſpiuitar"
             }
-          ]
+          ],
+          "note": "Xintori names the snuffers used to trim a wick."
         },
         {
           "id": "c2-l007",
@@ -731,7 +745,8 @@
               "typeface": "italic",
               "text": "a candea."
             }
-          ]
+          ],
+          "note": "The candle is the object of eſpiuitar."
         },
         {
           "id": "c2-l008",
@@ -744,7 +759,8 @@
               "typeface": "italic",
               "text": " Immũdicia que ſe acquire por tratar"
             }
-          ]
+          ],
+          "note": "The dictionary begins an account of ritual impurity associated with death."
         },
         {
           "id": "c2-l009",
@@ -754,7 +770,8 @@
               "typeface": "italic",
               "text": "corpo morto, ou comer em caſa do morto, &c."
             }
-          ]
+          ],
+          "note": "The circumstances named include handling a corpse and eating at the deceased’s house."
         },
         {
           "id": "c2-l010",
@@ -764,7 +781,8 @@
               "typeface": "italic",
               "text": "polla qual immundicia ſe não pode ir diante do"
             }
-          ]
+          ],
+          "note": "Polla qual resumes immundicia and introduces a resulting restriction."
         },
         {
           "id": "c2-l011",
@@ -774,7 +792,8 @@
               "typeface": "italic",
               "text": "Cami. ¶ Item, Veſtido particular de que"
             }
-          ]
+          ],
+          "note": "Cami marks the sacred presence in question. Item introduces a special garment."
         },
         {
           "id": "c2-l012",
@@ -784,7 +803,8 @@
               "typeface": "italic",
               "text": "vſão os que tem algum defunto em caſa, & os"
             }
-          ]
+          ],
+          "note": "The wearers include people with a deceased person in their household."
         },
         {
           "id": "c2-l013",
@@ -792,9 +812,10 @@
           "runs": [
             {
               "typeface": "italic",
-              "text": "que vão a caſa do de funto."
+              "text": "que vão a caſa do defunto."
             }
-          ]
+          ],
+          "note": "Those visiting the house of the deceased are included as well."
         },
         {
           "id": "c2-l014",
@@ -805,9 +826,10 @@
             },
             {
               "typeface": "italic",
-              "text": " Homem immundo por esta"
+              "text": " Homem immundo por eſta"
             }
-          ]
+          ],
+          "note": "The noun with no and fito names a person in that state of impurity."
         },
         {
           "id": "c2-l015",
@@ -817,7 +839,8 @@
               "typeface": "italic",
               "text": "cauſa."
             }
-          ]
+          ],
+          "note": "Cauſa refers to the circumstances of the preceding definition."
         },
         {
           "id": "c2-l016",
@@ -830,7 +853,8 @@
               "typeface": "italic",
               "text": " O"
             }
-          ]
+          ],
+          "note": "The Japanese explanation links calling a person and entertaining that guest."
         },
         {
           "id": "c2-l017",
@@ -840,7 +864,8 @@
               "typeface": "italic",
               "text": "chamar alguem a ſua caſa pera o cõuidar, &c."
             }
-          ]
+          ],
+          "note": "The invitation is to one’s own home."
         },
         {
           "id": "c2-l018",
@@ -853,7 +878,8 @@
               "typeface": "italic",
               "text": " Couſa deſordenada, & ſem cõ-"
             }
-          ]
+          ],
+          "note": "Xǒdainai coto describes something disordered or lacking coherence."
         },
         {
           "id": "c2-l019",
@@ -867,7 +893,8 @@
               "typeface": "roman",
               "text": " Xǒdaimo nai fito. i, Yacutaimo"
             }
-          ]
+          ],
+          "note": "Certo completes cõcerto. A parallel expression with Yacutaimo begins after i,."
         },
         {
           "id": "c2-l020",
@@ -879,9 +906,10 @@
             },
             {
               "typeface": "italic",
-              "text": " Homẽ deſconcertado, & ſemordem."
+              "text": " Homẽ deſconcertado, & ſem ordem."
             }
-          ]
+          ],
+          "note": "The closely set naifito closes the equivalent expression for a disorderly person."
         },
         {
           "id": "c2-l021",
@@ -893,13 +921,14 @@
             },
             {
               "typeface": "roman",
-              "text": " Xǒdaimonǒ ſaqeuo nǒda. i,"
+              "text": " Xǒdaimonǒ ſaqeuo nòda. i,"
             },
             {
               "typeface": "italic",
               "text": " Bebeo ſẽ"
             }
-          ]
+          ],
+          "note": "The drinking example shows the adverbial ending nǒ. The mark in nòda slopes down to the right; nôda is possible if the other arm failed to print."
         },
         {
           "id": "c2-l022",
@@ -909,7 +938,8 @@
               "typeface": "italic",
               "text": "termo, & ſem ordem."
             }
-          ]
+          ],
+          "note": "The person drank without restraint or order."
         },
         {
           "id": "c2-l023",
@@ -922,7 +952,8 @@
               "typeface": "italic",
               "text": " Primeiro grao."
             }
-          ]
+          ],
+          "note": "The unaccented headword denotes a first grade or step."
         },
         {
           "id": "c2-l024",
@@ -935,7 +966,8 @@
               "typeface": "italic",
               "text": " Pratica de zombaria,"
             }
-          ]
+          ],
+          "note": "Varai cataru describes joking conversation, distinguished by the long vowel."
         },
         {
           "id": "c2-l025",
@@ -945,7 +977,8 @@
               "typeface": "italic",
               "text": "ou leue."
             }
-          ]
+          ],
+          "note": "Leue adds the sense of light or informal conversation."
         },
         {
           "id": "c2-l026",
@@ -958,7 +991,8 @@
               "typeface": "italic",
               "text": " Eſcreuendo dar, ou"
             }
-          ]
+          ],
+          "note": "Caqi tçutayuru describes passing something on in writing."
         },
         {
           "id": "c2-l027",
@@ -968,7 +1002,8 @@
               "typeface": "italic",
               "text": "entregar a alguem como arte, ou doutrina que"
             }
-          ]
+          ],
+          "note": "An art or doctrine is given as the object of transmission."
         },
         {
           "id": "c2-l028",
@@ -978,20 +1013,22 @@
               "typeface": "italic",
               "text": "ſe enſina por eſcrito."
             }
-          ]
+          ],
+          "note": "Por eſcrito confirms that the teaching is in written form."
         },
         {
           "id": "c2-l029",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Xôden. Curami noboru."
+              "text": "Xôden. Curaini noboru."
             },
             {
               "typeface": "italic",
-              "text": " O ſubir om digni-"
+              "text": " O ſubir em digni-"
             }
-          ]
+          ],
+          "note": "Curai with ni and noboru explains a rise in rank, in contrast to Xoden above."
         },
         {
           "id": "c2-l030",
@@ -1001,7 +1038,8 @@
               "typeface": "italic",
               "text": "dade pella qual pode entrar no paço, ou em ca-"
             }
-          ]
+          ],
+          "note": "The rank gives permission to enter the palace or residence."
         },
         {
           "id": "c2-l031",
@@ -1019,7 +1057,8 @@
               "typeface": "italic",
               "text": " Homem"
             }
-          ]
+          ],
+          "note": "Dairi completes the description of the residence; Xôdenno xu names a person of that rank."
         },
         {
           "id": "c2-l032",
@@ -1027,9 +1066,10 @@
           "runs": [
             {
               "typeface": "italic",
-              "text": "de diguidade que pode entrar no paço."
+              "text": "de dignidade que pode entrar no paço."
             }
-          ]
+          ],
+          "note": "Access to the palace is the distinguishing privilege."
         },
         {
           "id": "c2-l033",
@@ -1042,7 +1082,8 @@
               "typeface": "italic",
               "text": " Todas as artes"
             }
-          ]
+          ],
+          "note": "Moromorono michi, all ways, is interpreted as the arts collectively."
         },
         {
           "id": "c2-l034",
@@ -1052,33 +1093,36 @@
               "typeface": "italic",
               "text": "liberaes."
             }
-          ]
+          ],
+          "note": "Liberaes specifies that these are the liberal arts."
         },
         {
           "id": "c2-l035",
           "runs": [
             {
               "typeface": "roman",
-              "text": "xôdǒ."
+              "text": "Xǒdǒ."
             },
             {
               "typeface": "italic",
               "text": " Todos os Bõzos, a fora os Ienjus."
             }
-          ]
+          ],
+          "note": "The Japanese designation includes the monks apart from those called Ienjus. The left arm of the first mark is very faint."
         },
         {
           "id": "c2-l036",
           "runs": [
             {
               "typeface": "roman",
-              "text": "xô ſo. Yaqeta tçuchi."
+              "text": "Xôdo. Yaqeta tçuchi."
             },
             {
               "typeface": "italic",
               "text": " Lugar queimado, &"
             }
-          ]
+          ],
+          "note": "Yaqeta tçuchi is burnt earth. Only the right stroke of d is strong in the headword."
         },
         {
           "id": "c2-l037",
@@ -1088,20 +1132,22 @@
               "typeface": "italic",
               "text": "deſtruido."
             }
-          ]
+          ],
+          "note": "Deſtruido completes the description of a place laid waste."
         },
         {
           "id": "c2-l038",
           "runs": [
             {
               "typeface": "roman",
-              "text": "xôdô. Voſanai varabe."
+              "text": "Xôdô. Voſanai varabe."
             },
             {
               "typeface": "italic",
               "text": " Minino pequeno."
             }
-          ]
+          ],
+          "note": "The circumflexes distinguish this name for a small child from the preceding forms."
         },
         {
           "id": "c2-l039",
@@ -1114,7 +1160,8 @@
               "typeface": "italic",
               "text": " Todos os a-"
             }
-          ]
+          ],
+          "note": "The paraphrase extends dǒgu to equipment of every kind."
         },
         {
           "id": "c2-l040",
@@ -1124,20 +1171,22 @@
               "typeface": "italic",
               "text": "parelhos, ou inſtrumentos."
             }
-          ]
+          ],
+          "note": "Parelhos joins the preceding a- to give aparelhos, paired with instruments."
         },
         {
           "id": "c2-l041",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Xǒfaru. Matçu caya."
+              "text": "Xôfacu. Matçu caya."
             },
             {
               "typeface": "italic",
               "text": " Pinheiro, & outra"
             }
-          ]
+          ],
+          "note": "Matçu names the pine. The second tree is identified in the rest of the gloss."
         },
         {
           "id": "c2-l042",
@@ -1147,7 +1196,8 @@
               "typeface": "italic",
               "text": "aruore que ſe chama Caya."
             }
-          ]
+          ],
+          "note": "The italic Caya repeats the name used in the Japanese pair."
         },
         {
           "id": "c2-l043",
@@ -1160,7 +1210,8 @@
               "typeface": "italic",
               "text": " Si-"
             }
-          ]
+          ],
+          "note": "Maſaxij and tadaxij are alternatives qualifying fan as genuine."
         },
         {
           "id": "c2-l044",
@@ -1170,14 +1221,15 @@
               "typeface": "italic",
               "text": "nal proprio, e legitimo de cada hum."
             }
-          ]
+          ],
+          "note": "Nal finishes Sinal, the proper and legitimate mark of each individual."
         },
         {
           "id": "c2-l045",
           "runs": [
             {
               "typeface": "roman",
-              "text": "xofen. Moromorono fotori."
+              "text": "Xofen. Moromorono fotori."
             },
             {
               "typeface": "italic",
@@ -1187,7 +1239,8 @@
               "typeface": "roman",
               "text": " Xofenni"
             }
-          ]
+          ],
+          "note": "Moromorono gives a collective sense. The first phrase takes the particle ni."
         },
         {
           "id": "c2-l046",
@@ -1195,37 +1248,33 @@
           "runs": [
             {
               "typeface": "roman",
-              "text": "ſauaru. Xofeni cacaru."
+              "text": "ſauaru. Xofẽni cacaru."
             },
             {
               "typeface": "italic",
-              "text": " Ter cõta comtudo."
+              "text": " Ter cõta com tudo."
             }
-          ]
+          ],
+          "note": "Xofẽni abbreviates the nasal in Xofenni; the paired expressions mean attending to everything."
         },
         {
           "id": "c2-l047",
           "indent": 1,
           "runs": [
             {
+              "typeface": "italic",
+              "text": "¶"
+            },
+            {
               "typeface": "roman",
-              "text": "Xofenni tazzuſauaru."
+              "text": " Xofenni tazzuſauaru."
             },
             {
               "typeface": "italic",
               "text": " O meſmo."
             }
-          ]
-        },
-        {
-          "id": "c2-l048",
-          "indent": 1,
-          "runs": [
-            {
-              "typeface": "italic",
-              "text": "¶"
-            }
-          ]
+          ],
+          "note": "The paragraph mark belongs with this example. O meſmo gives it the sense of the preceding pair."
         },
         {
           "id": "c2-l049",
@@ -1243,43 +1292,39 @@
               "typeface": "italic",
               "text": " A cerca de tudo."
             }
+          ],
+          "note": "The phrase with tçuite means concerning everything, as the phrase A cerca de tudo confirms."
+        }
+      ]
+    },
+    {
+      "id": "signature",
+      "kind": "signature",
+      "label": "Quire signature",
+      "lines": [
+        {
+          "id": "c2-l051",
+          "runs": [
+            {
+              "typeface": "display",
+              "text": "i 2"
+            }
           ]
         }
       ]
     },
     {
-      "id": "bottom-furniture-column-2",
-      "kind": "unclassified_furniture",
-      "label": "Provisional bottom furniture, column 2",
-      "note": "OCR bootstrap retained this material without assigning a final page role.",
+      "id": "catchword",
+      "kind": "catchword",
+      "label": "Catchword",
       "lines": [
         {
           "id": "c2-l050",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Xof"
-            },
-            {
-              "typeface": "italic",
-              "text": "e"
-            },
-            {
-              "typeface": "roman",
-              "text": "ô"
-            },
-            {
-              "typeface": "italic",
-              "text": "."
-            }
-          ]
-        },
-        {
-          "id": "c2-l051",
-          "runs": [
-            {
-              "typeface": "italic",
-              "text": "2"
+              "text": "Xǒfeô.",
+              "placement": "far-right"
             }
           ]
         }

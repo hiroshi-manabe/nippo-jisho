@@ -12,8 +12,8 @@
   "review": {
     "origin": "calamari_v2_machine_provisional",
     "wikisource_used_for_this_trial": false,
-    "physical_lineation_checked": false,
-    "status": "visual_draft"
+    "physical_lineation_checked": true,
+    "status": "context_reviewed"
   },
   "zones": [
     {
@@ -25,20 +25,8 @@
           "id": "c1-l001",
           "runs": [
             {
-              "typeface": "roman",
-              "text": "X AN"
-            },
-            {
-              "typeface": "italic",
-              "text": "PE"
-            },
-            {
-              "typeface": "roman",
-              "text": "SD"
-            },
-            {
-              "typeface": "italic",
-              "text": "O O."
+              "typeface": "display",
+              "text": "X ANTES DO O."
             }
           ]
         }
@@ -48,6 +36,7 @@
       "id": "column-1",
       "kind": "column",
       "label": "Column 1",
+      "note": "Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https://www2.ninjal.ac.jp/textdb_dataset/en/nipp/index.html), NINJAL; Hideyuki Ohshima and Taichi Aida; version 202510; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The transcription and review notes are based on this page’s scan; the index is a lexical aid.",
       "lines": [
         {
           "id": "c1-l002",
@@ -55,9 +44,10 @@
           "runs": [
             {
               "typeface": "italic",
-              "text": "Tambem ſe toma pollo moxão que acode ao"
+              "text": "¶ Tambem ſe toma pollo moxão que acode ao"
             }
-          ]
+          ],
+          "note": "The ¶ Tambe catchword from 311r is completed as Tambem. The previous entry also describes a fly."
         },
         {
           "id": "c1-l003",
@@ -75,7 +65,8 @@
               "typeface": "italic",
               "text": " Grãa."
             }
-          ]
+          ],
+          "note": "The insect is drawn to the smell of wine. The pilcrow introduces scarlet, repeated in the separate Xǒjǒfi entry below."
         },
         {
           "id": "c1-l004",
@@ -88,20 +79,22 @@
               "typeface": "italic",
               "text": " Teſtemunho por eſcrito. S."
             }
-          ]
+          ],
+          "note": "With a circumflex over the first vowel this is written testimony, marked S."
         },
         {
           "id": "c1-l005",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Xojǒ. Qiyoqu qiyoxi."
+              "text": "Xǒjǒ. Qiyoqu qiyoxi."
             },
             {
               "typeface": "italic",
               "text": " Couſa limpa, & pu-"
             }
-          ]
+          ],
+          "note": "Qiyoqu qiyoxi expresses cleanness and purity."
         },
         {
           "id": "c1-l006",
@@ -119,7 +112,8 @@
               "typeface": "italic",
               "text": " Idem."
             }
-          ]
+          ],
+          "note": "Pu-ra completes the pair and qeppacu supplies an equivalent expression."
         },
         {
           "id": "c1-l007",
@@ -132,20 +126,22 @@
               "typeface": "italic",
               "text": " Lugar pequeno."
             }
-          ]
+          ],
+          "note": "The spelling Xôxo, with a second x rather than j, refers to a small place."
         },
         {
           "id": "c1-l008",
           "runs": [
             {
               "typeface": "roman",
-              "text": "xǒjo. Vmaruru tocoro."
+              "text": "Xǒjo. Vmaruru tocoro."
             },
             {
               "typeface": "italic",
               "text": " Lugar do naſcimẽ-"
             }
-          ]
+          ],
+          "note": "Vmaruru tocoro is the place of birth, also found with Vmareta on 311r."
         },
         {
           "id": "c1-l009",
@@ -153,35 +149,38 @@
           "runs": [
             {
               "typeface": "italic",
-              "text": "to, ou pairia."
+              "text": "to, ou patria."
             }
-          ]
+          ],
+          "note": "Naſcimẽ-to is completed before patria, one’s native land."
         },
         {
           "id": "c1-l010",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Xijǒ."
+              "text": "Xojǒ."
             },
             {
               "typeface": "italic",
-              "text": " Carta que ſe eſtreue a alguem."
+              "text": " Carta que ſe eſcreue a alguem."
             }
-          ]
+          ],
+          "note": "Only the second vowel is marked in this word for a letter addressed to someone."
         },
         {
           "id": "c1-l011",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Xǒjôden."
+              "text": "Xôjǒden."
             },
             {
               "typeface": "italic",
-              "text": " Hum cero ceo ſegondo os gen-"
+              "text": " Hum certo ceo ſegundo os gen-"
             }
-          ]
+          ],
+          "note": "The glossary introduces a particular heaven and attributes the description to others."
         },
         {
           "id": "c1-l012",
@@ -189,9 +188,10 @@
           "runs": [
             {
               "typeface": "italic",
-              "text": "cios."
+              "text": "tios."
             }
-          ]
+          ],
+          "note": "Gen-tios completes the source’s designation for those holding this belief."
         },
         {
           "id": "c1-l013",
@@ -202,16 +202,17 @@
             },
             {
               "typeface": "italic",
-              "text": " Crãa, ou eſcurlata."
+              "text": " Grãa, ou eſcarlata."
             }
-          ]
+          ],
+          "note": "Eſcarlata clarifies Grãa as scarlet in the earlier Xǒjǒfi phrase."
         },
         {
           "id": "c1-l014",
           "runs": [
             {
               "typeface": "roman",
-              "text": "xǒjǒqeppacu."
+              "text": "Xǒjǒqeppacu."
             },
             {
               "typeface": "italic",
@@ -221,20 +222,22 @@
               "typeface": "roman",
               "text": " Xǒjǒ."
             }
-          ]
+          ],
+          "note": "The compound is referred back to Xǒjǒ with Qiyoqu qiyoxi, where qeppacu appears separately."
         },
         {
           "id": "c1-l015",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Xoiǒ xexe."
+              "text": "Xǒjǒ xexe."
             },
             {
               "typeface": "italic",
               "text": " Todas as vidas, & naſcimentos,"
             }
-          ]
+          ],
+          "note": "The first mark is faint, but the repeated phrase below supports the two carons. The sense spans all lives and births."
         },
         {
           "id": "c1-l016",
@@ -242,9 +245,10 @@
           "runs": [
             {
               "typeface": "italic",
-              "text": "ſegundo a opinião do Buppò da tranſmigração"
+              "text": "ſegundo a opinião do Buppô da tranſmigração"
             }
-          ]
+          ],
+          "note": "The compiler attributes this account of transmigration to Buppô."
         },
         {
           "id": "c1-l017",
@@ -252,13 +256,14 @@
           "runs": [
             {
               "typeface": "italic",
-              "text": "das alimas. ¶"
+              "text": "das almas. ¶"
             },
             {
               "typeface": "roman",
               "text": " Xǒjǒ xexe catajiqenai."
             }
-          ]
+          ],
+          "note": "Das almas specifies souls before the example expressing gratitude."
         },
         {
           "id": "c1-l018",
@@ -266,9 +271,10 @@
           "runs": [
             {
               "typeface": "italic",
-              "text": "Agradeço vos isto não ſomente agora, mas pe-"
+              "text": "Agradeço vos iſto não ſomente agora, mas pe-"
             }
-          ]
+          ],
+          "note": "The gratitude is explicitly not limited to the present moment."
         },
         {
           "id": "c1-l019",
@@ -276,9 +282,10 @@
           "runs": [
             {
               "typeface": "italic",
-              "text": "ratodos naſcimentos, & vidas que tiuer daqui"
+              "text": "ra todos naſcimentos, & vidas que tiuer daqui"
             }
-          ]
+          ],
+          "note": "Pe-ra extends the thanks to all the speaker’s future births and lives."
         },
         {
           "id": "c1-l020",
@@ -286,9 +293,10 @@
           "runs": [
             {
               "typeface": "italic",
-              "text": "adiante. i. Perpetuamente."
+              "text": "adiante. i, Perpetuamente."
             }
-          ]
+          ],
+          "note": "Daqui adiante is summed up as forever."
         },
         {
           "id": "c1-l021",
@@ -301,7 +309,8 @@
               "typeface": "italic",
               "text": " Receber algũa couſa"
             }
-          ]
+          ],
+          "note": "Vquru tocoro glosses the reception of something."
         },
         {
           "id": "c1-l022",
@@ -311,20 +320,22 @@
               "typeface": "italic",
               "text": "dalguem."
             }
-          ]
+          ],
+          "note": "Dalguem completes the construction by identifying the giver as another person."
         },
         {
           "id": "c1-l023",
           "runs": [
             {
               "typeface": "roman",
-              "text": "xojǔ."
+              "text": "Xojǔ."
             },
             {
               "typeface": "italic",
               "text": " Domeſticos da caſa, & criados que"
             }
-          ]
+          ],
+          "note": "The long final vowel introduces members of a household and its servants."
         },
         {
           "id": "c1-l024",
@@ -332,21 +343,18 @@
           "runs": [
             {
               "typeface": "italic",
-              "text": "eſãio fara da caſa. ¶"
+              "text": "eſtão fora da caſa. ¶"
             },
             {
               "typeface": "roman",
-              "text": " Xoijfiqenzocu."
+              "text": " Xojǔqenzocu."
             },
             {
               "typeface": "italic",
-              "text": " O"
-            },
-            {
-              "typeface": "roman",
-              "text": "-"
+              "text": " O-"
             }
-          ]
+          ],
+          "note": "The definition includes servants outside the house. The longer compound adds qenzocu."
         },
         {
           "id": "c1-l025",
@@ -356,7 +364,8 @@
               "typeface": "italic",
               "text": "meſmo."
             }
-          ]
+          ],
+          "note": "Meſmo completes the indication that the compound has the same meaning."
         },
         {
           "id": "c1-l026",
@@ -369,14 +378,15 @@
               "typeface": "italic",
               "text": " De fronte dalgũa couſa."
             }
-          ]
+          ],
+          "note": "De fronte specifies a position facing something."
         },
         {
           "id": "c1-l027",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Xômei."
+              "text": "Xômen."
             },
             {
               "typeface": "italic",
@@ -390,20 +400,22 @@
               "typeface": "italic",
               "text": " Roſto alegre."
             }
-          ]
+          ],
+          "note": "Varaigauo is the smiling or cheerful face, with Xômen carrying a circumflex."
         },
         {
           "id": "c1-l028",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Xǒmet. lqixini."
+              "text": "Xǒmet. Iqixini."
             },
             {
               "typeface": "italic",
               "text": " O naſcer, & morrer."
             }
-          ]
+          ],
+          "note": "Iqixini pairs birth and death; compare the earlier Xǒji on 311r."
         },
         {
           "id": "c1-l029",
@@ -416,7 +428,8 @@
               "typeface": "italic",
               "text": " Deſtruição, ou"
             }
-          ]
+          ],
+          "note": "Qiye foroburu concerns destruction, with a circumflex distinguishing the headword."
         },
         {
           "id": "c1-l030",
@@ -424,9 +437,10 @@
           "runs": [
             {
               "typeface": "italic",
-              "text": "aſolação."
+              "text": "aſolação,"
             }
-          ]
+          ],
+          "note": "Aſolação adds devastation as another gloss."
         },
         {
           "id": "c1-l031",
@@ -439,7 +453,8 @@
               "typeface": "italic",
               "text": " Subſtancia, ou miolo, ou amago da"
             }
-          ]
+          ],
+          "note": "The sequence moves from substance to the core or inner part."
         },
         {
           "id": "c1-l032",
@@ -449,7 +464,8 @@
               "typeface": "italic",
               "text": "fruita que tem caſca, como da romãa, caſta-"
             }
-          ]
+          ],
+          "note": "Fruit with a rind or shell is illustrated by a pomegranate and a second example."
         },
         {
           "id": "c1-l033",
@@ -459,7 +475,8 @@
               "typeface": "italic",
               "text": "nha, &c."
             }
-          ]
+          ],
+          "note": "Caſta-nha supplies the chestnut."
         },
         {
           "id": "c1-l034",
@@ -472,20 +489,22 @@
               "typeface": "italic",
               "text": " Todos os homens, ou todo o pouo."
             }
-          ]
+          ],
+          "note": "The two collective glosses encompass everyone or the whole populace."
         },
         {
           "id": "c1-l035",
           "runs": [
             {
               "typeface": "roman",
-              "text": "xǒmiǒ."
+              "text": "Xǒmiǒ."
             },
             {
               "typeface": "italic",
               "text": " O louuar cantando, & entoando co-"
             }
-          ]
+          ],
+          "note": "The first of several similar forms is praising through song or intonation."
         },
         {
           "id": "c1-l036",
@@ -495,7 +514,8 @@
               "typeface": "italic",
               "text": "mo os louuores de Deos, & dos Sanctos."
             }
-          ]
+          ],
+          "note": "Co-mo introduces the source’s example of praises of God and the saints."
         },
         {
           "id": "c1-l037",
@@ -506,9 +526,10 @@
             },
             {
               "typeface": "italic",
-              "text": " Inuocar o nome de Deos, & dos Sun-"
+              "text": " Inuocar o nome de Deos, & dos San-"
             }
-          ]
+          ],
+          "note": "The next form describes invoking names rather than singing praises."
         },
         {
           "id": "c1-l038",
@@ -518,7 +539,8 @@
               "typeface": "italic",
               "text": "ctos entoadamente."
             }
-          ]
+          ],
+          "note": "San-ctos completes the pairing with Deos. Entoadamente specifies a chanted invocation."
         },
         {
           "id": "c1-l039",
@@ -531,20 +553,22 @@
               "typeface": "italic",
               "text": " Gèração, ou linhagem."
             }
-          ]
+          ],
+          "note": "Vgi directs the reader to the separate sense of descent or lineage. A grave appears over the first e of Gèração."
         },
         {
           "id": "c1-l040",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Xômǒ."
+              "text": "Xômiǒ."
             },
             {
               "typeface": "italic",
               "text": " Fidalgo pequeno, ou ſenhor de pou-"
             }
-          ]
+          ],
+          "note": "The small i after m distinguishes this lesser noble from the next headword."
         },
         {
           "id": "c1-l041",
@@ -554,20 +578,22 @@
               "typeface": "italic",
               "text": "ca renda."
             }
-          ]
+          ],
+          "note": "Pou-ca renda specifies the lord’s modest income."
         },
         {
           "id": "c1-l042",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Xômǒ. Vmaretçuqino mecua."
+              "text": "Xǒmǒ. Vmaretçuqino mecura."
             },
             {
               "typeface": "italic",
               "text": " Cego de"
             }
-          ]
+          ],
+          "note": "The intervening i is absent in Xǒmǒ. The faint r in mecura is followed by a distinct a."
         },
         {
           "id": "c1-l043",
@@ -577,20 +603,22 @@
               "typeface": "italic",
               "text": "naſcimento."
             }
-          ]
+          ],
+          "note": "De naſcimento completes the phrase for blindness from birth."
         },
         {
           "id": "c1-l044",
           "runs": [
             {
               "typeface": "roman",
-              "text": "xunô. Nozoimu tocoro."
+              "text": "Xomǒ. Nozomu tocoro."
             },
             {
               "typeface": "italic",
               "text": " Deſejo. ¶ Itẽ,"
             }
-          ]
+          ],
+          "note": "Nozomu tocoro defines desire. The pilcrow introduces asking for something."
         },
         {
           "id": "c1-l045",
@@ -604,7 +632,8 @@
               "typeface": "roman",
               "text": " Mǒxi, ſu. l, tçucama-"
             }
-          ]
+          ],
+          "note": "The author forms a request by adding Mǒxi or the alternative beginning tçucama-."
         },
         {
           "id": "c1-l046",
@@ -620,9 +649,10 @@
             },
             {
               "typeface": "roman",
-              "text": " Xomo mǒſu, l, tçuca-"
+              "text": " Xomǒ mǒſu, l, tçuca-"
             }
-          ]
+          ],
+          "note": "Tçucama-tçuri completes the inflection before an example with two alternatives."
         },
         {
           "id": "c1-l047",
@@ -630,13 +660,14 @@
           "runs": [
             {
               "typeface": "roman",
-              "text": "matçuricai cotoga aru."
+              "text": "matçuritai cotoga aru."
             },
             {
               "typeface": "italic",
               "text": " Hà hũa couſa que"
             }
-          ]
+          ],
+          "note": "Tçuca-matçuritai expresses the wish to make a request."
         },
         {
           "id": "c1-l048",
@@ -646,7 +677,8 @@
               "typeface": "italic",
               "text": "queiro pedir."
             }
-          ]
+          ],
+          "note": "The printed queiro pedir closes the example with the speaker’s desire to ask."
         }
       ]
     },
@@ -659,20 +691,8 @@
           "id": "c2-l001",
           "runs": [
             {
-              "typeface": "roman",
-              "text": "X ANT"
-            },
-            {
-              "typeface": "italic",
-              "text": "E"
-            },
-            {
-              "typeface": "roman",
-              "text": "SDD"
-            },
-            {
-              "typeface": "italic",
-              "text": " O."
+              "typeface": "display",
+              "text": "X ANTES DO O."
             }
           ]
         }
@@ -694,7 +714,8 @@
               "typeface": "italic",
               "text": " A primeira pregunta."
             }
-          ]
+          ],
+          "note": "Fajime tô is to ask at the outset. The printed Portuguese has pregunta for the first question."
         },
         {
           "id": "c2-l003",
@@ -705,9 +726,10 @@
             },
             {
               "typeface": "italic",
-              "text": " Eſeritura au-"
+              "text": " Eſcritura au-"
             }
-          ]
+          ],
+          "note": "A circumflex distinguishes this written proof from the preceding question."
         },
         {
           "id": "c2-l004",
@@ -717,7 +739,8 @@
               "typeface": "italic",
               "text": "tentica."
             }
-          ]
+          ],
+          "note": "Au-tentica qualifies the document as authentic."
         },
         {
           "id": "c2-l005",
@@ -730,7 +753,8 @@
               "typeface": "italic",
               "text": " Primeiro grao dos que ſe conuertem"
             }
-          ]
+          ],
+          "note": "The unaccented Xomon returns for the first stage in a process of conversion."
         },
         {
           "id": "c2-l006",
@@ -738,9 +762,10 @@
           "runs": [
             {
               "typeface": "italic",
-              "text": "pera virem a ſer Foto ques."
+              "text": "pera virem a ſer Fotoques."
             }
-          ]
+          ],
+          "note": "Pera marks the goal of becoming Fotoques, set in italics within the Portuguese gloss."
         },
         {
           "id": "c2-l007",
@@ -753,7 +778,8 @@
               "typeface": "italic",
               "text": " Hũs homẽs como feiticeiros, & a-"
             }
-          ]
+          ],
+          "note": "The compiler likens the people called Xǒmonji to practitioners of sorcery."
         },
         {
           "id": "c2-l008",
@@ -761,9 +787,10 @@
           "runs": [
             {
               "typeface": "italic",
-              "text": "deuinhos bailadores, que fazem deprecaçães,"
+              "text": "deuinhos bailadores, que fazem deprecações,"
             }
-          ]
+          ],
+          "note": "A-deuinhos adds diviners who dance. The list of their practices starts with supplications."
         },
         {
           "id": "c2-l009",
@@ -773,7 +800,8 @@
               "typeface": "italic",
               "text": "feitiços, &c."
             }
-          ]
+          ],
+          "note": "Feitiços adds spells to the preceding description."
         },
         {
           "id": "c2-l010",
@@ -784,9 +812,10 @@
             },
             {
               "typeface": "italic",
-              "text": " Eſeritura, cartapacio,"
+              "text": " Eſcritura, cartapacio,"
             }
-          ]
+          ],
+          "note": "Caqimono covers written matter, including a notebook."
         },
         {
           "id": "c2-l011",
@@ -796,24 +825,26 @@
               "typeface": "italic",
               "text": "liuro, &c."
             }
-          ]
+          ],
+          "note": "Liuro extends the list to books."
         },
         {
           "id": "c2-l012",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Xomau."
+              "text": "Xomu."
             },
             {
               "typeface": "italic",
-              "text": " Recolhera nouidade. Vt"
+              "text": " Recolher a nouidade. Vt"
             },
             {
               "typeface": "roman",
               "text": " Xomu"
             }
-          ]
+          ],
+          "note": "Nouidade here means the new crop; the repeated Xomu begins a verb phrase."
         },
         {
           "id": "c2-l013",
@@ -823,7 +854,8 @@
               "typeface": "roman",
               "text": "ſuru."
             }
-          ]
+          ],
+          "note": "The long s begins ſuru, completing the action of collecting the harvest."
         },
         {
           "id": "c2-l014",
@@ -836,7 +868,8 @@
               "typeface": "italic",
               "text": " Dẽtro de hũa parte do reino, ou de cer-"
             }
-          ]
+          ],
+          "note": "Dẽtro locates something inside a region of the realm."
         },
         {
           "id": "c2-l015",
@@ -850,7 +883,8 @@
               "typeface": "roman",
               "text": " Xǒ."
             }
-          ]
+          ],
+          "note": "Cer-ta comarca specifies a district, with the generic name Xǒ set upright."
         },
         {
           "id": "c2-l016",
@@ -863,14 +897,15 @@
               "typeface": "italic",
               "text": " Perigo pequeno."
             }
-          ]
+          ],
+          "note": "The short gloss pairs perigo with pequeno, a minor danger."
         },
         {
           "id": "c2-l017",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Xonen."
+              "text": "Xǒnen."
             },
             {
               "typeface": "italic",
@@ -880,7 +915,8 @@
               "typeface": "roman",
               "text": " Rin-"
             }
-          ]
+          ],
+          "note": "Xǒnen is clarity and soundness of mind. Rin- belongs to an example after the pilcrow."
         },
         {
           "id": "c2-l018",
@@ -892,9 +928,10 @@
             },
             {
               "typeface": "italic",
-              "text": " Morrer em perſeito juizo, &"
+              "text": " Morrer em perfeito juizo, &"
             }
-          ]
+          ],
+          "note": "Rin-jǔ xǒnen describes dying in full possession of one’s faculties."
         },
         {
           "id": "c2-l019",
@@ -904,20 +941,22 @@
               "typeface": "italic",
               "text": "ſem perturbação."
             }
-          ]
+          ],
+          "note": "The final qualifier excludes disturbance or agitation."
         },
         {
           "id": "c2-l020",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Xonen. Moromotono nen."
+              "text": "Xonen. Moromorono nen."
             },
             {
               "typeface": "italic",
               "text": " Todos os penſa-"
             }
-          ]
+          ],
+          "note": "The faint second moro in Moromorono is supported by Todos, referring to thoughts collectively."
         },
         {
           "id": "c2-l021",
@@ -927,20 +966,22 @@
               "typeface": "italic",
               "text": "mentos."
             }
-          ]
+          ],
+          "note": "Penſa-mentos supplies the plural noun echoed by nen."
         },
         {
           "id": "c2-l022",
           "runs": [
             {
               "typeface": "roman",
-              "text": "xonen. Fajimeno nen."
+              "text": "Xonen. Fajimeno nen."
             },
             {
               "typeface": "italic",
-              "text": " Primeiro peſamẽto."
+              "text": " Primeiro pẽſamẽto."
             }
-          ]
+          ],
+          "note": "Fajimeno restricts this second Xonen to the first thought. Both nasal strokes are visible in pẽſamẽto."
         },
         {
           "id": "c2-l023",
@@ -953,7 +994,8 @@
               "typeface": "italic",
               "text": " Annos da mocidade."
             }
-          ]
+          ],
+          "note": "Vacai toxi refers to the years of youth, distinguished from the preceding unmarked Xonen."
         },
         {
           "id": "c2-l024",
@@ -970,7 +1012,8 @@
               "typeface": "roman",
               "text": " Xô-"
             }
-          ]
+          ],
+          "note": "Xônet denotes scorching heat. Vt introduces a phrase that repeats the headword across the line break."
         },
         {
           "id": "c2-l025",
@@ -978,13 +1021,14 @@
           "runs": [
             {
               "typeface": "roman",
-              "text": "net daixǒnemni xemetaruru."
+              "text": "net daixǒnetni xemeraruru."
             },
             {
               "typeface": "italic",
               "text": " Ser atormẽ-"
             }
-          ]
+          ],
+          "note": "The first net closes Xô-net. The caron in daixǒnetni differs from the circumflex above. Xemeraruru is glossed as being tormented."
         },
         {
           "id": "c2-l026",
@@ -992,9 +1036,10 @@
           "runs": [
             {
               "typeface": "italic",
-              "text": "tado com fogo abraſador no inſemo."
+              "text": "tado com fogo abraſador no inferno."
             }
-          ]
+          ],
+          "note": "Atormẽ-tado is followed by the cause and place of the torment: burning fire in hell."
         },
         {
           "id": "c2-l027",
@@ -1005,9 +1050,10 @@
             },
             {
               "typeface": "italic",
-              "text": " Quentura, ou calor do ſol. ¶ Itẽ, Te-"
+              "text": " Quentura, ou calor do ſol. ¶ Itẽ, Fe-"
             }
-          ]
+          ],
+          "note": "The unmarked Xonet is heat from the sun. The word after Itẽ starts with F."
         },
         {
           "id": "c2-l028",
@@ -1017,7 +1063,8 @@
               "typeface": "italic",
               "text": "bre cauſada de quentura do ſol."
             }
-          ]
+          ],
+          "note": "Fe-bre names the fever attributed here to the sun’s heat."
         },
         {
           "id": "c2-l029",
@@ -1028,30 +1075,32 @@
             },
             {
               "typeface": "italic",
-              "text": " potiùs"
+              "text": " potiùs,"
             },
             {
               "typeface": "roman",
-              "text": ", Xogiô."
+              "text": " Xogiô."
             },
             {
               "typeface": "italic",
               "text": " Minina."
             }
-          ]
+          ],
+          "note": "Potiùs prefers the second form for a girl. The circumflex in Xogiô is over the final o here, unlike Xôgio on 310v."
         },
         {
           "id": "c2-l030",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Xonhǔ. Fajumete iru."
+              "text": "Xonhǔ. Fajimete iru."
             },
             {
               "typeface": "italic",
               "text": " O tomar poße da rẽda"
             }
-          ]
+          ],
+          "note": "Fajimete iru introduces a first undertaking, illustrated by coming into possession of revenue."
         },
         {
           "id": "c2-l031",
@@ -1059,9 +1108,10 @@
           "runs": [
             {
               "typeface": "italic",
-              "text": "a primeira vez, ou começar a eſtidar, ou fa-"
+              "text": "a primeira vez, ou começar a eſtudar, ou fa-"
             }
-          ]
+          ],
+          "note": "The phrase a primeira vez qualifies taking possession. Beginning to study supplies another example."
         },
         {
           "id": "c2-l032",
@@ -1071,7 +1121,8 @@
               "typeface": "italic",
               "text": "zer algũa outra couſa a primeira vez."
             }
-          ]
+          ],
+          "note": "Fa-zer broadens the explanation to doing anything else for the first time."
         },
         {
           "id": "c2-l033",
@@ -1084,20 +1135,22 @@
               "typeface": "italic",
               "text": " Minino, ou criança."
             }
-          ]
+          ],
+          "note": "The paired Portuguese words describe a boy or child."
         },
         {
           "id": "c2-l034",
           "runs": [
             {
               "typeface": "roman",
-              "text": "xǒnichi. Naſaxij fi."
+              "text": "Xǒnichi. Maſaxij fi."
             },
             {
               "typeface": "italic",
               "text": " Dia proprio de cada"
             }
-          ]
+          ],
+          "note": "Maſaxij fi denotes the particular day proper to an event."
         },
         {
           "id": "c2-l035",
@@ -1107,7 +1160,8 @@
               "typeface": "italic",
               "text": "couſa, como da feſta, &c."
             }
-          ]
+          ],
+          "note": "A feast day illustrates this precise date."
         },
         {
           "id": "c2-l036",
@@ -1120,7 +1174,8 @@
               "typeface": "italic",
               "text": " Certa dignidade entre os Bõzos."
             }
-          ]
+          ],
+          "note": "Xǒnin is a rank among Buddhist clergy; Bõzos is printed with a nasal stroke."
         },
         {
           "id": "c2-l037",
@@ -1131,22 +1186,24 @@
             },
             {
               "typeface": "italic",
-              "text": " Teſtemuniha."
+              "text": " Teſtemunha."
             }
-          ]
+          ],
+          "note": "A circumflex distinguishes the witness from the preceding title."
         },
         {
           "id": "c2-l038",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Xonin. Moſomorono fto."
+              "text": "Xonin. Moromorono fito."
             },
             {
               "typeface": "italic",
-              "text": " Todos os bomẽs."
+              "text": " Todos os homẽs."
             }
-          ]
+          ],
+          "note": "Moromorono fito matches the collective gloss, all people. The first i in fito is lightly inked."
         },
         {
           "id": "c2-l039",
@@ -1159,20 +1216,22 @@
               "typeface": "italic",
               "text": " Pouca gente."
             }
-          ]
+          ],
+          "note": "The addition of ju brings a different gloss: a small number of people."
         },
         {
           "id": "c2-l040",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Xôqe. l, xǒdô."
+              "text": "Xǒqe. l, xǒdǒ."
             },
             {
               "typeface": "italic",
               "text": " Bonzos de Xingon, &"
             }
-          ]
+          ],
+          "note": "Xǒqe and xǒdǒ name clergy of two schools, starting with Xingon."
         },
         {
           "id": "c2-l041",
@@ -1180,16 +1239,17 @@
           "runs": [
             {
               "typeface": "italic",
-              "text": "Tendaè."
+              "text": "Tendai."
             }
-          ]
+          ],
+          "note": "Tendai completes the pair after the ampersand."
         },
         {
           "id": "c2-l042",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Xôqe. Chijiqi iye."
+              "text": "Xôqe. Chijſaqi iye."
             },
             {
               "typeface": "italic",
@@ -1199,7 +1259,8 @@
               "typeface": "roman",
               "text": " Xô-"
             }
-          ]
+          ],
+          "note": "Chijſaqi iye defines a small house. The pilcrow introduces its use in a phrase."
         },
         {
           "id": "c2-l043",
@@ -1213,7 +1274,8 @@
               "typeface": "italic",
               "text": " Fazer, ou armar caſa"
             }
-          ]
+          ],
+          "note": "Xô-qeuo makes the house the object of camayuru, to build or set up."
         },
         {
           "id": "c2-l044",
@@ -1223,7 +1285,8 @@
               "typeface": "italic",
               "text": "pequena."
             }
-          ]
+          ],
+          "note": "Pequena completes the description of the house in the example."
         },
         {
           "id": "c2-l045",
@@ -1236,7 +1299,8 @@
               "typeface": "italic",
               "text": " Ver claramente."
             }
-          ]
+          ],
+          "note": "Teraxi miru expresses clear sight, with a caron in the first of the paired S. entries."
         },
         {
           "id": "c2-l046",
@@ -1249,7 +1313,8 @@
               "typeface": "italic",
               "text": " Viſta curta. i, O"
             }
-          ]
+          ],
+          "note": "Sucoxi miru limits the scope of vision. The circumflex distinguishes this Xôqen and i, introduces a further explanation."
         },
         {
           "id": "c2-l047",
@@ -1259,7 +1324,8 @@
               "typeface": "italic",
               "text": "entender, & alcançar pouco."
             }
-          ]
+          ],
+          "note": "The gloss extends short sight to limited understanding or comprehension."
         },
         {
           "id": "c2-l048",
@@ -1272,17 +1338,8 @@
               "typeface": "italic",
               "text": " Boa, & recta dou"
             }
-          ]
-        },
-        {
-          "id": "c2-l049",
-          "indent": 1,
-          "runs": [
-            {
-              "typeface": "roman",
-              "text": "Xôqet."
-            }
-          ]
+          ],
+          "note": "Tadaxij voxiye describes sound teaching and supports the indexed Xǒqeô. The worn first o of Xoqeô has no clear caron here. Dou ends without a visible hyphen."
         },
         {
           "id": "c2-l050",
@@ -1291,6 +1348,24 @@
             {
               "typeface": "italic",
               "text": "trina."
+            }
+          ],
+          "note": "Trina completes doutrina on the left of the baseline. The separate Xôqet. at the right anticipates the first entry of Gallica f607."
+        }
+      ]
+    },
+    {
+      "id": "catchword",
+      "kind": "catchword",
+      "label": "Catchword",
+      "lines": [
+        {
+          "id": "c2-l049",
+          "runs": [
+            {
+              "typeface": "roman",
+              "text": "Xôqet.",
+              "placement": "far-right"
             }
           ]
         }
