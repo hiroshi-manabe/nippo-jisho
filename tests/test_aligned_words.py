@@ -28,6 +28,9 @@ const row = {image_width:100,runs:[{text:'T',typeface:'roman'},{text:'er ab',typ
   alignment:[{left:0,width:3},{left:3,width:1},{left:4,width:2},{left:6,width:2},{left:8,width:4},{left:12,width:3}],
   scan_mapping:m};
 let segments = wordSegments(row);
+const marked = wordSegments(row, new Set([1,4]));
+assert.deepStrictEqual(marked.flatMap(s=>s.characters.filter(c=>c.disputed).map(c=>c.character)), ['e','a']);
+assert.deepStrictEqual(marked.map(s=>s.left),segments.map(s=>s.left));
 assert.deepStrictEqual(segments.map(s => s.characters.map(c => c.character).join('')), ['Ter',' ','ab']);
 assert.deepStrictEqual(segments.map(s => [s.left,s.right]), [[0,6],[6,8],[8,15]]);
 assert.deepStrictEqual(segments[0].characters.map(c => c.typeface), ['roman','italic','italic']);

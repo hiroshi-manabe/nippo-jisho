@@ -12,6 +12,24 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class PublicReviewRegressionTests(unittest.TestCase):
+    def test_reading_choices_are_exact_and_display_only(self):
+        from scripts.build_public_review import add_reading_choices
+        line = dict(id='l', text='¶ pẽr- iã aa õ', runs=[])
+        page = dict(page_id='test', zones=[dict(lines=[line])])
+        def add(match, alternative, source=None):
+            add_reading_choices(page, [dict(line='l', source_text=source or line['text'],
+                                            match=match, alternative=alternative)])
+        add('pẽr-', 'par-', 'old')
+        self.assertNotIn('reading_choices', line)
+        with self.assertRaises(ValueError):
+            add('a', 'x')
+        add('pẽr-', 'par-')
+        add('iã', 'ĩa')
+        add('aa', 'aba')
+        add('õ', 'o')
+        self.assertEqual([c['indices'] for c in line['reading_choices']], [[3],[7,8],[10],[13,14]])
+        self.assertEqual(line['text'], '¶ pẽr- iã aa õ')
+
     def test_new_pages_have_explicit_precommit_revisions_only_in_local_validation(self):
         from scripts.build_public_review import git_file_revisions
         with tempfile.TemporaryDirectory() as directory:

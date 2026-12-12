@@ -1294,6 +1294,11 @@ function quickCharacterHTML(character, index, baseIndex, changed, line, proposal
   const classes = ['quick-character'];
   if (action) classes.push('quick-action');
   if (changed || (explicitTypeface && explicitTypeface !== originalTypeface)) classes.push('quick-changed');
+  else if (line.reading_choices && baseIndex !== null) {
+    // Quick edits use UTF-16 offsets; scan positions use code points.
+    const point = Array.from(line.text.slice(0, baseIndex)).length;
+    if (line.reading_choices.some(item => item.indices.includes(point))) classes.push('reading-choice');
+  }
   const restorationAttributes = nasalRestoration ? ` data-nasal-vowel="${escapeHTML(nasalRestoration.vowel)}" data-nasal-consonant="${escapeHTML(nasalRestoration.consonant)}"` : '';
   const attributes = action ? ` role="button" tabindex="0" data-quick-action="${action}" data-index="${index}" data-original="${escapeHTML(original)}"${restorationAttributes}${extraAttributes} title="${escapeHTML(title)}"` : '';
   let output = escapeHTML(character);
@@ -1353,7 +1358,9 @@ function lineHTML(page, line) {
   const tildeWarning = current.includes('*') ? '<span class="review-marker comment-marker">Unresolved tilde marker: edit spelling explicitly</span>' : '';
   const markers = `${tildeWarning}${edit?.machine_suggestion === 'ocr_terminal_hyphen' ? '<span class="review-marker suggestion-marker">OCR: no hyphen</span>' : ''}${edit?.base_changed ? '<span class="review-marker">Base updated</span>' : ''}${edit?.comment_review_needed ? '<span class="review-marker comment-marker">Note needs review</span>' : ''}${edit?.second_opinion ? '<span class="review-marker opinion-marker">Second opinion requested</span>' : ''}${message ? '<span class="review-marker opinion-marker">Message to AI</span>' : ''}`;
   const reference = `${page.view}/${line.id}`;
-  const annotations = `${note ? `<button class="annotation-preview comment-preview" type="button" data-action="edit" title="${escapeHTML(note)}"><span>Comment</span>${escapeHTML(note)}</button>` : ''}${message ? `<button class="annotation-preview message-preview" type="button" data-action="edit" title="${escapeHTML(message)}"><span>Message to AI</span>${escapeHTML(message)}</button>` : ''}`;
+  const choices = (line.reading_choices || []).map(({match, alternative}) =>
+    `<div class="reading-comparison">Check print: <b>${escapeHTML(match)}</b> or <b>${escapeHTML(alternative || 'omitted')}</b>?</div>`).join('');
+  const annotations = `${choices}${note ? `<button class="annotation-preview comment-preview" type="button" data-action="edit" title="${escapeHTML(note)}"><span>Comment</span>${escapeHTML(note)}</button>` : ''}${message ? `<button class="annotation-preview message-preview" type="button" data-action="edit" title="${escapeHTML(message)}"><span>Message to AI</span>${escapeHTML(message)}</button>` : ''}`;
   return `<article class="line-row ${edit ? 'changed' : ''} ${edit?.machine_suggestion ? 'suggested' : ''} ${edit?.base_changed ? 'rebased' : ''}" data-line="${line.id}"><div class="line-head"><code>${line.id}</code><button class="copy-line-reference" type="button" data-copy-line-reference="${escapeHTML(reference)}" title="Copy ${escapeHTML(reference)}" aria-label="Copy full line reference">⧉</button>${copyEntryButton(line)}${markers}<button class="context-toggle" type="button" aria-expanded="false">Show context</button></div><button class="line-crop" type="button" style="aspect-ratio:${line.crop[2]}/${line.crop[3]}" data-crop='${JSON.stringify(line.crop)}' data-context='${JSON.stringify(line.context_crop)}' aria-label="Show context for ${line.id}"><img loading="lazy" data-iiif-page alt="" style="width:${page.width / line.crop[2] * 100}%;transform:translate(${-line.crop[0] / page.width * 100}% ,${-line.crop[1] / page.height * 100}%)"></button><div class="line-text-row" title="Click beside the text for the full editor"><div class="line-transcription"><div class="line-text indent-${line.indent}">${interactiveLineHTML(line, current, edit?.nasal_restorations, edit?.machine_suggestion)}</div>${kanaGuideHTML(line)}</div>${annotations ? `<div class="line-annotations">${annotations}</div>` : ''}</div></article>`;
 }
 

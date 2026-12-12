@@ -20,7 +20,7 @@
     .aligned-scan text{paint-order:stroke fill;stroke:white;stroke-width:1px;stroke-linejoin:round}
   `;document.head.append(css);
   const ns='http://www.w3.org/2000/svg';
-  function wordSegments(row){
+  function wordSegments(row, disputed = new Set()){
     const segments=[];
     let current=null,index=0;
     // Per-character mappings can differ slightly through numerical fitting.
@@ -34,7 +34,7 @@
       if(space||!current||!sameMapping(current.m,m)){
         current={m,left,right,space,characters:[]};segments.push(current);
       }else{current.left=Math.min(current.left,left);current.right=Math.max(current.right,right);}
-      current.characters.push({character,typeface:run.typeface,uncertain:a.kind==='uncertain'});
+      current.characters.push({character,typeface:run.typeface,uncertain:a.kind==='uncertain',disputed:disputed.has(i)});
       if(space)current=null;
     }
     return segments;
@@ -94,9 +94,9 @@
     const asset='assets/alignment/'+id+'.json',version=window.NIPPO_ASSET_VERSION?.assets[asset];
     if(!cache.has(id))cache.set(id,fetch(asset+(version?'?v='+version:'')).then(r=>{if(!r.ok)throw Error(r.status);return r.json();}).catch(()=>null));
     const data=await cache.get(id);if(!data||!list.isConnected||state.currentPage!==page)return;
-    const current=new Map(page.zones.flatMap(z=>z.lines).map(l=>[l.id,l.runs]));
+    const current=new Map(page.zones.flatMap(z=>z.lines).map(l=>[l.id,l]));
     // Reject stale text or typeface snapshots, even if local edits exist.
-    if(data.rows.some(r=>JSON.stringify(current.get(r.id))!==JSON.stringify(r.runs)))return;
+    if(data.rows.some(r=>JSON.stringify(current.get(r.id)?.runs)!==JSON.stringify(r.runs)))return;
     controls(list,data);
     for(const row of data.rows){
       const article=[...list.querySelectorAll('.line-row')].find(a=>a.dataset.line===row.id);
@@ -109,21 +109,23 @@
       if(!article||article.querySelector('.aligned-panel'))continue;
       const panel=document.createElement('div');panel.className='aligned-panel';panel._glyphs=[];const scan=document.createElement('div');scan.className='aligned-scan';panel.append(scan);
       const svg=document.createElementNS(ns,'svg');svg.setAttribute('viewBox',`0 0 ${row.image_width} 48`);svg.setAttribute('aria-hidden','true');const g=document.createElementNS(ns,'g');svg.append(g);scan.append(svg);
-      for(const segment of wordSegments(row)){
+      const disputed=new Set(current.get(row.id).reading_choices?.flatMap(c=>c.indices));
+      for(const segment of wordSegments(row, disputed)){
         const {m,left,right,space,characters}=segment;
         const t=document.createElementNS(ns,'text');
         t.setAttribute('text-anchor',space?'middle':'start');
         t.setAttribute('font-family',space?'Arial,sans-serif':'Georgia,serif');
-        if(space){t.textContent='␣';t.setAttribute('fill','#006bff');}
+        if(space){t.textContent='␣';t.setAttribute('fill','#006bff');if(characters[0].disputed)t.classList.add('reading-choice');}
         else{
           // Normal proportional layout within the word; preserve mixed fonts
           // and uncertainty colors without assigning character positions.
           let span=null,style='';
           for(const item of characters){
-            const nextStyle=item.typeface+':'+item.uncertain;
+            const nextStyle=item.typeface+':'+item.uncertain+':'+item.disputed;
             if(!span||style!==nextStyle){
               span=document.createElementNS(ns,'tspan');style=nextStyle;
               span.setAttribute('font-style',item.typeface==='italic'?'italic':'normal');
+              if(item.disputed)span.classList.add('reading-choice');
               span.setAttribute('fill',item.uncertain?'#c04400':'#006bff');t.append(span);
             }
             span.textContent+=item.character;

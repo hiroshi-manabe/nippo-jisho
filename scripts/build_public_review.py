@@ -13,6 +13,7 @@ import re
 import shutil
 import subprocess
 import unicodedata
+from difflib import SequenceMatcher
 from datetime import datetime, timezone
 from urllib.request import urlopen
 from PIL import Image
@@ -189,6 +190,35 @@ def transcription_version(zones: list[dict]) -> str:
     return content_hash(
         [transcription_line_data(line) for zone in zones for line in zone["lines"]]
     )
+
+
+def add_reading_choices(page: dict, choices: list[dict]) -> None:
+    """Display-only, exact-baseline hints. Offsets count Unicode code points."""
+    lines = {line["id"]: line for zone in page["zones"] for line in zone["lines"]}
+    for choice in choices:
+        line = lines.get(choice["line"])
+        if not line or line["text"] != choice["source_text"]:
+            continue  # Superseded by a correction or relineation.
+        match, alt = choice["match"], choice["alternative"]
+        start = line["text"].find(match)
+        if not match or start < 0 or line["text"].find(match, start + 1) >= 0 or match == alt:
+            raise ValueError(f"Invalid disputed reading at {page['page_id']}/{line['id']}")
+        indices = set()
+        for op, a, b, _, _ in SequenceMatcher(None, match, alt, autojunk=False).get_opcodes():
+            if op == "equal":
+                continue
+            # Anchor insertions to a neighbour; keep combining marks with their base.
+            if a == b:
+                a = max(0, a - 1)
+                b = a + 1
+            while a and unicodedata.combining(match[a]):
+                a -= 1
+            while b < len(match) and unicodedata.combining(match[b]):
+                b += 1
+            indices.update(range(start + a, start + b))
+        line.setdefault("reading_choices", []).append({
+            "match": match, "alternative": alt, "indices": sorted(indices)
+        })
 
 
 def processed_page(
@@ -514,7 +544,10 @@ def main() -> int:
         page['pending_questions'] = [q for q in questions.get(page['page_id'], []) if q.get('status') == 'pending']
         page['review_blocked'] = any(q.get('blocks_editing') for q in page['pending_questions'])
     toggle_pages = load_json(root / "pilot/human-review/typeface-toggle-terms.json")["pages"]
+    choices = load_json(root / "pilot/human-review/reading-choices.json")["pages"]
     for page in pages:
+        if page["page_id"] in choices:
+            add_reading_choices(page, choices[page["page_id"]])
         annotations = toggle_pages.get(page["page_id"], {})
         for zone in page.get("zones", []):
             for line in zone.get("lines", []):

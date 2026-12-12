@@ -23,3 +23,8 @@
 .overview-controls{flex-wrap:wrap}.page-card.overview-target{outline:3px solid var(--accent);outline-offset:3px}
 .copy-entry{padding:.1rem .35rem;color:var(--muted);background:transparent;white-space:nowrap;font:10px ui-sans-serif,system-ui,sans-serif}
 .continuous-text section:has(.copy-entry) .continuous-line{grid-template-columns:8.5rem minmax(0,1fr)}
+.reading-choice,.reading-comparison{color:#862184}
+.reading-choice{fill:currentColor;text-decoration:underline;text-decoration-thickness:.09em;text-underline-offset:.16em}
+.reading-choice .quick-space{border-bottom:2px solid currentColor}
+.reading-comparison{font-size:.8rem;padding:.35rem .55rem;background:#f9effa;border-radius:.32rem;overflow-wrap:anywhere}
+.reading-comparison b{font:600 1rem Georgia,serif;white-space:pre-wrap}

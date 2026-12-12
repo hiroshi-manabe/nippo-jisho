@@ -47,6 +47,15 @@ rerun OCR, or run a language model over every page.
    alternative fits the entry. Ask the human to judge what is printed, not to
    normalize it. Keep the caveat in the line note.
 
+For a genuinely competing reading worth human inspection, keep the best
+transcription in the line and explain the alternative and evidence in its
+English note. Record a display hint in `pilot/human-review/reading-choices.json`
+under the page ID: `line`, exact plain `source_text`, a unique `match` (usually
+the word) and `alternative`. The site marks only the differing characters;
+no edit, acknowledgement or Issue is required. Do not flag every faint mark
+or routine spelling variation. Recheck the hint against the finished note
+and text on pass two; stale hints disappear when the line text changes.
+
 For meaning-changing alternatives (f/ſ, q/g, word identity and morphology),
 linguistic evidence guides reinspection. For arbitrary graphic distinctions
 (s/ſ, accents, spacing, punctuation, terminal hyphens), respect aligned OCR

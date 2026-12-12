@@ -57,6 +57,13 @@ Machine-provisional candidates remain editable because review is their purpose, 
 
 ### Page review
 
+Plum underlining marks a disputed baseline reading in the line and, where
+available, its scan overlay. **Check print** gives the two readings alongside
+the note. This is an invitation to inspect the print, not a pending edit.
+The normal quick actions still apply. Actual edits take precedence in red;
+the overlay stays on the published baseline. Hints are not copied into entry
+text, included in Issue submissions or counted towards review completion.
+
 The page view retains full-page and column context, but the physical line is the primary checking unit. For each line, the scan strip is placed above its transcription, and both use the same practical horizontal extent. This makes the characters in the image and transcription directly comparable from left to right.
 
 The sticky page-navigation bar includes an explicit **← All pages** button. The project title also returns to the overview, but it is not the sole or implicit way out of an individual page.
