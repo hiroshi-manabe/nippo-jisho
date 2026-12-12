@@ -8,7 +8,7 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `c1-l001` | M ANT*E*SD*O* I. |  |
+| `c1-l001` | **M ANTES DO I.** |  |
 
 ## Column 1
 
@@ -16,19 +16,19 @@ Scope: `full_dictionary_text_and_furniture`
 | --- | --- | --- |
 | `c1-l002` | Miacaxi, ſu, aita. *Estar vendo toda anoite* |  |
 | `c1-l003` | &emsp;*algũa couſa.* |  |
-| `c1-l004` | Mague. *Preſente. Vt.* Miagueuo ſuru. |  |
+| `c1-l004` | Miague. *Preſente. Vt,* Miagueuo ſuru. |  |
 | `c1-l005` | &emsp;*Fazer, ou mandar preſentes.* |  |
 | `c1-l006` | Miague, uru, eta. *Olhar pera cima. Vt,* |  |
 | `c1-l007` | &emsp;Meuo miaguru. *Aleuantar os olhos.* |  |
 | `c1-l008` | &emsp;*¶ Item, Ver aleuantando, & louuando a alguẽ.* |  |
 | `c1-l009` | &emsp;*Vt,* Corede ano fitouo miagueta. *Cõ isto* |  |
-| `c1-l010` | &emsp;*cobrei maior conceito da quelle homem.* |  |
+| `c1-l010` | &emsp;*cobrei maior conceito daquelle homem.* |  |
 | `c1-l011` | Miagueno ita. *Fralda dianteira do capacete.* |  |
 | `c1-l012` | Miaguejiua. *Rugas que ſe fazem na teſta.* |  |
 | `c1-l013` | Miai, ǒ, yǒta. *Achar, ou dar com algũa* |  |
 | `c1-l014` | &emsp;*couſa. Vt,* Fitono nuſumi ſuruuo miyǒ- |  |
 | `c1-l015` | &emsp;ta. *Achei hum homẽ com o furto nas mãos.* |  |
-| `c1-l016` | Miaqi, u, aita. *Onſadarſe, ou enfastiar ſe* |  |
+| `c1-l016` | Miaqi, u, aita. *Enfadarſe, ou enfastiarſe* |  |
 | `c1-l017` | &emsp;*de ver. Vt,* Nôuo miaita. *Enfadarſe* |  |
 | `c1-l018` | &emsp;*de ver o auto.* |  |
 | `c1-l019` | Miariqi, u, ijta. *Andar vendo algũa couſa.* |  |
@@ -54,20 +54,19 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l039` | &emsp;*a terra.* |  |
 | `c1-l040` | Miburui. *O ſacudirſe. Vt,* Vma, inu, |  |
 | `c1-l041` | &emsp;miburui ſuru. *O caualo, ou cão ſacodeſe.* |  |
-| `c1-l042` | &emsp;*¶* Miburuixite iyagaru. *Repugnar grã-* |  |
-| `c1-l043` | &emsp;*¶* |  |
-| `c1-l044` | &emsp;*de mente: ainda com o geito do corpo.* |  |
+| `c1-l042` | &emsp;*¶* Miburui xite iyagaru. *Repugnar grã-* |  |
+| `c1-l044` | &emsp;*demente: aindacom o geito do corpo.* |  |
 | `c1-l045` | Micado. *Rey.* |  |
-| `c1-l046` | Micaguiri, u, itta. *Eſcandalizarſe. i. Eſ-* |  |
+| `c1-l046` | Micaguiri, u, itta. *Eſcandalizarſe. i, Eſ-* |  |
 | `c1-l047` | &emsp;*pantarſe, ou estranhar algũa couſa mal feita ẽ* |  |
-| `c1-l048` | &emsp;*alauem de quem ſe tinha outro coneicto.* |  |
-| `c1-l049` | Miãne, uru, eta. *Não poder ver, ou nãolhe* |  |
+| `c1-l048` | &emsp;*alguem de quem ſe tinha outro coneicto.* |  |
+| `c1-l049` | Micane, uru, eta. *Não poder ver, ou nãolhe* |  |
 
 ## Column 2 running header
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `c2-l001` | M ANT*E*S D*O* i. *158* |  |
+| `c2-l001` | **M ANTES DO I. 158.** |  |
 
 ## Column 2
 
@@ -78,9 +77,9 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l004` | Micaqe, uru, eta. *Ver, ou por os lhos em* |  |
 | `c2-l005` | &emsp;*algũa couſa.* |  |
 | `c2-l006` | Micaqe. *Parecer, ou modo de ver, ou repre-* |  |
-| `c2-l007` | &emsp;*ſentarſe algũa couſa à vista. Vt,* Naixǒua |  |
+| `c2-l007` | &emsp;*ſentarſe algũa couſa à vista. Vt,* Naixôua |  |
 | `c2-l008` | &emsp;xiranedomo, mazzu micaqega varui. *Po-* |  |
-| `c2-l009` | &emsp;*ſto que lhe não ſeio interior, o que vejo, ou* |  |
+| `c2-l009` | &emsp;*ſto que lhe não ſei o interior, o que vejo, ou* |  |
 | `c2-l010` | &emsp;*ſe me repreſenta he ruim, ou parece mal.* |  |
 | `c2-l011` | &emsp;*¶* Micaqeno varui fito. *Homem de ruim* |  |
 | `c2-l012` | &emsp;*exemplo, & que eſcandaliza aos outros no q̃* |  |
@@ -96,7 +95,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l022` | &emsp;*xos do caualo.* |  |
 | `c2-l023` | Micazzuqibone. *Idem.* |  |
 | `c2-l024` | Micca. *Ter copula com molher alhea. S.* |  |
-| `c2-l025` | Micafazami. *Terçãas. ¶* Miccafazami- |  |
+| `c2-l025` | Miccafazami. *Terçãas. ¶* Miccafazami- |  |
 | `c2-l026` | &emsp;ni vocoru. *Tremer de terçãas.* |  |
 | `c2-l027` | Miccan. *Laranjas doces de Iapão.* |  |
 | `c2-l028` | Michi. *Caminho. ¶* Michini yuqi yǒ. |  |
@@ -114,18 +113,21 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l040` | &emsp;*Boas leis, & doutrina. Vt,* Cuni michi a- |  |
 | `c2-l041` | &emsp;ru toqimba voconauaru, &c. *Quando o rei* |  |
 | `c2-l042` | &emsp;*no vai bem ordenado conforme às regras politi* |  |
-| `c2-l043` | &emsp;*eas vai bem. ¶* Michini fazzururu. *Sair* |  |
+| `c2-l043` | &emsp;*cas vai bem. ¶* Michini fazzururu. *Sair* |  |
 | `c2-l044` | &emsp;*fora do caminho, ou diſcrepar da razão.* |  |
 | `c2-l045` | Michi, tçuru, ita. *Encher. ¶* Xiuoga |  |
 | `c2-l046` | &emsp;mitçuru. *Encher a marè. ¶* Curani ta- |  |
 | `c2-l047` | &emsp;carauo mitçuru. *Encher o gudão, ou logea* |  |
 | `c2-l048` | &emsp;*de riquezas. ¶* Xemino coyega mimini |  |
 
-## Provisional bottom furniture, column 2
-
-OCR bootstrap retained this material without assigning a final page role.
+## Quire signature
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `c2-l049` | mitçuru. |  |
-| `c2-l050` | *R*T a |  |
+| `c2-l050` | **R r 2** |  |
+
+## Catchword
+
+| Physical line | Main position | Far right |
+| --- | --- | --- |
+| `c2-l049` |  | mitçuru. |
