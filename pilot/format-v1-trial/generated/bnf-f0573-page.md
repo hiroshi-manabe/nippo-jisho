@@ -35,7 +35,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l020` | Xeccan. *Castigo, ou reprehenſão.* |  |
 | `c1-l021` | Xecchin. *Latrinas da parte do Norte. poſto q̃* |  |
 | `c1-l022` | &emsp;*comummente ſe toma por quaes quer.* |  |
-| `c1-l023` | Xecchǔ. l, chǔbunuo coto. *O quebrar, ou* |  |
+| `c1-l023` | Xecchǔ. l, chǔbunno coto. *O quebrar, ou* |  |
 | `c1-l024` | &emsp;*partir pello meo.* i, *Partindo pello meo a diffe-* |  |
 | `c1-l025` | &emsp;*rença, ou contenda concerta ſe. Vt,* Xecchǔ |  |
 | `c1-l026` | &emsp;ſuru. l, xecchǔ xite nauoſu. |  |
@@ -84,7 +84,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l009` | &emsp;*as cantando este liuro, ou ley de Xaca.* |  |
 | `c2-l010` | Xecquat. Coroſu, icaſu. *O matar, & fa-* |  |
 | `c2-l011` | &emsp;*zer viuer. S.* |  |
-| `c2-l012` | Xedo. *Detras das caſas, ou algum lugar eſcu-* |  |
+| `c2-l012` | Xedo. *De tras das caſas, ou algum lugar eſcu-* |  |
 | `c2-l013` | &emsp;*ſo. ¶* Xedomichi. *Caminho eſcuſo que* |  |
 | `c2-l014` | &emsp;*està de tras da caſa. ¶* Xedoguchi. *En-* |  |
 | `c2-l015` | &emsp;*trada eſcuſa que não he polla dianteira da caſa.* |  |

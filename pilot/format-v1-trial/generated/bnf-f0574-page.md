@@ -39,7 +39,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c1-l021` | Xeibo. Toxino cure. *Derradeiro dia do ãno.* |  |
 | `c1-l022` | Xeibocu. l, xeifocu. Nixi, qita. *Poente,* |  |
 | `c1-l023` | &emsp;*& Norte. S.* |  |
-| `c1-l024` | Xeicai. *Prohibição, ou ley.* |  |
+| `c1-l024` | Xeicai. *Prohibição, ouley.* |  |
 | `c1-l025` | Xeichi. Sugureta chiye. *Grande, & eminen-* |  |
 | `c1-l026` | &emsp;*te ſaber de homem virtuoſo, & zeloſo dobem* |  |
 | `c1-l027` | &emsp;*commum.* |  |
@@ -88,7 +88,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c2-l012` | Xeifen. *Couſas do mundo, ou modo de viuer,* |  |
 | `c2-l013` | &emsp;*& tratar no mundo.* |  |
 | `c2-l014` | Xeifit. Xizzucani voſamaru. i, *Couſa pacifi-* |  |
-| `c2-l015` | &emsp;*ca, ou pacificada. ¶* Tenca ima xeifitni |  |
+| `c2-l015` | &emsp;*ca, ou pacificada. ¶* Tenca *i*ma xeifitni |  |
 | `c2-l016` | &emsp;gozaru. *Eſta a Tenca em paz, & quietação.* |  |
 | `c2-l017` | Xeifǒ. *Leis, ou cuſtume do mundo.* |  |
 | `c2-l018` | Xeifǔ. Nixino caje. *Vento do Poente.* |  |
@@ -97,7 +97,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c2-l021` | &emsp;*ou eſtrada de S. Tiago.* |  |
 | `c2-l022` | Xeiga. *Vozes, ou armonia de inſtrumentos* |  |
 | `c2-l023` | &emsp;*muſicos. S.* |  |
-| `c2-l024` | Xeiguet. Qiyoi tçuqi. *Lũa clara, & ſem* |  |
+| `c2-l024` | Xeiguet. *Q*iyoi tçuqi. *Lũa clara, & ſem* |  |
 | `c2-l026` | &emsp;*neuoa. S.* |  |
 | `c2-l027` | Xeiguet Foxi, tçuqi. *Eſtrelas, & lũa.* |  |
 | `c2-l028` | Xeigo. *Peixe de rio aßi chamado.* |  |
