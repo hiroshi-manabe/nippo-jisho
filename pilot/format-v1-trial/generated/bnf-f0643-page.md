@@ -14,11 +14,11 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `c1-l001` | Zzubôxi. *Pintura que moſtra diſtintamente as* |  |
+| `c1-l001` | Zzubôxi. *Pintura que moſtra distintamente as* |  |
 | `c1-l002` | &emsp;*partes do corpo pera aprender a curar.* |  |
 | `c1-l003` | Zzubuto. i, Futçuto. *Adu. Totalmente.* |  |
-| `c1-l004` | &emsp;*Vt,* Zzubuto vomoiqiru. *Eſtar reſoluto* |  |
-| `c1-l005` | &emsp;*em algum parecer.* X. |  |
+| `c1-l004` | &emsp;*Vt,* Zzubuto vomoiqiru. *Estar reſoluto* |  |
+| `c1-l005` | &emsp;*em algum parecer. X.* |  |
 | `c1-l006` | Zzuchǒ. *Cucuruta da cabeça. ¶ Item, Al-* |  |
 | `c1-l007` | &emsp;*to do monte. Vt,* Yamano zzuchǒ. |  |
 | `c1-l008` | Zzucu. *Aço por laurar.* |  |
@@ -35,15 +35,15 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l019` | &emsp;*cios baixos.* |  |
 | `c1-l020` | Zzudazzudani. *Adu. Em pedaçinhos. Vt,* |  |
 | `c1-l021` | &emsp;Zzudazzudani qiru. *Cortar em pedaçinhos:* |  |
-| `c1-l022` | &emsp;*a propria palavra he,* Tçudatçuda. |  |
-| `c1-l023` | Zzufat. i, Camigue. *Cabellos da cabeça.* |  |
+| `c1-l022` | &emsp;*a propria palaura he,* Tçudatçuda. |  |
+| `c1-l023` | Zzufat. i, Camigue. *Cabelos da cabeça.* |  |
 | `c1-l024` | Zzufǔ. *Certa doença da cabeça couſada de frio.* |  |
 | `c1-l025` | &emsp;*¶* Zzufǔga vocotta. *Veo me eſta doença.* |  |
-| `c1-l026` | Zzugani. *Cangrejo que tem cabellos nos pés.* |  |
+| `c1-l026` | Zzugani. *Cangrejo que tem cabelos nos pès.* |  |
 | `c1-l027` | Zzujǒ. Itadaquino uye. *Em cima da cucuruta* |  |
 | `c1-l028` | &emsp;*da cabeça.* |  |
-| `c1-l029` | Zzumen. Caxira, vemote. *Cabeça, &* |  |
-| `c1-l030` | &emsp;*roſto.* |  |
+| `c1-l029` | Zzumen. Caxira, vomote. *Cabeça, &* |  |
+| `c1-l030` | &emsp;*rosto.* |  |
 
 ## Later ownership stamp
 
@@ -60,7 +60,7 @@ A later red library stamp overlaps the last entry in column 1. The dictionary te
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c2-l001` | Zzunai. *Couſa grande, & extraordinaria:* |  |
-| `c2-l002` | &emsp;*palavra não muito polida.* |  |
+| `c2-l002` | &emsp;*palaura não muito polida.* |  |
 | `c2-l003` | Zzundo. *Aduerb. Modo de fazer algũa* |  |
 | `c2-l004` | &emsp;*couſa expeditamente.* |  |
 | `c2-l005` | Zzunburito. *Aduerb. Modo de meterſe* |  |
@@ -71,20 +71,20 @@ A later red library stamp overlaps the last entry in column 1. The dictionary te
 | `c2-l010` | Zzuqin. *Barrete.* |  |
 | `c2-l011` | Zzuqiǒ. *Liuro de anotomia dos fiſicos pe-* |  |
 | `c2-l012` | &emsp;*ra ſaberem as veas, & partes do corpo.* |  |
-| `c2-l013` | Zzurarizzurarito. *Adu. Modo de ir al-* |  |
+| `c2-l013` | Zzurarizzurarito. *Adu. Modo de ir al* |  |
 | `c2-l014` | &emsp;*gũa couſa por diante como obras, &c.* |  |
 | `c2-l015` | &emsp;*¶ Item, Modo de ſe fazer bem, ligeira,* |  |
 | `c2-l016` | &emsp;*& dextramente algũa couſa.* |  |
 | `c2-l017` | Zzuruzzuruna. *Couſas deſiguaes: vſaſe em* |  |
 | `c2-l018` | &emsp;*algũas partes.* |  |
-| `c2-l019` | Zzuſocu. Atama, axi. *Cabeça, & pé.* |  |
+| `c2-l019` | Zzuſocu. Atama, axi. *Cabeça, & pè.* |  |
 | `c2-l020` | Zzuſu. *Certos bacios de pao de grande fun-* |  |
 | `c2-l021` | &emsp;*do vruxados.* |  |
 | `c2-l022` | Zzutçǔ. Caxira itamu. *Dor de cabeça,* |  |
 | `c2-l023` | &emsp;*como enxaqueca.* |  |
 | `c2-l024` | Zzuxi. *Caixinha em que ſe mete o Idolo* |  |
 | `c2-l025` | &emsp;*com ſuas portas que ſe abrem, & fechão.* |  |
-| `c2-l026` | Zzuxi. *Certas trauessas eſtreitas que vão ſa-* |  |
+| `c2-l026` | Zzuxi. *Certas traueſſas eſtreitas que vão ſa-* |  |
 | `c2-l027` | &emsp;*ir à rua larga em algũas cidades.* |  |
 | `c2-l028` | Zzuxo. *Certa dignidade, ou officio em caſa* |  |
 | `c2-l029` | &emsp;*do Dairi.* |  |

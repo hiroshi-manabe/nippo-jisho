@@ -101,7 +101,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c2-l025` | &emsp;*mem de trapaças, & que cõ inuenções, & pa-* |  |
 | `c2-l026` | &emsp;*leadamente toma o alheo.* |  |
 | `c2-l027` | Vronni. *Adu.* |  |
-| `c2-l028` | Vroſóxet. Ame, tçuyu, ximo, yuqi. *Chu* |  |
+| `c2-l028` | Vroſóxet. Ame, tçuyu, ximo, yuqi. *Chu-* |  |
 | `c2-l029` | &emsp;*ua, orualho, geada, & neue.* |  |
 | `c2-l030` | Vrovro. *Aduer. Vt,* Vrouroto ſuru. *Vi-* |  |
 | `c2-l031` | &emsp;*de* Vromeqi, qu. |  |

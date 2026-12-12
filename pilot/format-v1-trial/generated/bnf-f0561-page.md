@@ -20,11 +20,11 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l004` | Vottateno quannin. *Ministros que executão* |  |
 | `c1-l005` | &emsp;*a justiça, ou que leuão os preſos a juſtiçar.* |  |
 | `c1-l006` | Vottçume, uru, eta. *Indo apos alguem que* |  |
-| `c1-l007` | &emsp;*foge tomalo como entre portar.* |  |
+| `c1-l007` | &emsp;*foge tomalo como entre portas.* |  |
 | `c1-l008` | Vottçuqe, uru, eta. *Indo apos alguem che-* |  |
 | `c1-l009` | &emsp;*garſe, ou tomalo.* |  |
 | `c1-l010` | Vottçuqe. l, vottçuqete. *Logo, ouſem* |  |
-| `c1-l011` | &emsp;*tardanço.* |  |
+| `c1-l011` | &emsp;*tardança.* |  |
 | `c1-l012` | Vottçuqi, qu, tçuita. *Alcançar, ou chegar* |  |
 | `c1-l013` | &emsp;*a alguem indo apos elle.* |  |
 | `c1-l014` | Votte. *Depois, ou pera outra vez. Vt,* Vot- |  |
@@ -93,7 +93,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l020` | Vouomi. *P.* i, Vouoi. *Muito ẽ quãtidade.* |  |
 | `c2-l021` | Vouori, ru, otta. *Nacer, ou brotar como er-* |  |
 | `c2-l022` | &emsp;*uas, ou raminhos, ou cornos de animaes, &c.* |  |
-| `c2-l023` | Voxana. l*, potius Anaje. Vẽto Sueſte.* |  |
+| `c2-l023` | Voxana. *l, potius Anaje. Vẽto Sueſte.* |  |
 | `c2-l024` | Voxari, ru, atta. *Verbo ſincopado, de,* Vo- |  |
 | `c2-l025` | &emsp;xeari, u, atta. *Dizer, ou falar. Falando* |  |
 | `c2-l026` | &emsp;*de peßoas ordinarias, ou iguaes.* |  |

@@ -81,7 +81,7 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `c2-l001` | &emsp;*ſeus defuntos, dando tambem eſmolas, por este* |  |
+| `c2-l001` | &emsp;*ſeus defuntos, dando tambem eſmolas por este* |  |
 | `c2-l002` | &emsp;*fim, & fazendo outras obras.* |  |
 | `c2-l003` | Vrabu. *Vnheiro. No Cami,* Tçumabarami. |  |
 | `c2-l004` | Vracaje. *Vento da praya, ou lugar maritimo.* |  |
@@ -122,7 +122,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l039` | &emsp;*res ſem ſolas de couro.* |  |
 | `c2-l040` | Vranoxitçuqe. *Guarnição de ouro da bainha* |  |
 | `c2-l041` | &emsp;*da Catana da parte que ſe roça com o veſtido.* |  |
-| `c2-l042` | Vrara. i, *Brandura, & ſerenidade. Vt,* Vra |  |
+| `c2-l042` | Vrara. *i, Brandura, & ſerenidade. Vt,* Vra |  |
 | `c2-l043` | &emsp;fuqu cajemo vraranite. *O vento que ven* |  |
 | `c2-l044` | &emsp;*ta nos lugares maritimos ſendo brando.* Feiq. |  |
 | `c2-l045` | &emsp;*Lib. 4.* |  |

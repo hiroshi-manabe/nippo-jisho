@@ -39,7 +39,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l023` | &emsp;*nheiro, ou prata.* |  |
 | `c1-l024` | Xacuguiǒ. *Exercicio, & habito acquirido de* |  |
 | `c1-l025` | &emsp;*virtudes, & penitencia.* |  |
-| `c1-l026` | Xacugiǒ. *Hum certo bordão dos* Y*amabuxis* |  |
+| `c1-l026` | Xacugiǒ. *Hum certo bordão dos Yamabuxis* |  |
 | `c1-l027` | &emsp;*que tem na ponta metidas muitas argolas pera* |  |
 | `c1-l028` | &emsp;*ſoarem bulindo com o bordão.* |  |
 | `c1-l029` | Xacujen. Ienuo tçumu. *O ajuntar virtudes,* |  |

@@ -94,7 +94,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c2-l008` | &emsp;*ficial que as faz.* |  |
 | `c2-l009` | Vtçubuqi, qu, buita. *Estar de bruços.* |  |
 | `c2-l010` | Vtçubuxi. *O eſtar de bruços. Vt,* Vtçubu- |  |
-| `c2-l011` | &emsp;xini tauoruru. l, maroburo. *Cair de bru-* |  |
+| `c2-l011` | &emsp;xini tauoruru. l, marobu. *Cair de bru-* |  |
 | `c2-l012` | &emsp;*ços. ¶* Vtçubuxini naru. *Estar incli-* |  |
 | `c2-l013` | &emsp;*nado com a cabeça pera baixo, ou de bruços.* |  |
 | `c2-l014` | Vtçucuxij. *Couſa fermoſa.* |  |
@@ -102,7 +102,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c2-l016` | &emsp;Vtçucuxǔ. *Adu. ¶ Item, Lim-* |  |
 | `c2-l017` | &emsp;*pamente. Vt,* Vtçucuxǔ fateta. *Aca-* |  |
 | `c2-l018` | &emsp;*bouſe de todo, & limpamente. ¶* Necoga |  |
-| `c2-l019` | &emsp;vtçucuxǔ cǔta. *O gato comeo tudo lim* |  |
+| `c2-l019` | &emsp;vtçucuxǔ cǔta. *O gato comeo tudo lim-* |  |
 | `c2-l020` | &emsp;*pamente.* |  |
 | `c2-l021` | Vtçugui. *Aruore aßi chamada.* |  |
 | `c2-l022` | Vtçuqe, uru, eta. *Estar a couſa ôca por dentro* |  |
@@ -112,11 +112,11 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c2-l026` | &emsp;ſu. *Dizer, ou fazer grandes paruoices.* |  |
 | `c2-l027` | &emsp;*¶* Vtçuqemono. *Paruo.* |  |
 | `c2-l028` | Vtçuri, ru, utta. *Mudarſe, ou paßarſe de* |  |
-| `c2-l029` | &emsp;*hũa parte a outra. ¶* Toqiga vtçuru. *Paſ* |  |
+| `c2-l029` | &emsp;*hũa parte a outra. ¶* Toqiga vtçuru. *Paſ-* |  |
 | `c2-l030` | &emsp;*ſarſe a hora, ou tempo. ¶* Tçuqi, figa |  |
 | `c2-l031` | &emsp;vtçutta. *Paßou ja muito tempo. ¶* Ya- |  |
 | `c2-l032` | &emsp;maiga vtçuru. *Pegarſe algũa doença de hũ* |  |
-| `c2-l033` | &emsp;*noutro. ¶* Cocoroga fitoni vtçuru. *Aſ-* |  |
+| `c2-l033` | &emsp;*noutro. ¶* Cocoroga fitoni vtçuru. *Af-* |  |
 | `c2-l034` | &emsp;*feiçoarſe a alguem. ¶* Tçuqi nadono ca- |  |
 | `c2-l035` | &emsp;gue mizzuni vtçuru. *Repreſentarſe na-* |  |
 | `c2-l036` | &emsp;*goa a ſombra da lũa, ou de outra couſa.* |  |

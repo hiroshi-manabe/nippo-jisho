@@ -111,7 +111,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l026` | &emsp;*os outros com amor, & reuerencia.* |  |
 | `c2-l027` | &emsp;Vyavyaxiſa. |  |
 | `c2-l028` | &emsp;Vyavyaxǔ. |  |
-| `c2-l029` | Vye. l, vyeſama. *Senhor ſupremo, como* |  |
+| `c2-l029` | Vye. i, vyeſama. *Senhor ſupremo, como* |  |
 | `c2-l030` | &emsp;*Rey, Cubǒ, &c.* |  |
 | `c2-l031` | Vye. *Encima, ou parte de cima.* |  |
 | `c2-l032` | Vye, yuru, eta. *Plantar, ou deſpor. ¶* Ta- |  |

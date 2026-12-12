@@ -30,10 +30,10 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l014` | Vôxenadamerare, ruru, eta. *Aplacar com* |  |
 | `c1-l015` | &emsp;*palauras.* |  |
 | `c1-l016` | Vôxenaſare, ruru, eta. *Dizer poßoa hõrada.* |  |
-| `c1-l017` | Vôxenoberare, ruru, eta. *Dizer difuſamẽ-* |  |
+| `c1-l017` | Vôxenoberare, ruru; eta. *Dizer difuſamẽ-* |  |
 | `c1-l018` | &emsp;*te. Item, Dilatar algũa couſa como diuida,* |  |
 | `c1-l019` | &emsp;*&c. pello que diz algũa peßoa honrada. Vt,* |  |
-| `c1-l020` | &emsp;Xiacuxenuo vôxenoberareta. *Fez eſperar* |  |
+| `c1-l020` | &emsp;Xacuxenuo vôxenoberareta. *Fez eſperar* |  |
 | `c1-l021` | &emsp;*cõſua interceſſão cõ a diuida, ou paga de di-* |  |
 | `c1-l022` | &emsp;*nheiro.* |  |
 | `c1-l023` | Vôxerare, ruru, eta. *Falar peßoa honrada.* |  |
@@ -90,7 +90,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l016` | Voxicacari, u, atta. *Acometer, ou dar nos* |  |
 | `c2-l017` | &emsp;*inimigos, fortaleza, &c. ¶ Permet.* Vo- |  |
 | `c2-l018` | &emsp;xi cacatte mǒſu. *Acometer a alguem pe-* |  |
-| `c2-l019` | &emsp;*ra lhe falar liuremente ſem ter deuer como* |  |
+| `c2-l019` | &emsp;*ra lhe falar liuremente ſem ter deuer com o* |  |
 | `c2-l020` | &emsp;*que lhe dizem, ou que eſpere, ou que não pode* |  |
 | `c2-l021` | &emsp;*ſer, &c.* |  |
 | `c2-l022` | Voxicaqe, ru, eta. *Dar ſobre alguem, ou ſobre* |  |
@@ -118,12 +118,12 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l044` | Voxicudaxi, ſu, aita. *Abaixar com força,* |  |
 | `c2-l045` | &emsp;*ou empuxando com as mãos, &c.* |  |
 | `c2-l046` | Voxicutçurogue, uru, eta. *Virar a Catana* |  |
-| `c2-l047` | &emsp;*na cinta de maneira que este larga pera ſe po-* |  |
+| `c2-l047` | &emsp;*na cinta de maneira que estè larga pera ſe po-* |  |
 
 ## Printed catchword
 
-The isolated bottom-right words continue the divided po- in the preceding body line. The tight gutter makes any mark after ar uncertain; no extra letters or hyphen are supplied. The next supplied scan is not the immediately following leaf.
+The isolated fragment anticipates der arrancar at the top of the Bodleian supplement 286r. The small mark after ar before the rule resembles the division sign after po- above it.
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `u2b-l001` |  | *der ar* |
+| `u2b-l001` |  | *der ar-* |

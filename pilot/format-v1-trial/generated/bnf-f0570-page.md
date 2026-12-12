@@ -59,7 +59,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l032` | &emsp;*encuberto, & ſem ſe ſaber de ſuas boas par-* |  |
 | `c1-l033` | &emsp;*tes, &c.* |  |
 | `c1-l034` | Vzzuqi. *Quarta lũa, ou mes de Iapão.* |  |
-| `c1-l035` | Vzzuqi, u, uita. *Latejar como inbaço, ou* |  |
+| `c1-l035` | Vzzuqi, u, uita. *Latejar como inchaço, ou* |  |
 | `c1-l036` | &emsp;*ferida, &c.* |  |
 | `c1-l037` | Vzzuqifibiraqi, u, aita. *Eſcozer, & late-* |  |
 | `c1-l038` | &emsp;*jar com dor.* |  |
