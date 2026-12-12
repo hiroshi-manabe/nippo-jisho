@@ -29,7 +29,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l013` | Voqi. *Braſas. ¶* Voqiuo caqu. *To-* |  |
 | `c1-l014` | &emsp;*mar braſas pera leuar a outra parte.* |  |
 | `c1-l015` | Voqi. *Pego do mar, ou mar alto.* |  |
-| `c1-l016` | Voqi, qu, oita. *Por, ou deixar. ¶* Ta- |  |
+| `c1-l016` | Voqi, qu, oita. *Por, ou deixar. ¶ T*a- |  |
 | `c1-l017` | &emsp;dateuo vocanu fito. *Homem que nunca* |  |
 | `c1-l018` | &emsp;*està ocioſo. ¶* Tada cuchiuo vocanu fi- |  |
 | `c1-l019` | &emsp;to. *Homem que ſempre fala, & diz im-* |  |
@@ -91,7 +91,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l017` | Vôqij. *Couſa grande.* |  |
 | `c2-l018` | &emsp;Vôqiſa. |  |
 | `c2-l019` | &emsp;Vôqiǔ. |  |
-| `c2-l020` | Voqimite, tçuru, eta. *Acabarde por al-* |  |
+| `c2-l020` | Voqimite, tçuru, eta. *Acabar de por al-* |  |
 | `c2-l021` | &emsp;*gũa couſa.* |  |
 | `c2-l022` | Voqina. *Homem velho.* |  |
 | `c2-l023` | Vôqina. *Couſa grande.* |  |
@@ -113,7 +113,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l039` | Vǒrai. Yuqi qitaru. *O ir, & vir. ¶ Itẽ,* |  |
 | `c2-l040` | &emsp;*Certos liuros feitos em Iapão.* |  |
 | `c2-l041` | Voraxi, ſu, aita. *Quebrar por deſastre, ou* |  |
-| `c2-l042` | &emsp;*ſem querer. ¶* Fariuo voraita. *Quebrei* |  |
+| `c2-l042` | &emsp;*ſem querer. ¶* Fariuo v*o*raita. *Quebrei* |  |
 | `c2-l043` | &emsp;*a agulha.* |  |
 | `c2-l044` | Vore, ruru, eta. *Quebrarſe pao, cana, ou* |  |
 | `c2-l045` | &emsp;*outras couſas compridas. ¶ Per met.* Dǒ- |  |

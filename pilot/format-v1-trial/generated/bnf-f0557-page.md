@@ -35,7 +35,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l019` | &emsp;*Deſembarcarſe. ¶* Chaga yô voruru. *Cair* |  |
 | `c1-l020` | &emsp;*bem o Cha moido da mò em baixo que he ſinal de* |  |
 | `c1-l021` | &emsp;*ſer bom o Chauſu.* |  |
-| `c1-l022` | Vori. *Pe, ou borra, & fezes de qualquer liquor.* |  |
+| `c1-l022` | Vori. *Pè, ou borra, & fezes de qualquer liquor.* |  |
 | `c1-l023` | Vori. *Meſa feita de pao com pes, & borda alta* |  |
 | `c1-l024` | &emsp;*em que metem fruita, ou couſas de comer.* |  |
 | `c1-l025` | Voriai, ǒ, ǒta. *Acertar de ſe achar em* |  |
@@ -60,7 +60,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l044` | &emsp;*em cada mão os ramos que quebrarão de folhas* |  |
 | `c1-l045` | &emsp;*vermelhas que ha no Outono.* |  |
 | `c1-l046` | Voricuchi. *Lugar, ou entrada por onde ſe ſa-* |  |
-| `c1-l047` | &emsp;*ye, ouſe dece.* |  |
+| `c1-l047` | &emsp;*ye, ou ſe dece.* |  |
 
 ## Column 2 running header
 
@@ -116,7 +116,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l036` | Voritachi, tçu, atta. *Cair em pè, ou decer* |  |
 | `c2-l037` | &emsp;*do caualo ficando em pè.* |  |
 | `c2-l038` | Voritate, tçuru, eta. *Tecer, ou acabar de* |  |
-| `c2-l039` | &emsp;*tecer. Vt,* Qinguinno itode voritateta |  |
+| `c2-l039` | &emsp;*tecer. Vt, Q*inguinno itode voritateta |  |
 | `c2-l040` | &emsp;qinran. *Peça tecida com fio de ouro, & pra-* |  |
 | `c2-l041` | &emsp;*ta. i, Brocado. ¶* Xǒjibeǒbuno foneuo |  |
 | `c2-l042` | &emsp;voritatçuru. *Fazer a armação da porta de* |  |
@@ -124,7 +124,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l044` | Voritçucuxi, ſu, ita. *Laurar, ou tecer de muitas,* |  |
 | `c2-l045` | &emsp;*& varias layas, ou tecer a tè o cabo perfeitamẽ* |  |
 | `c2-l046` | &emsp;*te. Vt,* Iroirono quachôuo voritçucuxitaru |  |
-| `c2-l047` | &emsp;cara vorimonono ixǒuo qite. *Tendo veſtido* |  |
+| `c2-l047` | &emsp;cara vorimo*n*ono ixǒuo qite. *Tendo veſtido* |  |
 
 ## Printed signature
 
