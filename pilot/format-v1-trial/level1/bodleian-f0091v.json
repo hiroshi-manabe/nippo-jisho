@@ -12,8 +12,8 @@
   "review": {
     "origin": "calamari_v2_machine_provisional",
     "wikisource_used_for_this_trial": false,
-    "physical_lineation_checked": false,
-    "status": "visual_draft"
+    "physical_lineation_checked": true,
+    "status": "context_reviewed"
   },
   "zones": [
     {
@@ -25,28 +25,8 @@
           "id": "c1-l001",
           "runs": [
             {
-              "typeface": "roman",
-              "text": "FANT"
-            },
-            {
-              "typeface": "italic",
-              "text": "E"
-            },
-            {
-              "typeface": "roman",
-              "text": "S D"
-            },
-            {
-              "typeface": "italic",
-              "text": "O"
-            },
-            {
-              "typeface": "roman",
-              "text": " i"
-            },
-            {
-              "typeface": "italic",
-              "text": "."
+              "typeface": "display",
+              "text": "F ANTES DO I."
             }
           ]
         }
@@ -61,10 +41,15 @@
           "id": "c1-l002",
           "runs": [
             {
+              "typeface": "roman",
+              "text": "Fino de."
+            },
+            {
               "typeface": "italic",
-              "text": "rino de. O ſair do ſol polamanhaã."
+              "text": " O ſair do ſol polamanhaã."
             }
-          ]
+          ],
+          "note": "Fino de is sunrise; the opening F is worn but supported by Fino- on 91r. The morning phrase here looks like polamanhaã."
         },
         {
           "id": "c1-l003",
@@ -77,7 +62,8 @@
               "typeface": "italic",
               "text": " Letras eſculpidas em pedra pera"
             }
-          ]
+          ],
+          "note": "Fino mon means lettering carved in stone. Compare the shorter Fimon on 90v."
         },
         {
           "id": "c1-l004",
@@ -85,9 +71,10 @@
           "runs": [
             {
               "typeface": "italic",
-              "text": "memòria, como epitaphio."
+              "text": "memoria, como epitaphio."
             }
-          ]
+          ],
+          "note": "Memoria and epitaphio identify the commemorative use of that inscription."
         },
         {
           "id": "c1-l005",
@@ -100,7 +87,8 @@
               "typeface": "italic",
               "text": " Não comer por voto, ou"
             }
-          ]
+          ],
+          "note": "Fino monodachi is abstention by vow. The specific prohibition follows."
         },
         {
           "id": "c1-l006",
@@ -114,7 +102,8 @@
               "typeface": "roman",
               "text": " Fi"
             }
-          ]
+          ],
+          "note": "Neither boiled nor roasted food is eaten. The final Fi stands without a clear dash."
         },
         {
           "id": "c1-l007",
@@ -124,7 +113,8 @@
               "typeface": "roman",
               "text": "no monouo tatçu, l, fino monodachiuo"
             }
-          ]
+          ],
+          "note": "No monouo tatçu describes giving up food prepared with fire, with an alternative using monodachi."
         },
         {
           "id": "c1-l008",
@@ -138,7 +128,8 @@
               "typeface": "italic",
               "text": " Idem."
             }
-          ]
+          ],
+          "note": "The final ſuru completes the alternative verbal expression; Idem refers back to abstention."
         },
         {
           "id": "c1-l009",
@@ -149,17 +140,10 @@
             },
             {
               "typeface": "italic",
-              "text": " Hũa certa festa que ſe faz em"
-            },
-            {
-              "typeface": "roman",
-              "text": " Y"
-            },
-            {
-              "typeface": "italic",
-              "text": "a-"
+              "text": " Hũa certa festa que ſe faz em Ya-"
             }
-          ]
+          ],
+          "note": "Fino fô names a festival. Ya- starts its place name, not the Portuguese preposition."
         },
         {
           "id": "c1-l010",
@@ -169,7 +153,8 @@
               "typeface": "italic",
               "text": "uata a Fachiman."
             }
-          ]
+          ],
+          "note": "Ya-uata and Fachiman give the place and deity in the Portuguese explanation."
         },
         {
           "id": "c1-l011",
@@ -182,7 +167,8 @@
               "typeface": "italic",
               "text": " Palaura de que vſão os que contão os"
             }
-          ]
+          ],
+          "note": "Finoto belongs to the vocabulary of calendar reckoning, not ordinary counting."
         },
         {
           "id": "c1-l012",
@@ -190,9 +176,10 @@
           "runs": [
             {
               "typeface": "italic",
-              "text": "dias ſegũdo o reportorio de lapão."
+              "text": "dias ſegũdo o reportorio de Iapão."
             }
-          ]
+          ],
+          "note": "Days are counted according to the Japanese calendar, explaining who uses the term."
         },
         {
           "id": "c1-l013",
@@ -205,7 +192,8 @@
               "typeface": "italic",
               "text": " Idem."
             }
-          ]
+          ],
+          "note": "Finoye has the same calendrical use, not necessarily the same day value."
         },
         {
           "id": "c1-l014",
@@ -218,20 +206,22 @@
               "typeface": "italic",
               "text": " Estamago."
             }
-          ]
+          ],
+          "note": "Finozǒ has a fine caron. The Portuguese identifies the organ as the stomach."
         },
         {
           "id": "c1-l015",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Finpot. Ienxǔni aſu mondǒ."
+              "text": "Finpot. Ienxǔni aru mondǒ."
             },
             {
               "typeface": "italic",
               "text": " Certa diſpu-"
             }
-          ]
+          ],
+          "note": "Finpot is an exchange of questions and answers in the Zen school; aru is faint but fits mondǒ."
         },
         {
           "id": "c1-l016",
@@ -239,9 +229,10 @@
           "runs": [
             {
               "typeface": "italic",
-              "text": "ta entre os Ienxùs em que argumentdo, & exa-"
+              "text": "ta entre os Ienxùs em que argumentão, & exa-"
             }
-          ]
+          ],
+          "note": "The members of the school argue and examine people. The end of argumentão is heavily uneven."
         },
         {
           "id": "c1-l017",
@@ -251,20 +242,22 @@
               "typeface": "italic",
               "text": "minão a algũs."
             }
-          ]
+          ],
+          "note": "Minão completes examinão; algũs is the group being examined."
         },
         {
           "id": "c1-l018",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Finpotdo."
+              "text": "Finpotdǒ."
             },
             {
               "typeface": "italic",
-              "text": " Lugar onde ſe faz eſta ciſputa,"
+              "text": " Lugar onde ſe faz eſta diſputa,"
             }
-          ]
+          ],
+          "note": "Finpotdǒ names the place of that debate. The mark on final o is just perceptible above the bowl."
         },
         {
           "id": "c1-l019",
@@ -274,7 +267,8 @@
               "typeface": "italic",
               "text": "ou acto."
             }
-          ]
+          ],
+          "note": "Acto offers a second description of the disputation just mentioned."
         },
         {
           "id": "c1-l020",
@@ -285,22 +279,24 @@
             },
             {
               "typeface": "italic",
-              "text": " Fobre."
+              "text": " Pobre."
             }
-          ]
+          ],
+          "note": "The top of the initial in Pobre survives more clearly than its bowl. Poverty continues into several adjacent entries."
         },
         {
           "id": "c1-l021",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Finpucu. Madoxij, ſauai."
+              "text": "Finpucu. Madoxij, ſaiuai."
             },
             {
               "typeface": "italic",
-              "text": " Tobreza, &"
+              "text": " Pobreza, &"
             }
-          ]
+          ],
+          "note": "Finpucu pairs poverty and good fortune. Compare the repeated spelling Madoxij in Finqen."
         },
         {
           "id": "c1-l022",
@@ -310,7 +306,8 @@
               "typeface": "italic",
               "text": "proſperidade."
             }
-          ]
+          ],
+          "note": "Proſperidade supplies the contrasting side of the pair."
         },
         {
           "id": "c1-l023",
@@ -323,7 +320,8 @@
               "typeface": "italic",
               "text": " Pobreza &"
             }
-          ]
+          ],
+          "note": "Finqen combines poverty with humility. Fericudari describes humbling oneself."
         },
         {
           "id": "c1-l024",
@@ -333,20 +331,22 @@
               "typeface": "italic",
               "text": "humildade."
             }
-          ]
+          ],
+          "note": "Humildade corresponds to the second Japanese element, not to Madoxij."
         },
         {
           "id": "c1-l025",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Finqiǔ. Mazzuxûi qitamaru."
+              "text": "Finqiǔ. Mazzuxij qiuamaru."
             },
             {
               "typeface": "italic",
               "text": " Summa po-"
             }
-          ]
+          ],
+          "note": "Finqiǔ is extreme poverty; the worn qiuamaru is clearer at Fin on 91r."
         },
         {
           "id": "c1-l026",
@@ -356,20 +356,22 @@
               "typeface": "italic",
               "text": "breza."
             }
-          ]
+          ],
+          "note": "Breza closes the short Portuguese gloss begun with Summa po-."
         },
         {
           "id": "c1-l027",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Finracu. Madoxi xite terqximu."
+              "text": "Finracu. Madoxǔ xite tanoximu."
             },
             {
               "typeface": "italic",
-              "text": " Peſcan-"
+              "text": " Deſcan-"
             }
-          ]
+          ],
+          "note": "Madoxǔ xite tanoximu expresses enjoyment despite poverty; the middle of tanoximu is lightly inked."
         },
         {
           "id": "c1-l028",
@@ -383,7 +385,8 @@
               "typeface": "roman",
               "text": " Finracuni cu-"
             }
-          ]
+          ],
+          "note": "Deſcanſo refers to the ease that poverty gives. The example adds the adverbial ni."
         },
         {
           "id": "c1-l029",
@@ -397,7 +400,8 @@
               "typeface": "italic",
               "text": " Paßar cõ pobreza quieta, & pacifica."
             }
-          ]
+          ],
+          "note": "Cu-raſu describes living quietly and peacefully in poverty."
         },
         {
           "id": "c1-l030",
@@ -412,23 +416,14 @@
             },
             {
               "typeface": "roman",
-              "text": " Fimracuna xindai."
+              "text": " Finracuna xindai."
             },
             {
               "typeface": "italic",
               "text": " Vida"
             }
-          ]
-        },
-        {
-          "id": "c1-l031",
-          "indent": 1,
-          "runs": [
-            {
-              "typeface": "italic",
-              "text": "pecie."
-            }
-          ]
+          ],
+          "note": "Finracuna modifies xindai. The second n cluster is worn, but the repeated adjective clarifies it."
         },
         {
           "id": "c1-l032",
@@ -437,8 +432,21 @@
             {
               "typeface": "italic",
               "text": "pobre, & deſcanſada."
+            },
+            {
+              "typeface": "italic",
+              "text": " (",
+              "span_id": "mark",
+              "placement": "far-right"
+            },
+            {
+              "typeface": "italic",
+              "text": "pecie.",
+              "span_id": "word",
+              "placement": "far-right"
             }
-          ]
+          ],
+          "note": "Pobre and deſcanſada describe Vida. At the far right (pecie belongs with eſ at the end of the next line."
         },
         {
           "id": "c1-l033",
@@ -451,16 +459,18 @@
               "typeface": "italic",
               "text": " Couſa da meſma laya ou eſ"
             }
-          ]
+          ],
+          "note": "Finrui is dôrui, the same kind. The end of eſpecie is displaced to the preceding row."
         },
         {
           "id": "c1-l034",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Finſô. Macoxij fijiri. i, Bnibôna bôzu,"
+              "text": "Finſô. Madoxij fijiri. i, Binbôna bôzu,"
             }
-          ]
+          ],
+          "note": "Finſô is a poor cleric; the d in Madoxij is barely visible. The second gloss uses Binbôna bôzu."
         },
         {
           "id": "c1-l035",
@@ -470,7 +480,8 @@
               "typeface": "italic",
               "text": "Religioſo pobre."
             }
-          ]
+          ],
+          "note": "Religioſo confirms that the poverty here concerns a cleric."
         },
         {
           "id": "c1-l036",
@@ -481,9 +492,10 @@
             },
             {
               "typeface": "italic",
-              "text": " Erua que eſtà ſobre açoa."
+              "text": " Erua que eſtà ſobre agoa."
             }
-          ]
+          ],
+          "note": "Finsǒ has a different final mark; Vqicuſa identifies a plant floating on water."
         },
         {
           "id": "c1-l037",
@@ -494,9 +506,10 @@
             },
             {
               "typeface": "italic",
-              "text": " Ceo, ou ardo Outono."
+              "text": " Ceo, ou ar do Outono."
             }
-          ]
+          ],
+          "note": "Aqino ſora is the autumn sky, glossed by both Ceo and ar."
         },
         {
           "id": "c1-l038",
@@ -507,9 +520,10 @@
             },
             {
               "typeface": "italic",
-              "text": " Tobreza, &"
+              "text": " Pobreza, &"
             }
-          ]
+          ],
+          "note": "Finxen combines lack of wealth with low status. Madoxiqu is adverbial here."
         },
         {
           "id": "c1-l039",
@@ -519,7 +533,8 @@
               "typeface": "italic",
               "text": "baixeza."
             }
-          ]
+          ],
+          "note": "Baixeza supplies the second element, corresponding to iyaxij."
         },
         {
           "id": "c1-l040",
@@ -532,7 +547,8 @@
               "typeface": "italic",
               "text": " Couſa de pobreza, & baixeza, ou"
             }
-          ]
+          ],
+          "note": "The derived Finxenna can qualify something as lowly and poor."
         },
         {
           "id": "c1-l041",
@@ -542,20 +558,22 @@
               "typeface": "italic",
               "text": "ſer pobre, & baixo."
             }
-          ]
+          ],
+          "note": "The alternative gloss uses ſer with two adjectives, pobre and baixo."
         },
         {
           "id": "c1-l042",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Finixeqi. Xirizoqi ſutçuru."
+              "text": "Finxeqi. Xirizoqi ſutçuru."
             },
             {
               "typeface": "italic",
-              "text": " Apartar deſi."
+              "text": " Apartar de ſi,"
             }
-          ]
+          ],
+          "note": "Finxeqi is rejection, glossed by Xirizoqi ſutçuru. The example repeats the headword without an extra i."
         },
         {
           "id": "c1-l043",
@@ -573,7 +591,8 @@
               "typeface": "italic",
               "text": " Apartar de ſi os"
             }
-          ]
+          ],
+          "note": "Acutǒuo is the object of putting away or distancing oneself from bad companions."
         },
         {
           "id": "c1-l044",
@@ -583,7 +602,8 @@
               "typeface": "italic",
               "text": "maos, ou ruim companhia."
             }
-          ]
+          ],
+          "note": "Maos and ruim companhia complete the characterization of those avoided."
         },
         {
           "id": "c1-l045",
@@ -604,7 +624,8 @@
               "typeface": "italic",
               "text": "."
             }
-          ]
+          ],
+          "note": "Fiô in the sense of a straw bale is equated with Tauara and referred to Feô."
         },
         {
           "id": "c1-l046",
@@ -615,25 +636,14 @@
             },
             {
               "typeface": "italic",
-              "text": " Certo onimal como onça. Vide,"
+              "text": " Certo animal como onça. Vide,"
             },
             {
               "typeface": "roman",
-              "text": " T"
-            },
-            {
-              "typeface": "italic",
-              "text": "r"
-            },
-            {
-              "typeface": "roman",
-              "text": "ô"
-            },
-            {
-              "typeface": "italic",
-              "text": "."
+              "text": " Feô."
             }
-          ]
+          ],
+          "note": "This second Fiô is an animal compared to an onça; the e in the reference Feô is weak."
         },
         {
           "id": "c1-l047",
@@ -648,22 +658,24 @@
             },
             {
               "typeface": "roman",
-              "text": " Foǒban."
+              "text": " Feǒban."
             }
-          ]
+          ],
+          "note": "Dancǒ ſuru explains Fiǒban as an act of discussion. The reference repeats the alternative headword on the next line."
         },
         {
           "id": "c1-l048",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Fiǒban, l, feǒb ai. i, Fifan."
+              "text": "Fiǒban, l, feǒban. i, Fifan."
             },
             {
               "typeface": "italic",
-              "text": " Praiua, ou"
+              "text": " Pratica, ou"
             }
-          ]
+          ],
+          "note": "Fiǒban now concerns public comment or criticism, with Fifan as the shorter equivalent."
         },
         {
           "id": "c1-l049",
@@ -671,9 +683,10 @@
           "runs": [
             {
               "typeface": "italic",
-              "text": "runor que core."
+              "text": "rumor que corre."
             }
-          ]
+          ],
+          "note": "Rumor que corre explains talk in circulation. The two r strokes in corre are very pale."
         }
       ]
     },
@@ -686,20 +699,8 @@
           "id": "c2-l001",
           "runs": [
             {
-              "typeface": "roman",
-              "text": "F ANT"
-            },
-            {
-              "typeface": "italic",
-              "text": "E"
-            },
-            {
-              "typeface": "roman",
-              "text": "SD"
-            },
-            {
-              "typeface": "italic",
-              "text": "O I."
+              "typeface": "display",
+              "text": "F ANTES DO I."
             }
           ]
         }
@@ -721,7 +722,8 @@
               "typeface": "italic",
               "text": " Adu. Modo de zunir a fre-"
             }
-          ]
+          ],
+          "note": "Fiǒdo and Feǒdo are adverbial alternatives imitating a whizzing sound."
         },
         {
           "id": "c2-l003",
@@ -731,20 +733,22 @@
               "typeface": "italic",
               "text": "cha quã do ſe atira."
             }
-          ]
+          ],
+          "note": "Cha completes frecha; the sound accompanies the flight described here."
         },
         {
           "id": "c2-l004",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Fiôficu. Tadayoi tomaru."
+              "text": "Fiôfacu. Tadayoi tomaru."
             },
             {
               "typeface": "italic",
               "text": " Andar a embarca"
             }
-          ]
+          ],
+          "note": "Fiôfacu describes drifting and stopping. The missing lower curve in fa is clarified by the reference below."
         },
         {
           "id": "c2-l005",
@@ -754,7 +758,8 @@
               "typeface": "italic",
               "text": "ção como ao pairo, ou de porto em porto deten-"
             }
-          ]
+          ],
+          "note": "Ção ends embarcação. The explanation compares a vessel lying to and travelling from port to port."
         },
         {
           "id": "c2-l006",
@@ -768,16 +773,18 @@
               "typeface": "roman",
               "text": " Feôfacu."
             }
-          ]
+          ],
+          "note": "Doſe closes detendoſe. The cross-reference Feôfacu confirms the final two syllables."
         },
         {
           "id": "c2-l007",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Fiǒfǒ, l, feǒtô. Tçuuamonono nori. i, Tei"
+              "text": "Fiǒfô, l, feǒfô. Tçuuamonono nori. i, Fei"
             }
-          ]
+          ],
+          "note": "Fiǒfô and feǒfô are paired forms. Fei here begins a third way to express the same idea."
         },
         {
           "id": "c2-l008",
@@ -791,7 +798,8 @@
               "typeface": "italic",
               "text": " Arte de eſgrima."
             }
-          ]
+          ],
+          "note": "Fǒno coto completes the phrase above. The typography of the accent differs from the first spelling."
         },
         {
           "id": "c2-l009",
@@ -804,7 +812,8 @@
               "typeface": "italic",
               "text": " Guarnição de imagem"
             }
-          ]
+          ],
+          "note": "Fiôfoye denotes a mounting or border for an image."
         },
         {
           "id": "c2-l010",
@@ -814,7 +823,8 @@
               "typeface": "italic",
               "text": "de papel, ou pintura."
             }
-          ]
+          ],
+          "note": "It can frame a paper image or a painting; both depend on Guarnição."
         },
         {
           "id": "c2-l011",
@@ -831,7 +841,8 @@
               "typeface": "roman",
               "text": " Feǒgacu."
             }
-          ]
+          ],
+          "note": "Fiǒgacu is referred to the parallel spelling Feǒgacu without another gloss."
         },
         {
           "id": "c2-l012",
@@ -844,7 +855,8 @@
               "typeface": "italic",
               "text": " Peßoa"
             }
-          ]
+          ],
+          "note": "Fiǒguemono is expanded as a person modified by fiǒgueta. Compare the adjacent Portuguese Peßoa."
         },
         {
           "id": "c2-l013",
@@ -854,7 +866,8 @@
               "typeface": "italic",
               "text": "ſingular, & extrauagante em ſeus coſtumes,"
             }
-          ]
+          ],
+          "note": "Singularity is attributed to someone's unusual habits, with dress specified below."
         },
         {
           "id": "c2-l014",
@@ -864,16 +877,18 @@
               "typeface": "italic",
               "text": "traio, &c."
             }
-          ]
+          ],
+          "note": "Trajo adds dress to the description of eccentric behaviour."
         },
         {
           "id": "c2-l015",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Fiǒgiǒ, l, feogiǒ. Facari ſadamuru. i, Di-"
+              "text": "Fiǒgiǒ, l, feǒgiǒ. Facari ſadamuru. i, Dã-"
             }
-          ]
+          ],
+          "note": "Facari ſadamuru explains deliberation. The faded vowel of Dã- appears to carry a nasal stroke."
         },
         {
           "id": "c2-l016",
@@ -889,13 +904,14 @@
             },
             {
               "typeface": "roman",
-              "text": " Fiǒgrǒſuru."
+              "text": " Fiǒgiǒſuru."
             },
             {
               "typeface": "italic",
               "text": " Fazer"
             }
-          ]
+          ],
+          "note": "Cǒ completes Dãcǒ. Fiǒgiǒſuru adds the verb, reflected in Fazer."
         },
         {
           "id": "c2-l017",
@@ -905,20 +921,22 @@
               "typeface": "italic",
               "text": "conſulta"
             }
-          ]
+          ],
+          "note": "Conſulta completes the verbal example of holding a consultation."
         },
         {
           "id": "c2-l018",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Fiǒgiô, l, feǒgiô. Chôxinona. N"
+              "text": "Fiǒgiô, l, feǒgiô. Chôxinona."
             },
             {
               "typeface": "italic",
-              "text": "ome de cer-"
+              "text": " Nome de cer-"
             }
-          ]
+          ],
+          "note": "The final circumflex distinguishes this Fiǒgiô. Chôxinona places the term in the musical vocabulary."
         },
         {
           "id": "c2-l019",
@@ -928,7 +946,8 @@
               "typeface": "italic",
               "text": "to tom, ou toada da muſica de Iapão."
             }
-          ]
+          ],
+          "note": "The definition specifies a particular tone or melody in Japanese music."
         },
         {
           "id": "c2-l020",
@@ -941,7 +960,8 @@
               "typeface": "italic",
               "text": " Ar-"
             }
-          ]
+          ],
+          "note": "Fiǒgu names a category of equipment, beginning with a Japanese explanation in terms of bow and arrow."
         },
         {
           "id": "c2-l021",
@@ -951,33 +971,36 @@
               "typeface": "italic",
               "text": "mas como lança, Catana, &c."
             }
-          ]
+          ],
+          "note": "The short enumeration continues Ar-mas. Catana is a Japanese term embedded in Portuguese."
         },
         {
           "id": "c2-l022",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Fiǒgui, l, feôgui. Facari, ru."
+              "text": "Fiǒgui, l, feǒgui. Facari, ru."
             },
             {
               "typeface": "italic",
               "text": " Conſulta."
             }
-          ]
+          ],
+          "note": "Fiǒgui goes back to consultation, now explained with Facari and its verb ending ru."
         },
         {
           "id": "c2-l023",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Fiǒji, l, foǒji. Tçuuaaiono vo oco."
+              "text": "Fiǒji, l, feǒji. Tçuuamonono vonoco."
             },
             {
               "typeface": "italic",
-              "text": " Sul-"
+              "text": " Sol-"
             }
-          ]
+          ],
+          "note": "Tçuuamonono vonoco has lost several strokes, especially in vonoco. Portuguese Sol-dado supports the reference to a man in military service."
         },
         {
           "id": "c2-l024",
@@ -987,20 +1010,22 @@
               "typeface": "italic",
               "text": "dado."
             }
-          ]
+          ],
+          "note": "Dado finishes Soldado; it does not begin a new definition."
         },
         {
           "id": "c2-l025",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Fiǒjinal, feqjin Tçuuamonono yaita."
+              "text": "Fiǒjin, l, feǒjin Tçuuamonono yaiba."
             },
             {
               "typeface": "italic",
-              "text": " eſ-"
+              "text": " Eſ-"
             }
-          ]
+          ],
+          "note": "The same Tçuuamonono reappears. I read yaiba for the blade, although its damaged b looks close to t in yaita."
         },
         {
           "id": "c2-l026",
@@ -1010,7 +1035,8 @@
               "typeface": "italic",
               "text": "pada do ſoldado."
             }
-          ]
+          ],
+          "note": "The Portuguese completes Eſpada do ſoldado, confirming that this time the object belongs to the person above."
         },
         {
           "id": "c2-l027",
@@ -1023,7 +1049,8 @@
               "typeface": "italic",
               "text": " Certa toada, ou modo de"
             }
-          ]
+          ],
+          "note": "Fiǒjǒ is a particular vocal melody; the language of the performers is specified below."
         },
         {
           "id": "c2-l028",
@@ -1031,9 +1058,10 @@
           "runs": [
             {
               "typeface": "italic",
-              "text": "voz com que os Chinas cantão hans verſos"
+              "text": "voz com que os Chinas cantão huns verſos"
             }
-          ]
+          ],
+          "note": "The Chinese sing verses with this vocal inflection. The u in huns is lightly printed."
         },
         {
           "id": "c2-l029",
@@ -1051,7 +1079,8 @@
               "typeface": "italic",
               "text": "is."
             }
-          ]
+          ],
+          "note": "Xis is the name given to the verses; the final s is part of the quotation in Portuguese."
         },
         {
           "id": "c2-l030",
@@ -1064,7 +1093,8 @@
               "typeface": "italic",
               "text": " Certa diuiſa, ou pin-"
             }
-          ]
+          ],
+          "note": "Fiǒmon describes a decorative device or painting. Pin- runs into the next line."
         },
         {
           "id": "c2-l031",
@@ -1074,7 +1104,8 @@
               "typeface": "italic",
               "text": "tura de quatro cores de certos veſtidos de"
             }
-          ]
+          ],
+          "note": "Quatro cores specifies the number of colours of the garment decoration."
         },
         {
           "id": "c2-l032",
@@ -1084,20 +1115,22 @@
               "typeface": "italic",
               "text": "ſeda de Iapão."
             }
-          ]
+          ],
+          "note": "The silk garments are Japanese; ſeda completes the material description."
         },
         {
           "id": "c2-l033",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Fômot, l, feômot."
+              "text": "Fiômot, l, feômot."
             },
             {
               "typeface": "italic",
               "text": " Fardo de arroz, ou de"
             }
-          ]
+          ],
+          "note": "The first i of Fiômot is almost gone. The parallel feômot suggests the reading, a bale of rice."
         },
         {
           "id": "c2-l034",
@@ -1107,7 +1140,8 @@
               "typeface": "italic",
               "text": "outras couſas."
             }
-          ]
+          ],
+          "note": "Outras couſas extends the measure or bundle beyond rice."
         },
         {
           "id": "c2-l035",
@@ -1120,7 +1154,8 @@
               "typeface": "italic",
               "text": " Hũa aruore do mato que daa hũa fruita"
             }
-          ]
+          ],
+          "note": "Fion is a woodland tree with a particular wild fruit."
         },
         {
           "id": "c2-l036",
@@ -1128,9 +1163,10 @@
           "runs": [
             {
               "typeface": "italic",
-              "text": "ſlueſtre como meloenzinhos. Item, Eſta"
+              "text": "ſilueſtre como meloenzinhos. Item, Eſta"
             }
-          ]
+          ],
+          "note": "Meloenzinhos compares the fruit to small melons. Item introduces a second application of the name."
         },
         {
           "id": "c2-l037",
@@ -1140,7 +1176,8 @@
               "typeface": "italic",
               "text": "meſma fruita."
             }
-          ]
+          ],
+          "note": "The name of the tree also denotes the fruit itself."
         },
         {
           "id": "c2-l038",
@@ -1153,7 +1190,8 @@
               "typeface": "italic",
               "text": " Peſſoa ſingular, & extrauagante no"
             }
-          ]
+          ],
+          "note": "Fionna describes a strikingly eccentric person; compare Fiǒguemono above."
         },
         {
           "id": "c2-l039",
@@ -1167,7 +1205,8 @@
               "typeface": "roman",
               "text": " Fionna co-"
             }
-          ]
+          ],
+          "note": "Dress and behaviour are singled out before the example beginning Fionna co-."
         },
         {
           "id": "c2-l040",
@@ -1179,9 +1218,10 @@
             },
             {
               "typeface": "italic",
-              "text": " Dizer cu fazer couſas"
+              "text": " Dizer ou fazer couſas"
             }
-          ]
+          ],
+          "note": "The two verbs in cotouoyǔ and ſuru correspond respectively to saying and doing."
         },
         {
           "id": "c2-l041",
@@ -1189,9 +1229,10 @@
           "runs": [
             {
               "typeface": "italic",
-              "text": "extrauagantes, & que cão nos olhos dos"
+              "text": "extrauagantes, & que caõ nos olhos dos"
             }
-          ]
+          ],
+          "note": "The actions are extraordinary and catch people's attention. The middle of caõ is worn."
         },
         {
           "id": "c2-l042",
@@ -1201,7 +1242,8 @@
               "typeface": "italic",
               "text": "homens."
             }
-          ]
+          ],
+          "note": "Homens is the complement of olhos dos, closing the image of attracting attention."
         },
         {
           "id": "c2-l043",
@@ -1214,7 +1256,8 @@
               "typeface": "italic",
               "text": " Malicia de homem"
             }
-          ]
+          ],
+          "note": "Ura and vomote give the two sides implied in Fiôri. The Portuguese takes this as duplicity."
         },
         {
           "id": "c2-l044",
@@ -1224,7 +1267,8 @@
               "typeface": "italic",
               "text": "mentiroſo, & que agora diz hũa couſa pella"
             }
-          ]
+          ],
+          "note": "The first statement of a liar sets up a marked contrast in the next line."
         },
         {
           "id": "c2-l045",
@@ -1232,18 +1276,20 @@
           "runs": [
             {
               "typeface": "italic",
-              "text": "boca, & logo o contrarjo."
+              "text": "boca, & logo o contrario."
             }
-          ]
+          ],
+          "note": "Logo makes the reversal immediate: he says the opposite directly afterwards."
         },
         {
           "id": "c2-l046",
           "runs": [
             {
               "typeface": "roman",
-              "text": "Fiôrijin. l, fiorimono, l, fiôrixa. i, Fiô-"
+              "text": "Fiôrijin. l, fiôrimono, l, fiôrixa. i, Fiô-"
             }
-          ]
+          ],
+          "note": "The three designations ending jin, mono and xa apply Fiôri to a person."
         },
         {
           "id": "c2-l047",
@@ -1255,9 +1301,10 @@
             },
             {
               "typeface": "italic",
-              "text": " Homem malioroſo, ou men-"
+              "text": " Homem malicioſo, ou men-"
             }
-          ]
+          ],
+          "note": "Fiô-riuo yǔ fito paraphrases one who speaks deceitfully. The centre of malicioſo is pale."
         },
         {
           "id": "c2-l048",
@@ -1265,24 +1312,25 @@
           "runs": [
             {
               "typeface": "italic",
-              "text": "tir ſo, & que diez hae couſa com a boas &"
+              "text": "tiroſo, & que diz hũa couſa com a boca, &"
             }
-          ]
+          ],
+          "note": "Tiroſo completes mentiroſo. The catchword tem anticipates the contrast with what one holds in one's heart on Gallica f191."
         }
       ]
     },
     {
-      "id": "bottom-furniture-column-2",
-      "kind": "unclassified_furniture",
-      "label": "Provisional bottom furniture, column 2",
-      "note": "OCR bootstrap retained this material without assigning a final page role.",
+      "id": "catchword",
+      "kind": "catchword",
+      "label": "Catchword",
       "lines": [
         {
           "id": "c2-l049",
           "runs": [
             {
               "typeface": "italic",
-              "text": "tem"
+              "text": "tem",
+              "placement": "far-right"
             }
           ]
         }
