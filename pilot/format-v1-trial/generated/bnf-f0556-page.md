@@ -17,7 +17,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l001` | &emsp;*¶* Vǒqega nai. *O como ſe gastou, ou fez* |  |
 | `c1-l002` | &emsp;*pouco iſto, &c.* |  |
 | `c1-l003` | Voqe. *Balde.* |  |
-| `c1-l004` | Vôqega. *Grande doſastre, ou deſauentura.* |  |
+| `c1-l004` | Vôqega. *Grande deſastre, ou deſauentura.* |  |
 | `c1-l005` | &emsp;*¶* Vôqegauo ſuru. *Acontecer grande* |  |
 | `c1-l006` | &emsp;*deſaſtre.* |  |
 | `c1-l007` | Voqegauadô. *Nome de hũas armas.* |  |
@@ -30,7 +30,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l014` | &emsp;*mar braſas pera leuar a outra parte.* |  |
 | `c1-l015` | Voqi. *Pego do mar, ou mar alto.* |  |
 | `c1-l016` | Voqi, qu, oita. *Por, ou deixar. ¶ T*a- |  |
-| `c1-l017` | &emsp;dateuo vocanu fito. *Homem que nunca* |  |
+| `c1-l017` | &emsp;da teuo vocanu fito. *Homem que nunca* |  |
 | `c1-l018` | &emsp;*està ocioſo. ¶* Tada cuchiuo vocanu fi- |  |
 | `c1-l019` | &emsp;to. *Homem que ſempre fala, & diz im-* |  |
 | `c1-l020` | &emsp;*pertinẽcias. ¶* Tçuyu, l, ximoga vo- |  |
@@ -82,7 +82,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l008` | &emsp;*rem de pois de elle ido.* |  |
 | `c2-l009` | Voqicaqi. *Paa de ferro em que ſe tomão, ou* |  |
 | `c2-l010` | &emsp;*leuão braſas.* |  |
-| `c2-l011` | Voqidocoro. *Lugar ende ſe poem algũa cou-* |  |
+| `c2-l011` | Voqidocoro. *Lugar onde ſe poem algũa cou-* |  |
 | `c2-l012` | &emsp;*ſa. ¶ Item, Remedio, ou meo humano.* |  |
 | `c2-l013` | &emsp;*¶* Mino voqidocoromonǒ. *Sem ter reme-* |  |
 | `c2-l014` | &emsp;*dio de vida, nem ſabendo que fazer.* |  |

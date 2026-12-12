@@ -36,7 +36,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l020` | &emsp;*bem o Cha moido da mò em baixo que he ſinal de* |  |
 | `c1-l021` | &emsp;*ſer bom o Chauſu.* |  |
 | `c1-l022` | Vori. *Pè, ou borra, & fezes de qualquer liquor.* |  |
-| `c1-l023` | Vori. *Meſa feita de pao com pes, & borda alta* |  |
+| `c1-l023` | Vori. *Meſa feita de pao com pès, & borda alta* |  |
 | `c1-l024` | &emsp;*em que metem fruita, ou couſas de comer.* |  |
 | `c1-l025` | Voriai, ǒ, ǒta. *Acertar de ſe achar em* |  |
 | `c1-l026` | &emsp;*algum lugar em companhia de outros. ¶ Itẽ,* |  |
@@ -47,7 +47,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l031` | Voricaqe, uru, eta. *Estar a couſa mea que-* |  |
 | `c1-l032` | &emsp;*brada, ou não acabar de quebrar. Vt,* Yauo |  |
 | `c1-l033` | &emsp;nucaide voricaqe ſannichi motte mauari, |  |
-| `c1-l034` | &emsp;&c. Yax. *Sem arrancar a ſeta aßi, mea* |  |
+| `c1-l034` | &emsp;&c. Yax. *Sem arrancar a ſeta aßi mea* |  |
 | `c1-l035` | &emsp;*quebrada, a trouxe per diuerſas partes tres dias.* |  |
 | `c1-l036` | Voricara. l, vorifuxi. *Tempo, conjunção,* |  |
 | `c1-l037` | &emsp;*ou comenos.* |  |
@@ -80,7 +80,7 @@ Scope: `full_dictionary_text_and_furniture`
 | --- | --- | --- |
 | `c2-l001` | Voricudari, ru, atta. *Decer.* |  |
 | `c2-l002` | Voricugui. *Eſcapula.* |  |
-| `c2-l003` | Vorido. *Portas que ſe dobrão, ou fechão hũas* |  |
+| `c2-l003` | Vorido. *Portasque ſe dobrão, ou fechão hũas* |  |
 | `c2-l004` | &emsp;*ſobre as outras ſem ſair de ſeu lugar.* |  |
 | `c2-l005` | Vorifitari, ru, atta. *Estar ſempre nagoa. Vt,* |  |
 | `c2-l006` | &emsp;Amadomoua vmini vori fitatte cazzuqino |  |
@@ -101,7 +101,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l021` | Vorimucai, cǒ, cǒta. *Decendo encontrarſe.* |  |
 | `c2-l022` | Vorinobori. *O decer, & ſubir. Vt,* Vori- |  |
 | `c2-l023` | &emsp;noboriuo ſuru. |  |
-| `c2-l024` | Vǒriǒ. Voſaye riǒzuru. *O tomar por forçã,* |  |
+| `c2-l024` | Vǒriǒ. Voſaye riǒzuru. *O tomar por força,* |  |
 | `c2-l025` | &emsp;*ou com injuſtiça a rẽda a alguem. Aliquando,* |  |
 | `c2-l026` | &emsp;*Tomar por força, ou com violencia qualquer* |  |
 | `c2-l027` | &emsp;*outra couſa.* |  |
