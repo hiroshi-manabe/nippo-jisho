@@ -27,7 +27,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l011` | Vuagaſa. l, vuacaſa. *Couſa ſuprema.* |  |
 | `c1-l012` | &emsp;*¶* Vuagaſauo toru. *Leuar o primeiro, ou* |  |
 | `c1-l013` | &emsp;*mais alto lugar entre outros, ou ſer o primeiro,* |  |
-| `c1-l014` | &emsp;*& principal. ¶* Ano fioua ſôno vuaga- |  |
+| `c1-l014` | &emsp;*& principal. ¶* Ano fitoua ſôno vuaga- |  |
 | `c1-l015` | &emsp;ſagia. *Aquelle homem he o ſupremo, ou ma-* |  |
 | `c1-l016` | &emsp;*is auentajado.* |  |
 | `c1-l017` | Vuagui. *Certo veſtido que ſe traz por cima* |  |
@@ -74,14 +74,14 @@ Scope: `full_dictionary_text_and_furniture`
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c2-l001` | Vuayano cabura. *Certa laya de frechas que* |  |
-| `c2-l002` | &emsp;*estão em cima das outras na aliaua.* |  |
+| `c2-l002` | &emsp;*estão em cima das outras na aljaua.* |  |
 | `c2-l003` | Vuazaxi. *Hũa laya de ſaco de ſeda com bor-* |  |
 | `c2-l004` | &emsp;*las, ou franjas, & bem guarnecido de que ſe* |  |
 | `c2-l005` | &emsp;*ſeruem as molheres.* |  |
 | `c2-l006` | Vuazaxino fucuro. l, vuazaxino tçutçu- |  |
 | `c2-l007` | &emsp;mi. *Idem.* |  |
 | `c2-l008` | Vuazaxino ya. *Frecha que ſe poem em cima* |  |
-| `c2-l009` | &emsp;*das outras na aliaua.* |  |
+| `c2-l009` | &emsp;*das outras na aljaua.* |  |
 | `c2-l010` | Vuazzutçumi. *Cobertura de cima com que ſe* |  |
 | `c2-l011` | &emsp;*emburulha, ou enfardela algũa couſa: principal* |  |
 | `c2-l012` | &emsp;*mente ſe toma por papel com que emburulhão* |  |

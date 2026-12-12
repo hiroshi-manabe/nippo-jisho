@@ -36,7 +36,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l020` | &emsp;*mis de gente, ou Bonzos que ſeruem aos Camis.* |  |
 | `c1-l021` | &emsp;*¶ Item, Eſta meſma gente, ou* Xintǒno xu. |  |
 | `c1-l022` | Xaqin. Coganeno iſago. *Ouro em pò. ¶* Xa- |  |
-| `c1-l023` | &emsp;qinbucuro. *Bolſa, ouſaco de ouro em pò,* |  |
+| `c1-l023` | &emsp;qinbucuro. *Bolſa, ou ſaco de ouro em pò,* |  |
 | `c1-l024` | &emsp;*aßi como ſe tira daterra.* |  |
 | `c1-l025` | Xaqiǒ. l, conocami, l, ani. *Irmão mais* |  |
 | `c1-l026` | &emsp;*velho.* |  |
@@ -83,7 +83,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l008` | &emsp;*diz, aquelle villão, ou baixo, &c.* |  |
 | `c2-l009` | Xatei. i, Votouoto, l, vototo. *Irmão ma-* |  |
 | `c2-l010` | &emsp;*is moço.* |  |
-| `c2-l011` | Xatô. l, ſatô. Iſagonofoteri. *Praya, ou* |  |
+| `c2-l011` | Xatô. l, ſatô. Iſagonofotori. *Praya, ou* |  |
 | `c2-l012` | &emsp;*perto das prayas.* |  |
 | `c2-l013` | Xatô. Yaxirono caxira. i, Miya *principal* |  |
 | `c2-l014` | &emsp;*ou caſa dos Camis que he como cabeça das ou-* |  |
@@ -99,11 +99,11 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l024` | Xaxi, ſuru, ita. *Ter camaras ſoltas. Vt,* |  |
 | `c2-l025` | &emsp;Faraga xaſuru. *Idem.* |  |
 | `c2-l026` | Xaxin. Miuo ſutçuru. *Deſpreço deſi meſmo.* |  |
-| `c2-l027` | &emsp;*¶* Xaxinuo guiǒuo ſuru. *Mortificarſe,* |  |
+| `c2-l027` | &emsp;*¶* Xaxinno guiǒuo ſuru. *Mortificarſe,* |  |
 | `c2-l028` | &emsp;*ou fazer penitencia. S.* |  |
 | `c2-l029` | Xaxô. Sucoxi ſucoxi. *Hum pouçochinho.* |  |
 | `c2-l030` | &emsp;*Vt,* Xaxôni gozaredomo, xinjǒ mǒſu. |  |
-| `c2-l031` | &emsp;*Ainda que ſeja couſa pouca, & leue, a offre-* |  |
+| `c2-l031` | &emsp;*Ainda que ſeja couſa pouca, & leue, a offere-* |  |
 | `c2-l032` | &emsp;*ço a v. m. &c.* |  |
 | `c2-l033` | Xayacu. *Purga, ou mezinha que faz purgar.* |  |
 
