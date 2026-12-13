@@ -30,7 +30,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1a-l014` | &emsp;*quer outra couſa de alto.* |  |
 | `c1a-l015` | Ayegui, u, *e*ida. *Reſpirar com o folego a* |  |
 | `c1a-l016` | &emsp;*preſſado, ou com trabalho, ou ſer aſmatico.* |  |
-| `c1a-l017` | Ayemomi, u, ôda. *Apertar, & atropelar a al-* |  |
+| `c1a-l017` | Ayemomi, u ôda, *Apertar, & atropelar a al-* |  |
 | `c1a-l018` | &emsp;*guem como quando ha muita gente, &c.* |  |
 | `c1a-l019` | &emsp;*¶ Item, Permet. Tirar palha com alguem* |  |
 | `c1a-l020` | &emsp;*zombando delle, ou tratandoo mal.* |  |
@@ -81,7 +81,7 @@ Scope: `full_dictionary_text_and_furniture`
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c2-l001` | &emsp;*mente o do rosto.* |  |
-| `c2-l002` | Azaazato. *Adu. Claramente, distĩ tamẽ-* |  |
+| `c2-l002` | Azaazato. *Adu. Claramente, distĩ tamen-* |  |
 | `c2-l003` | &emsp;*te. ¶* Forimonouo azaazato foritçuqeta. |  |
 | `c2-l004` | &emsp;*Abrio,ou fez aquelle releuo mui bẽ, distincta* |  |
 | `c2-l005` | &emsp;*mente.* |  |
@@ -126,4 +126,9 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l044` | Azzucari. i. azzucarimono. *Depoſito, ou* |  |
 | `c2-l045` | &emsp;*couſa de que me ſiruo como de em preſtado.* |  |
 | `c2-l046` | Azzucari, u, atta. *Receber ou tomar em de* |  |
-| `c2-l047` | &emsp;*poſito* |  |
+
+## Catchword
+
+| Physical line | Main position | Far right |
+| --- | --- | --- |
+| `c2-l047` |  | *poſito.* |

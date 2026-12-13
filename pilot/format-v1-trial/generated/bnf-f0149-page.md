@@ -16,7 +16,7 @@ Scope: `full_dictionary_text_and_furniture`
 | --- | --- | --- |
 | `c1a-l001` | Cuzzure. *Deſtruição.* |  |
 | `c1a-l002` | Cuzzure, ruru, eta. *Deſtruirſe.* |  |
-| `c1a-l003` | Cuzzurecacari, ru, atta. *Eſtar a couſa pera* |  |
+| `c1a-l003` | Cuzzur cacari, ru, atta. *Eſtar a couſa pera* |  |
 | `c1a-l004` | &emsp;*ſe destruir, ou cair.* |  |
 | `c1a-l005` | Cuzzureuxe, uru, eta. *Deſtruirſe, & per-* |  |
 | `c1a-l006` | &emsp;*derſe.* |  |
@@ -29,7 +29,7 @@ Scope: `full_dictionary_text_and_furniture`
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `iht1-l001` | **DOS VOCABVLOS QVE COME-** |  |
-| `iht1-l002` | **ÇAM POLLA LETRA D.** |  |
+| `iht1-l002` | **CAM POLLA LETRA. D.** |  |
 
 ## Column 1 internal heading
 
@@ -123,7 +123,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l031` | Daibenjo. *Secretas.* |  |
 | `c2-l032` | Daibiacuxǒ. *Laurador rico.* |  |
 | `c2-l033` | Daibon. Vôqini vocaſu. *Grande peccado.* |  |
-| `c2-l034` | &emsp;*¶* Daibon ſangagǐǒ. i. yayaqi, fitoco- |  |
+| `c2-l034` | &emsp;*¶* Daibon ſangagiô. i. yayaqi, fitoco- |  |
 | `c2-l035` | &emsp;roxi, nuſumi. *Tres grandes peccados pol-* |  |
 | `c2-l036` | &emsp;*los quaes tirão a vida a quem os faz, que ſão* |  |
 | `c2-l037` | &emsp;*incendio de caſas, homicidio, & furto.* |  |
@@ -148,4 +148,4 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `cw-l001` |  | **Daiſin.** |
+| `cw-l001` |  | **Daican.** |

@@ -90,7 +90,7 @@ Lexical cross-check only, after independent scan reading: NINJAL, Entry Words Da
 | `c2-l008` | Iǒnai. Xirono vchi. *Dentro da fortaleza.* |  |
 | `c2-l009` | Iǒnen. Tçuneni vomô. *O cuidar ſempre, ou* |  |
 | `c2-l010` | &emsp;*penſamentos continuos. S.* |  |
-| `c2-l011` | Iǒnet. Vye atçui. *Subir o ſangue à cabeça.* |  |
+| `c2-l011` | Iǒnet. *V*ye atçui. *Subir o ſangue à cabeça.* |  |
 | `c2-l012` | Iǒni. *Adu. Muito em cantidade.* |  |
 | `c2-l013` | Iǒno couai. *Duro, & pertinaz.* |  |
 | `c2-l014` | Iǒno couaſa. *Pertinacia.* |  |

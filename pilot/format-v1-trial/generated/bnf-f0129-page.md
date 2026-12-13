@@ -16,20 +16,20 @@ Scope: `full_dictionary_text_and_furniture`
 | --- | --- | --- |
 | `c1-l001` | Corǒ. *Vilhice, & experiencia. ¶* Corǒ |  |
 | `c1-l002` | &emsp;no jin. *Homem antigo, & experimentado.* |  |
-| `c1-l003` | Cǒro. *Perſumador.* |  |
+| `c1-l003` | Cǒro. *Perfumador.* |  |
 | `c1-l004` | Corǒ. Tora, vôcame. *Tigre, & lobo.* |  |
 | `c1-l005` | Corobacaxi, ſu, aita. *Fazer correr como bo-* |  |
 | `c1-l006` | &emsp;*la, ou pedra por monte a baxo. ¶ Item,* |  |
 | `c1-l007` | &emsp;*Fazer cair, ou derrubar.* |  |
 | `c1-l008` | Corobaxi, ſu, aita. *Derribar, ou fazer cair.* |  |
-| `c1-l009` | Corobi, u, ôda. *Cair. ¶* Dôdo corobu. *Ca-* |  |
+| `c1-l009` | Corobi, u, ôda. *Cair.* Dôdo corobu. *Ca-* |  |
 | `c1-l010` | &emsp;*ir dando baque, ou fazendo estrõdo.* |  |
 | `c1-l011` | Corobicacari, u, atta. *Eſtar pera cair, ou* |  |
 | `c1-l012` | &emsp;*cair ſobre algũa couſa.* |  |
 | `c1-l013` | Corobi fuxi, ſu, uita. *Debruçarſe, ou cair* |  |
 | `c1-l014` | &emsp;*de bruços.* |  |
 | `c1-l015` | Corobi iri, ru, itta. *Caindo entrar. Vt,* |  |
-| `c1-l016` | &emsp;Cauaguixino fuchiga attani corobi irte, |  |
+| `c1-l016` | &emsp;Cauaguixino fuchiga attani corobi itte, |  |
 | `c1-l017` | &emsp;&c. Feiq*. Lib. 3. Caindo dentro de* |  |
 | `c1-l018` | &emsp;*hum pègo que eſtaua ao longo de hũà barroca,* |  |
 | `c1-l019` | &emsp;*ou ſerra alta ſobre o rio. ¶ Item,* Corobi |  |
@@ -83,7 +83,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l003` | &emsp;*ou miudamente. ¶* Coſaini voyobazu. |  |
 | `c2-l004` | &emsp;*Não hà pera que arrezoar muito em particu-* |  |
 | `c2-l005` | &emsp;*lar. S.* |  |
-| `c2-l006` | Coſame. Sotto furu ame. *Chaua miuda, ou* |  |
+| `c2-l006` | Coſame. Sotto furu ame. *Chuua miuda, ou* |  |
 | `c2-l007` | &emsp;*pequena.* |  |
 | `c2-l008` | Cǒſan. Cudari mairu. *Renderſe ao inimi-* |  |
 | `c2-l009` | &emsp;*go. ¶* Cǒſan ſuru. *Rendendoſe pedir* |  |
@@ -98,7 +98,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l018` | &emsp;*te, ou boa aparencia, & ornato. ¶ Item,* |  |
 | `c2-l019` | &emsp;*Boa aparencia de qualquer outra couſa. S.* |  |
 | `c2-l020` | &emsp;¶ Cǒſǒna, l, cǒſǒnaru coto. *Idem.* |  |
-| `c2-l021` | Cǒſô. Tacaqi ſijiri. Bõzo *honrrado de dig-* |  |
+| `c2-l021` | Cǒſô. Tacaqi fijiri. Bõzo *honrrado de dig-* |  |
 | `c2-l022` | &emsp;*nidade.* |  |
 | `c2-l023` | Coſo. *Adu. Antes, l, Potius. As ve-* |  |
 | `c2-l024` | &emsp;*zes ſe vſa ſoomente por elegancia. Vt,* Ca- |  |
@@ -120,7 +120,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l040` | &emsp;*lago, ou lagoa.* |  |
 | `c2-l041` | Coſunoto. *P.* i. Sudareno foca. *Fora das* |  |
 | `c2-l042` | &emsp;*esteiras. (B.* |  |
-| `c2-l043` | Coſuqidaxi, ſu, aita. i. Voidafu. *Botar fora.* |  |
+| `c2-l043` | Coſuqidaxi, ſu, aita. i, Voidasu. *Botar fora.* |  |
 | `c2-l044` | Cot. Fone. *Oßos.* |  |
 | `c2-l045` | Cota. Vouoimi, vouoxi. *Muito em quan* |  |
 | `c2-l046` | &emsp;*tidade.* |  |

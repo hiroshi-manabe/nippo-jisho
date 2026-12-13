@@ -8,16 +8,16 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `h1-l001` | **C ANTES DO A.** |  |
+| `h1-l001` | **C ANTES DO A** |  |
 
 ## Column 1
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `c1-l001` | &emsp;uo caicuru. *Dar volta, ou emburilhar* |  |
+| `c1-l001` | &emsp;uo caicuru, *Dar volta, ou emburilhar* |  |
 | `c1-l002` | &emsp;*as redeas na mão. ¶* Itouo caicuru. *De* |  |
 | `c1-l003` | &emsp;*bar, ou ajuntar depreßa ofio ẽ nouelo. ¶ Itẽ* |  |
-| `c1-l004` | &emsp;F*urar. Vt,* tage, l, qiuo caicuru. *Abrir algũ* |  |
+| `c1-l004` | &emsp;F*urar. Vt* taqe, l, qiuo caicuru. *Abrir algũ* |  |
 | `c1-l005` | &emsp;*buraco com faca, ou outra couſa em bambu,* |  |
 | `c1-l006` | &emsp;*ou pao.* |  |
 | `c1-l007` | Caidai. T*erra, ou mundo.* |  |
@@ -36,7 +36,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l020` | &emsp;*eſtão verdes ſe chamão* Caide, *& depois que* |  |
 | `c1-l021` | &emsp;*ſe tornão vermelhas no outono ſe chamão* Mo- |  |
 | `c1-l022` | &emsp;migi. |  |
-| `c1-l023` | Caidǒ. *Certa laya de ameixieiras, cuja flor he* |  |
+| `c1-l023` | Caidǒ. *Certa laya de amexieiras, cuja flor he* |  |
 | `c1-l024` | &emsp;*como de cereijeira.* |  |
 | `c1-l025` | Caidǒ. *Caminho largo, ou eſtrada por terra.* |  |
 | `c1-l026` | Caidǒjet. *Nouas de caminho, ou do bazar,* |  |
@@ -46,9 +46,9 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l030` | Caifaſami, u, ǒda. *Leuar algũa couſa metida* |  |
 | `c1-l031` | &emsp;*ẽtre duas, atraueſada como de baixo dobraço,* |  |
 | `c1-l032` | &emsp;*ou antre os dedos.* |  |
-| `c1-l033` | Caifei. Firaqi totzzuru. *Abrir, & fechar.* |  |
-| `c1-l034` | &emsp;*Vt,* Qiǒno caiſei, manacono caiſei, cu- |  |
-| `c1-l035` | &emsp;chino caiſei. *Abrir, & fechar do liuro,* |  |
+| `c1-l033` | Caifei. Firaqi tozzuru. *Abrir, & fechar.* |  |
+| `c1-l034` | &emsp;*Vt,* Qiǒno caifei, manacono caifei, cu- |  |
+| `c1-l035` | &emsp;chino caifei. *Abrir, & fechar do liuro,* |  |
 | `c1-l036` | &emsp;*olhos, & boca.* |  |
 | `c1-l037` | Caifen. Vmino fotori. *Borda do mar, ou* |  |
 | `c1-l038` | &emsp;*junto ao mar, ou lugar maritimo.* |  |
@@ -99,7 +99,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l019` | &emsp;*¶* Nengǒua nanito caiguen xitaca? *Co-* |  |
 | `c2-l020` | &emsp;*mo ſe começou a era em Iapão, ou que nome* |  |
 | `c2-l021` | &emsp;*lhe derão.* |  |
-| `c2-l022` | Caiguet. Vmino tçuſi. i. Curague. *Ago* |  |
+| `c2-l022` | Caiguet. Vmino tçuqi. i. Curague. *Ago* |  |
 | `c2-l023` | &emsp;*as mortas, ou alfarrecas.* |  |
 | `c2-l024` | Caiguiǒ. *Vida, ou obras a cerca da obſeruan-* |  |
 | `c2-l025` | &emsp;*çia da lei. ¶* Caiguiǒno yoi fito. *Ho-* |  |
@@ -108,7 +108,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l028` | &emsp;*des pellos quaes ſe vai ſubindo.* |  |
 | `c2-l029` | Caigǒ. Firaqi auaſuru. i. Cuchino ſubari, |  |
 | `c2-l030` | &emsp;Firogari. *O pronunçiar abrindo a boca, ou* |  |
-| `c2-l031` | &emsp;*fechando a. ¶* Cuchiuo caigǒga yoi. |  |
+| `c2-l031` | &emsp;*fechando a. ¶* Cuchino caigǒga yoi. |  |
 | `c2-l032` | &emsp;T*er boa pronunçiação.* |  |
 | `c2-l033` | Caigo. *Ouos de galinha, ou paßaro. ¶ Itẽ,* |  |
 | `c2-l034` | &emsp;*No* Ximo, *bicho de ſeda.* |  |
@@ -116,7 +116,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l036` | &emsp;*lhos do caualo.* |  |
 | `c2-l037` | Caiguai. Vmino foca. i. Xecaino fate. *Fo-* |  |
 | `c2-l038` | &emsp;*ra do mar. i. No cabo do mundo.* |  |
-| `c2-l039` | Caigin. Ginuo firaqu. *O formar da guerra.* |  |
+| `c2-l039` | Caigin. Ginuo firaqu. *O tornar da guerra.* |  |
 | `c2-l040` | Caigiǒye. *Guardar os mandamentos, fazer exer* |  |
 | `c2-l041` | &emsp;*cicios de meditação, ſciencia, letras, &c.* |  |
 | `c2-l042` | Caij. *Sentir, outer comechão.* Caiſa. Cayù. |  |
@@ -125,6 +125,12 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l045` | Caiji. Firaqi ximelu. *O enſinar, ou declarar* |  |
 | `c2-l046` | &emsp;*couſas profundas.* Bup*.* |  |
 | `c2-l047` | Caijin. Vmibito. *Homẽ do mar, ou peſcador.* |  |
+
+## Printed signature
+
+| Physical line | Main position | Far right |
+| --- | --- | --- |
+| `sig-l001` | **I** |  |
 
 ## Catchword
 

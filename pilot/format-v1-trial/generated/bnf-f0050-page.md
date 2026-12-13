@@ -56,11 +56,11 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l040` | Banchû. Bidǒ. *Vuas.* |  |
 | `c1-l041` | Banjacu. *Pedra muito grande. ¶ Item, Ro* |  |
 | `c1-l042` | &emsp;*cha, ou penedia.* |  |
-| `c1-l043` | Banichi. Mannin fitotçu. *Poruentura, ou a* |  |
+| `c1-l043` | Banichi. Manni fitotçu. *Poruentura, ou a* |  |
 | `c1-l044` | &emsp;*caſo, ou de mil hum, aſi ſera, ou não ſera.* |  |
 | `c1-l045` | Banjei. *Gente de vigia de guerra.* |  |
 | `c1-l046` | Banjei. *Muitos annos. Vt,* Xenxǔ banjei, |  |
-| `c1-l047` | &emsp;l, bannen, mannen, l. *Pera ſempre, ou* |  |
+| `c1-l047` | &emsp;l, bannen, mannen, i, *Pera ſempre, ou* |  |
 
 ## Column 2 running header
 
@@ -124,4 +124,4 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `catch-l001` |  | B. qe |
+| `catch-l001` |  | Banqe. |

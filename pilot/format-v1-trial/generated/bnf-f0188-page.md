@@ -23,7 +23,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l007` | &emsp;*caber ſua vez.* |  |
 | `c1-l008` | Fibana. *Roſa de fogo, ou foguete.* Fi |  |
 | `c1-l009` | &emsp;banauo chiraite tatacǒ. *Pellejar rija mente* |  |
-| `c1-l010` | F bara. *Lugar de certas aruores como aci* |  |
+| `c1-l010` | Fibara. *Lugar de certas aruores como aci* |  |
 | `c1-l011` | &emsp;*preſtes.* |  |
 | `c1-l012` | Fibari. *Calhandra.* |  |
 | `c1-l013` | Fibarigue. *Caualo de cor de calhandra.* |  |
@@ -42,7 +42,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l026` | &emsp;*bradura de batega, taboa. &c. ¶* Fibiqi- |  |
 | `c1-l027` | &emsp;ga iru, iqu, l, ita. *Eſtar feita, ou auer* |  |
 | `c1-l028` | &emsp;*esta fenda, ou quebradura.* |  |
-| `c1-l029` | Fibiqi, u. ijta. *Retumbar, ou ſoar muito a* |  |
+| `c1-l029` | Fibiqi, u, ijta. *Retumbar, ou ſoar muito a* |  |
 | `c1-l030` | &emsp;*voz. Vt,* Toqiuo dotto aguru coye, ma- |  |
 | `c1-l031` | &emsp;cotoni tenni fibiqi, ricugi xindô xite vo- |  |
 | `c1-l032` | &emsp;bitataxi. Tacax. *A voz da grita, &* |  |
@@ -94,7 +94,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l020` | &emsp;*nas, ou que poem ſobre os candieiros.* |  |
 | `c2-l021` | Fibun. *Sem razão, ou injustiça.* |  |
 | `c2-l022` | Ficague. *Reſplandor, ou rayo do ſol. Vt,* |  |
-| `c2-l023` | &emsp;F cague ſaſu. *Entrar, ou dar o rayo do ſol* |  |
+| `c2-l023` | &emsp;Ficague ſaſu. *Entrar, ou dar o rayo do ſol* |  |
 | `c2-l024` | &emsp;*em algũa parte. ¶* Ficague nodocani na- |  |
 | `c2-l025` | &emsp;riyuqu Feiq*. Lib. 4. Irſe fazendo* |  |
 | `c2-l026` | &emsp;*o dia claro, & ſereno como no tempo da pri-* |  |

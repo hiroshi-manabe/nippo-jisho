@@ -45,7 +45,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l029` | &emsp;*a eſpingarda, &c. ¶* Tori, qedamono |  |
 | `c1-l030` | &emsp;uo fanaſu. *Largar, ou ſoltar paſſaros, ou a-* |  |
 | `c1-l031` | &emsp;*nimaes.* |  |
-| `c1-l032` | Fanaxi, ſu, aita. *Praticar. Vt,* Nochini go- |  |
+| `c1-l032` | Fanaxi, ſu, aita. *Praticar. Vt.* Nochini go- |  |
 | `c1-l033` | &emsp;zatte fanaſaxerarei. *Venha voßa mercè* |  |
 | `c1-l034` | &emsp;*de pois, & pratique.* |  |
 | `c1-l035` | Fanaxicaqe, uru, eta. *Soltar o cão pera to-* |  |

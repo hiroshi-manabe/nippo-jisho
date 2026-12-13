@@ -124,7 +124,7 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `pn-l001` | **95.** |  |
+| `pn-l001` | **65.** |  |
 
 ## Printed signature
 

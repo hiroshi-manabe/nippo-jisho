@@ -115,7 +115,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l035` | &emsp;uonni yǔ. *Louuarem muitos a meſma couſa* |  |
 | `c2-l036` | &emsp;*por diuerſas bocas.* |  |
 | `c2-l037` | Icô. Cuſuxino cô. *Experiẽcia de medico. S.* |  |
-| `c2-l038` | Icô. Coromo zauo. *Bambu em q̃ue ſe depen-* |  |
+| `c2-l038` | Icô. Coromo zauo. *Bambu em que ſe depen-* |  |
 | `c2-l039` | &emsp;*durão veſtidos.* |  |
 | `c2-l040` | Icocu. Cotonaru cuni. *Outro reino, ou reino* |  |
 | `c2-l041` | &emsp;*de estrangeiros.* |  |

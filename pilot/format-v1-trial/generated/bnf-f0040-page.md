@@ -57,7 +57,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l041` | Atete. *Particularmente, ou em particular.* |  |
 | `c1-l042` | &emsp;*Vt,* Mini ateteno cataqide gozaru. *He* |  |
 | `c1-l043` | &emsp;*meu particular inimigo. ¶* Mini atete |  |
-| `c1-l044` | &emsp;chiguiǒno toru. *Tomar renda propria,* |  |
+| `c1-l044` | &emsp;chiguiǒuo toru. *Tomar renda propria,* |  |
 | `c1-l045` | &emsp;*ou ſer lhe aplicada.* |  |
 | `c1-l046` | Ateuoconai, ǒ, ǒta. *Dar, ou encarregar* |  |
 | `c1-l047` | &emsp;*a outro a administração de rendas, officios,* |  |
@@ -74,7 +74,7 @@ Scope: `full_dictionary_text_and_furniture`
 | --- | --- | --- |
 | `c2-l001` | &emsp;*& execução das couſas. ¶ Vt,* Chiguiǒuo |  |
 | `c2-l002` | &emsp;ate voconǒ. *Dar renda. ¶* Yacuuo |  |
-| `c2-l003` | &emsp;ate voconǒ. *Dar officio.* |  |
+| `c2-l003` | &emsp;ate voconǒ. *Dar offiçio.* |  |
 | `c2-l004` | Ateyacana. *Couſa fermoſa de bom parecer.* |  |
 | `c2-l005` | Ateyacani. *Adu.* |  |
 | `c2-l006` | Atǒ. Cumi ſuru tomogara. *Homẽs da* |  |
@@ -86,7 +86,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l012` | &emsp;*Seguir, & imitar alguem. ¶* Atouo ſuru. |  |
 | `c2-l013` | &emsp;*Melius.* Xipparai ſuru. *Na guerra ficar* |  |
 | `c2-l014` | &emsp;*de traz ao tempo de ſe retirar, pera defender* |  |
-| `c2-l015` | &emsp;*a retaguarda. ¶ Item,* Atogo ſuru. *Fa-* |  |
+| `c2-l015` | &emsp;*a reteguarda. ¶ Item,* Atouo ſuru. *Fa-* |  |
 | `c2-l016` | &emsp;*zer as couſas que outros ja tem feito. ¶* A- |  |
 | `c2-l017` | &emsp;touo tomuru. *P. Imitar, ou ſeguir al-* |  |
 | `c2-l018` | &emsp;*guem. ¶* Atouo tomurǒ. *Fazer exe-* |  |
@@ -108,7 +108,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l034` | &emsp;*auſente, ou he ido longe pera que torne em* |  |
 | `c2-l035` | &emsp;*paz, & proſperamente. ¶* Atouo tazzu- |  |
 | `c2-l036` | &emsp;nuru. *Ir pergũtãdo embuſca dalguẽ.* Fitono |  |
-| `c2-l037` | &emsp;atono vôte mairu. *Ir em buſca dalguẽ pellos* |  |
+| `c2-l037` | &emsp;atouo vôte mairu. *Ir em busca dalguẽ pellos* |  |
 | `c2-l038` | &emsp;*paßos, & pouſadas por onde vai. ¶* Ato ta- |  |
 | `c2-l039` | &emsp;yuru. *Acabarſe algũa couſa, ou pereçer* |  |
 | `c2-l040` | &emsp;*demaneira que naõ fique raſto. Itẽ, Extinguirẽ* |  |

@@ -47,7 +47,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l031` | Carafune. *Nauio vazio.* |  |
 | `c1-l032` | Caragara. *Ad. Eſcaſamente, ou com mui-* |  |
 | `c1-l033` | &emsp;*to trabalho, & riſco. Vt,* Caragara yno- |  |
-| `c1-l034` | &emsp;chiuo taſucatta. *Eſcapou com a vida, mas* |  |
+| `c1-l034` | &emsp;chiuo. taſucatta. *Eſcapou com a vida, mas* |  |
 | `c1-l035` | &emsp;*com muito perigo, & riſco.* |  |
 | `c1-l036` | Carague, uru, eta. *Atar, ou liar fato &c.* |  |
 | `c1-l037` | Carague naua. *Corda de liar fato.* |  |
@@ -58,7 +58,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l042` | &emsp;*tarda, &c.* |  |
 | `c1-l043` | &emsp;Caraſa. Carǒ. |  |
 | `c1-l044` | Carai. Natçu qitaru. *Entrar o verão, ou eſtio.* |  |
-| `c1-l045` | Caraixiqi. *Huns paos großos ſobre que fechã* |  |
+| `c1-l045` | Caraixiqi. *Huns paos großos ſobre que fechão* |  |
 | `c1-l046` | &emsp;*as portas, & aßentão as colũnas dos portais.* |  |
 | `c1-l047` | Caramaqi, qu, aita. *Debar fiado, ſeda, &c.* |  |
 
@@ -90,8 +90,8 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l010` | &emsp;*marrar.* |  |
 | `c2-l011` | Caramete. *Porta da traição da fortaleza. A* |  |
 | `c2-l012` | &emsp;*inda que algũa vez ſe diga, ou ache nalgum* |  |
-| `c2-l013` | &emsp;*liuro,* Caramede, *a propria palaura he Ca-* |  |
-| `c2-l014` | &emsp;*ramete.* |  |
+| `c2-l013` | &emsp;*liuro,* Caramede, *a propria palaura he* Ca- |  |
+| `c2-l014` | &emsp;ramete. |  |
 | `c2-l015` | Carametori, u, otta. *Prender, & amarrar.* |  |
 | `c2-l016` | Caramomo. *Certo genero de peçegos.* |  |
 | `c2-l017` | Caramono. *Couſa da China.* |  |
@@ -102,7 +102,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l022` | Caranixiqi. *Certa laya de peças da China.* |  |
 | `c2-l023` | Cararito. *Adu. Modo de ſoar algũa couſa* |  |
 | `c2-l024` | &emsp;*junta com outra como pao, ou bambu que dà* |  |
-| `c2-l025` | &emsp;*hũm no outro, ou ſeta que toca no arco, &c.* |  |
+| `c2-l025` | &emsp;*hum no outro, ou ſeta que toca no arco, &c.* |  |
 | `c2-l026` | &emsp;*¶ Item, Modo de ſecar, & torrar algũa* |  |
 | `c2-l027` | &emsp;*couſa. Vt,* Cararito iriaguru. *Acabar* |  |
 | `c2-l028` | &emsp;*de ſecar, ou torrar.* |  |
@@ -114,7 +114,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l034` | Caraſugaxira. *Iuntura dos oßos das pernas tra* |  |
 | `c2-l035` | &emsp;*zeiras do caualo.* |  |
 | `c2-l036` | Caraſuguchinaua. *Cobra preta.* |  |
-| `c2-l037` | Caraſumi. T*inta da China. ¶ Item, Per-* |  |
+| `c2-l037` | Caraſumi. T*inta da China ¶ Item, Per-* |  |
 | `c2-l038` | &emsp;*met. Certas ouas ſecas de peixe como trubò.* |  |
 | `c2-l039` | Caraſumugui. *Ioyo.* |  |
 | `c2-l040` | Caraſuuǒgui. *Hũa certa erua.* |  |
@@ -130,4 +130,4 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `catch-l001` |  | Carauari. |
+| `catch-l001` |  | Carauri. |

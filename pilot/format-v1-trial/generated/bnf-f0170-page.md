@@ -42,7 +42,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l026` | Fanevocoxi, ſu, oita. *Arrancar pedras cõ* |  |
 | `c1-l027` | &emsp;*alauanca, &c. Vt,* Gorocujùnin xi- |  |
 | `c1-l028` | &emsp;temo voxi fataraqi gataqi dai banja- |  |
-| `c1-l029` | &emsp;cuno ariqeruuo yeitǒ fanevocoxi, &c. |  |
+| `c1-l029` | &emsp;cuno ariqeruuo yeito fanevocoxi, &c. |  |
 | `c1-l030` | &emsp;*Tai. lib. 23. Cincoenta, ou 60. homẽs* |  |
 | `c1-l031` | &emsp;*que tinhão dificuldade em mouer hũa grande* |  |
 | `c1-l032` | &emsp;*pedra que alli auia, & finalmente com alauã-* |  |

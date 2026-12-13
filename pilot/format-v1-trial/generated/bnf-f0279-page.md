@@ -130,7 +130,7 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `u2b-l001` | **M n 2** |  |
+| `u2b-l001` | *M* **n 2** |  |
 
 ## Printed catchword
 

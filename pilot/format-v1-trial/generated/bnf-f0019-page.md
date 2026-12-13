@@ -15,7 +15,7 @@ Scope: `full_dictionary_text_and_furniture`
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c1a-l001` | &emsp;*certa erua groſſa de Iapão. ¶ Vt,* Ada |  |
-| `c1a-l002` | &emsp;cazzuna. *Corda feita desta caſca.* |  |
+| `c1a-l002` | &emsp;cazzuna. *Corda feita desta caſca* |  |
 | `c1a-l003` | Adacai. *Pouco cortez, & mal criado, l,* |  |
 | `c1a-l004` | &emsp;*que mostra pouco ſaber, & policia entre os* |  |
 | `c1a-l005` | &emsp;*outros. ¶* Adacai fito. *Idem.* |  |
@@ -24,7 +24,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1a-l008` | Adacari ſomeno. *Couſa tranſitoria breue,* |  |
 | `c1a-l009` | &emsp;*& feita a caſo.* |  |
 | `c1a-l010` | Adacoto. *Palauras inconſideradas, & vaãs.* |  |
-| `c1a-l011` | &emsp;*¶* Adacotouo yũ, l, faqu. *Dizer eſ-* |  |
+| `c1a-l011` | &emsp;*¶* Adacotouo yǔ, l, faqu. *Dizer eſ-* |  |
 | `c1a-l012` | &emsp;*tas palauras vaãs, &c. ¶ Itẽ, Aliquan-* |  |
 | `c1a-l013` | &emsp;*do obras vans de pouco momento.* |  |
 | `c1a-l014` | Adana, l, Adano. *Couſa breue vaã, &* |  |
@@ -75,7 +75,7 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `h2-l001` | **A ANTES DO D.** |  |
+| `h2-l001` | **A ANTES DO D.** | **4.** |
 
 ## Column 2 before first internal section heading
 
@@ -120,7 +120,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2b-l016` | &emsp;*çoarſe, ou milhorarſe em alguã arte.* |  |
 | `c2b-l017` | &emsp;*¶* Te, dãgui, tçuzzumi, gacumon, cu- |  |
 | `c2b-l018` | &emsp;chiga, &c. Agaru. *Melhorarſe, l,* |  |
-| `c2b-l019` | &emsp;*aproueitar no eſcreuer, prègar, tanger ta-* |  |
+| `c2b-l019` | &emsp;*aproueitar no eſcreuer, prègar, tanger ta* |  |
 | `c2b-l020` | &emsp;*baquinho, nas letras, linguas, &c. ¶* Sa- |  |
 | `c2b-l021` | &emsp;qega agaru. *Ir Bebẽdo vinho, mais do cus-* |  |
 | `c2b-l022` | &emsp;*tumado. ¶* Iroga agaru. *Melhorarſe* |  |

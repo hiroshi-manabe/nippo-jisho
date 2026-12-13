@@ -38,7 +38,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l022` | Caqe mauari, u, atta. *Correndo rodear a caua-* |  |
 | `c1-l023` | &emsp;*lo. Vt,* Acuxichibiǒye nicuxi qitanaxi |  |
 | `c1-l024` | &emsp;cayexe modoxeto vomeqi ſaqeôde caqe- |  |
-| `c1-l025` | &emsp;mauatta. *Yas. Eſte homem a caualo co-* |  |
+| `c1-l025` | &emsp;mauatta. Yas. *Eſte homem a caualo co-* |  |
 | `c1-l026` | &emsp;*rrendo rodeaua, ou diſcorria bràdando, ò* |  |
 | `c1-l027` | &emsp;*deſhonrra, ò vergonha, torna, torna.* |  |
 | `c1-l028` | Caqemauaxi, ſu, aita. *Rodear a caualo o* |  |
@@ -79,11 +79,11 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `c2-l001` | Caqenoge, uru, eta. *Fazer a caualaria a-* |  |
+| `c2-l001` | Caqenoqe, uru, eta. *Fazer a caualaria a-* |  |
 | `c2-l002` | &emsp;*fastar os inimigos, &c. Vt,* Teqiuo mi, |  |
-| `c2-l003` | &emsp;vnauo caqe noqeôto xita. *Vendo os ini* |  |
+| `c2-l003` | &emsp;vmauo caqe noqeôto xita. *Vendo os ini* |  |
 | `c2-l004` | &emsp;*migos fez, pollos afaſtar.* |  |
-| `c2-l005` | Caqenuge, uru, eta. *Romper a caualo, ou* |  |
+| `c2-l005` | Caqenuqe, uru, eta. *Romper a caualo, ou* |  |
 | `c2-l006` | &emsp;*paßar pollo meo dos inimigos. Vt,* Ginno |  |
 | `c2-l007` | &emsp;nacauo icchǒ bacari caqenuqeta. *Rompeo,* |  |
 | `c2-l008` | &emsp;*& entrou pello meo do arrayal tanto como cõ* |  |
@@ -97,7 +97,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l016` | Caqeri, ru, etta. *Voar. Vt,* Sorauo caqeru. |  |
 | `c2-l017` | Caqeſuzuri. *Eſcritorio, ou caixinha com ga-* |  |
 | `c2-l018` | &emsp;*uetas.* |  |
-| `c2-l019` | Caqeſugui, uru, ita. *Paßar a diante a caua* |  |
+| `c2-l019` | Caqeſugui, uru ita. *Paßar a diante a caua* |  |
 | `c2-l020` | &emsp;*lo. Vt,* Teqiuo caqeſuguru. *Paſſar* |  |
 | `c2-l021` | &emsp;*correndo a caualo pellos inimigos.* |  |
 | `c2-l022` | Caqeſuye, uru, eta. *Fazer parar o caualo* |  |
@@ -137,4 +137,4 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `catch-l001` |  | iqǒ |
+| `catch-l001` |  | iqeô |

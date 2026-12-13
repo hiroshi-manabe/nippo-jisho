@@ -44,7 +44,7 @@ Lexical cross-check: the supplied NINJAL Entry Words Data of Nippojisho, version
 | `c1-l026` | Gǔqua. Faſu no fana. *Flor de golfaõ.* |  |
 | `c1-l027` | Guren. *Tormento de frio que ha no Inferno. Não* |  |
 | `c1-l028` | &emsp;*ſe uſa ſoo porſi mas composto. Vt,* Guren dai |  |
-| `c1-l029` | &emsp;guren, no couorini togirarete, *&c. Eſtan* |  |
+| `c1-l029` | &emsp;guren no couorini togirarete, *&c. Eſtan* |  |
 | `c1-l030` | &emsp;*doenrejelados com os grandes frios do Inferno.* |  |
 | `c1-l031` | Guret. Vorocani votoru. *Homem baixo.* |  |
 | `c1-l032` | &emsp;*Vt,* Guret na fito. *Homem ignorante,* |  |

@@ -43,7 +43,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l027` | &emsp;*tido nos peccados.* |  |
 | `c1-l028` | Famauogui. *Hũa erua dagoa doce como ca-* |  |
 | `c1-l029` | &emsp;*niços.* |  |
-| `c1-l030` | Famaxe, uru, eta. *Dar de comer a bois, & beſ-* |  |
+| `c1-l030` | Famaxe, uru, eta. *Dar de comer a bois, & beſ* |  |
 | `c1-l031` | &emsp;*tas. ¶* Vmani cutçuuauo famaſuru. |  |
 | `c1-l032` | &emsp;*Por o freo ao cauallo.* |  |
 | `c1-l033` | Famayumi. *Hum arcozinho pequeno com que* |  |
@@ -94,13 +94,13 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l014` | Famuxa. *Soldados ordinarios.* |  |
 | `c2-l015` | Fan. Iy. *Arroz cozido.* |  |
 | `c2-l016` | Fan. *Nones, contrario de Chô, que he pa-* |  |
-| `c2-l017` | &emsp;*res. ¶ Item, A metade, mas não ſe vſa ſe-* |  |
+| `c2-l017` | &emsp;*res. ¶ Item, A metade, mas não ſe vſa ſe* |  |
 | `c2-l018` | &emsp;*não com algũa compoſição, ou de pois de outra* |  |
 | `c2-l019` | &emsp;*palaura. Vt,* Fanbun. *A metade.* |  |
 | `c2-l020` | &emsp;¶ Fitotçu fan. *Hum, & meo.* |  |
 | `c2-l021` | Fan. *Sinal de cartas, &c. ¶* Fanuo ſu- |  |
 | `c2-l022` | &emsp;yuru. *Por ſeu ſinal, ou aßinarſe.* |  |
-| `c2-l023` | Fan. *Emprenſa, ou impreſſão. ¶* Fanni fi- |  |
+| `c2-l023` | Fan. *Emprenſa, ou impreſão. ¶* Fanni fi- |  |
 | `c2-l024` | &emsp;raqu, ſuru, qizamu, vocoſu, ſuritçuqu- |  |
 | `c2-l025` | &emsp;ru. *Imprimir.* |  |
 | `c2-l026` | Fana. *Nariz. ¶* Fanauo camu. *A-* |  |
@@ -136,4 +136,4 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `cw-l001` |  | **Fana** |
+| `cw-l001` |  | **¶ Fana** |

@@ -74,7 +74,7 @@ Scope: `full_dictionary_text_and_furniture`
 | --- | --- | --- |
 | `c2-l001` | &emsp;*¶* Giǒnichiuo ſaſu. *Determinar algum* |  |
 | `c2-l002` | &emsp;*dia certo pera fazer algũa couſa.* |  |
-| `c2-l003` | Giǒnô, l *Melius* Giǒnôuo. *Certa feição de* |  |
+| `c2-l003` | Giǒnô, l *Meliùs* Giǒnôuo. *Certa feição de* |  |
 | `c2-l004` | &emsp;*cabeça, ou ponta do ferro de frechas.* |  |
 | `c2-l005` | Giôqiǒ. Comayacani cǒbaxij. i, Yoi niuoi. |  |
 | `c2-l006` | &emsp;*Bom cheiro. ¶* Giôqiǒ funpunto xite |  |
@@ -102,7 +102,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l028` | &emsp;*caſa pera meditar, &c.* |  |
 | `c2-l029` | Giǒxu. *Peßoa determinada que eſta ſempre* |  |
 | `c2-l030` | &emsp;*preſtes à ilharga do ſenhor.* |  |
-| `c2-l031` | Giôxu. Cagiǒno cazu. *Numero de capitulos* |  |
+| `c2-l031` | Giôxu. Cagiôno cazu. *Numero de capitulos* |  |
 | `c2-l032` | &emsp;*ou apontamentos por eſcrito. ¶* Giôxuuo |  |
 | `c2-l033` | &emsp;motte mǒſu. *Falar por capitulos, ou apon-* |  |
 | `c2-l034` | &emsp;*tamentos eſcritos.* |  |

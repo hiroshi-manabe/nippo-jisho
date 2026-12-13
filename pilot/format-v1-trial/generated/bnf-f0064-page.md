@@ -78,7 +78,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l004` | &emsp;*cia de liuros, & bom estillo de cartas, &c.* |  |
 | `c2-l005` | Bunguei. Fumino guei. *Arte de ſaber eſcre* |  |
 | `c2-l006` | &emsp;*uer, & notar bem cartas.* |  |
-| `c2-l007` | Bunguen. Cagiriuo vaquru monono fodo |  |
+| `c2-l007` | Bunguen. Caguiriuo vaquru monono fodo |  |
 | `c2-l008` | &emsp;rai. *Poßibilidade, ou quantidade das cou-* |  |
 | `c2-l009` | &emsp;*ſas, ou fato que hum tem. ¶ Item,* Bun |  |
 | `c2-l010` | &emsp;guen. *Riqueza.* |  |

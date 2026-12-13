@@ -37,7 +37,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l021` | Iynobe, uru, eta. *Dilatar com palauras.* |  |
 | `c1-l022` | Iynoboxe, ſuru, eta. *Mandar com recado ao* |  |
 | `c1-l023` | &emsp;*Miaco, &c.* |  |
-| `c1-l024` | iyo iyo. *Mais, & mais.* |  |
+| `c1-l024` | Iyo iyo. *Mais, & mais.* |  |
 | `c1-l025` | Iyo yacana. *Couſa clara, & diſtinta.* |  |
 | `c1-l026` | Iyoyacani. i, Qirarito, maguiremonǒ. *Cla* |  |
 | `c1-l027` | &emsp;*ra, & distintamente.* |  |

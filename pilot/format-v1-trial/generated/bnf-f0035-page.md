@@ -56,7 +56,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l040` | &emsp;*de fazer crueldades, & danos.* |  |
 | `c1-l041` | Araxi. *Refega de vento que vem de quando* |  |
 | `c1-l042` | &emsp;*enquando. ¶ Item, Vento rijo. ¶* Vo- |  |
-| `c1-l043` | &emsp;xi araxi. *Viração do mar. ¶* Gi a- |  |
+| `c1-l043` | &emsp;qi araxi. *Viração do mar. ¶* Gi a- |  |
 | `c1-l044` | &emsp;raxi. *Viração da terra, ou terrenho. ¶* Ya- |  |
 | `c1-l045` | &emsp;ma araxi. *Refega de vento que vem dos* |  |
 | `c1-l046` | &emsp;*montes.* |  |
@@ -89,7 +89,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l009` | &emsp;*reino de* Tçuno cuni *venerado em hũa ermi-* |  |
 | `c2-l010` | &emsp;*da chamada* Nixino *miya junto do mar.* |  |
 | `c2-l011` | Arayuru, l, arǒru. *Auer. ¶* Arǒru |  |
-| `c2-l012` | &emsp;coto. *Todas as couſas. ¶* Arǒru Foto- |  |
+| `c2-l012` | &emsp;coto. *Todas as couſas. ¶* Arǒru Foto |  |
 | `c2-l013` | &emsp;qe. *Todos os* Fotoqes. *¶* Arǒru Cami. |  |
 | `c2-l014` | &emsp;*Todos os* Camis. |  |
 | `c2-l015` | Are. *Aquelle, ou aquillo. ¶* Coreua are |  |

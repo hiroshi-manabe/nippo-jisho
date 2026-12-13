@@ -69,7 +69,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1b-l024` | &emsp;caqu. *Por eſte encacho. ¶ Item,* Fe- |  |
 | `c1b-l025` | &emsp;co. *Hum circulo de cordas. ou canas ſobre* |  |
 | `c1b-l026` | &emsp;*q̃ poem pedras, & as leuão muitos: ordinaria* |  |
-| `c1b-l027` | &emsp;*mente ſe diz.* Ixibeco. X*.* |  |
+| `c1b-l027` | &emsp;*mente ſe diz,* Ixibeco. X*.* |  |
 
 ## Column 2 running header
 

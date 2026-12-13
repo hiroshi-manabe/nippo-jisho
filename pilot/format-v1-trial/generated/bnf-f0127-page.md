@@ -52,7 +52,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l036` | &emsp;qemuſu. H*auer muitos moſgos. Vt,* No- |  |
 | `c1-l037` | &emsp;qiniua coqe fucaqu muxite tçuqiſaye |  |
 | `c1-l038` | &emsp;vtocu narini qeri. Taif*. lib. 3.* T*endo* |  |
-| `c1-l039` | &emsp;*nacido muito muſgo no bordo do telhado ja* |  |
+| `c1-l039` | &emsp;*nacido muito muſgo na borda do telhado ja* |  |
 | `c1-l040` | &emsp;*a lũa não entraua tam clara.* |  |
 | `c1-l041` | Cǒqe. Tacai iye. *Caſa, ou familia nobre.* |  |
 | `c1-l042` | &emsp;¶ Cǒqeno fito. *Homem nobre.* |  |
@@ -72,7 +72,7 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `p-l001` | **58.** |  |
+| `p-l001` | **53.** |  |
 
 ## Column 2
 
@@ -87,7 +87,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l007` | Coqẽ. *Carta de venda dalgũas caſas, chão &c.* |  |
 | `c2-l008` | Côqen. Vxiro mi. *Protector, ou aſiſtente* |  |
 | `c2-l009` | &emsp;*que està por guarda, & defenção dalgũa peſ-* |  |
-| `c2-l010` | &emsp;*ſoa muito nobre. ¶* Coqenuo tçuru. |  |
+| `c2-l010` | &emsp;*ſoa muito nobre. Vt,* Coqenuo ſuru. |  |
 | `c2-l011` | &emsp;T*er, ou fazer este officio de protector, &c.* |  |
 | `c2-l012` | Côqennin. *Idem.* |  |
 | `c2-l013` | Côqenxa. *Idem.* |  |
@@ -124,7 +124,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l044` | &emsp;*como brocadilho de ſeda vermelha.* |  |
 | `c2-l045` | Cǒqiǒ. Couaqu, tçuyoxi. *Homem forte,* |  |
 | `c2-l046` | &emsp;*& rijo. ¶* Cǒqiǒna. *Idem.* |  |
-| `c2-l047` | Cǒqiǒ. Furufito. *Patria. Vt,* Coqiǒ bõ |  |
+| `c2-l047` | Cǒqiǒ. Furuſato. *Patria. Vt,* Coqiǒ bǒ |  |
 
 ## Printed signature mark
 

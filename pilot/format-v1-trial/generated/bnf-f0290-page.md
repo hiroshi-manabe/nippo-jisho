@@ -14,7 +14,7 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `c1-l001` | Iiqijen. *Meliù,* Xocujen. Xocuno maye. |  |
+| `c1-l001` | Iiqijen. *Meliùs,* Xocujen. Xocuno maye. |  |
 | `c1-l002` | &emsp;*Antes de comer.* |  |
 | `c1-l003` | Iiqimot. Cuimono. *Couſa de comer.* |  |
 | `c1-l004` | Iiqin. Iiuo voxiyuru. *Enſinar a ler letras ſẽ* |  |

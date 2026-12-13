@@ -38,10 +38,10 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l022` | Fanachi, tçu, aita. *Deſparar, ou atirar com* |  |
 | `c1-l023` | &emsp;*ſeta. ¶ Item, Largar, ou ſoltar paſſaros,* |  |
 | `c1-l024` | &emsp;*& animaes. Vt,* Reǒginno inudomouo |  |
-| `c1-l025` | &emsp;ichinifiacqizzutçu fanachi auaxtareba, |  |
+| `c1-l025` | &emsp;ichinifiacqizzutçu fanachi auaxetareba, |  |
 | `c1-l026` | &emsp;*&c.* Taif*. Lib. 5. Soltando, & fa-* |  |
 | `c1-l027` | &emsp;*zendo pellejar de cada exercito cento, ou duzẽ* |  |
-| `c1-l028` | &emsp;*tos caẽs, &c. ¶* Ficariuo fanatçu. *Reſplã-* |  |
+| `c1-l028` | &emsp;*tos caẽs, etc. ¶* Ficariuo fanatçu. *Reſplã-* |  |
 | `c1-l029` | &emsp;*decer, ou dar claridade, & reſplandor.* |  |
 | `c1-l030` | Fanachicaqe, ru, eta. *Atirar com frecha.* |  |
 | `c1-l031` | &emsp;¶ Inuuo fanachi caquru. *Soltar, e açular cães.* |  |
@@ -95,7 +95,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l020` | &emsp;*flores, ou roſas pera eſtarem freſcas.* |  |
 | `c2-l021` | Fanaiqi. *Folego que ſaye pollos narizes. Vt,* |  |
 | `c2-l022` | &emsp;Fanaiqiuo ſuru. *Reſfolegar pollos narizes* |  |
-| `c2-l023` | Fanaire. *Vaſo em que ſe metem flores como no ra-* |  |
+| `c2-l023` | Fanaire. *Vaſo em que ſe metem flores como ra-* |  |
 | `c2-l024` | &emsp;*malhete.* |  |
 | `c2-l025` | Fanameqi, u, eita. *Andar lustroſamente veſ-* |  |
 | `c2-l026` | &emsp;*tido, ou de feſta.* |  |

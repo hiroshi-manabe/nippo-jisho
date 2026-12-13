@@ -87,7 +87,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l013` | &emsp;*ficial, ou gouernador por mandado, & ordem* |  |
 | `c2-l014` | &emsp;*do ſenhor.* |  |
 | `c2-l015` | Fǒxu. *Pedra precioſa.* |  |
-| `c2-l016` | Foxxengio. i. Fôranno tocoro. *Lugar on* |  |
+| `c2-l016` | Foxxengio. i, Fôranno tocoro. *Lugar on* |  |
 | `c2-l017` | &emsp;*de ſe diſputa das leis.* |  |
 | `c2-l018` | Foxxi, ſuru, ita. *Deſejar muito. ¶ Itẽ,* |  |
 | `c2-l019` | &emsp;*Cuidar, ou ter pera ſi.* |  |

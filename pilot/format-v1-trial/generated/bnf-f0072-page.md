@@ -81,7 +81,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l007` | &emsp;*de os hoſpedes bebem.* |  |
 | `c2-l008` | Cacufit. Fudeuo ſaxiuoqu. *Por a pena. i.* |  |
 | `c2-l009` | &emsp;*Acabar, ou deixar de eſcreuer.* |  |
-| `c2-l010` | Cacuguet. Tçuqiuo fedatçuru. i. ſi, tçuqi |  |
+| `c2-l010` | Cacuguet. Tçuqiuo fedatçuru. i. fi, tçuqi |  |
 | `c2-l011` | &emsp;gauarini. *Vt,* Cacuguetno mono. |  |
 | `c2-l012` | &emsp;*Couſa que ſe varia pellos meſes.* |  |
 | `c2-l013` | Cacuguiǒ. *Peça de enxadres, que reſponde a* |  |
@@ -95,7 +95,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l021` | &emsp;*cortados juntamente com a raiz pera lenha.* |  |
 | `c2-l022` | Cacu. i. Vonovono, l, caccacuno cocoro |  |
 | `c2-l023` | &emsp;l, cocorogocoro. *Diuerſos pareceres.* |  |
-| `c2-l024` | Cacu ita. *Taboinha quadrada, & vruxada q̃* |  |
+| `c2-l024` | Cacu ita. *Taboinha quadrada, & vruxada q̃-* |  |
 | `c2-l025` | &emsp;*poem de baixo do fogareiro do* Chanoyu. |  |
 | `c2-l026` | Cacujen. Satorino maye. Bup. *O estar exer* |  |
 | `c2-l027` | &emsp;*citado nas meditaçoẽs dos* Ienxus. |  |
@@ -116,7 +116,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l042` | &emsp;*maneira.* |  |
 | `c2-l043` | Cacuno voxiqi. *Bandeja de pao quadrada,* |  |
 | `c2-l044` | &emsp;*ou de cantos com pees, & ſem elles.* |  |
-| `c2-l045` | Cacurega. *Eſconderijo, ou lugar apartado, ou* |  |
+| `c2-l045` | Cacurega. *Eſcondrijo, ou lugar apartado, ou* |  |
 | `c2-l046` | &emsp;*ſolitario onde hum ſe recolhe, ou eſconde.* |  |
 | `c2-l047` | &emsp;*¶ Item, Hum pè de bambu, ou pao ſobre q̃* |  |
 

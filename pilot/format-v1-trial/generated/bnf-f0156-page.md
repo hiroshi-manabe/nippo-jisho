@@ -48,7 +48,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l032` | &emsp;*nhento.* |  |
 | `c1-l033` | Docuro. Xaricǒbe. *Caueira.* |  |
 | `c1-l034` | Docusǒ. Docuno cuſa. *Erua peçonhenta.* |  |
-| `c1-l035` | Docuſon. Fitori tattoxi. *Nome, ou attribu-* |  |
+| `c1-l035` | Docuſon Fitori tattoxi. *Nome, ou attribu* |  |
 | `c1-l036` | &emsp;*to que ſe dà a* Xaca. |  |
 | `c1-l037` | Docuſui. Docuno mizzu. *Agoa peçonhẽta.* |  |
 | `c1-l038` | Docut. Tçuchino ana. *Coua dẽtro na terra.* |  |
@@ -76,13 +76,13 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l001` | Docuyacu. Docuno cuſuri. i. Docu. *Pe-* |  |
 | `c2-l002` | &emsp;*çonha.* |  |
 | `c2-l003` | Docuza. Fitori zaſuru. *Eſtar ſò.* |  |
-| `c2-l004` | Dodai. i. Iibucu. *Paos q̃ aßẽtão eſtendidos ſo-* |  |
+| `c2-l004` | Dodai. i, Iibucu. *Paos q̃ aßẽtão eſtendidos ſo-* |  |
 | `c2-l005` | &emsp;*bre as pedras fũdamẽtais, ou paredes de pe-* |  |
 | `c2-l006` | &emsp;*dra, ſobre os quais fũdão o de mais m...ra-* |  |
 | `c2-l007` | &emsp;*mento. ¶* Dodai, l, Iibucuuo fiqu. *Aßẽ* |  |
 | `c2-l008` | &emsp;*tar eſtes paos ſobre as pedras. ¶* Dodaiuo |  |
 | `c2-l009` | &emsp;ſuyuru. *Idem.* X*.* |  |
-| `c2-l010` | Dodan. i. Tçuchino dan. *Lugar mais alto,* |  |
+| `c2-l010` | Dodan. i, Tçuchino dan. *Lugar mais alto,* |  |
 | `c2-l011` | &emsp;*ou baileu de terra.* |  |
 | `c2-l012` | Dodei. Tçuchi, doro. *Terra, ou barro.* |  |
 | `c2-l013` | Dodo. Tabitabi. *Muitas vezes.* |  |
@@ -93,7 +93,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l018` | &emsp;votçuru. *¶* Vmaua coſizauo votte dô |  |
 | `c2-l019` | &emsp;do fuſu. Taif*. Lib. 29. O caualo do* |  |
 | `c2-l020` | &emsp;*brando os joelhos deita ſe.* |  |
-| `c2-l021` | Dodomecaxi, ſu, aita. *Fazer traquina* |  |
+| `c2-l021` | Dodomecaxi, ſu aita. *Fazer traquina* |  |
 | `c2-l022` | &emsp;*da, ou reboliço.* |  |
 | `c2-l023` | Dodomeqi, qu, eita. *Fazer estrondo, &* |  |
 | `c2-l024` | &emsp;*traquinada.* |  |
@@ -105,7 +105,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l030` | Dôfen. Vonaji tei. *O meſmo modo, ou cou* |  |
 | `c2-l031` | &emsp;*ſa da meſma maneira.* |  |
 | `c2-l032` | Dôfen. Vonajiqu amu. *O meſmo capitulo,* |  |
-| `c2-l033` | &emsp;*ou paragrapho.* |  |
+| `c2-l033` | &emsp;*ou paragrafo.* |  |
 | `c2-l034` | Dofeqi. Tçuchi cabe. *Taipa, ou parede de* |  |
 | `c2-l035` | &emsp;*barro.* |  |
 | `c2-l036` | Dofiô. i. Vguromochi. *Toupeira.* |  |

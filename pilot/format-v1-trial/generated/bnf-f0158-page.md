@@ -98,7 +98,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l024` | &emsp;rini fazzururu, l, moruru. *Diſcrepar da* |  |
 | `c2-l025` | &emsp;*rezão. ¶* Dǒrini xemeraruru, l, tçu- |  |
 | `c2-l026` | &emsp;meraruru. *Conuencerſe com a rezão.* |  |
-| `c2-l027` | Dǒreǒ. *Freſcura como de tempo, ou ven-* |  |
+| `c2-l027` | Dǒreǒ. *Freſcura como de tempo, ou ven* |  |
 | `c2-l028` | &emsp;*to, &c.* |  |
 | `c2-l029` | Doriù. i, Vguromochi. *Toupeira.* |  |
 | `c2-l030` | Doro. *Lama. ¶* Doroni famaru. *A-* |  |

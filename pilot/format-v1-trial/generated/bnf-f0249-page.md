@@ -129,7 +129,7 @@ Lexical cross-check: the supplied NINJAL Entry Words Data of Nippojisho, version
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `sig-l001` | **H b 3** |  |
+| `sig-l001` | **H h 3** |  |
 
 ## Catchword
 

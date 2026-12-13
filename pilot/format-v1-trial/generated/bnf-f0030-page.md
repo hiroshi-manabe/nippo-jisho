@@ -14,7 +14,7 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `c1-l001` | &emsp;fonriǒni ando ſuru. *Ser restituido aſua pri-* |  |
+| `c1-l001` | &emsp;fonriǒni ando ſuru. *Ser restituido aſua pri* |  |
 | `c1-l002` | &emsp;*meira renda. ¶* Andono vomoiuo naſu. |  |
 | `c1-l003` | &emsp;*Aſocegar o coração, & aquietarſe.* |  |
 | `c1-l004` | Andǒ. *Hum homem que nas varellas dos* Ien- |  |
@@ -56,7 +56,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l040` | Ani. i. Conocami. *Irmão mais velho.* |  |
 | `c1-l041` | An i. *Deſcanſo, & alegria.* |  |
 | `c1-l042` | Ani muſuco. *Filho mais velho.* |  |
-| `c1-l043` | Anja. i. Xianno fucai fito. *Homem pruden-* |  |
+| `c1-l043` | Anja. Xianno fucai fito. *Homem pruden-* |  |
 | `c1-l044` | &emsp;*te que conſidera bem as couſas.* |  |
 | `c1-l045` | Anja. i. Andǒ. *Certa dignidade que ha ẽ-* |  |
 | `c1-l046` | &emsp;*tre os* lenxus, *ou officio de hum homem que os* |  |
@@ -88,7 +88,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l014` | &emsp;*noßa lei. ¶ Item, O deſcançar o coração* |  |
 | `c2-l015` | &emsp;*ſem duuidar.* |  |
 | `c2-l016` | Anjit. Yuori iye. *Choupana, ou choça de* |  |
-| `c2-l017` | &emsp;*peßoa que deixou o mundo. ¶* Anjituo mu- |  |
+| `c2-l017` | &emsp;*peßoa que deixou o mundo. ¶* Anjituo mu |  |
 | `c2-l018` | &emsp;ſubu. *Fazer esta choupana.* |  |
 | `c2-l019` | Anji tçuzzuqe, ru, eta. *Fazer diſcurſo.* |  |
 | `c2-l020` | &emsp;*¶* Mucaxi imano cotouo anji tçuzzuqu- |  |

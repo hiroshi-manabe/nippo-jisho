@@ -29,7 +29,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l013` | &emsp;*ro como imaginão os Ienxùs.* |  |
 | `c1-l014` | Deiri. Dorono vchi. *Dentro da lama. ¶* Dei |  |
 | `c1-l015` | &emsp;rini doquaiuo arǒ. L*auer o barro dentro* |  |
-| `c1-l016` | &emsp;*da lama. i. trabalhar em vão.* |  |
+| `c1-l016` | &emsp;*da lama. i, trabalhar em vão.* |  |
 | `c1-l017` | De iri. *Entrada, & ſaida. ¶* Deiriuo ſu- |  |
 | `c1-l018` | &emsp;ru. *Ir, & vir, ou entrar, & ſair. ¶* Fi- |  |
 | `c1-l019` | &emsp;tono iyeni deiriuo ſuru. *Entrar muitas ve-* |  |
@@ -46,7 +46,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l030` | Denbǒ. Bup*.* Noriuo tçutayuru. *O cõ-* |  |
 | `c1-l031` | &emsp;*municar, ou dar parte a outros da lei, como o* |  |
 | `c1-l032` | &emsp;*mestre aos diſcipulos.* |  |
-| `c1-l033` | Denbu. i. Fiacuxǒ. *Laurador. ¶* Den- |  |
+| `c1-l033` | Denbu. i, Fiacuxǒ. *Laurador. ¶* Den- |  |
 | `c1-l034` | &emsp;bu yajin. *Homem baixo, & ruſtico, ou do* |  |
 | `c1-l035` | &emsp;*campo.* |  |
 | `c1-l036` | Dencacu. Tachi. *Paços, ou caſas de nobres.* |  |
@@ -54,10 +54,10 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l038` | &emsp;*Paços, ou caſas grandes do Dairi.* |  |
 | `c1-l039` | Dengacu. *Bõzos bailadores. ¶ Item,* T*ǒ* |  |
 | `c1-l040` | &emsp;*fus com Miſo eſpetados, & aßados.* |  |
-| `c1-l041` | Dengo, l, dengon. i. Cototçute. *Enco-* |  |
+| `c1-l041` | Dengo, l, dengon, i, Cototçute. *Enco-* |  |
 | `c1-l042` | &emsp;*mendas que ſe dão de palaura.* |  |
 | `c1-l043` | Dengõ. Cotobauo tçutayuru. *Vide,* Dẽgo. |  |
-| `c1-l044` | Dengi. i. Ta. *Varzeas.* |  |
+| `c1-l044` | Dengi. i, Ta. *Varzeas.* |  |
 | `c1-l045` | Denja. Tano iye. *Aldea, ou caſas que estão* |  |
 | `c1-l046` | &emsp;*pollo campo.* |  |
 | `c1-l047` | Denju. Tçutaye, ſazzuquru. *O enſinar al-* |  |
@@ -75,7 +75,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l001` | &emsp;*gũa couſa por dedução. Vt,* Denju ſuru, l, |  |
 | `c2-l002` | &emsp;itaſu. *¶ Item, Receber por dedução, ou* |  |
 | `c2-l003` | &emsp;*ſer enſinado.* |  |
-| `c2-l004` | Denpit. Fudeuo tçutayuru. i. Xoni cotoz- |  |
+| `c2-l004` | Denpit. Fudeuo tçutayuru. i, Xoni cotoz- |  |
 | `c2-l005` | &emsp;zute ſuru. *Encomendas por cartas. Vt,* |  |
 | `c2-l006` | &emsp;Denpituo mǒxiſoro. *S.* |  |
 | `c2-l007` | Denqi. Tçutaye xiruſu. *Eſcritura, ou li-* |  |
@@ -99,7 +99,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l025` | Denxo. Xouo tçutayuru. *Carta que ſe man-* |  |
 | `c2-l026` | &emsp;*da a alguem, ou encomenda pera a encami-* |  |
 | `c2-l027` | &emsp;*nhar pera quem vai.* |  |
-| `c2-l028` | Denye. Bup*.* Coromouo tçutayuru. i. Soxi- |  |
+| `c2-l028` | Denye. Bup*.* Coromouo tçutayuru. i, Soxi- |  |
 | `c2-l029` | &emsp;no yefatuo atayuru. *O deixar o meſtre ao diſ* |  |
 | `c2-l030` | &emsp;*cipulo ſeu habito, ou veſtido.* |  |
 | `c2-l031` | Deqi, uru, ita. *Acabarſe, l, eſtar feita a* |  |
@@ -124,4 +124,4 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `cw-l001` |  | **taca?** |
+| `cw-l001` |  | **taca** |

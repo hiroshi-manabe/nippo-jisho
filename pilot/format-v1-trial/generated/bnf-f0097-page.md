@@ -51,10 +51,10 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l035` | Catatçuqi. *Boyãozinho em que ſe mete* Cha |  |
 | `c1-l036` | &emsp;*moido pera ſe gaſtar.* |  |
 | `c1-l037` | Catate. *Hũa mão, frecha, &c.* |  |
-| `c1-l038` | Catatoqi. i. Fanji, l, fantôqi. *Por hum* |  |
+| `c1-l038` | Catatoqi. i. Fanji, l, fantoqi. *Por hum* |  |
 | `c1-l039` | &emsp;*pouco, ou mea hora.* |  |
 | `c1-l040` | Cataua. *Aleijão. ¶* Catauani naru. *Ser* |  |
-| `c1-l041` | &emsp;*aleijado.* |  |
+| `c1-l041` | &emsp;*aleijado* |  |
 | `c1-l042` | Catauaguruma. *Carro como aleijado de hũa ſò* |  |
 | `c1-l043` | &emsp;*roda que não presta ja para nada. Acomoda* |  |
 | `c1-l044` | &emsp;*ſe tambẽ nos* Mais *a hum homem que nenhum* |  |
@@ -103,7 +103,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l023` | &emsp;*de outra laya. He palaura baixa, & quãdo* |  |
 | `c2-l024` | &emsp;*muito ſe vſara em çapatos. A propria* |  |
 | `c2-l025` | &emsp;*palaura, & mais gèral em couſas de pares,* |  |
-| `c2-l026` | &emsp;*como* Tabis, biǒbus *&c. he* Catachigu. |  |
+| `c2-l026` | &emsp;*como* Tabis, biǒbus, *&c. he* Catachigu. |  |
 | `c2-l027` | Cataxiqi, u, ijta. *Eſtender hũa ſò manga,* |  |
 | `c2-l028` | &emsp;*&c. Vt,* Sodeuo cataxijte nuru. |  |
 | `c2-l029` | &emsp;*Estendendo a manga dormir ſobre ella, ou dor-* |  |
@@ -136,4 +136,4 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `catch-l001` |  | parte |
+| `catch-l001` |  | parte, |

@@ -21,12 +21,12 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l005` | Ambai, l, yembai. i. Reôrino caguen. *Tẽ* |  |
 | `c1-l006` | &emsp;*pera de comer, ou iguaria. ¶* Ambaiuo mi- |  |
 | `c1-l007` | &emsp;ru. *Prouar as iguarias ſe estão bẽ temperadas.* |  |
-| `c1-l008` | Ame. *Chua. ¶* Amega furu. *Chouer.* |  |
+| `c1-l008` | Ame. *Chuua. ¶* Amega furu. *Chouer.* |  |
 | `c1-l009` | &emsp;*¶* Ameni nurete tçuyu voſoroxicarazu. |  |
 | `c1-l010` | &emsp;*Prouerb. Quem padece grandes males não te-* |  |
 | `c1-l011` | &emsp;*me os pequenos, como oque està molhado da* |  |
 | `c1-l012` | &emsp;*chuua não teme o orualho.* |  |
-| `c1-l013` | Ame. *Ceo,ou ar. ¶* Ameyama catajiqe- |  |
+| `c1-l013` | Ame. *Ceo,ou ar. ¶.* Ameyama catajiqe- |  |
 | `c1-l014` | &emsp;nai. *Summamente agradecer. ¶* Ame |  |
 | `c1-l015` | &emsp;yori cudaru vrono megumi. *Influencias* |  |
 | `c1-l016` | &emsp;*da chuua, & orualho que caem do ceo. ¶* A- |  |
@@ -40,12 +40,12 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l024` | &emsp;*de Iapão.* |  |
 | `c1-l025` | Ameno vuo. *Hum peixe de lagoa, que tem* |  |
 | `c1-l026` | &emsp;*a carne vermelha.* |  |
-| `c1-l027` | Ameqimaqi. *Arroz pulò cozido, & doce que* |  |
+| `c1-l027` | Ameqimaqi. *Arros pulò cozido, & doce que* |  |
 | `c1-l028` | &emsp;*emburulham em folhas.* |  |
 | `c1-l029` | Ametçuchi. i. Tenchi. *Ceo, & terra. ¶* A- |  |
 | `c1-l030` | &emsp;metçuchi firaqi fajimatte yori. *Des de* |  |
-| `c1-l031` | &emsp;*que começou o ceo, & a terra. ¶* Ame |  |
-| `c1-l032` | &emsp;tçuchiuo vgocaſu. *Abalar o ceu, & a* |  |
+| `c1-l031` | &emsp;*que começou o çeo, & a terra. ¶* Ame |  |
+| `c1-l032` | &emsp;tçuchiuo vgocaſu. *Abalar o ceo, & a* |  |
 | `c1-l033` | &emsp;*terra.* |  |
 | `c1-l034` | Ameuji, l, Acauji. *Boi, ou vaca loura, ou* |  |
 | `c1-l035` | &emsp;*ruiua.* |  |
@@ -59,8 +59,8 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l043` | &emsp;ami. *Rede q̃ſe bota desta maneira. ¶* A- |  |
 | `c1-l044` | &emsp;mini cacaru. *Cair na rede, ou ficar em re-* |  |
 | `c1-l045` | &emsp;*dado. ¶* Amiuo ſuqu. *Fazer rede.* |  |
-| `c1-l046` | &emsp;*¶* Vchiami, l, nagueniuo ſuru, l, ami- |  |
-| `c1-l047` | &emsp;uo vuçu. *Botar a tarrafa. ¶ Item,* A- |  |
+| `c1-l046` | &emsp;*¶* Vchiami, l, nagueamiuo ſuru, l, ami- |  |
+| `c1-l047` | &emsp;uo vtçu. *Botar a tarrafa. ¶ Item,* A- |  |
 
 ## Column 2 running header
 
@@ -83,7 +83,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l003` | &emsp;*de meijoada. ¶* Amiuo faru. *Armar* |  |
 | `c2-l004` | &emsp;*rede no campo pera tomar codornizes, ou ou-* |  |
 | `c2-l005` | &emsp;*tros paßaros. ¶* Amiuo tçuq cabuſuru. |  |
-| `c2-l006` | &emsp;*Botar a rede ſobre alguns paßaros como* Qujís, |  |
+| `c2-l006` | &emsp;*Botar a rede ſobre alguns paßaros como* Qijis, |  |
 | `c2-l007` | &emsp;*que vão voando. ¶* Tçuqiami. *Rede* |  |
 | `c2-l008` | &emsp;*com que cobrem, ou dão ſobre alguns paßaros.* |  |
 | `c2-l009` | Ami. *Certo pexeſinho miudo como camaroẽs.* |  |

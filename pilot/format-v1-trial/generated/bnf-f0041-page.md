@@ -57,7 +57,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l041` | Atqet. *Vide* Acqet. |  |
 | `c1-l042` | Atqi. *Vide* Acqi. |  |
 | `c1-l043` | Attori. *Hum certo paßarinho. Vt,* Attorino |  |
-| `c1-l044` | &emsp;fini vochica yǒni futamequ. *Prou. Pollo* |  |
+| `c1-l044` | &emsp;fini vochica yǒni futamequ *Prou. Pollo* |  |
 | `c1-l045` | &emsp;*ſobreſalto, & toruaçaõ naõ ſe ſaber dar a cõ-* |  |
 | `c1-l046` | &emsp;*ſelho perturbandoſe como eſte paßarinho quãdo* |  |
 | `c1-l047` | &emsp;*cae no fogo.* |  |
@@ -103,10 +103,10 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l023` | &emsp;ni vomô. *Ter compaixaõ, piedade.* |  |
 | `c2-l024` | Auaremi. *Piedade, Miſericordia. ¶* Auaremi |  |
 | `c2-l025` | &emsp;uo cuuayuru, l, taruru. *Auer miſericor-* |  |
-| `c2-l026` | &emsp;*dia, ou, compadeçerſe. ¶* Auaremiuo cǒmu- |  |
+| `c2-l026` | &emsp;*dia, ou, compadeçerſe* Auaremiuo cǒmu- |  |
 | `c2-l027` | &emsp;ru. *Reçeber miſericordia, ou boa obra de* |  |
 | `c2-l028` | &emsp;*outro.* |  |
-| `c2-l029` | Auaremi, u. *Ter miſericordia, ou apie-* |  |
+| `c2-l029` | Auaremi, u, *Ter miſericordia, ou apie-* |  |
 | `c2-l030` | &emsp;*darſe.* |  |
 | `c2-l031` | Auarena. *Couſa piadoſa, ou que cauſa laſtima,* |  |
 | `c2-l032` | &emsp;*& compaixão.* |  |
@@ -123,7 +123,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l043` | Auate fatameqi, u, eita. *Perturbarſe açoda* |  |
 | `c2-l044` | &emsp;*damente.* |  |
 | `c2-l045` | Auateguini. *Adu.* i. Auatatax*ù* qirutei. *Cõ* |  |
-| `c2-l046` | &emsp;*perturbação, & preßa no vestir, armarſe, &c.* |  |
+| `c2-l046` | &emsp;*perturbação, & preßa no vestir, armarſe &c.* |  |
 | `c2-l047` | Auateſauagui, u, aida. *Apreſarſe com pertur* |  |
 
 ## Signature
@@ -136,4 +136,4 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `catch-l001` |  | buição |
+| `catch-l001` |  | bação |

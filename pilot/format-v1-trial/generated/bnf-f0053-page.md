@@ -58,14 +58,14 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1b-l020` | &emsp;*Fazer ſeparado por ſi.* |  |
 | `c1b-l021` | &emsp;*¶* Bechibechini naru. *Afastarſe, ou* |  |
 | `c1b-l022` | &emsp;*eſtar diuidido.* |  |
-| `c1b-l023` | Bechidan. *Melius,* Betdan. *Diuerso, ou ou-* |  |
+| `c1b-l023` | Bechidan. *Melius,* Betdan. *Diuerſo, ou ou-* |  |
 | `c1b-l024` |  | *(tra laya.* |
 | `c1b-l025` | Bechigui. *Outra couſa differente. ¶ Item,* |  |
 | `c1b-l026` | &emsp;*Certa laya de* Cha *bom.* |  |
 | `c1b-l027` | Bechiji. *Outra couſa. Itẽ, Couſa notauel.* |  |
 | `c1b-l028` | Bechijin. Yono fito. *Outra peſſoa.* |  |
 | `c1b-l029` | Bechini. *Adu. De outra maneira. ¶ Itẽ,* |  |
-| `c1b-l030` | &emsp;Outro. *Vt,* Bechini aru. *Ha outro.* |  |
+| `c1b-l030` | &emsp;*Outro. Vt,* Bechini aru. *Ha outro.* |  |
 | `c1b-l031` | Becqe. Bechino iye. *Outra caſa, ou familia.* |  |
 | `c1b-l032` | Becqeô. Bechino voxiye. *Outra doutrina,* |  |
 | `c1b-l033` | &emsp;*ou differente.* |  |
@@ -127,8 +127,8 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l037` | &emsp;ru. *Fazer, ou cumprir ſuas neceßidades* |  |
 | `c2-l038` | &emsp;*naturaes.* |  |
 | `c2-l039` | Benisaqi. i. Fôſaqi. *Maçaã do roſto.* |  |
-| `c2-l040` | Benitaqe. *Certa laya de cogumellos vermelhos.* |  |
-| `c2-l041` | Beniyeno coſode. *Vestidos que tem pinturas* |  |
+| `c2-l040` | Benitaqe. *Certa laya de cugumellos vermelhos.* |  |
+| `c2-l041` | Beniyeno coſode. *Vestidos que tem pintura* |  |
 | `c2-l042` | &emsp;*de cor de rebique.* |  |
 | `c2-l043` | Benizara. *Bacio, ou porçolana com rebique* |  |
 | `c2-l044` | &emsp;*delido.* |  |

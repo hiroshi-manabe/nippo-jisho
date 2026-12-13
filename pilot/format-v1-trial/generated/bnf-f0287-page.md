@@ -132,7 +132,7 @@ Lexical aid: Entry Words Data of Nippojisho, NINJAL, Hideyuki Ohshima and Taichi
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `c2-l048` | **N n 2** |  |
+| `c2-l048` | *N n* **2** |  |
 
 ## Printed catchword
 

@@ -45,7 +45,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l029` | Bacu, l, macu. *Hum animal, oqual pintão* |  |
 | `c1-l030` | &emsp;*os gentios à cabeceira pera lhe desfazer os* |  |
 | `c1-l031` | &emsp;*ruins ſonhos.* |  |
-| `c1-l032` | Bacubeô. Miguinonaye. *Trigo, ou ce-* |  |
+| `c1-l032` | Bacubeô. Muguinonaye. *Trigo, ou ce-* |  |
 | `c1-l033` | &emsp;*uada ainda em erua tenrra.* |  |
 | `c1-l034` | Bacuchi. *Iogo de dados. ¶ Itẽ, Qualquer* |  |
 | `c1-l035` | &emsp;*jogo a dinheiro.* |  |
@@ -91,7 +91,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l017` | &emsp;*nefiçios.* |  |
 | `c2-l018` | Bacuxû. Mugui aqi, i. Goguachino jibun. |  |
 | `c2-l019` | &emsp;T*empo em que o trigo, ou ceuada eſta de vez* |  |
-| `c2-l020` | &emsp;*pera ſe ſegar.* |  |
+| `c2-l020` | &emsp;*Pera ſe ſegar.* |  |
 | `c2-l021` | Bacuyeqi. i. Bacuchi. *Iogo de dados,* |  |
 | `c2-l022` | &emsp;*tabolas &c. ¶* Bacuyeqi ſuru. *Iugar.* |  |
 | `c2-l023` | Badai. *Dinheiro, ou caxas que ſe cuſtumaõ adar* |  |
@@ -124,4 +124,4 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `catch-l001` |  | Bai- |
+| `catch-l001` |  | Bai. |

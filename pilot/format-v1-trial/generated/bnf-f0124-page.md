@@ -19,10 +19,10 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l003` | Coma. *Caualo. ¶* Comauo fayamuru. |  |
 | `c1-l004` | &emsp;*Apertar as pernas ao caualo.* Comauo faxi |  |
 | `c1-l005` | &emsp;raſuru. *Fazer correr o caualo. ¶* Co- |  |
-| `c1-l006` | &emsp;mauo fiſſobamuru. *Afaſtar o caualo a hũa* |  |
-| `c1-l007` | &emsp;*parte. ¶* I*tem coma.* i xǒguino vma. |  |
+| `c1-l006` | &emsp;mauo fiſſobamuru. *Afaſtar o caualo a huã* |  |
+| `c1-l007` | &emsp;*parte. ¶* I*tem* coma. i xǒguino vma. |  |
 | `c1-l008` | &emsp;*Caualo peça doenxadrez.* |  |
-| `c1-l009` | Coma. *Caualete ſobre que eſtirão, ou caualgaõ,* |  |
+| `c1-l009` | Coma. *Caualete ſobre que eſtiraõ, ou caualgaõ,* |  |
 | `c1-l010` | &emsp;*as cordas do crauo, & da viola de Iapaõ.* |  |
 | `c1-l011` | Comabuye. *Certa frauta.* |  |
 | `c1-l012` | Comacana. *Couſa miuda.* |  |
@@ -33,8 +33,8 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l017` | Comagomaxij. *Couſa muito miuda.* |  |
 | `c1-l018` | Comaguiri. *Modo de cortar miudo.* |  |
 | `c1-l019` | Comai. *Couſa miuda.* |  |
-| `c1-l020` | &emsp;Comaſa. |  |
-| `c1-l021` | &emsp;Comô. |  |
+| `c1-l020` | &emsp;*Comaſa.* |  |
+| `c1-l021` | &emsp;*Com*ô. |  |
 | `c1-l022` | Comai. i. Furugome. *Arroz velho.* |  |
 | `c1-l023` | Comai. *Maneira de ripas, ou liame que fa-* |  |
 | `c1-l024` | &emsp;*zem de bambus ſobre que telhaõ, ou fazem pa* |  |
@@ -86,18 +86,18 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l010` | &emsp;*ſe deixa pera os vindouros.* |  |
 | `c2-l011` | Comemuxi. *Gurgulho, ou bicho do arroz.* |  |
 | `c2-l012` | Cǒmen. Vomoteni mucǒ. *Ver, ou encon-* |  |
-| `c2-l013` | &emsp;*trarſe com alguem. S.* |  |
+| `c2-l013` | &emsp;*trarſe com alguem.* S. |  |
 | `c2-l014` | Comen. Cayerimiru. *Ter conta conſigo. Vt,* |  |
 | `c2-l015` | &emsp;Vagamiuo comen xite xindaiuo nauoxe. |  |
 | `c2-l016` | &emsp;*Tendo conta com voſco emendai a vida.* |  |
-| `c2-l017` | Cǒmen. Vonyuuuxi. *Perdã que dà algũa* |  |
+| `c2-l017` | Cǒmen. Vonyuruxi. *Perdã que dà algũa* |  |
 | `c2-l018` | &emsp;*peſſoa honrrada.* |  |
 | `c2-l019` | Comeno ſutçu. *Fardo de arroz.* |  |
 | `c2-l020` | Cometçubu. *Grão de arroz.* |  |
 | `c2-l021` | Cômi. Coi agiuai. *Grande gosto, ou ſabor.* |  |
 | `c2-l022` | Comi. *Aruoreſinhas, ou plantas q̃ poem nas ni-* |  |
 | `c2-l023` | &emsp;*uas muito baſtas como boſqueſinho.* |  |
-| `c2-l024` | Comi. *Molheſinho de palha que metem nos va* |  |
+| `c2-l024` | Comi. *Mòlhoſinho de palha que metem nos va* |  |
 | `c2-l025` | &emsp;*zos dos ramalhetes pera apertar, & ter mão* |  |
 | `c2-l026` | &emsp;*nas roſas, ou fullas.* |  |
 | `c2-l027` | Comi, u, ôda. *Meter dentro. ¶* Tep- |  |
@@ -115,11 +115,11 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l039` | Comixe. *Tenda, ou botica pequena de vender,* |  |
 | `c2-l040` | &emsp;*ou em que ſe vendem couſas leues, & miudas.* |  |
 | `c2-l041` | Comǒ. *Mentira.* |  |
-| `c2-l042` | Cômô. *Penas de hum paſſaro chamado Cô.* |  |
+| `c2-l042` | Cômô. *Penas de hum paſſaro chamado* Cô. |  |
 | `c2-l043` | &emsp;*Tomaſe por couſa leue. ¶* Fenji yaſuqi co- |  |
 | `c2-l044` | &emsp;coroua cômôyorimo caruxi. *O coração* |  |
 | `c2-l045` | &emsp;*mudauel, & inconſtante, he mais leue que as* |  |
-| `c2-l046` | &emsp;*penas daquelle paßaro. S.* |  |
+| `c2-l046` | &emsp;*penas daquelle paßaro.* S. |  |
 | `c2-l047` | Como. *Esteira de palha groſſa, & mal feita.* |  |
 | `c2-l048` | Como. *Hũa erua dagoa doçe.* |  |
 

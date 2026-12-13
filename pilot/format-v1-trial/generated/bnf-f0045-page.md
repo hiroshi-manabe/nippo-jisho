@@ -55,7 +55,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1b-l001` | AYA. *Laya de peça muito branda emacia* |  |
 | `c1b-l002` | &emsp;*de Iapão. ¶ Item, Lauores, como folha-* |  |
 | `c1b-l003` | &emsp;*gens, ou fulas que tem as peças de ſeda, &c.* |  |
-| `c1b-l004` | &emsp;*¶* Ayatoru mizzuno vumote. *Mar, ou* |  |
+| `c1b-l004` | &emsp;*¶* Ayauoru mizzuno vomote. *Mar, ou* |  |
 | `c1b-l005` | &emsp;*rio de õdinhas creſpas como adamaſcadas. ¶ Itẽ,* |  |
 | `c1b-l006` | &emsp;Aya. *Veas, ou neruos duros quetem o pao,* |  |
 | `c1b-l007` | &emsp;*ou bambus dentro deſi. ¶ Permet.* Ayano |  |
@@ -89,7 +89,7 @@ Scope: `full_dictionary_text_and_furniture`
 | --- | --- | --- |
 | `c2-l001` | &emsp;*uerſas cores, & fulas. ¶ Item, Eſcreuer com* |  |
 | `c2-l002` | &emsp;*bom estillo, & ornato de palauras. ¶ Vt,* |  |
-| `c2-l003` | &emsp;Bunxǒno ayadoru. *Idem.* |  |
+| `c2-l003` | &emsp;Bunxǒuo ayadoru. *Idem.* |  |
 | `c2-l004` | Ayamachi. *Deſastre. ¶ Item, Falta. Vt,* |  |
 | `c2-l005` | &emsp;Cotobano ayamachi. *Erro nas palauras.* |  |
 | `c2-l006` | Ayamachi, u, atta. *Acõtecer algũ deſastre* |  |

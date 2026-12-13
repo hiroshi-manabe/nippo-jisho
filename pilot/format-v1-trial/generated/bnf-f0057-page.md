@@ -32,7 +32,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l016` | &emsp;*letras. ¶* Bintatna. *Homem habil, &* |  |
 | `c1-l017` | &emsp;*de bom engenho.* |  |
 | `c1-l018` | Binxen. Tayorino fune. *Embarcação em q̃* |  |
-| `c1-l019` | &emsp;*algun vai ſem a fretar por ſi. ¶* Binxen |  |
+| `c1-l019` | &emsp;*algum vai ſem a fretar por ſi. ¶* Binxen |  |
 | `c1-l020` | &emsp;ſuru. *Ir neſta embarcação por ocaſião, ou à* |  |
 | `c1-l021` | &emsp;*ſombra de outros.* |  |
 | `c1-l022` | Binzzura. *Fontes da cabeça.* |  |
@@ -40,7 +40,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l024` | &emsp;*cabeça redõda. ¶ Item, Hũa cabecinha re-* |  |
 | `c1-l025` | &emsp;*donda que esta na ponta do ferro da frecha.* |  |
 | `c1-l026` | Biǒbu. Cajeuo fuxegu. *Hũa maneira de* |  |
-| `c1-l027` | &emsp;*panneis groſſos que ſe tem por ſi em pee, de que* |  |
+| `c1-l027` | &emsp;*paineis groſſos que ſe tem por ſi em pee, de que* |  |
 | `c1-l028` | &emsp;*vzão os Iapoẽs pera ornato das caſas, & pera* |  |
 | `c1-l029` | &emsp;*contra o vento, &c. ¶* Biǒbuuo caye- |  |
 | `c1-l030` | &emsp;ſuga gotocu, vma yori maſſacaſamani vo- |  |
@@ -122,7 +122,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l042` | &emsp;*deiras, ou fazer bulir papel, abano, &c.* |  |
 | `c2-l043` | Birameqi, u, eita. *Ondearem as bandeiras,* |  |
 | `c2-l044` | &emsp;*papel, ou couſa ſemelhante ao vento, &c.* |  |
-| `c2-l045` | Birampǔ. *Vento que ſoprou no principio do mũ-* |  |
+| `c2-l045` | Birampǔ. *Vento que ſoprou no prinçipio do mũ-* |  |
 | `c2-l046` | &emsp;*do, como dizem os gentios de Iapão.* |  |
 | `c2-l047` | Birari xarari. *Modo de andar decà para là,* |  |
 

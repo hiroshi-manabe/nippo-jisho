@@ -17,14 +17,14 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l001` | &emsp;*roſas ou fulas.* |  |
 | `c1-l002` | Chôxǔ. Tçuribune. *Embarcação peſcareza.* |  |
 | `c1-l003` | Chǒya. Nagai yo. *Noite comprida.* |  |
-| `c1-l004` | Chôyei. Axitani ſacǒru. *O florecer pollame-* |  |
+| `c1-l004` | Chôyei. Axitani ſacǒru. *O florecer polame-* |  |
 | `c1-l005` | &emsp;*nhaã. Vt,* Vqiyono ariſamaua, maco- |  |
 | `c1-l006` | &emsp;toni chôyei boracu. *A maneira do mũ-* |  |
-| `c1-l007` | &emsp;*do he como flor de pollamenhaã que logo à* |  |
+| `c1-l007` | &emsp;*do he como flor de pollamenhãa que logo à* |  |
 | `c1-l008` | &emsp;*tarde ſe murcha, & cae.* |  |
 | `c1-l009` | Chôyǒ. Cuguatno coconocano coto. *No-* |  |
 | `c1-l010` | &emsp;*no dia da nona lũa.* |  |
-| `c1-l011` | Chôyǒ. Aſafi. *Sol de pollamenhaã. Vt,* |  |
+| `c1-l011` | Chôyǒ. Aſafi. *Sol de pollamenhãa. Vt,* |  |
 | `c1-l012` | &emsp;Chôyǒ uocaſazaredomo zanxei ficariuo |  |
 | `c1-l013` | &emsp;vbauaru. *Ainda que o ſol não he ſaido,* |  |
 | `c1-l014` | &emsp;*todauia ja pollamenhaã cedo as estrelas que* |  |
@@ -59,8 +59,8 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l043` | &emsp;*de morte. Vt,* Chùbatni voconǒ. *Iuſ-* |  |
 | `c1-l044` | &emsp;*tiçar, ou ſentenciar à morte.* |  |
 | `c1-l045` | Chùberi. *Guarnição do meo do* Feôfoye. |  |
-| `c1-l046` | Chùbon. *Couſa mediocre. Vt,* Chùbon- |  |
-| `c1-l047` | &emsp;chijǒno mono nari. *He couſa mediocre,* |  |
+| `c1-l046` | Chùbon. *Couſa mediocre. Vt,* Chùbon |  |
+| `c1-l047` | &emsp;chùjǒno mono nari. *He couſa mediocre,* |  |
 
 ## Column 2 running header
 
@@ -110,7 +110,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l030` | &emsp;*que não he muito antigua.* |  |
 | `c2-l031` | Chûdan. Nacano dan. *Degrao do meo.* |  |
 | `c2-l032` | Chûdei. *Latão moido, & feito em tinta, ou* |  |
-| `c2-l033` | &emsp;*polme pera pintar.* |  |
+| `c2-l033` | &emsp;*polme para pintar.* |  |
 | `c2-l034` | Chùdǒ. *Certa caſa como ermida que eſtà den-* |  |
 | `c2-l035` | &emsp;*tro dalgum mosteiro, ou* Tera. |  |
 | `c2-l036` | Chûfai. *Vt,* Chùfaino fito. *Peſſoa de mea la* |  |

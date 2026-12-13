@@ -21,7 +21,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1a-l005` | &emsp;*soa imprudente.* |  |
 | `c1a-l006` | Fuzuqi. *Paa comprida calçada de ferro de que* |  |
 | `c1a-l007` | &emsp;*vſão os lauradores, ou os que fazem vallos.* |  |
-| `c1a-l008` | &emsp;X. *No Cami ſe diz,* Suqi. |  |
+| `c1a-l008` | &emsp;X. *No Cami ſe diz, Suqi.* |  |
 | `c1a-l009` | Fuzzucuri, u, utta. *Inuentar. ¶ Item,* |  |
 | `c1a-l010` | &emsp;*Cortar, & cercear papel. Vt,* Camiuo fuz |  |
 | `c1a-l011` | &emsp;zucuru, l, qiriſoroyuru. *¶ Itẽ, Tra-* |  |

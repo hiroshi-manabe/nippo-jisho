@@ -37,9 +37,9 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l021` | Baitan. i. Sumiyaqi. *Caruoeiro.* |  |
 | `c1-l022` | Baitocu. Cai yeru. *Cõprar. Propriamente* |  |
 | `c1-l023` | &emsp;*ſe diz de terras, caſas, ou chão que ſe compra.* |  |
-| `c1-l024` | Baitori, u, otta. *Tomar por força.* |  |
+| `c1-l024` | Baitori, u, otta, *Tomar por força.* |  |
 | `c1-l025` | Baixet. Vmeyuqi. *Amexieira, & neue.* |  |
-| `c1-l026` | Baixu. Vrizage. *Vinho de venda. ¶* Co- |  |
+| `c1-l026` | Baixu. Vrizaqe. *Vinho de venda. ¶* Co- |  |
 | `c1-l027` | &emsp;reua baixu gia. *He vinho comprado, ou* |  |
 | `c1-l028` | &emsp;*de venda. ¶* Baixu itaſu. *Fazerſe vi* |  |
 | `c1-l029` | &emsp;*nhateiro.* |  |

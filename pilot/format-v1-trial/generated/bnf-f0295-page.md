@@ -43,7 +43,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l027` | Iufô. Noriuo vquru. *Receber ley.* |  |
 | `c1-l028` | Iugacu. i, Gacumon ſuru. *Eſtudar. ¶* Iu- |  |
 | `c1-l029` | &emsp;gacuno fito. *Estudantes.* |  |
-| `c1-l030` | Iugan. i, Iucon. *Amizade. Vt,* Fito |  |
+| `c1-l030` | Iugan. i, Iuccon. *Amizade. Vt,* Fito |  |
 | `c1-l031` | &emsp;ni jugan ſuru. *Ser amigo dalguem.* |  |
 | `c1-l032` | Iugi. Vqetamotçu. *Receber, & guardar.* |  |
 | `c1-l033` | &emsp;*Vt,* Buppôuo jugi ſuru. *Receber a ley* |  |

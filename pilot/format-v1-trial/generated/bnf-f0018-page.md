@@ -16,7 +16,7 @@ Scope: `full_dictionary_text_and_furniture`
 | --- | --- | --- |
 | `c1-l001` | &emsp;*mar a outro. ¶* Acumiǒga tatçu. *Fi-* |  |
 | `c1-l002` | &emsp;*car infamado.* |  |
-| `c1-l003` | Acumot. Axij mono. *Couſa ruim, ou no-* |  |
+| `c1-l003` | Acumot. Axij mono. *Couſa ruim, ou no* |  |
 | `c1-l004` | &emsp;*ciua. ¶ Item, Ruim humor, ou materia* |  |
 | `c1-l005` | &emsp;*de postema, &c.* |  |
 | `c1-l006` | Acunen. *Mao penſamento. ¶* Acunen |  |
@@ -28,7 +28,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l012` | &emsp;*homem.* |  |
 | `c1-l013` | Acurei, l acuriǒ. Acuno mitama. *Alma* |  |
 | `c1-l014` | &emsp;*perdida. ¶* Acurei fitoni vazauo naſu, |  |
-| `c1-l015` | &emsp;l, toritçucu. *A alma perdida molestar,* |  |
+| `c1-l015` | &emsp;l, toritçuqu. *A alma perdida molestar,* |  |
 | `c1-l016` | &emsp;*ou fazer dano a agluem.* |  |
 | `c1-l017` | Acurei. Axij tamaxij. *Ruim foro, ou cu-* |  |
 | `c1-l018` | &emsp;*ſtume. ¶ Item, Ruim agouro.* |  |
@@ -37,7 +37,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l021` | Acuriǒ. Acuno mitama. *Almas perdidas.* |  |
 | `c1-l022` | &emsp;*¶* Acureo fitoni vazauo naſu. *Faze-* |  |
 | `c1-l023` | &emsp;*rem estas almas dano, ou mal a alguem.* |  |
-| `c1-l024` | Acuriǔ. Axij ingare. *Ruim tradição, ou* |  |
+| `c1-l024` | Acuriǔ. Axij nagare. *Ruim tradição, ou* |  |
 | `c1-l025` | &emsp;*ramo de algũa ſeita. ¶ Item, Couſas em* |  |
 | `c1-l026` | &emsp;*que a arte diſcrepa, ou que ſam de ruim for-* |  |
 | `c1-l027` | &emsp;*ma, & feição.* |  |
@@ -46,10 +46,10 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l030` | Acuſa. *Maldade.* |  |
 | `c1-l031` | Acuſai. Axij tçuma. *Molher cazada* |  |
 | `c1-l032` | &emsp;*ruim.* |  |
-| `c1-l033` | Acuſǒ. Axij cuſa. *Erua nociua.* |  |
+| `c1-l033` | Acusǒ. Axij cuſa. *Erua nociua.* |  |
 | `c1-l034` | Acuſô. Axij bǒzu. *Ruim religioſo.* |  |
-| `c1-l035` | Acuſǒ. Axij ſǒ. *Ruins nouas.* |  |
-| `c1-l036` | Acuſǒ. Axij catachi. *Ruim eſtatua, ou* |  |
+| `c1-l035` | Acusǒ. Axij sǒ. *Ruins nouas.* |  |
+| `c1-l036` | Acusǒ. Axij catachi. *Ruim eſtatua, ou* |  |
 | `c1-l037` | &emsp;*figura. ¶ Item, Ruim pronostico. ¶* Acu |  |
 | `c1-l038` | &emsp;sǒga miyuru. *Parece ruim pronoſtico.* |  |
 | `c1-l039` | Acusǒ. Axij caſa. *Boubas, ou doença ſe-* |  |
@@ -92,9 +92,9 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2a-l018` | Acuxocu. Axij cuimono. *Ruim comer.* |  |
 | `c2a-l019` | Acuxu. Varui aruji. *Ruim ſenhor.* |  |
 | `c2a-l020` | Acuxǔ. Axij cuſaſa. *Ruim cheiro, l, fedor.* |  |
-| `c2a-l021` | Acuxu. i. Inferno. *Vt* Acuxuni daſu- |  |
+| `c2a-l021` | Acuxu. *i. Inferno. Vt* Acuxuni daſu- |  |
 | `c2a-l022` | &emsp;ru. *Cair no Inferno.* |  |
-| `c2a-l023` | Acuye. Axij qegare. *çujdade, l, im-* |  |
+| `c2a-l023` | Acuye. Axij qegare. *çuijdade, l, im-* |  |
 | `c2a-l024` | &emsp;*mumdicia.* |  |
 | `c2a-l025` | Acuye. Axij coromo. *Habito, ou vesti-* |  |
 | `c2a-l026` | &emsp;*do çujo, & groſseiro.* |  |
@@ -127,7 +127,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2b-l008` | Adabito. *Peſsoa mudauel, & inconstante* |  |
 | `c2b-l009` | &emsp;*particularmente em trocar o amor, & affei-* |  |
 | `c2b-l010` | &emsp;*ção ruim.* |  |
-| `c2b-l011` | Adaca. i. Suſuqino facaina. *Caſca de* |  |
+| `c2b-l011` | Adaca. i. Suſuqino facama. *Caſca de* |  |
 
 ## Catchword
 

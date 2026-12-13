@@ -88,7 +88,7 @@ Lexical cross-check: Entry Words Data of Nippojisho, NINJAL, Hideyuki Ohshima an
 | `c2-l012` | &emsp;*creuer. ¶* Ichimõ futçǔno mono. *Peſ-* |  |
 | `c2-l013` | &emsp;*ſoa que não ſabe ler.* |  |
 | `c2-l014` | Ichimonji. *Hũa letra que he como hũa riſca* |  |
-| `c2-l015` | &emsp;*atraueſada. ¶* Ichimonjimo xiraru mo- |  |
+| `c2-l015` | &emsp;*atraueſada. ¶* Ichimonjimo xiranu mo- |  |
 | `c2-l016` | &emsp;no. *Homem que não ſabe nada de ler, ou* |  |
 | `c2-l017` | &emsp;*eſcreuer nẽ hũa letra facil q̃ he como hũa riſca.* |  |
 | `c2-l018` | Ichimonjini. *Adu. Direito, ou por linha* |  |

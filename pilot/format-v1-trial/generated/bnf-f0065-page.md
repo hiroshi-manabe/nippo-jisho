@@ -19,7 +19,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l003` | &emsp;*de, pezo, medida, limite, &c. ¶ Item,* |  |
 | `c1-l004` | &emsp;*Renda propria de cada hum. ¶ Itẽ, Poßi* |  |
 | `c1-l005` | &emsp;*bilidade, & forças. Vt,* Bunriǒni xita- |  |
-| `c1-l006` | &emsp;gate. *Conforme a poßibilidade.* |  |
+| `c1-l006` | &emsp;gatte. *Conforme a poßibilidade.* |  |
 | `c1-l007` | Bunſan. Vacatçu, chiru. *O diuidirſe, &* |  |
 | `c1-l008` | &emsp;*eſpalharſe. Vt,* Xidai bunſan ſuru. *Quã-* |  |
 | `c1-l009` | &emsp;*do hum morre reſoluerſe o corpo nos quatro e-* |  |
@@ -72,7 +72,7 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `pn-l001` | 27. |  |
+| `pn-l001` | 26. |  |
 
 ## Column 2
 
@@ -85,10 +85,10 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l005` | Buqenbǒxa. *Homem iniuſto, & que não he* |  |
 | `c2-l006` | &emsp;*recto.* |  |
 | `c2-l007` | Buqiguen. Qiguen naxi. *Estar de ruim ſem* |  |
-| `c2-l008` | &emsp;*blante.* |  |
+| `c2-l008` | &emsp;*brante.* |  |
 | `c2-l009` | Buqeô. Queônaxi. *Tristeza, desſabor, ou* |  |
 | `c2-l010` | &emsp;*deſgraça.* |  |
-| `c2-l011` | Buqiocu. *Nome de hum principio de q̃  ãe vſ* |  |
+| `c2-l011` | Buqiocu. *Nome de hum prinçipio de q̃  ãe vſ* |  |
 | `c2-l012` | &emsp;*os aſtrologos, ou adiuinhos.* |  |
 | `c2-l013` | Buqiocu. *Galantarias, ou meneos de mãos que* |  |
 | `c2-l014` | &emsp;*ſe vſão bailando.* |  |
@@ -113,7 +113,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l033` | Burari burari. i. Burabura. *Adu. Modo* |  |
 | `c2-l034` | &emsp;*de estar dependurada a couſa no ar, ou de bu-* |  |
 | `c2-l035` | &emsp;*lir de cà pera là. ¶* Burari burarito xite |  |
-| `c2-l036` | &emsp;arucuru. *Andar aßi froxo, & ſem fazer* |  |
+| `c2-l036` | &emsp;arucaruru. *Andar aßi froxo, & ſem fazer* |  |
 | `c2-l037` | &emsp;*couſa de importançia de cà pera là.* |  |
 | `c2-l038` | Burei. Vyamai naxi. *Deſcortezia, mao, ou* |  |
 | `c2-l039` | &emsp;*pouco enſino.* |  |
@@ -136,4 +136,4 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `catch-l001` |  | mata |
+| `catch-l001` |  | *marrão* |

@@ -97,7 +97,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2b-l001` | ATA. *Prejuizo, ou dano. ¶* Atauo fô- |  |
 | `c2b-l002` | &emsp;zuru. *Vingarſe dos males que lhe fizeraõ.* |  |
 | `c2b-l003` | &emsp;*¶* Fitoni atauo naſu. *Fazer mal, ou dano a* |  |
-| `c2b-l004` | &emsp;*outro. ¶* Atano catagi. *Imigo prejudicial.* |  |
+| `c2b-l004` | &emsp;*outro. ¶* Atano cataqi. *Imigo prejudicial.* |  |
 | `c2b-l005` | Ata aburi. *O aſsar carne, &c. ẽ fogo muito* |  |
 | `c2b-l006` | &emsp;*forte.* |  |
 | `c2b-l007` | Atabara. *Dor repentina da barriga. ¶* A- |  |
@@ -124,7 +124,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2b-l028` | Atamagachina fito. *Homẽ algũ tanto preſun-* |  |
 | `c2b-l029` | &emsp;*tuoſo, & atreuido aßi ẽ fazer como dizer al-* |  |
 | `c2b-l030` | &emsp;*guã couſa por ſua cabeça.* |  |
-| `c2b-l031` | Ataqe. *Nome de embarcações grandes.* |  |
+| `c2b-l031` | Ataqe. *Nome de embarcações grandes* |  |
 | `c2b-l032` | Atara. i. Voximu bexi. *Couſa de q̃ tenho doo,* |  |
 | `c2b-l033` | &emsp;*ou naõ deſejo de adar, &c. ou couſa perdida,* |  |
 | `c2b-l034` | &emsp;*deſaproueitada, & mal empregada. ¶* A- |  |

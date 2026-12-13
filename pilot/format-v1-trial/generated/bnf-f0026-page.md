@@ -27,7 +27,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l011` | Amaboxi. *Figos de Iapão meos paßados, & a-* |  |
 | `c1-l012` | &emsp;*inda molles.* |  |
 | `c1-l013` | Amabiyori. *Tempo que eſtà pera chouer.* |  |
-| `c1-l014` | Amacaqeri, qeru, qetta. P. *voar pollos* |  |
+| `c1-l014` | Amacaqeri, qeru, qetta. *P. voar pollos* |  |
 | `c1-l015` | &emsp;*ares.* |  |
 | `c1-l016` | Amacazzura. *Madre ſylua.* |  |
 | `c1-l017` | Amacha. *Certa erua como Era cuja folha ſe moe,* |  |
@@ -42,8 +42,8 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l026` | Amagarami. *Troça q̃ eſtà no masto. ¶* Ama- |  |
 | `c1-l027` | &emsp;garamiuo ſuru. *Amarrar a troça no masto.* |  |
 | `c1-l028` | Amagaſa. *Sombreiro grande pera achuua.* |  |
-| `c1-l029` | Amagayeru. *Rãa da chuua.* |  |
-| `c1-l030` | Amaguiru. *Vt,* Amaguiru yuqi. P. |  |
+| `c1-l029` | Amagayeru. *Raã da chuua.* |  |
+| `c1-l030` | Amaguiru. *Vt,* Amaguiru yuqi. *P.* |  |
 | `c1-l031` | &emsp;*Neue que caye estando oar eſcuro, ou com* |  |
 | `c1-l032` | &emsp;*çerração.* |  |
 | `c1-l033` | Amadorinoco. *Hũa laya de papel branco, &* |  |
@@ -98,7 +98,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l024` | Amanori. *Hũa erua do mar.* |  |
 | `c2-l025` | Amano ſacafoco. *Hũ bordão, ou lança com* |  |
 | `c2-l026` | &emsp;*que os primeiros dous Camis de Iapão* Izana- |  |
-| `c2-l027` | &emsp;mi, *&* Izanagui *dizem que ſondarão ofun-* |  |
+| `c2-l027` | &emsp;mi, *&* Izanagui *dizem que ſondarão ofun* |  |
 | `c2-l028` | &emsp;*do do mar, & de hũa goteira que della caio ſe-* |  |
 | `c2-l029` | &emsp;*gèrou à terra, como fabulão os gentios.* |  |
 | `c2-l030` | Amano tacumo. *Poëta. Ciſco, & eruas,* |  |
@@ -113,7 +113,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l039` | &emsp;*dous primeiros Camis de Iapão* Izanami, *&* |  |
 | `c2-l040` | &emsp;Izanagui *ſondarão o fundo domar. ¶ Item,* |  |
 | `c2-l041` | &emsp;*Hũa partezana que leuão nas feſtas dos Camis.* |  |
-| `c2-l042` | Amano to. P. *Portas do ceo.* |  |
+| `c2-l042` | Amano to. *P. Portas do ceo.* |  |
 | `c2-l043` | Amano vqenaua. P. i. Tçurino na- |  |
 | `c2-l044` | &emsp;ua. *Linha de peſcar de muitos anzoes, que bo* |  |
 | `c2-l045` | &emsp;*ião ſobre agoa.* |  |

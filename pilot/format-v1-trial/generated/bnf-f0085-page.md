@@ -33,7 +33,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l017` | &emsp;*& à vontade.* |  |
 | `c1-l018` | Canua. Taitǒno cotobato Nipponno coto- |  |
 | `c1-l019` | &emsp;ba. *Palauras da China, & Iapão.* |  |
-| `c1-l020` | Can vn. Samuxi atacacana. *Couſa fria, &* |  |
+| `c1-l020` | Can vn. Samuxi atatacana. *Couſa fria, &* |  |
 | `c1-l021` | &emsp;*quente.* |  |
 | `c1-l022` | Can vn. Samui cumo. *Nuuem do inuer-* |  |
 | `c1-l023` | &emsp;*no. S.* |  |
@@ -54,7 +54,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l038` | Canxô. *Nome de hũa mezinha cheiroſa.* |  |
 | `c1-l039` | Canxu. Samui ſaqe. *Vinho frio aßi ſe vſa* |  |
 | `c1-l040` | &emsp;*no* Cami *por vinho que não he quente.* |  |
-| `c1-l041` | Canxu. Atacacana ſaqe. *Vinho quente. No* |  |
+| `c1-l041` | Canxu. Atatacana ſaqe. *Vinho quente. No* |  |
 | `c1-l042` | &emsp;Cami *ſe diz* Canno ſaqe. |  |
 | `c1-l043` | Canya. Samui yo. *Noite fria.* |  |
 | `c1-l044` | Canyet. Canji, yorocobu. *Alegrarſe, &* |  |
@@ -72,7 +72,7 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `pn-l001` | 37. |  |
+| `pn-l001` | 37 |  |
 
 ## Column 2
 
@@ -98,7 +98,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l018` | &emsp;*Romper, raſgar.* |  |
 | `c2-l019` | Caqe. *Lugar alto, & ingreme como preci-* |  |
 | `c2-l020` | &emsp;*picio, ou quebrada.* |  |
-| `c2-l021` | Caqe. i. Chôriacu. *Ardil, ou meo ardiloſo* |  |
+| `c2-l021` | Caqe, i, Chôriacu. *Ardil, ou meo ardiloſo* |  |
 | `c2-l022` | &emsp;*como pera matar alguem, ou dar nos inimigos,* |  |
 | `c2-l023` | &emsp;*&c. ¶* Caqega fazzureta. *Deſman-* |  |
 | `c2-l024` | &emsp;*chouſe, ou ficou em vão o ardil.* |  |

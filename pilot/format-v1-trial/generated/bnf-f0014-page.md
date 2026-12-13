@@ -48,7 +48,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l032` | Aburaguiru, l, Aburaqiri, ru, itta. *Estar gor* |  |
 | `c1-l033` | &emsp;*do, nedeo, & luzidio. ¶* Aburaguitta |  |
 | `c1-l034` | &emsp;fito, l, aburaqitta fito. *Homen gordo,* |  |
-| `c1-l035` | &emsp;*e nedeo. ¶* Aburaguitra yu, xiru, &c. |  |
+| `c1-l035` | &emsp;*e nedeo. ¶* Aburaguitta yu, xiru, &c. |  |
 | `c1-l036` | &emsp;*Agoa quente, ou caldo que tem gordura.* |  |
 | `c1-l037` | Aburajimi. *Nodoa do ſuor, ou gordura do* |  |
 | `c1-l038` | &emsp;*corpo que fica no vestido. ¶ Item, Nodoa* |  |
@@ -72,19 +72,19 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `c2-l001` | &emsp;*bichinhos pretos que comem os olhos das aruo-* |  |
+| `c2-l001` | &emsp;*bichinhos pretos que comem os olhos das aruo* |  |
 | `c2-l002` | &emsp;*res, & eruas.* |  |
 | `c2-l003` | Aburaqeno mono. *Couſa que tem azeite mi-* |  |
-| `c2-l004` | &emsp;*sturado em ſi, ou feita com azeite. ¶* Abu- |  |
+| `c2-l004` | &emsp;*sturado em ſi, ou feita com azeite ¶* Abu- |  |
 | `c2-l005` | &emsp;raqega ſuru. *Ter cheiro, ou ſabor de* |  |
 | `c2-l006` | &emsp;*azeite.* |  |
 | `c2-l007` | Aburaqiri, u. *Vide* Aburaguiru. |  |
 | `c2-l008` | Aburaſaxi, ſu, aita. *Vntar com azeite, ou* |  |
 | `c2-l009` | &emsp;*vnto. ¶* Curumani abura ſaſu. *Vn-* |  |
-| `c2-l010` | &emsp;*tar o exo do carro. S. ¶* Aburauo ſaſu. i, |  |
+| `c2-l010` | &emsp;*tar o exo do carro. S. ¶* Aburauo ſaſu. i. |  |
 | `c2-l011` | &emsp;Aburauo tçugu. *Botar azeite como na cã* |  |
 | `c2-l012` | &emsp;*dea, &c.* |  |
-| `c2-l013` | Aburaſaxi, i, Abura tçugui. *Vaſo com que* |  |
+| `c2-l013` | Aburaſaxi, i. Abura tçugui. *Vaſo com que* |  |
 | `c2-l014` | &emsp;*ſe deita azeite.* |  |
 | `c2-l015` | Aburatçugui, l, aburaſaxi. *Almotolia, ou* |  |
 | `c2-l016` | &emsp;*vaſo pera botar azeite na candea.* |  |
@@ -112,7 +112,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l038` | &emsp;*Aquentar as mãos ao fogo. ¶* Fide monouo |  |
 | `c2-l039` | &emsp;aburu. *Aßar algũa couſa ao fogo. ¶* Qi- |  |
 | `c2-l040` | &emsp;rumono nadouo fide aburi cauaraguru. |  |
-| `c2-l041` | &emsp;*Enxugar veſtido,ou outra couſa ao fogo. ¶* Cu- |  |
+| `c2-l041` | &emsp;*Enxugar veſtido,ou outra couſa ao fogo. ¶* Cu |  |
 | `c2-l042` | &emsp;ſuri, l, chauo aburu. *Torrar algũa me-* |  |
 | `c2-l043` | &emsp;*zinha, ou* cha*, &c.* |  |
 | `c2-l044` | Aburicaraxi, ſu, aita. *Aßar, & ſecar.* |  |

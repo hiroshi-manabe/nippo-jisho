@@ -21,7 +21,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l005` | &emsp;*meſmo lugar, ou aſſento do* Zaxiqi*.* |  |
 | `c1-l006` | Dôzai. Vonaji tçumi. *O meſmo peccado.* |  |
 | `c1-l007` | Dozǒ. Tçuchigura. *Gudão, ou logea.* |  |
-| `c1-l008` | Dǒzocu. Xucqeto, zaige. *Religioſos, &* |  |
+| `c1-l008` | Dǒzocu. Xucqeto, zaiqe. *Religioſos, &* |  |
 | `c1-l009` | &emsp;*ſeculares.* |  |
 | `c1-l010` | Dôzzuqi. *Hum pao peſado como vaiuem* |  |
 | `c1-l011` | &emsp;*pera bater as pedras fundamentaes, ou pera* |  |
@@ -65,14 +65,14 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1f-l012` | Fa. *Pena de paſſaro. Vt,* Fauo xexeru, l, |  |
 | `c1f-l013` | &emsp;fajexeri ſuru. *Depenicaremſe os paſſaros.* |  |
 | `c1f-l014` | Fa. *Dentes. ¶* Faga iru, l, ita. *Botarẽ* |  |
-| `c1f-l015` | &emsp;*ſe os dentes. ¶* Fauo nugu. *Tirar os* |  |
+| `c1f-l015` | &emsp;*ſe os dentes. ¶* Fauo nugu. *Tirar os-* |  |
 | `c1f-l016` | &emsp;*dentes. ¶* Faga nuquru. *Cairem os dẽ-* |  |
 | `c1f-l017` | &emsp;*tes. ¶* Fauo camu. *Apertar, ou fechar* |  |
 | `c1f-l018` | &emsp;*os dentes. ¶* Fauo daſu. *Moſtrar os dẽ-* |  |
 | `c1f-l019` | &emsp;*tes agaſtandoſe. ¶* Faga vqu. *Botarem-* |  |
 | `c1f-l020` | &emsp;*ſe os dentes, ou abalarenſe. ¶* Faga yu- |  |
 | `c1f-l021` | &emsp;rugu. *Bolirem os dentes. ¶* Fauo curo- |  |
-| `c1f-l022` | &emsp;muru, l, caneuo eçuguru. *Fazer os den* |  |
+| `c1f-l022` | &emsp;muru, l, caneuo tçuguru. *Fazer os den* |  |
 | `c1f-l023` | &emsp;*tes pretos.* |  |
 
 ## Column 2 running header
@@ -112,7 +112,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l025` | Fabari. *Area da praya großa miſturada com* |  |
 | `c2-l026` | &emsp;*algũs ſeixinhos. No Cami ſe diz,* Araſuna. |  |
 | `c2-l027` | Fabayai. *Vt,* Fabayai catana. Catana *q̃* |  |
-| `c2-l028` | &emsp;*corta muito, ou tem bom fio pera cortar &c.* |  |
+| `c2-l028` | &emsp;*corta muito, ou tem bom fio pera cortar.* |  |
 | `c2-l029` | Fabi. *Primeira parte do corpo q̃ ſe começa a* |  |
 | `c2-l030` | &emsp;*formar, ou coalhar no ventre, ou nos ouos do* |  |
 | `c2-l031` | &emsp;*paßaro, &c. ¶ Item, Principio de algũa* |  |

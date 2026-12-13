@@ -36,7 +36,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l020` | &emsp;voſamete, &c. Fei*. Li. 2. Acabandoſe* |  |
 | `c1-l021` | &emsp;*os mantimentos ſegarão, & recolherão a ſe-* |  |
 | `c1-l022` | &emsp;*ara das varzeas.* |  |
-| `c1-l023` | Carixǒzocu. *Vestidos de caça, ou de caminho.* |  |
+| `c1-l023` | Carixǒzocu. *Vestidos de caça, ou de caminho* |  |
 | `c1-l024` | Cariya. *Caſa empreſtada.* |  |
 | `c1-l025` | Cariyado. *Idem.* |  |
 | `c1-l026` | Cariyaſu. *Hũa erua aßi chamada que ſerue* |  |
@@ -44,7 +44,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l028` | &emsp;*& amarelo.* |  |
 | `c1-l029` | Carizzuye. *Bordão que leuão os caçadores* |  |
 | `c1-l030` | &emsp;*de falcão.* |  |
-| `c1-l031` | Carogaroxij. *Melius.* Carugaruxij. *Couſa Leue.* |  |
+| `c1-l031` | Carogaroxij. *Melius,* Carugaruxij. *Couſa Leue.* |  |
 | `c1-l032` | &emsp;Carogaroxiſa. |  |
 | `c1-l033` | &emsp;Carogaroxù. |  |
 | `c1-l034` | Caroi. *Couſa leue.* |  |
@@ -95,7 +95,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l015` | Carume, uru, eta. *Aliuiar. ¶* Vomoi |  |
 | `c2-l016` | &emsp;uo carumuru. *Aliuiar a tristeza, ou* |  |
 | `c2-l017` | &emsp;*cuidados.* |  |
-| `c2-l018` | Carumi, u, ùda. *Fazerſe leue, ou aliuiarſe.* |  |
+| `c2-l018` | Carumi, u, ùda. *Fazerſe leue, ou aliuiarſe:* |  |
 | `c2-l019` | Carumonogura. *Deſpença em que ſe tem cou* |  |
 | `c2-l020` | &emsp;*ſas leues, & mais meneaueis.* |  |
 | `c2-l021` | Carumuxa. *Soldado ligeiro.* |  |
@@ -124,7 +124,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l044` | Caſacaqebiqime. *Certa laya de frechas.* |  |
 | `c2-l045` | Caſadaca, l, caſadacana. *Couſa que vulta* |  |
 | `c2-l046` | &emsp;*eſtando hũa ſobre outra.* |  |
-| `c2-l047` | Caſafuta. *Cedea de ſarna, ou bustela.* |  |
+| `c2-l047` | Caſafuta. *Codea de ſarna, ou bustela.* |  |
 
 ## Printed signature
 

@@ -105,7 +105,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l031` | Focori. *Pò. ¶* Focoriga tatçu. *Aleuãtarſe pò.* |  |
 | `c2-l032` | Focori, ru, otta. *Vaãgloriarſe, ou enſo-* |  |
 | `c2-l033` | &emsp;*berbecerſe. Vt,* Narichicaqiǒua chôuõni |  |
-| `c2-l034` | &emsp;focori. *Feiq. Lib. i. Eſte homem aleuan-* |  |
+| `c2-l034` | &emsp;focori. *Feiq. Lib. i, Eſte homem aleuan-* |  |
 | `c2-l035` | &emsp;*tandoſe com as merces do Rei. ¶* Man- |  |
 | `c2-l036` | &emsp;qini focoru. *Enſoberbecerſe.* |  |
 | `c2-l037` | Focorobi, uru, ita. *Deſcoſerſe algũa couſa porſi.* |  |
@@ -115,7 +115,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l041` | &emsp;nǔ. *Coſer o que eſta deſcoſido.* |  |
 | `c2-l042` | Focoſaqi. *Ponta do dardo, ou lança. Item,* |  |
 | `c2-l043` | &emsp;*Ponta da fiſga.* |  |
-| `c2-l044` | Focqe. *Liuro de* Xaca *hamado Foquequiǒ*. *Itẽ,* |  |
+| `c2-l044` | Focqe. *Liuro de* Xaca *chamado Foquequiǒ*. *Itẽ,* |  |
 | `c2-l045` | &emsp;*Seita dos Focquexus*. |  |
 | `c2-l046` | Focqen. *Certa laya de peças delgadas da* |  |
 | `c2-l047` | &emsp;*China.* |  |

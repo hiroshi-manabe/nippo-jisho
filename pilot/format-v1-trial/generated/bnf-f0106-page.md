@@ -30,29 +30,29 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l014` | Chicuten. *Fugir, ou acolherſe eſcomdida-* |  |
 | `c1-l015` | &emsp;*mente & deſaparecer. Vt,* Fayacu ſaqi- |  |
 | `c1-l016` | &emsp;datte chicuten xiqereba, &c. Taif*. Lib.* |  |
-| `c1-l017` | &emsp;*28. Indo depreça diante, & fugindo.* |  |
+| `c1-l017` | &emsp;*28. Indo depreça diante, & fugindo,* |  |
 | `c1-l018` | Chicuxǒ. *Beſta ou animal. Vt,* Rei naqi- |  |
-| `c1-l019` | &emsp;ua chicuxǒni uonaji. *O que não tem cor-* |  |
+| `c1-l019` | &emsp;ua chicuxǒni uonaji. *O que naõ tem cor-* |  |
 | `c1-l020` | &emsp;*tezia he como hũa beſta.* |  |
-| `c1-l021` | Chicuyen. Taqeno ſono. *Bambual. S.* |  |
-| `c1-l022` | Chidon. Nibui chiye. *Fraco ſaber, ou en* |  |
-| `c1-l023` | &emsp;*genho tardo.* |  |
+| `c1-l021` | Chicuyen. Taqeno ſono. *Banbual. S* |  |
+| `c1-l022` | Chidon. Nibui chiye.. *Fraco ſaber, ou en* |  |
+| `c1-l023` | &emsp;*genho tardo,* |  |
 | `c1-l024` | Chidori. *Hũs paſſarinhos que andão na praya.* |  |
 | `c1-l025` | Chidorigama. *Certa arma de tres pontas.* |  |
 | `c1-l026` | Chidoron. *Nome de hum liuro que fala do* |  |
-| `c1-l027` | &emsp;Buppô. |  |
+| `c1-l027` | &emsp;Buppô, |  |
 | `c1-l028` | Chifen. *P*. Iqeno fotori. *Borda da* |  |
 | `c1-l029` | &emsp;*alagoa.* |  |
 | `c1-l030` | Chifit. Voſoi fude. *O que eſcreue deuagar.* |  |
 | `c1-l031` | Chigai. *Differença. Vt,* Nifonto anatano |  |
-| `c1-l032` | &emsp;cunino vôqina chigaiuo gofunbet are. *En-* |  |
+| `c1-l032` | &emsp;cunino vôqina chigaiuo gofunbet are. *En* |  |
 | `c1-l033` | &emsp;*tendei a grande differença que ha entre Iapão,* |  |
 | `c1-l034` | &emsp;*& aquelles reinos de là.* |  |
 | `c1-l035` | Chigai, ǒ, ǒta. *Diſcrepar, ou ſer differente.* |  |
 | `c1-l036` | &emsp;*Vt,* Chigǒ tocoroua nacatta. Tog*. Não* |  |
 | `c1-l037` | &emsp;*auia differença. ¶* Guioini chigǒ. *Diſ-* |  |
 | `c1-l038` | &emsp;*crepar do mandado, ou parecer de ſeu ſenhor.* |  |
-| `c1-l039` | Chigai. *O diſcrepar. ¶* Nacachigaide go- |  |
+| `c1-l039` | Chigai. *O diſcrepar. ¶* Nacachigaide go |  |
 | `c1-l040` | &emsp;zaru. *Estar quebrado, ou differente na ami-* |  |
 | `c1-l041` | &emsp;*zade com outro.* |  |
 | `c1-l042` | Chigaidana. *Parteleiros hũs ſobre os outros* |  |
@@ -84,15 +84,15 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l009` | &emsp;*Copula com esta palaura* Comuru*. Vt,* Chi |  |
 | `c2-l010` | &emsp;guiriuo comuru. *Ter copula carnal.* |  |
 | `c2-l011` | Chiguiri, u, itta. *Colher. Vt,* Fana, co- |  |
-| `c2-l012` | &emsp;nominadouo chiguiru. *Colher flores, frui-* |  |
+| `c2-l012` | &emsp;nominadouo chiguiru. *Colher flores, frui* |  |
 | `c2-l013` | &emsp;*ta, &c.* |  |
-| `c2-l014` | Chiguiri, u, itta. *Fazer amizade, ou cõcerto.* |  |
-| `c2-l015` | Chigo. *Menino que aprende nas varelas ain-* |  |
+| `c2-l014` | Chiguiri, u, itta. *Fazer amizade, ou cõcerto,* |  |
+| `c2-l015` | Chigo. *Minino que aprende nas varelas ain-* |  |
 | `c2-l016` | &emsp;*da com cabelo.* |  |
 | `c2-l017` | Chigù. Ai, uǒ. *Vnião, ou amizade. ¶* Fi- |  |
 | `c2-l018` | &emsp;toto chigù ſuru. *Vnirſe, ou fazerſe ami-* |  |
 | `c2-l019` | &emsp;*go com alguem.* |  |
-| `c2-l020` | Chiguan. Vorocanari, catacunaxi. *Peßoa* |  |
+| `c2-l020` | Chiguan. Vorocanari, catacunaxi, *Peßoa* |  |
 | `c2-l021` | &emsp;*neſcia, & ignorante. Vt,* Chiguanno can |  |
 | `c2-l022` | &emsp;*Idem.* |  |
 | `c2-l023` | Chiguchite, l, chiguchita. *Verbo defect.* |  |
@@ -100,14 +100,14 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l025` | &emsp;*leite. Vt,* Faga chiguchite, l, chiguchita. |  |
 | `c2-l026` | Chigime, uru, eta. *Encolher, ou encreſpar.* |  |
 | `c2-l027` | &emsp;*¶* Miuo chigimuru. *Encolherſe.* |  |
-| `c2-l028` | Chigimi. *Certa laya de prata. Itẽ hũa peça.* |  |
+| `c2-l028` | Chigimi. *Certa laya de prata. Itẽ hũa peça,* |  |
 | `c2-l029` | Chigimi, u, ùda. *Encolherſe, ou engruui-* |  |
-| `c2-l030` | &emsp;*nharſe. ¶* Binno cami chigiûde. T*en-* |  |
+| `c2-l030` | &emsp;*nharſe. ¶* Binno cami chigiûde. T*en* |  |
 | `c2-l031` | &emsp;*do os cabellos das fontes creſpos.* |  |
 | `c2-l032` | Chigimiagari, u, atta. T*er os cabellos creſ* |  |
 | `c2-l033` | &emsp;*pos, & aleuantados pera cima.* |  |
 | `c2-l034` | Chigin. *Ir, ou partirſe tarde parà guerra.* |  |
-| `c2-l035` | Chigiùgami. *Cabellos creſpos.* |  |
+| `c2-l035` | Chigiùgami. *Cabellos creſpos,* |  |
 | `c2-l036` | Chijin. *Amigo.* |  |
 | `c2-l037` | Chiiro. *Mil braças, ou muito fundo. Vt,* |  |
 | `c2-l038` | &emsp;Chiirono vmi. *Mar muito fundo.* |  |

@@ -304,7 +304,10 @@ separate complete passes.
    notes as provisional rather than as authority.  Look specifically for
    omissions and wrong-line associations, Japanese forms that fail to parse,
    incoherent Portuguese, misleading word boundaries or typeface, diacritics,
-   `s`/`ſ`/`f`, punctuation, spacing, and terminal line-division signs.  A new
+   `s`/`ſ`/`f`, punctuation, and terminal line-division signs. Check the marks
+   themselves, but do not propose changes solely because of the width of a
+   gap next to punctuation. Follow the [Level 1 spacing convention](page-transcription-format-v1-candidate.md)
+   and leave unrelated spaces alone when applying a correction. A new
    finding is corrected only when compatible with the scan; its note is then
    updated if the reasoning remains useful.
 

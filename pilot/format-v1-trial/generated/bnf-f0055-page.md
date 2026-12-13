@@ -20,7 +20,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1a-l004` | &emsp;*do de fazer algũa couſa.* |  |
 | `c1a-l005` | Betrui. Vacareno namida. *Lagrimas que ſe* |  |
 | `c1a-l006` | &emsp;*derramão no apartamento, ou deſpedida.* |  |
-| `c1a-l007` | Berrui. Bechino taguy. *Outra eſpecie, ou* |  |
+| `c1a-l007` | Betrui. Bechino taguy. *Outra eſpecie, ou* |  |
 | `c1a-l008` | &emsp;*laya.* |  |
 | `c1a-l009` | Bettacu. Bechino iye. *Outra caſa.* |  |
 | `c1a-l010` | Bettai. Bechino tai. *Outra ſustancia.* |  |
@@ -76,7 +76,7 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `h2-l001` | **B ANTES DO I.** |  |
+| `h2-l001` | **ANTES DO I.** |  |
 
 ## Printed page number
 
@@ -94,15 +94,15 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l004` | Biacujut. *Mezinha de certas raizes de hũa er-* |  |
 | `c2-l005` | &emsp;*ua chamada voquera.* |  |
 | `c2-l006` | Biacurai. Xirogattai. *Lepra branca.* |  |
-| `c2-l007` | Biacurengue, l, Biacuren. Xiroi fachifuno |  |
-| `c2-l008` | &emsp;fana. *Flôres, ou fulas brancas de goſtão.* |  |
+| `c2-l007` | Biacurengue, l, Biacuren. Xiroi fachiſuno |  |
+| `c2-l008` | &emsp;fana. *Flôres, ou fulas brancas de golfão.* |  |
 | `c2-l009` | Biacuri. Xiroi xibori fara. *Camaras de pu-* |  |
 | `c2-l010` | &emsp;*xos de humor branco. ¶ Vt,* Biacuri xa- |  |
 | `c2-l011` | &emsp;curi. *Camaras de humor brãco, & vermelho.* |  |
 | `c2-l012` | Biacurǒ. Xiroi rǒ. *Hũa laya de çerol, ou* |  |
 | `c2-l013` | &emsp;*bitume de que vſão os ouriues pera pegar o* |  |
 | `c2-l014` | &emsp;*metal.* |  |
-| `c2-l015` | Biacurocu. Xiroi canoxixi. *Veado branco.* |  |
+| `c2-l015` | Biacurocu. xiroi canoxixi. *Veado branco.* |  |
 | `c2-l016` | Biacurocu. *Tinta de cor verde claro.* |  |
 | `c2-l017` | Biacuriǔ. Xiroi tatçu. *Lagarto branco.* |  |
 | `c2-l018` | Biacutanji, zuru. i. Biacuyede iru. *Estar* |  |
@@ -117,7 +117,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l027` | Biacuxin. *Hũa aruor ezinha das niuas muito* |  |
 | `c2-l028` | &emsp;*eſpeßa, como aciprestre.* |  |
 | `c2-l029` | Biacuxiqi. Xiroi iro. *Cor branca.* |  |
-| `c2-l030` | Biacuye. *O estar em corpo ſem calções os* |  |
+| `c2-l030` | Bacuye. *O estar em corpo ſem calções os* |  |
 | `c2-l031` | &emsp;*ſeculares, & ſem* Coromo *os* Bǒzos *como* |  |
 | `c2-l032` | &emsp;*quem esta mal deſposto, deſconcertado no ves* |  |
 | `c2-l033` | &emsp;*tido. ¶* Biacuyede iru. *Estar aſsi* |  |

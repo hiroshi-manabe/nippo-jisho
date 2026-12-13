@@ -35,7 +35,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l019` | Facuro. Xiraſagui. *Garça branca.* |  |
 | `c1-l020` | Facuro. Xiratçuyu. *Orualho.* |  |
 | `c1-l021` | Facurǒ. Fiacuno xinrǒ. *Muitos trabalhos.* |  |
-| `c1-l022` | Facurǒ. i, mozu. *Hũ paßarinho que tem o bico* |  |
+| `c1-l022` | Facurǒ, i, mozu. *Hũ paßarinho que tem o bico* |  |
 | `c1-l023` | &emsp;*como de falcão. S. ¶* Facuro nhôjet. |  |
 | `c1-l024` | &emsp;i, Mozuno ſayezzuru coto. *O cantar eſte* |  |
 | `c1-l025` | &emsp;*paſſarinho.* |  |

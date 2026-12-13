@@ -85,19 +85,19 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l011` | Aqido, l, aqidocoro. *Lugar deſpejado.* |  |
 | `c2-l012` | Aqigi. *Terra, ou lugar deſpejado ſem caſas,* |  |
 | `c2-l013` | &emsp;*nem cultiuação.* |  |
-| `c2-l014` | Aqigoxi. *Andor, ou modo de andar vazias.* |  |
+| `c2-l014` | Aqigoxi. *Andor, ou modo de andas vazias.* |  |
 | `c2-l015` | Aqijij, l, aqixij. *Cego que tem os olhos cla-* |  |
 | `c2-l016` | &emsp;*ros, & abertos, mas nada vee.* |  |
 | `c2-l017` | Aqimichi, tçuru, ita. *Auer em abundancia,* |  |
 | `c2-l018` | &emsp;*& de ſobejo.* |  |
 | `c2-l019` | Aqinai. *O mercadejar, ou tratar mercancia.* |  |
-| `c2-l020` | Aqinai, ǒ. *Mercadejar, ou comprar, &* |  |
+| `c2-l020` | Aqinai, ǒ,. *Mercadejar, ou comprar, &* |  |
 | `c2-l021` | &emsp;*vender.* |  |
 | `c2-l022` | Aqinaigoto. *Trato, ou mercancia.* |  |
 | `c2-l023` | Aqinai mono. *Couſa de mercancia, ou de* |  |
 | `c2-l024` | &emsp;*compra, & venda.* |  |
 | `c2-l025` | Aqinono. *Campo no tempo do Outono. ¶* A- |  |
-| `c2-l026` | &emsp;qinono nono beǒbu. *Biǒbus onde estão pin-* |  |
+| `c2-l026` | &emsp;qinono nono beǒbu. Biǒbus *onde estão pin-* |  |
 | `c2-l027` | &emsp;*tados campos, ou alegretes com boninas, &* |  |
 | `c2-l028` | &emsp;*eruas do Outono.* |  |
 | `c2-l029` | Aqiracana. *Couſa clara, & que tem luz.* |  |
@@ -124,4 +124,4 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `catch-l001` |  | Aji- |
+| `catch-l001` |  | Aqi- |

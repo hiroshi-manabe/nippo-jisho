@@ -95,7 +95,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l021` | Fumiſadame, uru, eta. *Eſtribarſe bem nos-* |  |
 | `c2-l022` | &emsp;*pès. Vt,* Aximotouo fumiſadamuru. *Idem.* |  |
 | `c2-l023` | Fumiſaqi, u, aita. *Raſgar, ou deſpedaçar* |  |
-| `c2-l024` | &emsp;*com ospes.* |  |
+| `c2-l024` | &emsp;*com ospès.* |  |
 | `c2-l025` | Fumiſoroye, uru, eta. *Por, ou aſſentar ospès* |  |
 | `c2-l026` | &emsp;*ambos juntos.* |  |
 | `c2-l027` | Fumiſuberi, ru, etta. *Eſcorregar cõ ospès.* |  |

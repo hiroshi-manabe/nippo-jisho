@@ -84,7 +84,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2a-l009` | Buyen. Xiuonaxi. *Couſa freſca ſem ſal, co-* |  |
 | `c2a-l010` | &emsp;*mo peixe, &c. ¶ Tomaſe cõmunmente* |  |
 | `c2a-l011` | &emsp;*por peixe freſco.* |  |
-| `c2a-l012` | Buyenrio. *Pouca prouidencia do futuro, ou* |  |
+| `c2a-l012` | Buyenrio. *Pouca prouidençia do futuro, ou* |  |
 | `c2a-l013` | &emsp;*não cuidar, nem prouer pera o futuro* |  |
 | `c2a-l014` | Buyocu. i. Buxino fomareno qicoyuru co |  |
 | `c2a-l015` | &emsp;to. *O ſer o ſoldado nomeado, & af-* |  |
@@ -99,7 +99,7 @@ Scope: `full_dictionary_text_and_furniture`
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `iht2-l001` | **DOS VOCABVLOS QVE COME-** |  |
-| `iht2-l002` | **ÇAM POLLA LETRA C.** |  |
+| `iht2-l002` | **CAM POLLA LETRA. C.** |  |
 
 ## Column 2 internal heading
 
@@ -128,7 +128,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2b-l015` | &emsp;*Ir rastejando pello cheiro, ou faro. ¶* Ca- |  |
 | `c2b-l016` | &emsp;uo faſſuru. *Eſpalhar cheiro. ¶* Caga |  |
 | `c2b-l017` | &emsp;ſatſuru. *Eſpalha ſe cheiro.* |  |
-| `c2b-l018` | Ca. Moſquito. |  |
+| `c2b-l018` | Ca. *Moſquito.* |  |
 | `c2b-l019` | Ca. *He particula interrogatiua. Vt,* |  |
 | `c2b-l020` | &emsp;Tonoſama gozattaca? *Veo o* Tono? |  |
 | `c2b-l021` | &emsp;*¶ Item, Significa por ventura ſe. Vt,* |  |

@@ -33,7 +33,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l017` | Bentǒxa. *Homem rico, ou que tem algũa cou-* |  |
 | `c1-l018` | &emsp;*ſa em abundancia.* |  |
 | `c1-l019` | Benxei. Vaqimaye ſumaſu. i. Fenben ſu- |  |
-| `c1-l020` | &emsp;ru. *Tomar o ſeu a ſeu dono, ou pagar a diuida.* |  |
+| `c1-l020` | &emsp;ru. *Tornar o ſeu a ſeu dono, ou pagar a diuida.* |  |
 | `c1-l021` | &emsp;*¶ Item, Arrematar as contas, &c.* |  |
 | `c1-l022` | Benxǒ. Vaqimaye tçucunô. i. Monouo ca |  |
 | `c1-l023` | &emsp;yeſu. *O tornar algũa couſa, ou pagala a* |  |
@@ -76,7 +76,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l002` | &emsp;*trina, ou de enſinar.* Bup. |  |
 | `c2-l003` | Beppu. Bechino votto. *Outro marido.* |  |
 | `c2-l004` | Beppucu. Bechino fara. *Outro ventre, ou* |  |
-| `c2-l005` | &emsp;*outra mãy. ¶* Beppucino co. *Filho de* |  |
+| `c2-l005` | &emsp;*outra mãy. ¶* Beppucuno co. *Filho de* |  |
 | `c2-l006` | &emsp;*outra molher, & do meſmo pay.* |  |
 | `c2-l007` | Beſſacu. Bechino ſacu. *Obra de outro offi* |  |
 | `c2-l008` | &emsp;*cial.* |  |
@@ -124,4 +124,4 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `catch-l001` |  | Bet |
+| `catch-l001` |  | Bet. |

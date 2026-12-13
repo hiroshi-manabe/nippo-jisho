@@ -39,7 +39,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l023` | &emsp;*Mas disto no prologo ſe darà mais copioſamen-* |  |
 | `c1-l024` | &emsp;*te razão.* |  |
 | `c1-l025` | Feô, l, fiô. Tauara. *Fardo.* |  |
-| `c1-l026` | Feǒban, l, fioban. Dancǒ ſuru. *Fazer* |  |
+| `c1-l026` | Feǒban, l, fiǒban. Dancǒ ſuru. *Fazer* |  |
 | `c1-l027` | &emsp;*conſulta.* |  |
 | `c1-l028` | Feôfacu, l, fiǒfacu. Tadayoi tomaru. i, |  |
 | `c1-l029` | &emsp;Canata conataye yuraruru. *Andar fluctu-* |  |
@@ -80,11 +80,11 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l006` | &emsp;*figura dalgũa couſa que ſe ha de fazer. ¶* Fiô |  |
 | `c2-l007` | &emsp;ji, feôzǒ. *Idem. S.* |  |
 | `c2-l008` | Feǒji, l, fiǒji tçuuamono votoco. *Soldados* |  |
-| `c2-l009` | Feǒmot, l, fiômot. Tauara mono. *Fardos* |  |
+| `c2-l009` | Feômot, l, fiômot. Tauara mono. *Fardos* |  |
 | `c2-l010` | &emsp;*de arroz, trigo &c. Vt,* Curani fiômotuo |  |
 | `c2-l011` | &emsp;voſame voqu. *Enceleirar, ou meter em* |  |
 | `c2-l012` | &emsp;*caſa fardos de arroz, trigo, &c.* |  |
-| `c2-l013` | Feôqi, l, fiòqi, xet cot. Vtçucuxij fadaye |  |
+| `c2-l013` | Feôqi, l, fiòqi, xet cot. Vtçucuxij fadaye. |  |
 | `c2-l014` | &emsp;*Corpo, ou membros muito delicados. S.* |  |
 | `c2-l015` | Feôri. *Vide,* Fiôri, fiôrimono, &c. |  |
 | `c2-l016` | Feôrin, l, fiôrin. Couori, va. i, Tçuqi. |  |

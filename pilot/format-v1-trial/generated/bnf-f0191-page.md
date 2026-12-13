@@ -97,7 +97,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l023` | &emsp;rouo fiqimiru. *Eſperimentar, ou prouar a al* |  |
 | `c2-l024` | &emsp;*guem. ¶* Coxiuo fiqu. *Manquejar.* |  |
 | `c2-l025` | &emsp;*¶* Cuxiuo fiqu. *Fazer pentens.* |  |
-| `c2-l026` | &emsp;*¶* Amiuo fiqu. *Puxar a rede. ¶* Fa |  |
+| `c2-l026` | &emsp;*¶ Amiuo fiqu. Puxar a rede. ¶* Fa |  |
 | `c2-l027` | &emsp;nauo fiqu. *Eſpirrar. ¶* Giuo fiqu. |  |
 | `c2-l028` | &emsp;*Aprainar a terra cauando, ou cortando dalgũ* |  |
 | `c2-l029` | &emsp;*lugar mais alto, &c. ¶* Meuo fiqu. *Bu-* |  |

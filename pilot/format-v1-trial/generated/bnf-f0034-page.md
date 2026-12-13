@@ -30,7 +30,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l014` | &emsp;*ou acabar de lauar.* |  |
 | `c1-l015` | Araitade, zzuru. *Vt,* Funeuo arai |  |
 | `c1-l016` | &emsp;tazzuru, l, ſuritazzuru. *Aquentar a* Fu |  |
-| `c1-l017` | &emsp;ne *com fogo, & depois lauala, & esfregala.* |  |
+| `c1-l017` | &emsp;ne *com fogo, & depois lauala, & esfregalo.* |  |
 | `c1-l018` | Araito. *Seda großa, ou do lancão.* |  |
 | `c1-l019` | Araiuotoxi, ſu, ita. *Tirar a nodoa, ou çu-* |  |
 | `c1-l020` | &emsp;*jidade lauando.* |  |
@@ -79,14 +79,14 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l005` | &emsp;*& lugar. ¶* Tocoro, l, michiuo ara- |  |
 | `c2-l006` | &emsp;quru. *Deſpejar lugar, ou caminho tirando* |  |
 | `c2-l007` | &emsp;*delle as couſas que occupão, ou embaração.* |  |
-| `c2-l008` | &emsp;*¶* Teqiga araqeta. *Afastarãoſe, ou a-* |  |
+| `c2-l008` | &emsp;*¶* Teqiga araqeta. *Afastarãoſe, ou a* |  |
 | `c2-l009` | &emsp;*longarãoſe os inimigos.* |  |
 | `c2-l010` | Araqenai. *Couſa cruel. ¶ Item, Aſpe-* |  |
 | `c2-l011` | &emsp;*ra, & riſpida.* |  |
 | `c2-l012` | &emsp;Araqenaſa. |  |
 | `c2-l013` | &emsp;Araqenǒ. |  |
 | `c2-l014` | Araqi. *Pao, ou madeira toſca, & por laurar.* |  |
-| `c2-l015` | Araracana. *Couſa rija, riſpida. ¶* Arara- |  |
+| `c2-l015` | Araracana. *Couſa rija, riſpida. ¶* Arara |  |
 | `c2-l016` | &emsp;ca naru coyeuo aguru. *Aleuantar voz* |  |
 | `c2-l017` | &emsp;*aſpera, & rija.* |  |
 | `c2-l018` | Araracani. *Adu. Riſpida, & rijamente.* |  |
@@ -105,20 +105,20 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l031` | &emsp;*¶* Rifuuo, l, dǒriuo araſô. *Argumen-* |  |
 | `c2-l032` | &emsp;*tar, ou contender ſobre a rezão, ou ſem rezão.* |  |
 | `c2-l033` | &emsp;*¶* Curaiuo araſô. *Contender com outros* |  |
-| `c2-l034` | &emsp;*ſobre alguã dignidade, ou cargo. ¶ Item,* |  |
+| `c2-l034` | &emsp;*ſobre algũa dignidade, ou cargo. ¶ Item,* |  |
 | `c2-l035` | &emsp;ſegouo araſô. *Contender ſobre ir diante, ou* |  |
 | `c2-l036` | &emsp;*de traz.* |  |
 | `c2-l037` | Arataca. *Gauião do monte ainda por do-* |  |
 | `c2-l038` | &emsp;*meſticar.* |  |
 | `c2-l039` | Aratama. *Pedra precioſa toſca, & que està in-* |  |
 | `c2-l040` | &emsp;*da por laurar.* |  |
-| `c2-l041` | Aratamano toxi. P. Toxino fajime. *Prin-* |  |
+| `c2-l041` | Aratamano toxi. P. Toxino fajime. *Prin* |  |
 | `c2-l042` | &emsp;*cipio do anno, ou anno nouo.* |  |
 | `c2-l043` | Aratamari, ru, atta. *Renouarſe, ou re-* |  |
 | `c2-l044` | &emsp;*formarſe.* |  |
 | `c2-l045` | Aratame, uru, eta. *Renouar, ou reformar.* |  |
-| `c2-l046` | &emsp;*Vt,* Guioguiuo aratamuru. *Mudar os co-* |  |
-| `c2-l047` | &emsp;*stumes em bem, ou emendar a vida.* |  |
+| `c2-l046` | &emsp;*Vt,* Guioguiuo aratamuru. *Mudar os cuſ* |  |
+| `c2-l047` | &emsp;*tumes em bem, ou emendar a vida.* |  |
 
 ## Catchword
 

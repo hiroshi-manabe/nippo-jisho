@@ -95,7 +95,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l021` | &emsp;*muitas idades. ¶* Fudai sǒdenno mono. |  |
 | `c2-l022` | &emsp;*Criado antiguo que vem por deſcẽdencia de ſeu* |  |
 | `c2-l023` | &emsp;*pay, auòs, &c.* |  |
-| `c2-l024` | Fudan. Tayezu. i. Itçumo. *Sempre.* |  |
+| `c2-l024` | Fudan. Tayezu. i, Itçumo. *Sempre.* |  |
 | `c2-l025` | Fudancǒ. *Certa caſca de aruore, ou folhas de* |  |
 | `c2-l026` | &emsp;*loureiro, &c. que ſe queimão diante do Foto-* |  |
 | `c2-l027` | &emsp;*que como cheiro, & jũtamente ſeruem de relo-* |  |

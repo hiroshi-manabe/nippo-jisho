@@ -46,8 +46,8 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l030` | Catçuye, uru, eta. *Morrer de fome, ou paſ* |  |
 | `c1-l031` | &emsp;*ſar grande fome.* |  |
 | `c1-l032` | Cate. *Matalotagẽ, ou mantimentos. ¶* Ca- |  |
-| `c1-l033` | &emsp;teuo tçumu. *Ajuntar mantimentos, ¶* Itẽ. |  |
-| `c1-l034` | &emsp;*Embarcalos, ou metelos ẽ algũa caſa. ¶* Ca |  |
+| `c1-l033` | &emsp;teuo tçumu. *Ajuntar mantimentos, ¶* Itẽ, |  |
+| `c1-l034` | &emsp;*Embarcalos, ou metelos ẽ algũa caſa, ¶* Ca |  |
 | `c1-l035` | &emsp;teni tçumaru. *Faltarem os mantimentos.* |  |
 | `c1-l036` | Caten. i. Tenuo cuuayuru. *Acrecentar hũ* |  |
 | `c1-l037` | &emsp;*ponto à letra de Iapão com que ſe lè de outra* |  |
@@ -57,7 +57,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l041` | Catô. *P*. Cauano fotori. *Borda do rio.* |  |
 | `c1-l042` | Catocu. i. Iyeuo yuzzuru coto. *Herãça.* |  |
 | `c1-l043` | &emsp;*¶* Catocuuo vru, l, vquru. *Receber a* |  |
-| `c1-l044` | &emsp;*herança, ou herdar a caſa,* fato, *&c.* |  |
+| `c1-l044` | &emsp;*herança, ou herdar a caſa, fato, &c,* |  |
 | `c1-l045` | Catòdo. i. Fijqiuo ſuru. *Por ſe da parte de* |  |
 | `c1-l046` | &emsp;*alguem, ou procurar por elle. Vt,* Nuſubi- |  |
 | `c1-l047` | &emsp;tono catǒdouoſumi. *Terçar pello ladrão* |  |
@@ -97,7 +97,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l023` | Cauaberi. *Idem.* |  |
 | `c2-l024` | Cauabucuro. *Bolſa, ou ſaco de couro.* |  |
 | `c2-l025` | Cauabune. *Embarcação do rio.* |  |
-| `c2-l026` | Cauabuxi. *O deitarſe o caualo no rio.* |  |
+| `c2-l026` | Cauabuxi. *O deitarſe o caualo no rio. Vt,* |  |
 | `c2-l027` | &emsp;Cauabuxiuo ſuru vma. |  |
 | `c2-l028` | Cauacaje. *Vento do rio.* |  |
 | `c2-l029` | Cauacami. *Cabeça do rio, ou parte ſuperior* |  |
@@ -108,7 +108,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l034` | Cauagani. *Cangrejo do rio.* |  |
 | `c2-l035` | Cauagaraſu. *Hũa aue do rio aßi chamada.* |  |
 | `c2-l036` | Cauagari. *Peſcaria do rio.* |  |
-| `c2-l037` | Cauagixa. *Alface da ribeira, ou que ſe dà* |  |
+| `c2-l037` | Cauagixa, *Alface da ribeira, ou que ſe dà* |  |
 | `c2-l038` | &emsp;*em lugares humidos.* |  |
 | `c2-l039` | Cauago. *Certa feição de canastra de couro do* |  |
 | `c2-l040` | &emsp;*Iapão.* |  |

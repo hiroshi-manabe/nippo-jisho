@@ -61,7 +61,7 @@ Lexical cross-check: NINJAL, Entry Words Data of Nippojisho, version 202510, Hid
 | `c1-l043` | Gariǒji, zuru. *Tomar algũa couſa por força,* |  |
 | `c1-l044` | &emsp;*& repunando outros inſiſtindo que he ſua, ou* |  |
 | `c1-l045` | &emsp;*lhes pertence.* |  |
-| `c1-l046` | Gariqi. Vaga hi ara. *Proprias forças.* |  |
+| `c1-l046` | Gariqi. Vaga chicara. *Proprias forças.* |  |
 | `c1-l047` | &emsp;*¶* Gariqide tçucamaçurǒ. *Farei cõ mi* |  |
 
 ## Column 2 running header

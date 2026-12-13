@@ -50,7 +50,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l034` | Cadǒxa. Vtano michiuo xitta fito. *Poeta.* |  |
 | `c1-l035` | Cafacu. i. Suijin. Cami *que guarda, ou tem* |  |
 | `c1-l036` | &emsp;*cuidado dos rios, como imaginão os gentios.* |  |
-| `c1-l037` | &emsp;*¶ Item,* Odono, *ou mestre que gouerna a* |  |
+| `c1-l037` | &emsp;*¶ Item, Odono, ou mestre que gouerna a* |  |
 | `c1-l038` | &emsp;*ẽbarcação dos rios, q̃ ſẽpre anda, & viue.* |  |
 | `c1-l039` | Cafan. Fanuo cuuayuru. i. Fitonofanno ſo- |  |
 | `c1-l040` | &emsp;bani ſuyuru. *Aſinarem muitos juntos.* |  |
@@ -96,7 +96,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l021` | Cagame, uru, eta. *Encuruar, dobrar, ou* |  |
 | `c2-l022` | &emsp;*entortar algũa couſa. ¶* Fizauo cagamu- |  |
 | `c2-l023` | &emsp;ru. *Dobrar os jiolhos.* |  |
-| `c2-l024` | Cagami. *Eſpelho. ¶* Cagamiga cumoru. |  |
+| `c2-l024` | Cagami. *Eſpelho. ¶* Cagamiga cumoru |  |
 | `c2-l025` | &emsp;*enneuoarſe o eſpelho, ou fazerſe baço. ¶* Ca- |  |
 | `c2-l026` | &emsp;gamini mucǒ. *Verſe ao eſpelho. ¶ Itẽ,* |  |
 | `c2-l027` | &emsp;Cagami. *Eſpelho, ou exemplo de virtude,* |  |
@@ -114,7 +114,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l039` | &emsp;*dalguem.* |  |
 | `c2-l040` | Cagami mauari, ru. *Encuruarſe a outro por* |  |
 | `c2-l041` | &emsp;*cauſa de reuerencia, ou andar baqueandoſe a* |  |
-| `c2-l042` | &emsp;*hũs, & outros, ou andar eſcondido.* |  |
+| `c2-l042` | &emsp;*hũs, & outros, ou andar eſcondico.* |  |
 | `c2-l043` | Cagamino mochi. *Hũs bolos de arroz redon* |  |
 | `c2-l044` | &emsp;*dos muito grandes como mòs q̃fazem no tempo* |  |
 | `c2-l045` | &emsp;*do* Xǒguachi. |  |

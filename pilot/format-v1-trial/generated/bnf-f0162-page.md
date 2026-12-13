@@ -79,7 +79,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l005` | Facubu. i, Vogi. *Tio irmão do pay.* |  |
 | `c2-l006` | Facuchi. Vſui chiye. *Fraco entẽdimento, ou* |  |
 | `c2-l007` | &emsp;*pouco ſaber.* |  |
-| `c2-l008` | Facuchô. i, Cugui. *Ciſne.* |  |
+| `c2-l008` | Facuchô. i, Cugvi. *Ciſne.* |  |
 | `c2-l009` | Facuchǔ. i, Firu. *Dedia, ou entre dia.* |  |
 | `c2-l010` | Facuchǔ. Xiroi muxi. *Bicho branco como os* |  |
 | `c2-l011` | &emsp;*que nacem no corpo morto.* |  |
@@ -99,14 +99,14 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l025` | &emsp;*pos o inimigo não ſeja mais de cem paßos.* |  |
 | `c2-l026` | Facufu. Xiroi nuno. *Pano de linho de Iapão* |  |
 | `c2-l027` | &emsp;*curado ao ſol.* |  |
-| `c2-l028` | Facufucu. Vſui ſaiuai. i, Binbôna coto. *Po-* |  |
+| `c2-l028` | Facufucu. Vſui ſaiuai, i, Binbôna coto. *Po-* |  |
 | `c2-l029` | &emsp;*breza, & miſeria.* |  |
 | `c2-l030` | Facufun. Voxiroi, i, faraya. *Aluayade.* |  |
 | `c2-l031` | Facuga. Xiroi ga. *Pato branco. Vt,* Facu |  |
 | `c2-l032` | &emsp;ga ſuixǒni vcabu. *O pato branco anda ſo-* |  |
 | `c2-l033` | &emsp;*bre a agoa.* |  |
 | `c2-l034` | Facugacu. Firoqu manabu. *Grandes letras,* |  |
-| `c2-l035` | &emsp;*ou longo estudo Vt,* Facugacuno fito. *Grã-* |  |
+| `c2-l035` | &emsp;*ou longo estudo Vt,* Facugacuno fito. *Grã* |  |
 | `c2-l036` | &emsp;*de letrado.* |  |
 | `c2-l037` | Facugan. Xiroi manaco. i, Niramu. *Ver* |  |
 | `c2-l038` | &emsp;*com olhos agaſtados.* |  |

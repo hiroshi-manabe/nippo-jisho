@@ -55,7 +55,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l039` | Dô-i. Vonaji cocoro. *O meſmo coração, ou* |  |
 | `c1-l040` | &emsp;*opinião.* |  |
 | `c1-l041` | Dô-i. Vonaji curai. *A meſma dignidade.* |  |
-| `c1-l042` | Doi. i. Maqiuari. *Molho, ou feixe de pa-* |  |
+| `c1-l042` | Doi. i, Maqiuari. *Molho, ou feixe de pa-* |  |
 | `c1-l043` | &emsp;*lha que ſerue de barreira em caſa pera ſe exerci-* |  |
 | `c1-l044` | &emsp;*tar com o arco. Melius.* Dôyui. |  |
 | `c1-l045` | Dô ittai. *Hũa meſma ſubſtancia.* |  |
@@ -81,7 +81,7 @@ Scope: `full_dictionary_text_and_furniture`
 | --- | --- | --- |
 | `c2-l001` | Dôjen, l, dôjenni. *Da meſma maneira.* |  |
 | `c2-l002` | Dǒjen. Dǒno maye. *Diante do templo.* |  |
-| `c2-l003` | Dǒji. i. Xennin. *Nome de gente de certa* |  |
+| `c2-l003` | Dǒji. i, Xennin. *Nome de gente de certa* |  |
 | `c2-l004` | &emsp;*ſeita da China.* |  |
 | `c2-l005` | Dôji. Varanbe. *Menino.* |  |
 | `c2-l006` | Dôji. Vonaji coto. *A meſma couſa.* |  |
@@ -89,7 +89,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l008` | Dôjini. *Adu. Iuntamente, ou no meſmo* |  |
 | `c2-l009` | &emsp;*tempo.* |  |
 | `c2-l010` | Dôji, zuru, ita. *Conſentir.* |  |
-| `c2-l011` | Dôji, zuru, ita. *Mudarſe, ou mouerſe. Vt,* |  |
+| `c2-l011` | Dôji, zuru, ita. *Mudarſe, ou mouerſe. Vt* |  |
 | `c2-l012` | &emsp;Fucaqi dôxinja nareba, cotoni dôzuru |  |
 | `c2-l013` | &emsp;coto naxi. Fox*. Lib. 4. Sendo ho* |  |
 | `c2-l014` | &emsp;*mem de grande deuação, & deſprezo do mũ* |  |
@@ -115,7 +115,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l034` | Dômi. Vonaji agiuai. *O meſmo goſto.* |  |
 | `c2-l035` | Dômiacu. Vonaji miacu. *O meſmo pulſo.* |  |
 | `c2-l036` | Domin. Fiacuxǒ. *Lauadores.* |  |
-| `c2-l037` | Dômon. Vonaji cado. i. Vonaji monpa, l, |  |
+| `c2-l037` | Dômon. Vonaji cado. i, Vonaji monpa, l, |  |
 | `c2-l038` | &emsp;ſugime. *A meſma Religião, ou ſeita, ou* |  |
 | `c2-l039` | &emsp;*gèração. Vt,* Dômon, dôxǒno fito na- |  |
 | `c2-l040` | &emsp;ri. *He homem da meſma ſeita, & da meſ-* |  |
@@ -123,9 +123,9 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l042` | Domori. *Gago.* |  |
 | `c2-l043` | Domori, u, otta. *Gaguejar.* |  |
 | `c2-l044` | Don, nbui. *Morno. ¶ Item, Tardo* |  |
-| `c2-l045` | &emsp;*ou rudo. ¶* Donna. *Idem.* |  |
+| `c2-l045` | &emsp;*ou rudo. ¶* Donna. *idem.* |  |
 | `c2-l046` | Dônaca. *Meio do corpo.* |  |
-| `c2-l047` | Dônan. Vonoco, varãda. *Menino macho.* |  |
+| `c2-l047` | Dônan. Vonoco, varaua. *Menino macho.* |  |
 
 ## Signature
 
@@ -137,4 +137,4 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `cw-l001` |  | **Dô** |
+| `cw-l001` |  | **¶ Dô** |

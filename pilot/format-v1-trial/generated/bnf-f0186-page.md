@@ -133,4 +133,4 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `cw-l001` |  | **Fiac-** |
+| `cw-l001` |  | **Fiac** |

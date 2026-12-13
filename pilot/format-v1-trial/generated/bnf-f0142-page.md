@@ -51,7 +51,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l035` | Cunǒ. Curuximi nayamu. *Tormento, ou* |  |
 | `c1-l036` | &emsp;*afflição.* |  |
 | `c1-l037` | Cunô. *Dar razão, ou eſcuſas compridas, &* |  |
-| `c1-l038` | &emsp;*eſcuſadas. ¶* Cunôgamaxij fico. i. Cu |  |
+| `c1-l038` | &emsp;*eſcuſadas. ¶* Cunôgamaxij fito. i. Cu |  |
 | `c1-l039` | &emsp;nôuo yǔ fito. *Homem que diz muitas* |  |
 | `c1-l040` | &emsp;*couſas, ou dà muitas razões, & eſcuſas não* |  |
 | `c1-l041` | &emsp;*ſe ſatisfazendo. ¶* Cunôni voyobanu. |  |
@@ -103,7 +103,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l029` | &emsp;*mezinhas.* |  |
 | `c2-l030` | Cunye. Nuô coromo. *Vestido cheiroſo.* |  |
 | `c2-l031` | Cunye. Qimi coromo. *Veſtido do ſenhor.* |  |
-| `c2-l032` | Cunyecǒ. Ixǒuo cauoracaſu coto. *Cheiro de* |  |
+| `c2-l032` | Cunyecǒ. Ixǒuo cauoracaſu cǒ. *Cheiro de* |  |
 | `c2-l033` | &emsp;*perfumar o veſtido.* |  |
 | `c2-l034` | Cunyu. Cǒbaxij abura. *Vnguento, ou o-* |  |
 | `c2-l035` | &emsp;*leo cheiroſo.* |  |

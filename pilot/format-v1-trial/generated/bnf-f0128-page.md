@@ -88,8 +88,8 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l013` | Cǒreô. i. Mittçuchireô. *Lagartixa.* |  |
 | `c2-l014` | Coreqi. Furui coyomi. *Calendario antiguo,* |  |
 | `c2-l015` | &emsp;*ou reportorio.* |  |
-| `c2-l016` | Cori. i. Acauo ſanaruru. *O lauar ſe, ou pu-* |  |
-| `c2-l017` | &emsp;*rificarſe com agoa fria. ¶* Coriuo caqu. *Fa* |  |
+| `c2-l016` | Cori. i. Acauo fanaruru. *O lauar ſe, ou pu-* |  |
+| `c2-l017` | &emsp;*rificarſe com agoa fria.* Coriuo caqu. *Fa* |  |
 | `c2-l018` | &emsp;*zer esta purificação como penitencia.* |  |
 | `c2-l019` | Cori. *Hũa maneira de ceſto como canaſtrinha.* |  |
 | `c2-l020` | Cori, ru, otta. *Congelarſe. Dirſe hà de azei-* |  |
@@ -126,4 +126,4 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `cw-l001` | **Côrô.** |  |
+| `cw-l001` | **Corǒ.** |  |

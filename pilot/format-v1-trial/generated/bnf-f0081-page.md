@@ -122,7 +122,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l041` | Canamono. *Ferros, ou chapas de metal, co-* |  |
 | `c2-l042` | &emsp;*bre, &c.* |  |
 | `c2-l043` | Canarazu. *Adu. De certo, ou em todo caſo.* |  |
-| `c2-l044` | Canaſaibǒ. *Bordão de ferro.* |  |
+| `c2-l044` | Canaſaibǒ. *Bordão de ferro* |  |
 | `c2-l045` | Canaſuzzuqi. i. Canagauaraqe. *Certa fei-* |  |
 | `c2-l046` | &emsp;*ção de candieiros como teſtos.* X*.* |  |
 | `c2-l047` | Canata conata. *Adu. Decà pera là.* |  |

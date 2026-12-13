@@ -17,7 +17,7 @@ Aburamuxi. Barata bicho. ¶ Item, Hũs bichinhos pretos que comem os olhos das a
 
 ## Aburaqeno mono and its physically divided example
 
-Aburaqeno mono. Couſa que tem azeite misturado em ſi, ou feita com azeite. ¶ Aburaqega ſuru. Ter cheiro, ou ſabor de azeite.
+Aburaqeno mono. Couſa que tem azeite misturado em ſi, ou feita com azeite ¶ Aburaqega ſuru. Ter cheiro, ou ſabor de azeite.
 
 ## Gozadocoro with displaced grande restored to logical order
 
@@ -36,7 +36,7 @@ Gudonſa.
 
 ## f643 circumflex, grave, and caron examples
 
-Zzubôxi. Pintura que moſtra diſtintamente as partes do corpo pera aprender a curar.
+Zzubôxi. Pintura que moſtra distintamente as partes do corpo pera aprender a curar.
 Zzudat. l, yodare caqe. Babeira que poem aos mininos dependurada do peſcoço, ou de que vſão as molheres como corpinho, & tambem os Bonzos Ienxùs pera quando fazem officios baixos.
 Zzufǔ. Certa doença da cabeça couſada de frio. ¶ Zzufǔga vocotta. Veo me eſta doença.
 Zzujǒ. Itadaquino uye. Em cima da cucuruta da cabeça.

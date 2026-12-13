@@ -117,7 +117,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l042` | &emsp;*uantar, ou eſpertar o fogo, &c.* |  |
 | `c2-l043` | Fuqitachi, tçu, atta. *Aleuantarſe a feruu-* |  |
 | `c2-l044` | &emsp;*ra, ou eſcumo dalgũa couſa que ſe coze.* |  |
-| `c2-l045` | Fiqitçume, uru, eta. *Ventar, & continu-* |  |
+| `c2-l045` | Fuqitçume, uru, eta. *Ventar, & continu-* |  |
 | `c2-l046` | &emsp;*ar algum vento da meſma maneira.* |  |
 | `c2-l047` | Fuqitçuqe, uru, eta. *Fazer o vento che-* |  |
 

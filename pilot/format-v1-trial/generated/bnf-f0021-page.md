@@ -31,7 +31,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l015` | &emsp;*às almas dos finados.* |  |
 | `c1-l016` | Ague fune. *Embarcação varada, ou que deu à* |  |
 | `c1-l017` | &emsp;*costa.* |  |
-| `c1-l018` | Agueji. *Melius,* X ijo, l, qiyogaqi. *Ma-* |  |
+| `c1-l018` | Agueji. *Melius,* X ijo, l, qiyogaqi. *Ma* |  |
 | `c1-l019` | &emsp;*teria dos que aprendem a eſcreuer.* |  |
 | `c1-l020` | Aguejitomi. *Certas janelas ou portas que ſe le-* |  |
 | `c1-l021` | &emsp;*uantão, & deitão pera fora com huns paos co-* |  |
@@ -39,7 +39,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l023` | Aguemaqi. *Certo nò, ou laçada que ſe da ẽ hũs* |  |
 | `c1-l024` | &emsp;*cordoẽs dependurados no eſpaldar das armas,* |  |
 | `c1-l025` | &emsp;*ou noutras couſas por galantaria, & ornato.* |  |
-| `c1-l026` | Agueqido. *Cançela de paos que ſe aleuanta, &* |  |
+| `c1-l026` | Agueqido. *Cançela de paos que ſe aleuanta &* |  |
 | `c1-l027` | &emsp;*tem com hum pontalete como portas de janel-* |  |
 | `c1-l028` | &emsp;*la, &c.* |  |
 | `c1-l029` | Agueſudo. *Idem de canas, ou bambus.* |  |
@@ -53,11 +53,11 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l037` | &emsp;guitoni cacaru. *Ser comido de leoẽs.* |  |
 | `c1-l038` | Ago. i. Quezzume. *Eſporaõ de gallo, ou de* |  |
 | `c1-l039` | &emsp;*galinha do mato. ¶* Agouo ſaſu. *Meter* |  |
-| `c1-l040` | &emsp;*o eſporão, ou ferir com elle. ¶ Item, Per-* |  |
+| `c1-l040` | &emsp;*o eſporão, ou ferir com elle. ¶ Item, Per* |  |
 | `c1-l041` | &emsp;*met.* Agouo ſaſu. *Contradizer, & ir a mão* |  |
 | `c1-l042` | &emsp;*a outros.* |  |
 | `c1-l043` | Agon. *Vt,* Agonguiǒ. *Hum liuro de doctri-* |  |
-| `c1-l044` | &emsp;*na de Xaca.* |  |
+| `c1-l044` | &emsp;*na de* Xaca*.* |  |
 | `c1-l045` | Agumi, u, unda. *Eſtar como ſuſpenſo ſobre al-* |  |
 | `c1-l046` | &emsp;*gũa couſa que não tẽ remedio, ou ſe não pode fa-* |  |
 | `c1-l047` | &emsp;*zer, &c.* |  |
@@ -66,7 +66,7 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `h2-l001` | **A ANTES DO I.** |  |
+| `h2-l001` | **A ANTES DO I.** | **5.** |
 
 ## Column 2 before internal section heading
 
@@ -125,8 +125,8 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2b-l037` | &emsp;ru. *Ajuntarſe juntamente com outros, &* |  |
 | `c2b-l038` | &emsp;*particularmente tem este ſentido quando ſe põe* |  |
 | `c2b-l039` | &emsp;*no fim da palaura com que ſe compoem. Vt,* |  |
-| `c2b-l040` | &emsp;Noriai. *Nauegar, ou embarcarſe jũtamente.* |  |
-| `c2b-l041` | Ai araſoi, ǒ, ôta. *Contender ſobre algũa* |  |
+| `c2b-l040` | &emsp;Noriai. *Nauegar, ou embarcarſe jũtamẽte.* |  |
+| `c2b-l041` | Ai araſoi, ô, ôta. *Contender ſobre algũa* |  |
 | `c2b-l042` | &emsp;*honrra, renda, &c.* |  |
 
 ## Signature

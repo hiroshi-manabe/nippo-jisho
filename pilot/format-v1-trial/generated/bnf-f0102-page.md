@@ -14,20 +14,20 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `c1-l001` | &emsp;bem. *¶* Fincuuo xinoide tenno tano- |  |
+| `c1-l001` | &emsp;*bem. ¶* Fincuuo xinoide tenno tano- |  |
 | `c1-l002` | &emsp;ximini cayeſumaita. *Paßando trabalhos* |  |
 | `c1-l003` | &emsp;*de pobreza cõuerteos bem nos deleites do ceo.* |  |
 | `c1-l004` | Cayeſute, tçuru. *Botar fora como agoa da* |  |
 | `c1-l005` | &emsp;*bomba. &c* Funeno acauo cumi ague |  |
-| `c1-l006` | &emsp;caye ſutçuru. Monog*. Dando à bom-* |  |
+| `c1-l006` | &emsp;caye ſutçuru. Monog*. Dando à bom* |  |
 | `c1-l007` | &emsp;*ba botauão fora toda a immundicia, & agoa* |  |
 | `c1-l008` | &emsp;*da* Fune. |  |
 | `c1-l009` | Cayette. *Adu. Pollo contrario, antes.* |  |
 | `c1-l010` | Cayexi. *Eſterco de paßaros.* |  |
-| `c1-l011` | Cayexi, u, yeita. *Fazer tornar. ¶ Itẽ,* |  |
+| `c1-l011` | Cayexi, u, yeita. *Fezer tornar. ¶ Itẽ,* |  |
 | `c1-l012` | &emsp;*Tornar algũa couſa, ou reſtituila. ¶* Tauo |  |
 | `c1-l013` | &emsp;cayeſu. *Cauar, ou laurar as varzeas.* |  |
-| `c1-l014` | Cayexiauaxe, uru, eta. *Voltar ſobre os inimi-* |  |
+| `c1-l014` | Cayexiauaxe, uru, eta. *Voltar ſobre os inimi* |  |
 | `c1-l015` | &emsp;*gos. Vt,* Teqini cayexi auaſuru. |  |
 | `c1-l016` | Cayexi momodachi. *O aleuantar os calções a* |  |
 | `c1-l017` | &emsp;*cima virando os hum pouco do aueço. Vt,* |  |
@@ -46,20 +46,20 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l030` | &emsp;*¶* Tçucaiuo cayouaſu. *Mandar recados* |  |
 | `c1-l031` | &emsp;*hum a outro.* |  |
 | `c1-l032` | Cayu. Canja. |  |
-| `c1-l033` | Cayù. *Adu.* Vt, Cayù gozaru. *Sen-* |  |
+| `c1-l033` | Cayù. *Adu. Vt,* Cayù gozaru. *Sen-* |  |
 | `c1-l034` | &emsp;*tir comechão, ou coçeira.* |  |
-| `c1-l035` | Cayugari, u. *Vem de* Caij. *ter, ou ſentir co-* |  |
+| `c1-l035` | Cayugari, u. *Vem de* Caij. *ter, ou ſentir co* |  |
 | `c1-l036` | &emsp;*meçhão, ou coçeira.* |  |
 | `c1-l037` | Cayuſa. *Comechão. Posto que commummente* |  |
 | `c1-l038` | &emsp;*ſe diz* Caiſa. |  |
 | `c1-l039` | Caza. i. *Vento, eſta palaura não ſe vſa por ſi* |  |
-| `c1-l040` | &emsp;*ſoo, ſe não composta com outras. Vt,* Caza- |  |
+| `c1-l040` | &emsp;*ſoo, ſe não composta com outras. Vt,* Caza |  |
 | `c1-l041` | &emsp;cague, &c. *Como ſe vera a baixo.* |  |
 | `c1-l042` | Cazaboroxi. *Empolinhas que fazem come-* |  |
 | `c1-l043` | &emsp;*chão, ou burbulhas.* |  |
 | `c1-l044` | Cazacague. *Lugar onde não venta, ou abri-* |  |
 | `c1-l045` | &emsp;*gado do vento.* |  |
-| `c1-l046` | Cazacuruma. *Catauento à maneira de taremela.* |  |
+| `c1-l046` | Cazacuruma. *Catauento à maneira de taramela.* |  |
 | `c1-l047` | Cazafame, uru, eta. *Aſoalhar ao vento.* |  |
 
 ## Column 2 running header
@@ -78,7 +78,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l004` | &emsp;*alfayas.* |  |
 | `c2-l005` | Cazamucai. *O por ſe de fronte do vento.* |  |
 | `c2-l006` | Cazaqiri. *Cabo, ou pontas delgadas das pe-* |  |
-| `c2-l007` | &emsp;*nas das auez. ¶* Cazaqiriuo xigocu. *Deſ-* |  |
+| `c2-l007` | &emsp;*nas das auez. ¶* Cazaqiriuo xigocu. *Deſ* |  |
 | `c2-l008` | &emsp;*penar estas pẽnas aos paßaros pera que não vo* |  |
 | `c2-l009` | &emsp;*em muito. ¶ Item,* Cazaqiri. *Hũa ma-* |  |
 | `c2-l010` | &emsp;*neira de catauento, ou grimpa.* |  |
@@ -88,12 +88,12 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l014` | &emsp;*ou ornar.* |  |
 | `c2-l015` | Cazaricaye, uru, eta. T*rocar, ou mudar os* |  |
 | `c2-l016` | &emsp;*ornamentos, ou armação.* |  |
-| `c2-l017` | Cazaritate, uru, eta. *Ornar, ou paramẽtar* |  |
+| `c2-l017` | Cazaritate, uru, eta. *Ornar, ou paramẽtar.* |  |
 | `c2-l018` | &emsp;*aleuantando bandeiras como nos nauios, &c.* |  |
 | `c2-l019` | Cazauori. *Quebra, ou dobra de hũas certas ca* |  |
 | `c2-l020` | &emsp;*rapuças, ou caraminholas de q̃ vsão nos autos.* |  |
 | `c2-l021` | Cazauye. *Balrauento. i. Parte donde vem,* |  |
-| `c2-l022` | &emsp;*ou dà ouẽto. ¶* Cazauyeni noru. l, No- |  |
+| `c2-l022` | &emsp;*ou dà ouẽto. ¶* Cazauyeni noru. l, No |  |
 | `c2-l023` | &emsp;riagaru. *Ir embarcado, ou poſto no nauio* |  |
 | `c2-l024` | &emsp;*da parte de balrauento quando o vento he polla* |  |
 | `c2-l025` | &emsp;*bulina pera que aſi indireite a embarcação. O* |  |

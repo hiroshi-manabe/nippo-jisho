@@ -35,13 +35,13 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l019` | Cogoxi. *Certa tecedura de hũas liſtras ao com-* |  |
 | `c1-l020` | &emsp;*prido, & atraueſadas.* |  |
 | `c1-l021` | Cogoye. *Voz baixa. Vt,* Cogoyeni nat- |  |
-| `c1-l022` | &emsp;te môſu. *Falar baixo.* |  |
+| `c1-l022` | &emsp;te mǒſu. *Falar baixo.* |  |
 | `c1-l023` | Cogoye, uru, eta. *Enregelarse com frio* |  |
 | `c1-l024` | &emsp;*Vt,* Axi, te cogoyeta. *Eſtarem os pès, &* |  |
 | `c1-l025` | &emsp;*mãos enregeladas com frio.* |  |
 | `c1-l026` | Cogoyeni. *Adu. Em voz baixa.* |  |
 | `c1-l027` | Côguai. Cuchino foca. i. Tagon. *O fa-* |  |
-| `c1-l028` | &emsp;*lar a outros. ¶* Côguai arubecarazu. *Não* |  |
+| `c1-l028` | &emsp;*lar a outros.* Côguai arubecarazu. *Não* |  |
 | `c1-l029` | &emsp;*faleis, ou digais a outro.* |  |
 | `c1-l030` | Coguchi. *Bocado pequeno. ¶* Coguchini |  |
 | `c1-l031` | &emsp;cù. *Comer tomando pequenos bocados.* |  |
@@ -87,7 +87,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l013` | Coi ariqi, u, uita. *Andar pedindo.* |  |
 | `c2-l014` | Coi aſagui. *Azul claro eſpeßo.* |  |
 | `c2-l015` | Coi caje. *Saudades, ou amor carnal.* |  |
-| `c2-l016` | Coi canaximi, u, ùda. *Ter grande triſte-* |  |
+| `c2-l016` | Coi canaximi, u, ǔda. *Ter grande triſte-* |  |
 | `c2-l017` | &emsp;*za cauſada de ſaudades, ou amor.* |  |
 | `c2-l018` | Coi caqe, uru, eta. *Pedir, ou ter começa-* |  |
 | `c2-l019` | &emsp;*do de pedir algũa couſa.* |  |
@@ -98,8 +98,8 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l024` | Coicuraxi, ſu, aita. *Paßar os dias, & as* |  |
 | `c2-l025` | &emsp;*noites com amor, & ſaudades.* |  |
 | `c2-l026` | Coicurenai. *Vermelho, muito intenſo.* |  |
-| `c2-l027` | Coide. *Remeiros. A propria palaura he Co-* |  |
-| `c2-l028` | &emsp;*guite.* |  |
+| `c2-l027` | Coide. *Remeiros. A propria palaura he* Co |  |
+| `c2-l028` | &emsp;guite. |  |
 | `c2-l029` | Coi fuſube. *Cor muito deſumada como de pelle* |  |
 | `c2-l030` | &emsp;*cortida, & deſumada.* |  |
 | `c2-l031` | Coimotome, uru, eta. *Alcançar pedindo,* |  |
@@ -115,14 +115,14 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l041` | Coinegauacuua. *Oxalà, ou praza a Deos* |  |
 | `c2-l042` | &emsp;*que aßi ſeja, &c.* |  |
 | `c2-l043` | Coino qeguirino xiru. *Hũ certo caldo, ou* xiru |  |
-| `c2-l044` | &emsp;*de peixe Coi, juntamente com a eſcama.* |  |
+| `c2-l044` | &emsp;*de peixe* Coi*, juntamente com a eſcama.* |  |
 | `c2-l045` | Côiqi. Mizo, mizo. *Rego, ou cano, por* |  |
 | `c2-l046` | &emsp;*onde corre agua.* |  |
-| `c2-l047` | Coitçu. i. Conomono. *Este, a baixãdo.* |  |
+| `c2-l047` | Coitçu. i. Conomono. *Este, a baixãdoo.* |  |
 | `c2-l048` | Coitçume. *Idẽ.* |  |
 
 ## Catchword
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `cw-l001` | **Coi** |  |
+| `cw-l001` | **Coi-** |  |

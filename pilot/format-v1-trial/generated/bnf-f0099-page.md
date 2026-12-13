@@ -36,7 +36,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l020` | &emsp;*ou ladrilho.* |  |
 | `c1-l021` | Cauara. *Quilha do Nauio.* |  |
 | `c1-l022` | Cauarabuqi. *O telhar com telhas de barro.* |  |
-| `c1-l023` | Cauaracaxi, ſu, aita, l, potius, Cauacaxi, |  |
+| `c1-l023` | Cauaracaxi, ſu, aita, l, *potius*, Cauacaxi, |  |
 | `c1-l024` | &emsp;ſu. *Enxugar couſas molhadas, ou humidas.* |  |
 | `c1-l025` | Cauara fiua. *Hum paßarinho aßi chamado de* |  |
 | `c1-l026` | &emsp;*cor amarela.* |  |
@@ -86,7 +86,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l006` | Cauarǒ. *Hum Animal como bugio que anda* |  |
 | `c2-l007` | &emsp;*no rio, & tem pès, & mãos como de homem.* |  |
 | `c2-l008` | Cauarugauaru. *Oalternarſe. ¶* Cocubia- |  |
-| `c2-l009` | &emsp;cu ſutatçuno tçuqino nezumiga cauaiu |  |
+| `c2-l009` | &emsp;cu futatçuno tçuqino nezumiga cauaru |  |
 | `c2-l010` | &emsp;gauaru ſono cuſano neuo caburu. Taif*.* |  |
 | `c2-l011` | &emsp;*Lib. 34. Os dous ratos branco, & preto, q̃* |  |
 | `c2-l012` | &emsp;*he o dia, & anoite reuezandoſe roem a raiz* |  |

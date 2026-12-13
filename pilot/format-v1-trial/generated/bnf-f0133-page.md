@@ -52,7 +52,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l036` | Coximexi, ſu, ita. *Comer, ou beber peſſoa* |  |
 | `c1-l037` | &emsp;*honrrada.* |  |
 | `c1-l038` | Cǒxin. Yeno ſoco. *Fundo do eſteiro. Vt,* |  |
-| `c1-l039` | &emsp;Cǒxin tçiqiuo xizzumete qiyoxi. *O fundo* |  |
+| `c1-l039` | &emsp;Cǒxin tçuqiuo xizzumete qiyoxi. *O fundo* |  |
 | `c1-l040` | &emsp;*do eſteiro metendo a lũa dẽtro de ſi, fica limpo,* |  |
 | `c1-l041` | &emsp;*& tranſparente. S.* |  |
 | `c1-l042` | Cǒxin. Cocǒno xinca. *Bom criado, & o-* |  |

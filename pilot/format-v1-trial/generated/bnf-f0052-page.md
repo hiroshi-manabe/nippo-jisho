@@ -24,7 +24,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l008` | &emsp;*que ſe enfeita demaſiadamente, ou de homem* |  |
 | `c1-l009` | &emsp;*que vem com algum trajo, ou atauio extra or-* |  |
 | `c1-l010` | &emsp;*dinario, & que dà nos olhos de todos.* |  |
-| `c1-l011` | Barabara. *Adu. que ſignifica do ſoido da chu* |  |
+| `c1-l011` | Barabara. *Adu. que ſignifica o ſoido da chu* |  |
 | `c1-l012` | &emsp;*ua, ou de couſa ſemelhante quando cae no chão* |  |
 | `c1-l013` | &emsp;*como caſtanhas do castanheiro, ou grãos que ſe* |  |
 | `c1-l014` | &emsp;*entornão. ¶* Fitoga barabarato tatçu. *Ale* |  |
@@ -77,7 +77,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l003` | &emsp;*paßaros quando voão, ou dão com ellas nochão.* |  |
 | `c2-l004` | &emsp;*¶ Item, Soar a couſa batida, &c.* |  |
 | `c2-l005` | Batatçuqi, qu. *Idem.* |  |
-| `c2-l006` | Batei. Vmano ſizzume. *Cascosou vnhas* |  |
+| `c2-l006` | Batei. Vmano fizzume. *Cascosou vnhas* |  |
 | `c2-l007` | &emsp;*dos caualos. ¶ Item, Nome gèral do* |  |
 | `c2-l008` | &emsp;*tinteiro de Iapão.* |  |
 | `c2-l009` | Batjet. Xitauo nuqu. *O Arrancar a lingua.* |  |
@@ -92,7 +92,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l018` | &emsp;*algũa couſa em varias partes.* |  |
 | `c2-l019` | Batyô. Suyenofa. *Deſcendentes derradeiros* |  |
 | `c2-l020` | &emsp;*dalgũa familia, ou çeita.* |  |
-| `c2-l021` | Batza. Siyenoza. *Lugar mais baxo, ou* |  |
+| `c2-l021` | Batza. Suyenoza. *Lugar mais baxo, ou* |  |
 | `c2-l022` | &emsp;*derradeiro do* zaxiqi*. ¶* Batzani nauo- |  |
 | `c2-l023` | &emsp;ru. *Por ſe no derradeiro lugar.* |  |
 | `c2-l024` | Batzai. *Castigo, ou justiça por peccado.* |  |
@@ -116,7 +116,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l042` | Baxônuno. *Pano como delinho, ou teada fei* |  |
 | `c2-l043` | &emsp;*ta de hũs fios da quella figueira da India mais* |  |
 | `c2-l044` | &emsp;*tezos.* |  |
-| `c2-l045` | Baxǒſan. Vmano vyero ſacazzuqi. *Certo* |  |
+| `c2-l045` | Baxǒſan. Vmano vyeno ſacazzuqi. *Certo* |  |
 | `c2-l046` | &emsp;*copo de vinho perq̃ ſe bebe Estando a caualo.* |  |
 | `c2-l047` | Baxu. Vmano cubi. *Peſcoço do caualo.* |  |
 
@@ -124,4 +124,4 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `catch-l001` |  | Baxxi |
+| `catch-l001` |  | Baxxi. |

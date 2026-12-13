@@ -32,9 +32,9 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l016` | &emsp;*do matão algum inimigo, pera que dè bom ſu-* |  |
 | `c1-l017` | &emsp;*ceſſo na guerra, &c.* |  |
 | `c1-l018` | Chimayoi, ô, ôta. *Subir o ſangue à cabeça,* |  |
-| `c1-l019` | &emsp;*ou treſualiar. Diz ſe tambem nos caualos.* |  |
+| `c1-l019` | &emsp;*ou treſualiar. Diz ſe tambem dos caualos.* |  |
 | `c1-l020` | Chimei. Xiru inochi. *Idade de cincoẽta ãnos.* |  |
-| `c1-l021` | Chimidoro. Vt, Chimidoroni nari, u, at |  |
+| `c1-l021` | Chimidoro. *Vt,* Chimidoroni nari, u, at |  |
 | `c1-l022` | &emsp;ta. *Enſangoentarſe, ou banharſe todo em* |  |
 | `c1-l023` | &emsp;*ſangue.* |  |
 | `c1-l024` | Chimo. *Certa mezinha.* |  |
@@ -81,7 +81,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l001` | Chinchicu. *Hũa laya de canas.* |  |
 | `c2-l002` | Chinchô. Mezzuraxù caſanuru. *He pa-* |  |
 | `c2-l003` | &emsp;*laura que ſignifica alegria principalmente no* |  |
-| `c2-l004` | &emsp;*principio do anno. Vt,* Chinchô chin- |  |
+| `c2-l004` | &emsp;*principio do anno. Vt* Chinchô chin- |  |
 | `c2-l005` | &emsp;chô. *Bõs annos, & boas feſtas. ¶* Chin- |  |
 | `c2-l006` | &emsp;chôni zonzuru. *Alegrarſe dando as gra-* |  |
 | `c2-l007` | &emsp;*ças, ou boas festas.* |  |

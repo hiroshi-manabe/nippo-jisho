@@ -39,7 +39,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l023` | &emsp;*Cotejar com o entendimento. ¶* Micu- |  |
 | `c1-l024` | &emsp;raburu. *Cotejar com a vista. ¶* Chica- |  |
 | `c1-l025` | &emsp;rauo curaburu, l, *Melius,* Chicara curabe |  |
-| `c1-l026` | &emsp;no ſuru. *Prouar as forças hũs cõ os outros.* |  |
+| `c1-l026` | &emsp;uo ſuru. *Prouar as forças hũs cõ os outros.* |  |
 | `c1-l027` | Curabe. *Comparação, ou o cotejar algũa couſa* |  |
 | `c1-l028` | &emsp;*com outra. Vt,* Tencani voite vonna cu- |  |
 | `c1-l029` | &emsp;rabeno atta toqi. *Quando na Tenca ouue* |  |
@@ -83,7 +83,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l002` | &emsp;*bir em dignidade. ¶* Curaini ſonauaru. |  |
 | `c2-l003` | &emsp;*Ser poſto em dignidade. ¶* Curaini ſona- |  |
 | `c2-l004` | &emsp;yuru. *Por a alguem ẽ dignidade. ¶* Cu- |  |
-| `c2-l005` | &emsp;raino mexi aguru. *Tirar a dignidade a al* |  |
+| `c2-l005` | &emsp;raiuo mexi aguru. *Tirar a dignidade a al* |  |
 | `c2-l006` | &emsp;*guem. ¶* Curaiuo ſuberu. *Cair da dig* |  |
 | `c2-l007` | &emsp;*nidade que hum tinha. ¶* Curaini mexia- |  |
 | `c2-l008` | &emsp;guru. *Aleuantar a alguem em dignidade.* |  |

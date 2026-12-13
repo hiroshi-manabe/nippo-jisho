@@ -112,8 +112,8 @@ Review aid (not transcribed): The supplied page subset of Entry Words Data of Ni
 | `c2-l036` | &emsp;*Mostrando geſto, & autoridade paternal dar* |  |
 | `c2-l037` | &emsp;*conſelho.* |  |
 | `c2-l038` | Guixxa. Vxino curuma. *Carro que leuão bo* |  |
-| `c2-l039` | &emsp;*is. Vt,* Guixxa renxa*n*o xenjiuo cǒmut |  |
-| `c2-l040` | &emsp;te. *Indo em carro, ou* Norimono *tinha li-* |  |
+| `c2-l039` | &emsp;*is. Vt,* Guixxa re*n*xa*n*o xenjiuo cǒmut |  |
+| `c2-l040` | &emsp;te. *Indo em carro, ou Norimono tinha li-* |  |
 | `c2-l041` | &emsp;*cença pera entrar diante do Rey.* |  |
 
 ## Column 2 internal heading

@@ -119,7 +119,7 @@ Lexical review aid: Entry Words Data of Nippojisho, NINJAL, Hideyuki Ohshima and
 | `c2-l043` | &emsp;bi, jet, xin. *Cinco ſentidos.* |  |
 | `c2-l044` | Gǒgui. Tçuyoi coto. *Força, ou violencia.* |  |
 | `c2-l045` | &emsp;*¶* Gǒguini voyobu. *Chegar a fazer força.* |  |
-| `c2-l046` | Goguiacu. Itçutçuno ſacay ima. *Cinco pec-* |  |
+| `c2-l046` | Goguiacu. Itçutçuno ſacaxima. *Cinco pec-* |  |
 | `c2-l047` | &emsp;*cados grauißimos de matar Fotoque. Vt,* Fo- |  |
 
 ## Printed catchword

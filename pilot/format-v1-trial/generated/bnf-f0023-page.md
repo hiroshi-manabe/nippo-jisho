@@ -94,10 +94,10 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l020` | &emsp;renuo taruru, l, cuuayuru. *Ter pieda-* |  |
 | `c2-l021` | &emsp;*de, ou compadecerſe.* |  |
 | `c2-l022` | Aiſadamari, u, atta. *Vide* Sadamari, ru. |  |
-| `c2-l023` | Aiſadame, ru, eta. *Vide* Sadame, ru. |  |
+| `c2-l023` | Aiſadame, ru, eta. *Vide* Sadame, ru |  |
 | `c2-l024` | Aiſari, ru, atta. *Vide* Sari, ru. |  |
 | `c2-l025` | Aiſaſaye, uru, eta. *Vide* Saſaye, uru. |  |
-| `c2-l026` | Aiſat. *Agaſalhado, & entretenimento dos hoſpe-* |  |
+| `c2-l026` | Aiſat. *Agaſalhado, & entretimento dos hoſpe-* |  |
 | `c2-l027` | &emsp;*des. ¶* Aiſatno yoifito. *Homem aga-* |  |
 | `c2-l028` | &emsp;*ſalhador, & de boa conuerſação.* |  |
 | `c2-l029` | Aiſaye, uru, eta. *Vide* Saye, uru. |  |
@@ -113,9 +113,9 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l039` | &emsp;*¶* Ano fitoni ima aiſomegia. *Esta he a* |  |
 | `c2-l040` | &emsp;*primeira vez que me vi com aquelle homem.* |  |
 | `c2-l041` | Aiſome, uru. *Ver aprimeira vez alguem.* |  |
-| `c2-l042` | Aiſonagueni. *Adu. Aſperamente. ¶* Ai- |  |
+| `c2-l042` | Aiſonagueni. *Adu. Aſperamente. ¶* Ai |  |
 | `c2-l043` | &emsp;ſonagueni yǔ. *Fallar aſpera, ou ſecamẽte.* |  |
-| `c2-l044` | Aiſomuqi, u, uita. *Vide* Somuqi, qu. |  |
+| `c2-l044` | Aiſomuqi, u, uita. *Vide* Somuqi, qu |  |
 | `c2-l045` | Aisǒraxij. *Affabil, benigno, & apraziuel.* |  |
 | `c2-l046` | &emsp;*¶* Aisoraxij cotobauo caquru. *Dizer* |  |
 | `c2-l047` | &emsp;*palauras brandas, & compaßiuas. ¶* Fi ouo |  |
@@ -130,4 +130,4 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `catch-l001` |  | aiſo. |
+| `catch-l001` |  | aiſô- |

@@ -97,7 +97,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l023` | Fonjo. Motono tocoro. *Primeiro, ou anti-* |  |
 | `c2-l024` | &emsp;*guo lugar. ¶* Fonjoye cayeru. *Tornar* |  |
 | `c2-l025` | &emsp;*a ſeu primeiro, ou antigo lugar. ¶ Item,* |  |
-| `c2-l026` | &emsp;*Nome de Cigues ordinarios: vſaſe ſempre* |  |
+| `c2-l026` | &emsp;*Nome de Cũgues ordinarios: vſaſe ſempre* |  |
 | `c2-l027` | &emsp;*com* Go. *Vt,* Gofonjo. *¶* Gofonjo |  |
 | `c2-l028` | &emsp;no cura. *Sella que fez hum official inſigne* |  |
 | `c2-l029` | &emsp;*por nome* Ixedono *que a qualquer caualo qua* |  |

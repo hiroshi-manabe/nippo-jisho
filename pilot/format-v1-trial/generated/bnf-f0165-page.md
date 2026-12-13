@@ -53,7 +53,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l037` | &emsp;*a era, ou outra erua ſemelhante polla aruore,* |  |
 | `c1-l038` | &emsp;*ſebe, &c.* |  |
 | `c1-l039` | Faicai. *Certo genero de verſos, ou cantigas im* |  |
-| `c1-l040` | &emsp;*perfeitas que hum faz, ou muitos juntos, vſan-* |  |
+| `c1-l040` | &emsp;*perfeitas que hum faz, ou muitos juntos, vſan* |  |
 | `c1-l041` | &emsp;*do de palauras ordinarias, & pouco polidas.* |  |
 | `c1-l042` | Faichǔ. Sacazzuqino vchi. *Dentro no copo,* |  |
 | `c1-l043` | &emsp;*ou taça.* |  |
@@ -66,7 +66,7 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `h2-l001` | **F ANTES DO A.** |  |
+| `h2-l001` | **F ANTES DO A** |  |
 
 ## Printed page number
 

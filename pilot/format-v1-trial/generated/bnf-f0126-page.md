@@ -52,7 +52,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l036` | Conocami. *Irmão mais velho.* |  |
 | `c1-l037` | Conodo. *Eſte mundo.* |  |
 | `c1-l038` | Conofa. *Folhas de aruore.* |  |
-| `c1-l039` | Conofa gayeri. Tacano tchiyǒ. *Certo mo* |  |
+| `c1-l039` | Conofa gayeri. Tacano tobiyǒ. *Certo mo* |  |
 | `c1-l040` | &emsp;*do de voar do falcão quando vai pera tomar* |  |
 | `c1-l041` | &emsp;*algum paſſaro. ¶ Item, Tomaſe por hum* |  |
 | `c1-l042` | &emsp;*certo modo de eſgrimir, ou cortar com* nagui |  |
@@ -106,7 +106,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l031` | &emsp;*ſejar muito, ou fazer deprecações pollas couſas,* |  |
 | `c2-l032` | &emsp;*ou bẽs deste mundo.* |  |
 | `c2-l033` | Conqiù. Tçucare, uru. *Grande canſaço.* |  |
-| `c2-l034` | Conrai. Curabire qitaru. *Vir canſado. Vt,* |  |
+| `c2-l034` | Conrai. Cutabire qitaru. *Vir canſado. Vt,* |  |
 | `c2-l035` | &emsp;Qirai qippan, conrai tamen. *Sentindo fome* |  |
 | `c2-l036` | &emsp;*como, ſẽtindo me canſado, durmo.* |  |
 | `c2-l037` | Conran. Midare majiuaru. *Mistura ſem ſe* |  |
@@ -126,4 +126,4 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `cw-l001` | **Côtei** |  |
+| `cw-l001` | **Cõtei** |  |

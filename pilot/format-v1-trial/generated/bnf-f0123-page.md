@@ -60,7 +60,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l045` | Cǒji. Yoicoto. *Couſa boa, ou proueitoſa.* |  |
 | `c1-l046` | Coji. Furui coto. *Hiſtorias antiguas, ou* |  |
 | `c1-l047` | &emsp;*exemplos, & eſcrituras antiguas.* |  |
-| `c1-l048` | Coji. Furui tera. Tera *antigua, ou velha. P.* |  |
+| `c1-l048` | Coji. Furui tera. Tera *antigua, ou velha.* P. |  |
 
 ## Column 2 running header
 
@@ -80,7 +80,7 @@ Scope: `full_dictionary_text_and_furniture`
 | --- | --- | --- |
 | `c2-l001` | Coji. Cobami, jiſuru. i. Iitai. *Eſcuſa, ou* |  |
 | `c2-l002` | &emsp;*repugnancia.* |  |
-| `c2-l003` | Cǒji. *Certas laranjas doces. ¶* Cǒjifuſu- |  |
+| `c2-l003` | Cǒji. *Certas laranjas doçes. ¶* Cǒjifuſu |  |
 | `c2-l004` | &emsp;be. *Cor de couſa como pelle, &c. defuma* |  |
 | `c2-l005` | &emsp;*da à ſemelhança da cor deſtas laranjas.* |  |
 | `c2-l006` | Côji, zuru, ita. *Ir a doença agrauandoſe, ou* |  |
@@ -92,8 +92,8 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l012` | &emsp;*aquentão o formento que ſerue pera fazer vi-* |  |
 | `c2-l013` | &emsp;*nho.* |  |
 | `c2-l014` | Cojin. Inixiyeno fito. *Homem antigo.* |  |
-| `c2-l015` | Cǒjin. Saiuai ſanaſada. *Palaura com que ſe* |  |
-| `c2-l016` | &emsp;*dão os para bens, ou rogão boas couſas, &c. S.* |  |
+| `c2-l015` | Cǒjin. Saiuai fanafada. *Palaura com que ſe* |  |
+| `c2-l016` | &emsp;*dão os para bens, ou rogão boas couſas, &c.* S. |  |
 | `c2-l017` | Côjin. Nochino fito. *Homem vindouro, ou* |  |
 | `c2-l018` | &emsp;*que hade uir de pois.* |  |
 | `c2-l019` | Cojiqi. *Pedinte. ¶ Item, No Ximo La* |  |
@@ -112,7 +112,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l032` | &emsp;*goa dos homẽs.* |  |
 | `c2-l033` | Cǒjiya. *Caſa onde fazem formento, ou ſe* |  |
 | `c2-l034` | &emsp;*vende.* |  |
-| `c2-l035` | Cǒjǒ. Tacai vye. *Couſa alta, ou excellente.* |  |
+| `c2-l035` | Cǒjǒ. Tacai vye. *Couſa alta, ou excelente* |  |
 | `c2-l036` | Côjǒ. Cuchino uye. *Recado de boca, que* |  |
 | `c2-l037` | &emsp;*ſe dà, ou manda a lem da carta.* |  |
 | `c2-l038` | Cojǒrǒ. *Molheres de ſeruiço que ſeruem nas* |  |
@@ -125,12 +125,6 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l045` | Cojǔto. *Cunhado. Irmão da molher, ou do* |  |
 | `c2-l046` | &emsp;*marido.* |  |
 | `c2-l047` | Cojǔtome. *Cunhada.* |  |
-
-## Printed signature mark
-
-| Physical line | Main position | Far right |
-| --- | --- | --- |
-| `s-l001` | **O 4** |  |
 
 ## Catchword
 

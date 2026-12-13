@@ -21,7 +21,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l005` | &emsp;*longe.* |  |
 | `c1-l006` | Banri cǒzan. *Hũa pintura antigua do* Cha |  |
 | `c1-l007` | &emsp;noyu. |  |
-| `c1-l008` | Banrio. Yorozzu vomouacaru. *Diſcurſo,* |  |
+| `c1-l008` | Banrio. Yorozzu vomonbacaru. *Diſcurſo,* |  |
 | `c1-l009` | &emsp;*ou conſideração de varias couſas.* |  |
 | `c1-l010` | Banrǒ. Yorozzuno nami. *Todas as ondas.* |  |
 | `c1-l011` | &emsp;*¶ Vt,* Banrǒ banpa. *Idem.* |  |
@@ -31,7 +31,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l015` | Banrui. Yorozzuno tagui. *Todas as eſpe-* |  |
 | `c1-l016` | &emsp;*cies, ou layas.* |  |
 | `c1-l017` | Banſan. Yorozzuno yama. *Todos os mõtes.* |  |
-| `c1-l018` | &emsp;*¶ Vt,* Bãſã Faru itareba mina fanano nixi- |  |
+| `c1-l018` | &emsp;*¶ Vt* Bãſã Faru itareba mina fanano nixi- |  |
 | `c1-l019` | &emsp;qi uo qiru. *Em vindo a primauera todos os* |  |
 | `c1-l020` | &emsp;*montes ſe vestem de verduua, & fermoſura.* |  |
 | `c1-l021` | Banſô. i. Tomonǒte yuqu ſô. *Religioſo q̃* |  |
@@ -77,7 +77,7 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `c2-l001` | &emsp;xiqi. *Sembrante da tarde, ou orizonte da* |  |
+| `c2-l001` | &emsp;xiqi. *Sembrante da tarde, o oruizonte, da* |  |
 | `c2-l002` | &emsp;*tarde.* |  |
 | `c2-l003` | Banxu. *Os que vigião.* |  |
 | `c2-l004` | Banxû. Aqino cure. i. *Fim do Outono* |  |

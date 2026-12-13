@@ -24,9 +24,9 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l008` | &emsp;*Tranquillidade, & paz. Esta palaura propria* |  |
 | `c1-l009` | &emsp;*mente he,* Anuon, *& aßi ſe eſcreue, mas por q̃* |  |
 | `c1-l010` | &emsp;*ſe pronuncia,* Annon, *por ißo a pomos aqui.* |  |
-| `c1-l011` | Ano. Pron. *Aquelle, ou aquella.* |  |
-| `c1-l012` | Ano cata. Pron. *Aquelle, ou aquella parte.* |  |
-| `c1-l013` | Ano fǒ. Pron. *Idem.* |  |
+| `c1-l011` | Ano. *Pron. Aquelle, ou aquella.* |  |
+| `c1-l012` | Ano cata. *Pron. Aquelle, ou aquella parte.* |  |
+| `c1-l013` | Ano fǒ. *Pron. Idem.* |  |
 | `c1-l014` | Ano muqi. *Adu. Daquella maneira.* |  |
 | `c1-l015` | Ano tçure. *Daquella laya, ou maneira.* |  |
 | `c1-l016` | Ano yo, l, nochino yo. *Outra vida.* |  |
@@ -48,11 +48,11 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l032` | &emsp;*rigo. ¶ Item, Succeßo duuidoſo, & in-* |  |
 | `c1-l033` | &emsp;*certo.* |  |
 | `c1-l034` | Anqiǒ. *Cheiro denoite da flor de hũa aruore* |  |
-| `c1-l035` | &emsp;*como ameixieira.* P*.* |  |
-| `c1-l036` | Anqio, l, anco. Yaſuqu iru. *Quietação,* |  |
+| `c1-l035` | &emsp;*como ameixieira. P.* |  |
+| `c1-l036` | Anqio, l, anco. Yaſuqu *i*ru. *Quietação,* |  |
 | `c1-l037` | &emsp;*& ſoçego.* |  |
 | `c1-l038` | An raccocu. i. Gocuracu xecai. *Paraiſo de* |  |
-| `c1-l039` | &emsp;*Amida.* |  |
+| `c1-l039` | &emsp;Amida. |  |
 | `c1-l040` | Anracu. Yaſuqu tanoximu. *Contentamento,* |  |
 | `c1-l041` | &emsp;*& deſcanſo. ¶* Anracuni curaſu. *Vi-* |  |
 | `c1-l042` | &emsp;*uer em delicias.* |  |
@@ -154,4 +154,4 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `catch-l001` |  | Deſ- |
+| `catch-l001` |  | *De-* |

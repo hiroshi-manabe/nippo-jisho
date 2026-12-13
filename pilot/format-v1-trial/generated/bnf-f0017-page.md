@@ -72,12 +72,12 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `c2-l001` | Acufeqi. Axij cuxe. *Maos costumes, ha-* |  |
+| `c2-l001` | Acufeqi. Axij cuxe. *Maos costumes, ha* |  |
 | `c2-l002` | &emsp;*bitos, &c.* |  |
 | `c2-l003` | Acufiǒ. *Ruim frecheiro.* |  |
 | `c2-l004` | Acufit. Axij fude. *Ruim eſcriuão, ou ru-* |  |
 | `c2-l005` | &emsp;*im letra.* |  |
-| `c2-l006` | Acufô. Axij nori. *Ruim feita, ou lei.* |  |
+| `c2-l006` | Acufô. Axij nori. *Ruim ſeita, ou lei.* |  |
 | `c2-l007` | Acufǒ. *Ruim parte, ou rumo, ou de ruim* |  |
 | `c2-l008` | &emsp;*pronostico.* |  |
 | `c2-l009` | Acufǔ. Axij caje. *Vento contrario.* |  |
@@ -89,11 +89,11 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l015` | Acugio. Axij vonna. *Molher fea, & de* |  |
 | `c2-l016` | &emsp;*ruim parecer. ¶ Item, Molher de ruim* |  |
 | `c2-l017` | &emsp;*vida.* |  |
-| `c2-l018` | Acuguen. Axij cotoba. *Mas palauras.* |  |
+| `c2-l018` | Acuguen. Axij cotoba. *Maas palauras.* |  |
 | `c2-l019` | Acuguiacu. *Maldades. ¶* Acuguiacu butǒ. |  |
 | `c2-l020` | &emsp;*Maldade, ou deſaforamento. ¶* Acu- |  |
 | `c2-l021` | &emsp;guiacu butǒnaru mono. *Peſſoa de grã-* |  |
-| `c2-l022` | &emsp;*des vicios dißolutos, &c.* |  |
+| `c2-l022` | &emsp;*des vicios dißoluta, &c.* |  |
 | `c2-l023` | Acuguio. Axij vuo. *Ruim peixe, ou que* |  |
 | `c2-l024` | &emsp;*faz mal.* |  |
 | `c2-l025` | Acuguiǒ. Axij voconai. *Ruins obras.* |  |
@@ -105,16 +105,16 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l031` | &emsp;*fizerão noutra idade, ou nacimento,como cui-* |  |
 | `c2-l032` | &emsp;*dão os gentios.* |  |
 | `c2-l033` | Acuji. Axij coto. *Obra ruim, ou malda-* |  |
-| `c2-l034` | &emsp;*de. ¶ Item, Couſa danoſa, & preiudicial.* |  |
+| `c2-l034` | &emsp;*de. ¶ Item, Couſa danoſa, & preiudicial* |  |
 | `c2-l035` | &emsp;*Males, & trabalhos.* |  |
 | `c2-l036` | Acuji. i. Axij toqi. *Ruim hora, & de* |  |
 | `c2-l037` | &emsp;*ruim agouro.* |  |
-| `c2-l038` | Acujin. Axij cami. *Cami danoſo, &* |  |
+| `c2-l038` | Acujin. Axij cami. Cami *danoſo, &* |  |
 | `c2-l039` | &emsp;*nociuo aos homens.* |  |
 | `c2-l040` | Acuju. Axij qedamono. *Animal dani-* |  |
 | `c2-l041` | &emsp;*nho, ou feroz.* |  |
 | `c2-l042` | Acuma. i. Tengu. *Diabo.* |  |
-| `c2-l043` | Acume. *Hũa abertura na Catana ao com-* |  |
+| `c2-l043` | Acume. *Hũa abertura na* Catana *ao com-* |  |
 | `c2-l044` | &emsp;*prido q̃ na eſpada ſe chama, fogo.* |  |
 | `c2-l045` | Acumen. Axij vomote. *Roſto feo.* |  |
 | `c2-l046` | Acumiǒ. Axij na. *Ruim fama, ou infa-* |  |

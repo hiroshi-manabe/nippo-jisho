@@ -54,7 +54,7 @@ Review aid (not transcribed): The supplied page subset of Entry Words Data of Ni
 | `c1-l036` | Goccu. *Penas, ou tormentos que hum recebe* |  |
 | `c1-l037` | &emsp;*neſta vida pellos males, ou ruins tratos* |  |
 | `c1-l038` | &emsp;*que faz.* |  |
-| `c1-l039` | Gochi. Bup. Itçutçuno chiye. *Cinco ma-* |  |
+| `c1-l039` | Gochi. *Bup.* Itçutçuno chiye. *Cinco ma-* |  |
 | `c1-l040` | &emsp;*neiras de ſaber que ha no Fotoque*. |  |
 | `c1-l041` | Gǒchǒji, zuru, ita. *Brincar, ou folgar de-* |  |
 | `c1-l042` | &emsp;*maſiadamente, ou inmodeſtamente.* |  |
@@ -92,7 +92,7 @@ Review aid (not transcribed): The supplied page subset of Entry Words Data of Ni
 | `c2-l010` | &emsp;*do Machi.* |  |
 | `c2-l011` | Gocǒ. *Tempo, ou hora de madrugada, ou* |  |
 | `c2-l012` | &emsp;*antemanhãa. ¶* Gocǒno ten. *Idem.* |  |
-| `c2-l013` | Gocǒ. *Riyos, ou reſplandor que pintão, ou* |  |
+| `c2-l013` | Gocǒ. *Rayos, ou reſplandor que pintão, ou* |  |
 | `c2-l014` | &emsp;*poem aos Fotoques derrador da cabeça. Ainda* |  |
 | `c2-l015` | &emsp;*que ſe eſcreue* Goquǒ*: na pratica ſe diz,* |  |
 | `c2-l016` | &emsp;Gocǒ. |  |

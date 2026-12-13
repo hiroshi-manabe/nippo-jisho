@@ -46,13 +46,13 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l030` | &emsp;Birôni. |  |
 | `c1-l031` | &emsp;Birôſa. |  |
 | `c1-l032` | Biruchǒjǒ. *Couſa ſuprema que não tem igual.* |  |
-| `c1-l033` | Biruxara. *Nome de hum* Fotoqe. |  |
+| `c1-l033` | Biruxana. *Nome de hum* Fotoqe. |  |
 | `c1-l034` | Biſai, l, biſaina. *Peſſoa meuda, ou que* |  |
 | `c1-l035` | &emsp;*entende em couſas muito meudas, &c.* |  |
 | `c1-l036` | &emsp;Biſaini. *Adu.* |  |
 | `c1-l037` | Bisǒ. Vtçucuxij yoſouoi. *Bom parecer, &* |  |
 | `c1-l038` | &emsp;*compostura do corpo.* |  |
-| `c1-l039` | Bitô. Vtçucuxij ſô. Bõzo *bem a ſombrado.* |  |
+| `c1-l039` | Biſô. Vtçucuxij ſô. Bõzo *bem a ſombrado.* |  |
 | `c1-l040` | Bitamecaxi, ſu, aita. i. Bitabitato ſuru. |  |
 | `c1-l041` | &emsp;*Fazer ſoar os veſtidos molhados, ou batendo* |  |
 | `c1-l042` | &emsp;*com a mão fazer ſoar agoa, &c.* |  |
@@ -94,7 +94,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2a-l020` | &emsp;*Esborracharemſe os figos deſta maneira.* |  |
 | `c2a-l021` | Bixi. Sucoxino cocorozaxi. *Hũa pequena* |  |
 | `c2a-l022` | &emsp;*mostra de amor. ¶ Vt,* Bixiuo araua |  |
-| `c2a-l023` | &emsp;ſu. *Mostrar algum pequeno amor, ou boa* |  |
+| `c2a-l023` | &emsp;ſu. *Mostrar algum pequeno de amor, ou boa* |  |
 | `c2a-l024` | &emsp;*vontade. S.* |  |
 | `c2a-l025` | Bixô. Sucoxi, *ij*. *Couſa pouca, ou pouquidade.* |  |
 | `c2a-l026` | Bixôna. *Couſa pouca.* |  |
@@ -124,7 +124,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2b-l004` | &emsp;*Idem. ¶* Bǒuo tçucu. *Vzar de bordão.* |  |
 | `c2b-l005` | &emsp;*¶* Bǒno te. *Modo, ou arte de eſgrimir* |  |
 | `c2b-l006` | &emsp;*com bastão.* |  |
-| `c2b-l007` | Bǒ. Tomo. *Moço pequeno recado que ſerue.* |  |
+| `c2b-l007` | Bǒ. Tomo. *Moço pequeno rapado que ſerue.* |  |
 | `c2b-l008` | Bôacu. Arai acu. *I*. Vôqina toga. *Grã-* |  |
 | `c2b-l009` | &emsp;*de peccado, ou enorme maldade.* |  |
 | `c2b-l010` | Bobo. *Pudenda mulieris. Palauras que as mo* |  |

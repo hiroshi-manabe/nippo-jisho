@@ -14,7 +14,7 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `c1-l001` | F cojiri, u, itta. *Arraſtar. Vt,* Cana- |  |
+| `c1-l001` | Ficojiri, u, itta. *Arraſtar. Vt,* Cana- |  |
 | `c1-l002` | &emsp;ta cona aye ficojiri, coxxet fanarebanare |  |
 | `c1-l003` | &emsp;ninaru. *Secunda parte goſag. Arrastando* |  |
 | `c1-l004` | &emsp;*o por diuerſas partes deſconjuntarãofe lhe os* |  |

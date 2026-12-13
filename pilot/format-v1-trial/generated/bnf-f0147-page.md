@@ -15,8 +15,8 @@ Scope: `full_dictionary_text_and_furniture`
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c1-l001` | &emsp;zuru, l, maromuru. *Fazer a mezinha* |  |
-| `c1-l002` | &emsp;*em pilouros como pirolas, &c. ¶* Cuſuriuo a- |  |
-| `c1-l003` | &emsp;cayuru. *Dar mezinha. ¶* Cuſurino |  |
+| `c1-l002` | &emsp;*em pilouros como pirolas, &c.* Cuſuriuo a- |  |
+| `c1-l003` | &emsp;tayuru. *Dar mezinha. ¶* Cuſurino |  |
 | `c1-l004` | &emsp;fǒ. *Receita que dão os medicos de me-* |  |
 | `c1-l005` | &emsp;*zinhas.* |  |
 | `c1-l006` | Cuſuri. *Poluora.* |  |

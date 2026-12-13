@@ -30,7 +30,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l014` | &emsp;*mados,* Yonobacama, *abertos por baxo.* |  |
 | `c1-l015` | Aibiqi. *Oretiraremſe, ou diuidiremſe pera* |  |
 | `c1-l016` | &emsp;*cada parte os exercitos, ou outros que estauão* |  |
-| `c1-l017` | &emsp;*pelejando. ¶* Aibiqi ſuru, l, abiquini fi- |  |
+| `c1-l017` | &emsp;*pelejando. ¶* Aibiqi ſuru, l, aibiqini fi |  |
 | `c1-l018` | &emsp;qu. *Idem. ¶ Itẽ,* Aibiqi. *O vaſar, ou* |  |
 | `c1-l019` | &emsp;*encher da mare por algum eſpaço breue fora da* |  |
 | `c1-l020` | &emsp;*cõmum enchente, ou vazante em alguns lugares* |  |
@@ -38,7 +38,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l022` | &emsp;ſuru. *Vazar, ou encher a mare deſta manei-* |  |
 | `c1-l023` | &emsp;*ra. ¶* Niuatorino aibiqi ſuru. *Apar-* |  |
 | `c1-l024` | &emsp;*taremſe os gallos por ſi quando peleiam ſem vẽ-* |  |
-| `c1-l025` | &emsp;*cer hum a outro.* |  |
+| `c1-l025` | &emsp;*çer hum a outro.* |  |
 | `c1-l026` | Aicacaye, uru, eta. *Vide* Cacayuru. |  |
 | `c1-l027` | Aicacoi, ô, ôta. *Vide* Cacoi. ô. |  |
 | `c1-l028` | Aicacomi, u, ôda. *Vide* Cacomi, u. |  |
@@ -49,15 +49,15 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l033` | &emsp;Canaximu. |  |
 | `c1-l034` | Ai caua. *Couro de veado, ou outro qualquer* |  |
 | `c1-l035` | &emsp;*tinto de azul.* |  |
-| `c1-l036` | Ai cauari, u, atta. *Vide* Cauari, u. |  |
-| `c1-l037` | Ai chicazzuqi, u, ita. *Vide* Chicazzuqi, u. |  |
+| `c1-l036` | Ai cauari, u,, atta. *Vide* Cauari, u. |  |
+| `c1-l037` | Ai chicazzuqi, u, ita. *Vide* Chicazzuqi, u, |  |
 | `c1-l038` | Ai chigai, ǒ, ǒta. *Vide* Chigai, ǒ. |  |
 | `c1-l039` | Aichô. i. Chôai. *Mimo, ou afago. S.* |  |
 | `c1-l040` | Ai cocoroye, uru, eta. *Vide* Cocoroye, uru. |  |
 | `c1-l041` | Ai coraye, uru, eta. *Vide* Coraye, uru. |  |
 | `c1-l042` | Ai coxiraye, uru, eta. *Vide* Coxiraye, uru. |  |
 | `c1-l043` | Ai cuchi. *O agradar hũa peßoa a outra, ou* |  |
-| `c1-l044` | &emsp;*ſer conforme a ſeu modo. Vt,* Pedroto Ioãoua |  |
+| `c1-l044` | &emsp;*ſer conforme a ſeu modo. Vt, Pedroto Ioãoua* |  |
 | `c1-l045` | &emsp;aicuchi de gozaru. *Pedro, & Ioão cõ-* |  |
 | `c1-l046` | &emsp;*binão entreſi. ¶ Item,* Aicuchi. *Certa par-* |  |
 | `c1-l047` | &emsp;*te como de tampão, ou çapadoura, &c. por* |  |
@@ -82,7 +82,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l008` | &emsp;no aida. *Por eſpaço de hũa hora. ¶* Co- |  |
 | `c2-l009` | &emsp;no aida. *Estes dias atras, ou paßados.* |  |
 | `c2-l010` | &emsp;*¶ Item, Interuallo, ou eſpaço de lugar. Vt,* |  |
-| `c2-l011` | &emsp;Ichirino ida. *Eſpaço de hũa legoa. ¶ Itẽ,* |  |
+| `c2-l011` | &emsp;Ichirino aida. *Eſpaço de hũa legoa. ¶ Itẽ,* |  |
 | `c2-l012` | &emsp;*Entre, ou no meo.* Voya, cono aida. *En-* |  |
 | `c2-l013` | &emsp;*tre pay, & filho, l, entre parentes. ¶ Itẽ,* |  |
 | `c2-l014` | &emsp;*Por quanto, na eſcritura. Vt,* Mairi sǒro |  |

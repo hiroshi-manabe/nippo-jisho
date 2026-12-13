@@ -25,17 +25,17 @@ A repeated ornamental band is printed above the title; it contains no lexical te
 | `c1-l002` | &emsp;*Syllabas do alfabeto Iaponi-* |  |
 | `c1-l003` | &emsp;*co q̃ começa,* I, RO. FA, |  |
 | `c1-l004` | &emsp;*¶ Item,* A, *primeira das* |  |
-| `c1-l005` | &emsp;*cinco vogais de Iapão, q̃ ſão* |  |
+| `c1-l005` | &emsp;*çinco vogais de Iapão, q̃ ſão* |  |
 | `c1-l006` | &emsp;A, I, V, YE, VO. |  |
 | `c1-l007` | Aa. *Interieção de dor, ou tristeza. ¶ Vt,* |  |
 | `c1-l008` | &emsp;Aa canaxij cana. *O couſa triste ¶ Itẽ,* |  |
 | `c1-l009` | &emsp;*Aliquando interieção de admiração. Vt,* Aa |  |
 | `c1-l010` | &emsp;vobitataxiya. *O couſa grande, eu enor-* |  |
 | `c1-l011` | &emsp;*me. ¶ Item, De alegria. Vt,* Aa vrexiya. |  |
-| `c1-l012` | &emsp;*O como folgo. ¶ Itẽ, De duuida. Vt,* Aa |  |
+| `c1-l012` | &emsp;*O como folgo. ¶ Itẽ, De duuida. vt,* Aa |  |
 | `c1-l013` | &emsp;vobotçucanai coto cana. *O couſa du-* |  |
 | `c1-l014` | &emsp;*uidoſa. ¶ Item, He particula de reſpõ-* |  |
-| `c1-l015` | &emsp;*der ſi, como que cõſente, ou aproua o q̃ſediz.* |  |
+| `c1-l015` | &emsp;*der ſi, como quẽ cõſente, ou aproua o q̃ſediz.* |  |
 | `c1-l016` | Aara, l, ara. *Interieção. Idem, Mas mais* |  |
 | `c1-l017` | &emsp;*frequente, & vſada que,* Aa. *Vt,* Aara |  |
 | `c1-l018` | &emsp;vrexiya. Aara canaxiya, &c. |  |
@@ -88,14 +88,14 @@ A repeated ornamental band is printed above the title; it contains no lexical te
 | `c2-l016` | &emsp;*ha poderſe valer cõ eſte menino que aßi brin* |  |
 | `c2-l017` | &emsp;*ca, & ſe deſordena ¶* Abareta fito, l, |  |
 | `c2-l018` | &emsp;abaramono. *Homem mal criado, & deſ-* |  |
-| `c2-l019` | &emsp;*concertado, & impetuoſo, &c. ¶* Ne- |  |
+| `c2-l019` | &emsp;*conçertado, & impetuoſo, &c. ¶* Ne- |  |
 | `c2-l020` | &emsp;zumiga abaruru *Andarẽ os ratos ſal-* |  |
 | `c2-l021` | &emsp;*tando, & correndo. ¶* Xixiga abaruru. |  |
 | `c2-l022` | &emsp;*Virem os porcos de mato liuremente aos cam-* |  |
 | `c2-l023` | &emsp;*pos, & ſementeiras, & danificalas.* |  |
 | `c2-l024` | Abaremono. *Homem deſordenado, mal cria-* |  |
 | `c2-l025` | &emsp;*do, de ruins custumes, &c.* |  |
-| `c2-l026` | Abi, uru, l, abiru, ita. *Lauar o corpo ¶ Vt,* |  |
+| `c2-l026` | Abi, uru, l, abiru, ita *Lauar o corpo ¶ Vt,* |  |
 | `c2-l027` | &emsp;Yu, mizzuuo aburu. *Lauar o corpo com* |  |
 | `c2-l028` | &emsp;*agoa quente, ou fria.* |  |
 | `c2-l029` | Abigigocu. *Hum Inferno de continos tormẽ* |  |

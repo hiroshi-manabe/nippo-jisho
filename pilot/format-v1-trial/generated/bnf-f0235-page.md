@@ -114,7 +114,7 @@ Review lexical aid: Entry Words Data of Nippojisho, NINJAL, Hideyuki Ohshima and
 | `c2-l032` | &emsp;*recta. ¶* Guenmitni vôxetçuqerareta. |  |
 | `c2-l033` | &emsp;*Mandou com rigor, & rectamente.* |  |
 | `c2-l034` | Guenmu. Maboroxi yume. *Sonho vão, ou* |  |
-| `c2-l035` | &emsp;*que dura pouco. Bũp*. |  |
+| `c2-l035` | &emsp;*que dura pouco. Bup*. |  |
 | `c2-l036` | Guen, ni, bi, jet, xin, y. *Seis ſentidos que* |  |
 | `c2-l037` | &emsp;*poem os Chinas, & Iapoẽs. S. ¶* Ma- |  |
 | `c2-l038` | &emsp;naco, mimi, fana, xita, mi, cocoro. |  |

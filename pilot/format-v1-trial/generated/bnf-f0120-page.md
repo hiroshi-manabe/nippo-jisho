@@ -26,7 +26,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l010` | &emsp;*udamente. ¶* Codacodani ſuru. *Es-* |  |
 | `c1-l011` | &emsp;*miuçar, ou fazer em pedacinhos. No* Cami |  |
 | `c1-l012` | &emsp;*ſe diz* Cudacudani. |  |
-| `c1-l013` | Codai. *Gorazes, ou pargos pequenos.* |  |
+| `c1-l013` | Codai. *Gorazes, ou pargos peqenos.* |  |
 | `c1-l014` | Cǒdan. Tacaqu cataru. *Falar, ou prègar* |  |
 | `c1-l015` | &emsp;*alto.* |  |
 | `c1-l016` | Cǒdan. *Declarar algum liuro, ou prègar.* |  |
@@ -50,13 +50,13 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l034` | &emsp;*pulos, &c.* |  |
 | `c1-l035` | Codouoxi. i. Chijſai qiri. *Verruma pe-* |  |
 | `c1-l036` | &emsp;*quenina de Iapão.* |  |
-| `c1-l037` | Cofacu. Tama tama. i. Chiruoſû tama. |  |
+| `c1-l037` | Cofacu. Tama tama. i. Chiriuoſû tama. |  |
 | `c1-l038` | &emsp;*Alambre.* |  |
 | `c1-l039` | Cǒfacu. Atçui, vſui. *Eſpeßo, & ralo, ou* |  |
 | `c1-l040` | &emsp;*großo, & delgado.* |  |
 | `c1-l041` | Côfacu Curenai, xiroxi. *Vermelho, &* |  |
 | `c1-l042` | &emsp;*branco.* |  |
-| `c1-l043` | Côfai. Suataretaruuo vocoſu. *Renouar,* |  |
+| `c1-l043` | Côfai. Sutaretaruuo vocoſu. *Renouar* |  |
 | `c1-l044` | &emsp;*ou tornar aleuantar o que està caido, ou per-* |  |
 | `c1-l045` | &emsp;*dido. ¶ Item, renouar algũa arte, ou cus* |  |
 | `c1-l046` | &emsp;*tume eſquecido, ou deixado, &c.* |  |
@@ -83,7 +83,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l009` | &emsp;*depois a falar, ou por demanda.* |  |
 | `c2-l010` | Cofan. Furui fo. *Vela velha.* |  |
 | `c2-l011` | Cofan. Tora madara. *Tigre malhado de di-* |  |
-| `c2-l012` | &emsp;*uerſas cores. Vt,* Cofanua miyaſucu, jin- |  |
+| `c2-l012` | &emsp;*uerſas cores. Vt,* Cofanua miyaſucu, jin |  |
 | `c2-l013` | &emsp;panua miyegataxi. *As cores do tigre facil-* |  |
 | `c2-l014` | &emsp;*mente aparecem, mas as varias cores, ou a* |  |
 | `c2-l015` | &emsp;*maliçia do homem não ſe deſcobre facilmente.* |  |
@@ -117,11 +117,11 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l043` | Cofǒfin. *Nome de caxas. i. moedas de co-* |  |
 | `c2-l044` | &emsp;*bre furadas.* |  |
 | `c2-l045` | Cǒfone. *Hũa erua de agua doce.* |  |
-| `c2-l046` | Cofǔ. Inixiyeno catagui. *Cuſtume, ou mo-* |  |
+| `c2-l046` | Cofǔ. Inix yeno catagui. *Cuſtume, ou mo-* |  |
 | `c2-l047` | &emsp;*do antiguo.* |  |
 
 ## Catchword
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `cw-l001` | **Cofù** |  |
+| `cw-l001` | **Cofǔ** |  |

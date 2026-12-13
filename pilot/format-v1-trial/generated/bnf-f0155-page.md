@@ -89,7 +89,7 @@ Scope: `full_dictionary_text_and_furniture`
 | --- | --- | --- |
 | `c2-l001` | &emsp;*muitos juntos emcima, ou dentro dos paços.* |  |
 | `c2-l002` | &emsp;*& tambem àporta em baixo, ou no pateo.* |  |
-| `c2-l003` | Dǒca. i. Buppôno vta. *Verſo do Buppô.* |  |
+| `c2-l003` | Dǒca. i, Buppôno vta. *Verſo do Buppô.* |  |
 | `c2-l004` | Dôcacu. Iye. *Caſas dalgum ſenhor.* |  |
 | `c2-l005` | Doccacu. *Hũa maneira de testo de barro, que* |  |
 | `c2-l006` | &emsp;*poem ao derradòr dalgũa candea pera não dar* |  |
@@ -101,7 +101,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l012` | Dochi. *Aduer. Onde, ou pera onde.* |  |
 | `c2-l013` | Dǒchù. Dǒno vchi. *Dentro no templo, ou* |  |
 | `c2-l014` | &emsp;*ermida.* |  |
-| `c2-l015` | Dǒchù. i. Tochù. Michi naca. *Meo do* |  |
+| `c2-l015` | Dǒchù. i, Tochù. Michi naca. *Meo do* |  |
 | `c2-l016` | &emsp;*caminho.* |  |
 | `c2-l017` | Dochù. Tçuchino vchi. *Dentro na terra.* |  |
 | `c2-l018` | Doco. *Aduer. Donde, ou onde.* |  |

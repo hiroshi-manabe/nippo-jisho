@@ -34,7 +34,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l018` | Funatçu. *Porto, ou lugar maritimo onde an-* |  |
 | `c1-l019` | &emsp;*corão as Funes.* |  |
 | `c1-l020` | Funatçuqi. *Porto, ou ſurgidouro.* |  |
-| `c1-l021` | Funatǒ. *Peſcador, marinheiro, ou homem* |  |
+| `c1-l021` | Funato. *Peſcador, marinheiro, ou homem* |  |
 | `c1-l022` | &emsp;*do mar.* |  |
 | `c1-l023` | Funauoſa. i, Xandô. *Piloto, ou mestre* |  |
 | `c1-l024` | &emsp;*do nauio.* |  |
@@ -93,7 +93,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l019` | &emsp;*huas às outras. ¶* Funega nagaruru. *Ir* |  |
 | `c2-l020` | &emsp;*a embarcação pella agoa a baixo. ¶* Fune- |  |
 | `c2-l021` | &emsp;ga ſonzuru. *Deſmancharſe o nauio, ou dar* |  |
-| `c2-l022` | &emsp;*a costa, ou nalgum baixo. ¶* Funega ſuua |  |
+| `c2-l022` | &emsp;*à costa, ou nalgum baixo. ¶* Funega ſuua |  |
 | `c2-l023` | &emsp;ru. *Eſtar em ſeco, ou encalhar o nauio.* |  |
 | `c2-l024` | &emsp;*¶* Funega vorita, l, vyta. *Nadar a ẽ-* |  |
 | `c2-l025` | &emsp;*barcação, ou eſtar ja pera poder nauegar.* |  |
@@ -107,7 +107,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l033` | &emsp;*a embarcação. ¶* Funeuo daſu. *Fazer* |  |
 | `c2-l034` | &emsp;*partir a embarcação. ¶* Funeni noru. *Em* |  |
 | `c2-l035` | &emsp;*barcarſe. ¶* Funeni meſaruru. *Embar-* |  |
-| `c2-l036` | &emsp;*carſe peßoa nobre. ¶* Funeuo fuqimodo- |  |
+| `c2-l036` | &emsp;*çarſe peßoa nobre. ¶* Funeuo fuqimodo- |  |
 | `c2-l037` | &emsp;ſu. *Fazer o vento arribar o nauio.* |  |
 | `c2-l038` | Fûnet. *Febre cauſada de vento, ou ar.* |  |
 | `c2-l039` | Fungomi, u, gôda. *Meter o pè. Vt,* Ca |  |

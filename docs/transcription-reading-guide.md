@@ -12,7 +12,7 @@ The scan remains decisive. Historical Japanese, Portuguese spelling, morphology,
 
 For every passage:
 
-1. Read and record the visible characters, capitalization, spacing, punctuation, diacritics, and relevant line divisions.
+1. Read and record the visible characters, capitalization, word separation, punctuation, diacritics, and relevant line divisions.
 2. Apply the diagnostic cautions in this guide only after an initial reading exists.
 3. Enlarge any locally difficult or suspicious span, regardless of the default size used for routine transcription, and compare nearby specimens of the same type when useful.
 4. Return to the surrounding lines to test the enlarged reading in context.
@@ -187,7 +187,8 @@ Nearby letters from the same page and type size are better comparison specimens 
 
 - Preserve printed capitalization even when entry analysis suggests a headword.
 - Defer headword status and entry boundaries to the structural layer. There, determine them independently of capitalization: alphabetical position, typeface, punctuation, semantic completeness, and surrounding syntax may establish an entry boundary even when the printer used a lowercase initial.
-- Preserve printed spacing even when it conflicts with Japanese morpheme boundaries. Morphological segmentation belongs in the structured layer.
+- Preserve clear printed word separation even when it conflicts with Japanese morpheme boundaries. Morphological segmentation belongs in the structured layer.
+- In review and second proof, distinguish word boundaries from variable gaps between types. Do not propose edits just to record a wider or narrower punctuation gap. For example, retain `iyagaru. Dando` at f38/c2b-l026. When correcting another error nearby, leave unrelated spacing alone. See the [Level 1 spacing convention](page-transcription-format-v1-candidate.md).
 - Preserve physical line division and printed word division in the page layer until a documented generated view joins them.
 - Preserve visible catchword text and position in the page layer; store its later structural interpretation separately. Do not add a hyphen merely to indicate that the anticipated word is divided.
 - Distinguish repeated running headers from internal section headings and retain both in the page layer.

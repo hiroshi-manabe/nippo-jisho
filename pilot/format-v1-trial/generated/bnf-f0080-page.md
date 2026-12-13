@@ -57,10 +57,10 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l041` | &emsp;*caem da cabeça das molheres.* |  |
 | `c1-l042` | Cami. *Parte ſuperior. ¶ Item, Senhor, ou* |  |
 | `c1-l043` | &emsp;*ſenhora.* |  |
-| `c1-l044` | Cami. Camis *que venerão os gentios de Iapão.* |  |
-| `c1-l045` | Cami. *Palaura dos medicos. i. tẽpera da mezi-* |  |
+| `c1-l044` | Cami. Cami *que venerão os gentios de Iapão.* |  |
+| `c1-l045` | Cami. *Palaura dos medicos.* i, *tẽpera da mezi-* |  |
 | `c1-l046` | &emsp;*nha que fazem com acrecentar, ou diminuir* |  |
-| `c1-l047` | &emsp;*algum material. S. A palaura corrente* |  |
+| `c1-l047` | &emsp;*algum material.* S. *A palaura corrente* |  |
 | `c1-l048` | &emsp;*he* caguen. |  |
 
 ## Column 2 running header
@@ -86,8 +86,8 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l011` | Camibuſuma. *Colchão a maneira de feltro* |  |
 | `c2-l012` | &emsp;*de papel.* |  |
 | `c2-l013` | Camico. *Veſtido de papel.* |  |
-| `c2-l014` | Camicoroxi, u, oita. *Meter às dentadas.* |  |
-| `c2-l015` | Camicudaqi, u, aita. *Eſmiuçar mastigando.* |  |
+| `c2-l014` | Camicoroxi, u, oita. *Matar às dentadas.* |  |
+| `c2-l015` | Camicudaqi, u aita. *Eſmiuçar mastigando.* |  |
 | `c2-l016` | Camicurai, ǒ, ǒta. *Comer maſtigando.* |  |
 | `c2-l017` | Camigata. *Partes do* Miyaco. |  |
 | `c2-l018` | Camigue. *Cabellos da cabeça.* |  |
@@ -125,4 +125,4 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `catch-l001` |  | Camoi |
+| `catch-l001` |  | Camõ |

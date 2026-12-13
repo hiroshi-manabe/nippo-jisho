@@ -19,27 +19,27 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l003` | &emsp;*offerecido, ou vir ter a mãos de peßoa nobre.* |  |
 | `c1-l004` | &emsp;*Vt,* Vyeſama ye xinmotga agatta, cata- |  |
 | `c1-l005` | &emsp;naga agatta, &c. *Foi offerecido ao ſe-* |  |
-| `c1-l006` | &emsp;*nhor hum preſente, hũa Catana, &c.* |  |
+| `c1-l006` | &emsp;*nhor hum preſente, hũa* Catana*, &c.* |  |
 | `c1-l007` | Agari. *Fim dalgũa couſa. ¶* Quareſma |  |
 | `c1-l008` | &emsp;no agari. *Fim da Quareſma. ¶* Iejum |  |
 | `c1-l009` | &emsp;no agari. *Fim do jejum.* Funa agari. |  |
-| `c1-l010` | &emsp;*O deſembarcarſe do nauio. ¶* Furo agari, |  |
+| `c1-l010` | &emsp;*O deſembarcarſe do nauio ¶* Furo agari, |  |
 | `c1-l011` | &emsp;yu agari. *Acabarſe de banhar, ou lauar.* |  |
 | `c1-l012` | Agariba. *Deſembarcadouro. ¶ Item, Hũ* |  |
 | `c1-l013` | &emsp;*lugar nos banhos onde poem os vestidos.* |  |
 | `c1-l014` | Agari cuchi. *Principio, ou entrada pera ſu-* |  |
 | `c1-l015` | &emsp;*bir.* |  |
 | `c1-l016` | Agari ſaca. *Costa arriba, ſubida ou ladeira* |  |
-| `c1-l017` | &emsp;*a cima.* |  |
+| `c1-l017` | &emsp;*a çima.* |  |
 | `c1-l018` | Agari vma. *Caualo posto em gemeas.* |  |
 | `c1-l019` | Agata. *Hũa parte pequena das em que os rei* |  |
 | `c1-l020` | &emsp;*nos de Iapão ſe repartem. ¶ Itẽ, Aldea,* |  |
-| `c1-l021` | &emsp;*l, fora do Miyaco, ou da corte.* |  |
+| `c1-l021` | &emsp;*,l, fora do* Miyaco*, ou da corte.* |  |
 | `c1-l022` | Agatame. *Vt,* Agatameuo ſuru. *Olhar* |  |
 | `c1-l023` | &emsp;*pera outra parte de propoſito, ou fazer por* |  |
 | `c1-l024` | &emsp;*não ver alguã couſa olhando pera outra parte.* |  |
-| `c1-l025` | Agata mexi. *O ſerem chamados do Dairi ẽ* |  |
-| `c1-l026` | &emsp;*certo tempo do anno os de fora do Miyaco* |  |
+| `c1-l025` | Agata mexi. *O ſerem chamados do* Dairi *ẽ* |  |
+| `c1-l026` | &emsp;*certo tempo do anno os de fora do* Miyaco |  |
 | `c1-l027` | &emsp;*pera lhes dar algũa dignidade, ou officio.* |  |
 | `c1-l028` | Agata mico. *Molheres que andão por diuer* |  |
 | `c1-l029` | &emsp;*ſas partes como adiuinhas, ou feiticeiras.* |  |
@@ -58,9 +58,9 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l042` | &emsp;Agiqinaſa. |  |
 | `c1-l043` | &emsp;Agiqinǒ. |  |
 | `c1-l044` | Agizzuqi, u, uita. *Ir ſentindo o gosto no* |  |
-| `c1-l045` | &emsp;*comer o que tem festio. ¶ Permet.* Chri- |  |
-| `c1-l046` | &emsp;ſtão no cotoni agizzuqu. *Ir tomando go-* |  |
-| `c1-l047` | &emsp;*sto das couſas de Christo.* |  |
+| `c1-l045` | &emsp;*comer o que tem festio. ¶ Permet. Chri* |  |
+| `c1-l046` | &emsp;ſtão no cotoni agizzuqu. *Ir tomãdo go-* |  |
+| `c1-l047` | &emsp;*sto das couſas de Christão.* |  |
 
 ## Column 2 running header
 
@@ -82,7 +82,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l008` | Agiuai, uǒ, uǒta. *Gostar, ou prouar. ¶* A- |  |
 | `c2-l009` | &emsp;giuǒte miru, l, cocoromiru. *Prouar* |  |
 | `c2-l010` | &emsp;*comer, &c.* |  |
-| `c2-l011` | Agiuai xiri, ru, itta. *Conhecer pollo gosto.* |  |
+| `c2-l011` | Agiuai xiri, ru. itta. *Conhecer pollo gosto.* |  |
 | `c2-l012` | &emsp;*¶ Vt,* Saqeuo docozaqeto agiuai xiru. |  |
 | `c2-l013` | &emsp;*Conhecer pollo ſabor o vinho donde he.* |  |
 | `c2-l014` | Ague, ru, eta. *Aleuantar. ¶* Fouo |  |
@@ -113,7 +113,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l039` | Ague axi. *Pee que ſe leuanta, & poem ſo-* |  |
 | `c2-l040` | &emsp;*bre outro como pera deſcanſar. ¶* Ague |  |
 | `c2-l041` | &emsp;axiuo vtçu. *Por o pee, ou perna desta ma-* |  |
-| `c2-l042` | &emsp;*neira. ¶ Item,* Ague axi. *Hũa mão do* |  |
+| `c2-l042` | &emsp;*neira. ¶ Item,* Ague axi. *Hũa mão de* |  |
 | `c2-l043` | &emsp;*caualo que ſe aleuanta de hũa parte pera o der* |  |
 | `c2-l044` | &emsp;*rubar no chão, ou ter quieto, &c. ¶* A- |  |
 | `c2-l045` | &emsp;gue axiuo toru. *Aleuantar lhe a mão deſ-* |  |

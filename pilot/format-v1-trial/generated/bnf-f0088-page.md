@@ -14,7 +14,7 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `c1-l001` | &emsp;iqeôto mina caqeuochiuo xita. Fab*. Fu-* |  |
+| `c1-l001` | &emsp;iqeôto mina caqeuochiuo xita. *Fab. Fu-* |  |
 | `c1-l002` | &emsp;*girão eſcondidamente pera ſaluar a vida.* |  |
 | `c1-l003` | Caqeuochi xi, ſuru, ita. *Fugir ſecretamẽte.* |  |
 | `c1-l004` | Caqeuodoxi. *Pelle ẽ que emburulhão as armas.* |  |
@@ -84,8 +84,8 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l010` | Caqi, u, aita. *Vt,* Fei, cabe nadono xi- |  |
 | `c2-l011` | &emsp;tagiuo caqu. *Fazer o fundamento da pa-* |  |
 | `c2-l012` | &emsp;*rede de barro com canas atadas, & amar-* |  |
-| `c2-l013` | &emsp;*radas hũas com as outras. ¶* Yacauo |  |
-| `c2-l014` | &emsp;caqu. *fazer caniçada por onde ſe anda* |  |
+| `c2-l013` | &emsp;*radas hũas com as outras. ¶* Yucauo |  |
+| `c2-l014` | &emsp;caqu. *fazer caniçada por onde ſe anda,* |  |
 | `c2-l015` | &emsp;*& ſobre que poem os* tatamis*.* |  |
 | `c2-l016` | Caqi, u. *Ajuntandolhe* vra*, quer dizer pa-* |  |
 | `c2-l017` | &emsp;*ßar, ou traſpaßar com ſeta. Vt,* Vrauo |  |
@@ -124,4 +124,4 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `catch-l001` |  | Sura |
+| `catch-l001` |  | Sora |

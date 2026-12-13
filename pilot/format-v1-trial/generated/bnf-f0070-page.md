@@ -52,7 +52,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l036` | &emsp;Amega cacaru. *Chouer ſobre algũa couſa.* |  |
 | `c1-l037` | &emsp;*¶ Item, Cair a culpa, ou outra couſa ſobre* |  |
 | `c1-l038` | &emsp;*alguem, ou ſer lhe imposta. Vt,* Cono to- |  |
-| `c1-l039` | &emsp;gaua tareni cacarǒca? *Eſta culpa ſobre* |  |
+| `c1-l039` | &emsp;gaua tareni cacarǒca?. *Eſta culpa ſobre* |  |
 | `c1-l040` | &emsp;*quem caira? ¶ Item, Obrigarſe, tomar ſo-* |  |
 | `c1-l041` | &emsp;*bre ſi, & ficar por fiador. Vt,* Soregaxiga |  |
 | `c1-l042` | &emsp;cacarǒ, l, ſoregaxini cacarǒ. *Eu tomo* |  |
@@ -112,7 +112,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l038` | &emsp;*aruore.* |  |
 | `c2-l039` | Cacariai, ǒ, ǒta. *Arremeterem, ou encõ* |  |
 | `c2-l040` | &emsp;*traremſe os dous exercitos.* |  |
-| `c2-l041` | Cacariſa. T*empo, ou coniunção de dar ba-* |  |
+| `c2-l041` | Cacarifa. T*empo, ou coniunção de dar ba-* |  |
 | `c2-l042` | &emsp;*ralha, ou acometer os inimigos.* |  |
 | `c2-l043` | Cacarigai. *Buzina, ou trombeta que ſe tan-* |  |
 | `c2-l044` | &emsp;*ge pera arremeter aos inimigos. Vt,* Ca- |  |

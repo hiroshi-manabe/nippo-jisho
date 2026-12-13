@@ -30,13 +30,13 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l014` | &emsp;*Ajuntaſe com negatiuo. Vt,* Caimu- |  |
 | `c1-l015` | &emsp;cu xiranu. *Não ſei nada.* |  |
 | `c1-l016` | Caina. *Braço do cotouelo atee a maõ.* |  |
-| `c1-l017` | Cainai. *Couſa fraca ¶* Cocoro ga cainǒ- |  |
-| `c1-l018` | &emsp;te. Feiq*. Enfraquecendo, ou perden-* |  |
+| `c1-l017` | Cainai *Couſa fraca ¶* Cocoro ga cainǒ |  |
+| `c1-l018` | &emsp;te. Feiq*. Enfraquecendo, Ou perden-* |  |
 | `c1-l019` | &emsp;*do o animo, & coração.* |  |
 | `c1-l020` | Cainai. Vmino vchi. *Dentro no mar.* |  |
 | `c1-l021` | Cainan. Minamino vmi. *Mar do ſul.* |  |
 | `c1-l022` | Cainazaxi. *O bailar, ou cãtar diãte dos* Cami*s*. |  |
-| `c1-l023` | Cainen. i. Xinnen, l, Aratamaru toxi. *An-* |  |
+| `c1-l023` | Cainen. i. Xinnen, l, Aratamaru toxi *An-* |  |
 | `c1-l024` | &emsp;*no nouo.* |  |
 | `c1-l025` | Cainocoxi, u, oita. *Deixar por comprar al-* |  |
 | `c1-l026` | &emsp;*gũa couſa.* |  |
@@ -60,7 +60,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l044` | &emsp;*mar, & por terra.* |  |
 | `c1-l045` | Cairiǒ. *Vt,* Cairiǒ manzocu. *Alegria,* |  |
 | `c1-l046` | &emsp;*& contentamento perfeito.* |  |
-| `c1-l047` | Cairiqi. Imaximeno chicara. *Viger, & for* |  |
+| `c1-l047` | Cairiqi. Imaximeno chicara. *Vigor, & for* |  |
 | `c1-l048` | &emsp;*ça da lei.* |  |
 
 ## Column 2 running header
@@ -76,7 +76,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l001` | Cairit. Aratame tadaxij. *Lei dos* Fotoqes. |  |
 | `c2-l002` | Cairo. Vmino michi. *Caminho do mar, ou* |  |
 | `c2-l003` | &emsp;*por mar.* |  |
-| `c2-l004` | Cairǒ. Vmino toxiyori. i. Yebi. *Lagoſtas,* |  |
+| `c2-l004` | Cairǒ. Vmino toxiyori. i. Yebi. *Lagoſtas* |  |
 | `c2-l005` | &emsp;*ou lagostins.* |  |
 | `c2-l006` | Cairu. *Raã.* |  |
 | `c2-l007` | Cairumatano qi. *Hũa maneira de capitel, ou* |  |
@@ -90,10 +90,10 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l015` | &emsp;*brir, & cultiuar de nouo algũa terra.* |  |
 | `c2-l016` | Caiſaguri, ru, utta. *Palpar leuemente.* |  |
 | `c2-l017` | Caiſama, l, caiſamani. *Azaueſas. Vt,* |  |
-| `c2-l018` | &emsp;Caiſamani qirimonomo qiru. *Veſtir o veſ* |  |
+| `c2-l018` | &emsp;Caiſamani qirimonouo qiru. *Veſtir o veſ* |  |
 | `c2-l019` | &emsp;*tido àzaueſas.* |  |
 | `c2-l020` | Caiſama ro. i. Sacaro. *Remos àzaueſas.* |  |
-| `c2-l021` | &emsp;*i. Poſtos de proa a popa.* |  |
+| `c2-l021` | &emsp;*.i. Poſtos de proa a popa.* |  |
 | `c2-l022` | Caiſan. Yamauo firaqu. *Fundador de algũa* |  |
 | `c2-l023` | &emsp;*ſeita. ¶ Item, O que primeiro edificou al-* |  |
 | `c2-l024` | &emsp;*gũa* tera*, ermida, &c.* |  |

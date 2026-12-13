@@ -37,7 +37,7 @@ Lexical aid consulted after scan reading: Entry Words Data of Nippojisho, NINJAL
 | `c1-l019` | Imonoxe. i, Imoji. *Vide ſuprà.* |  |
 | `c1-l020` | Imori. *Hum bicho como oſga, ou lagartixa* |  |
 | `c1-l021` | &emsp;*peçonhenta.* |  |
-| `c1-l022` | Imoto. *Irmaã mais moça.* |  *(moça.* |
+| `c1-l022` | Imoto. *Ir*m*aã mais moça.* |  *(moça.* |
 | `c1-l023` | Imotomuco. *Cunhado marido da jrmaã mais* |  |
 | `c1-l024` | Imoxe. *P.* Fùfu. *Marido, & molher.* |  |
 

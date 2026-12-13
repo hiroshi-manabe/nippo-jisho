@@ -28,7 +28,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l012` | Aixu. *Oſer amigo de vinho. ¶ Item, Oque* |  |
 | `c1-l013` | &emsp;*he amigo de vinho.* |  |
 | `c1-l014` | Aixǔ. Canaximi, vreô. *Tristeza.* |  |
-| `c1-l015` | Aixǔ. l. Fucaqu aigiacu ſuru. *Oter affeição* |  |
+| `c1-l015` | Aixǔ. i. Fucaqu aigiacu ſuru. *Oter affeição* |  |
 | `c1-l016` | &emsp;*intenſa, & deſordenada.* |  |
 | `c1-l017` | Aiyadori, u, otta. *Tomarem dous, ou mais* |  |
 | `c1-l018` | &emsp;*juntamente pouſada em algum lugar, ou caſa.* |  |
@@ -59,7 +59,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l043` | &emsp;*com tamboril pera arremeter, ou retirarſe co-* |  |
 | `c1-l044` | &emsp;*mo ſe faz na China, ou outros reinos.* |  |
 | `c1-l045` | Aizzuchi. *Maço de pao grande de que vſão* |  |
-| `c1-l046` | &emsp;*nos edificios.* |  |
+| `c1-l046` | &emsp;*nos edifiçios.* |  |
 | `c1-l047` | Ajara. *Zombaria. ¶* Ajarauo yǔ. *Fal-* |  |
 
 ## Column 2 running header
@@ -74,7 +74,7 @@ Scope: `full_dictionary_text_and_furniture`
 | --- | --- | --- |
 | `c2a-l001` | &emsp;*lar zombarias, ou gracejar.* |  |
 | `c2a-l002` | Ajari, u, atta. *Zombar, ou gracejar.* |  |
-| `c2a-l003` | Ajari. *Certa dignidade de Bonzos chamados* |  |
+| `c2a-l003` | Ajari. *Certa dignidade de* Bonzos *chamados* |  |
 | `c2a-l004` | &emsp;Xǒdǒ. |  |
 | `c2a-l005` | Aje, l, une. *Camalhão, ou lombo de terra que* |  |
 | `c2a-l006` | &emsp;*diuide as varzeas.* |  |
@@ -102,7 +102,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2a-l028` | &emsp;*detem, & tomão o peixe na corrente dalgum* |  |
 | `c2a-l029` | &emsp;*rio como naça, &c. ¶ Item, Paßo, ou ca-* |  |
 | `c2a-l030` | &emsp;*neiro cercado de bambus em que entra opexe* |  |
-| `c2a-l031` | &emsp;*com a enchente da mare. ¶ Itẽm, Lugar onde* |  |
+| `c2a-l031` | &emsp;*com a enchente da mare. ¶ Item, Lugar onde* |  |
 | `c2a-l032` | &emsp;*ſe deita, ou puxa a rede, arma naça, &c.* |  |
 | `c2a-l033` | &emsp;*¶ Item, Hũa maneira de cebe, ou estacada co-* |  |
 | `c2a-l034` | &emsp;*mo marachão com que reprezão a agoa dal* |  |
@@ -123,11 +123,11 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2b-l001` | AMA. *Homem, ou molher peſcadora que* |  |
 | `c2b-l002` | &emsp;*viue de mariſcar mergulhando. ¶* Caz- |  |
 | `c2b-l003` | &emsp;zuqino ama. *Molher, ou homem que de* |  |
-| `c2b-l004` | &emsp;*mergulho toma algũm mariſco.* |  |
+| `c2b-l004` | &emsp;*mergulho toma algum mariſco.* |  |
 | `c2b-l005` | Ama. *Molher rapada.* |  |
 | `c2b-l006` | Ama. Ten. *Ar, ou ceo, mas não ſe vſa ſe* |  |
 | `c2b-l007` | &emsp;*não com algũa compoſição. ¶ Vt,* Amano |  |
-| `c2b-l008` | &emsp;fara. *Ceo. ¶* Amanegaua. *Via lactea.* |  |
+| `c2b-l008` | &emsp;fara. *Ceo. ¶* Amanogaua. *Via lactea.* |  |
 
 ## Signature
 

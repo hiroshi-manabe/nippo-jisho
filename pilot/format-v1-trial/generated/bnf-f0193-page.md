@@ -114,7 +114,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l039` | &emsp;*encaminhandoo, inſtruindo, &c.* |  |
 | `c2-l040` | Fiqimauaxi, ſu, aita. *Puxando fazer rode-* |  |
 | `c2-l041` | &emsp;*ar. Vt,* Vmauo fiqimauaſu. *Fazer ro-* |  |
-| `c2-l042` | &emsp;*dear o caualo. ¶ Item, Fauorecer, ou en-* |  |
+| `c2-l042` | &emsp;*dear o caualo. ¶ Item, Fauorecer. ou en-* |  |
 | `c2-l043` | &emsp;*caminhar, & inſtruir a alguem que não ſabe ẽ* |  |
 | `c2-l044` | &emsp;*negocios, &c.* |  |
 | `c2-l045` | Fiqime. *Hũa certa laya de frechas a ma-* |  |

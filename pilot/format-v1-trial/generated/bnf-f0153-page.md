@@ -99,7 +99,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l010` | &emsp;Caguede. *A ſombra, ou às eſcondidas. Iũ* |  |
 | `c2-l011` | &emsp;*tra a algũs nomes ſubſtantiuos, tem ſignificação* |  |
 | `c2-l012` | &emsp;*de preſente, ou imperfeito do coniunctiuo. Vt,* |  |
-| `c2-l013` | &emsp;Cǒnaru muxade, xinareta. *Sendo valero-* |  |
+| `c2-l013` | &emsp;Cǒnaru muxade, xinareta. *Sendo valero* |  |
 | `c2-l014` | &emsp;*ſo ſoldado morreo. ¶ Item, Formãoſe com* |  |
 | `c2-l015` | &emsp;*esta particula outros modos de falar. Vt,* Co |  |
 | `c2-l016` | &emsp;no vyedeua naniuo xôca? *Alem diſto q̃ poſ* |  |
@@ -114,7 +114,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l025` | &emsp;*do ſenhor.* |  |
 | `c2-l026` | Deai, uǒ, ǒta. *Saindo encontrarſe.* |  |
 | `c2-l027` | Deba. *Dentes ſaidos pera fora.* |  |
-| `c2-l028` | Decacari, ru, atta. *Estar meo ſaido como à* |  |
+| `c2-l028` | Decacari, ru. atta. *Estar meo ſaido como à* |  |
 | `c2-l029` | &emsp;*porta pera ſair.* |  |
 | `c2-l030` | Decauari. *Iremſe os que ſeruirão em certo tem* |  |
 | `c2-l031` | &emsp;*po determinado, & virem outros. ſ. na ſe-* |  |
@@ -126,7 +126,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l037` | Decchi. *Dous azes dos dados ſaindo em cada* |  |
 | `c2-l038` | &emsp;*dado hum.* |  |
 | `c2-l039` | Deccu. *Quinas nos dados.* |  |
-| `c2-l040` | Decoi *Couſa grande, ou de quantidade. No* Ca- |  |
+| `c2-l040` | Decoi *Couſa grande, ou de quantidade. No* Ca, |  |
 | `c2-l041` | &emsp;mi *ſe diz,* Tecoi. *¶* Decǒ yamafuru. |  |
 | `c2-l042` | &emsp;*Dar muitas pancadas em alguem. B.* |  |
 | `c2-l043` | Decǒ. *Adu. Muito.* B. |  |

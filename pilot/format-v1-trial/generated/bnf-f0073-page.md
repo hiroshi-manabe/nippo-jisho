@@ -36,7 +36,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l020` | &emsp;*eſta fora de caſa, ou peregrina.* |  |
 | `c1-l021` | Cacuſan. Sacazzuqi. *Copo por onde cada* |  |
 | `c1-l022` | &emsp;*hum bebe em particular quando eſtão muitos iũ-* |  |
-| `c1-l023` | &emsp;*tos.* |  |
+| `c1-l023` | &emsp;*tos* |  |
 | `c1-l024` | Cacutai. Bup. Satoru tai. *Suſtancia que ſe* |  |
 | `c1-l025` | &emsp;*ẽtẽde, ou penetra por via de diſcurſo, &c.* |  |
 | `c1-l026` | Cacutai. Betno tai. *Suſtancia differente, ou* |  |
@@ -78,7 +78,7 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `c2-l001` | Cacuyacu. i. Cacayacu. *O reſplandeçer,* |  |
+| `c2-l001` | Cacuyacu. i. Cacayaqu. *O reſplandeçer,* |  |
 | `c2-l002` | &emsp;*ou reſplandor. Vt,* Quǒmiǒ cacuyacuto |  |
 | `c2-l003` | &emsp;xite. *Reſplandecendo, ou fazendo grande* |  |
 | `c2-l004` | &emsp;*reſplandor.* |  |
@@ -98,7 +98,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l018` | &emsp;*ſa por priguiça.* |  |
 | `c2-l019` | Cadana, l, Cadano mono. *Peßoa que falta* |  |
 | `c2-l020` | &emsp;*no que deue por negligençia. ¶* Cadana- |  |
-| `c2-l021` | &emsp;corouo ſuru. *Fazer falta, ou ſer negligen-* |  |
+| `c2-l021` | &emsp;cotouo ſuru. *Fazer falta, ou ſer negligen-* |  |
 | `c2-l022` | &emsp;*te no que deue.* |  |
 | `c2-l023` | Caden. Iyeno tçutaye. *Algũa couſa que vẽ* |  |
 | `c2-l024` | &emsp;*por dedução, & antiguidade em algũa caſa,* |  |
@@ -124,7 +124,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l044` | &emsp;*¶* Cadoga tatçu. T*er a couſa pontas, ou* |  |
 | `c2-l045` | &emsp;*cantos. ¶ Item,* Cadoga tatçu. *Se* |  |
 | `c2-l046` | &emsp;*diz nas obras, & cuſtumes que dão nos o-* |  |
-| `c2-l047` | &emsp;*lhos, ou ſão notados.* Cado cadoxi. *Couſa de* |  |
+| `c2-l047` | &emsp;*lhos, ou ſão notados.* Cado cadoxij. *Couſa de* |  |
 
 ## Printed signature
 

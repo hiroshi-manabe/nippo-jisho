@@ -25,7 +25,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l009` | &emsp;*da lũa.* |  |
 | `c1-l010` | Guexacubara. i, Sobabara. *Filho bastardo.* |  |
 | `c1-l011` | &emsp;*Vt,* Guexacubarano co. *Filho ilegitimo,* |  |
-| `c1-l012` | &emsp;*ou que não he fiho da propria molher.* |  |
+| `c1-l012` | &emsp;*ou que não he filho da propria molher.* |  |
 | `c1-l013` | Guexen. *Baixeza, ou homem baixo.* |  |
 | `c1-l014` | Guexenna. *Couſa baixa, ou homem baixo.* |  |
 | `c1-l015` | Guexet. *Couſa baixa, & vil, ou baixeza.* |  |

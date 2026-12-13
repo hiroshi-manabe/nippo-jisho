@@ -18,7 +18,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l002` | Auaxe. *Veſtido forrado ſem eſtofo. ¶ Item,* |  |
 | `c1-l003` | &emsp;*Compoſta eſta palaura cõ outras ſignifica eſ-* |  |
 | `c1-l004` | &emsp;*tarem algũas couſas juntas. Vt,* Nimai aua- |  |
-| `c1-l005` | &emsp;xeni camiuo coxinayuru. *Fazer pasta de* |  |
+| `c1-l005` | &emsp;xeni camiuo coxirayuru. *Fazer pasta de* |  |
 | `c1-l006` | &emsp;*duas folhas &c.* |  |
 | `c1-l007` | Auaxe, auaſuru, auaxeta. *Ajuntar hũa* |  |
 | `c1-l008` | &emsp;*couſa com outra ¶ T*euo auaſuru. |  |
@@ -33,11 +33,11 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l017` | &emsp;*jutamente & com cõpaço. ¶* Gacuqiuo |  |
 | `c1-l018` | &emsp;auaſuru. *Deſcantar com inſtrumentos muſicos.* |  |
 | `c1-l019` | &emsp;*¶* Cuſuriuo auaſuru. *Ajuntar os materi-* |  |
-| `c1-l020` | &emsp;*aes, & fazer delles mezinha. ¶* Camiſo- |  |
+| `c1-l020` | &emsp;*aes, & fazer delles mezinha. ¶* Camiſo |  |
 | `c1-l021` | &emsp;riuo auaſuru. *¶ Afiar as naualhas.* |  |
-| `c1-l022` | &emsp;*¶* Xubi, l, fazu no auaſuru. *Concodar o* |  |
+| `c1-l022` | &emsp;*¶* Xubi, l, fazu uo auaſuru. *Concodar o-* |  |
 | `c1-l023` | &emsp;*principio, & o fim, ou comprir a promeßa.* |  |
-| `c1-l024` | &emsp;*¶* Niuatorino auaſuru. *Fazer peleiar os* |  |
+| `c1-l024` | &emsp;*¶* Niuatoriuo auaſuru. *Fazer peleiar os* |  |
 | `c1-l025` | &emsp;*galos. ¶* Toqiuo auaſuru. *Reſponder* |  |
 | `c1-l026` | &emsp;*com grita ao exercito, ou outra gente que primei-* |  |
 | `c1-l027` | &emsp;*ro gritou. ¶* Vomoteuo auaſuru. *Eſ-* |  |
@@ -124,4 +124,4 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `catch-l001` |  | Auoi |
+| `catch-l001` |  | Auoi- |

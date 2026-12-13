@@ -63,7 +63,7 @@ Lexical cross-check: NINJAL, Entry Words Data of Nippojisho, version 202510; Hid
 | `c1-l034` | &emsp;*mente. Vt,* Goxǒuo ippẽni negǒ. *De-* |  |
 | `c1-l035` | &emsp;*ſejar de coração, & ſem miſtura de outra cou* |  |
 | `c1-l036` | &emsp;*ſa, a ſaluação.* |  |
-| `c1-l037` | Ippiô. Fitotçuno fiſago. *Hũa cabaça. S.* |  |
+| `c1-l037` | Ippiô. Fitotçuno fiſago. *Hũa cabaça. S,* |  |
 | `c1-l038` | Ippiôxi. *Hum tom, ou hum compaſo. ¶* Ip- |  |
 | `c1-l039` | &emsp;piôxini vodoru. *Bailar, ou dançar em hũ* |  |
 | `c1-l040` | &emsp;*meſmo tom, ou compaſo.* |  |

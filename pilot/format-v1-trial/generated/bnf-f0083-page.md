@@ -31,7 +31,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l015` | Cane. *Eſquadra dos carpinteiros.* |  |
 | `c1-l016` | Cane, uru, eta. *Prouer. Vt,* Saqiuo ca |  |
 | `c1-l017` | &emsp;nuru. *Prouer, & diſpor dantes. ¶* Riǒ |  |
-| `c1-l018` | &emsp;bǒno qiuo canete yù. *Falar co*n*tempori-* |  |
+| `c1-l018` | &emsp;bǒño qiuo canete yù. *Falar co*n*tempori-* |  |
 | `c1-l019` | &emsp;*zando com o coração dambos.* |  |
 | `c1-l020` | Cane, uru, eta. T*er difficuldade em algũa* |  |
 | `c1-l021` | &emsp;*couſa. Este verbo vai depois das raizes de* |  |
@@ -46,7 +46,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l030` | &emsp;*ter vergonha.* |  |
 | `c1-l031` | Cangan. Samui iua. *Penedia fria.* |  |
 | `c1-l032` | Cangan. *Lũa chea.* |  |
-| `c1-l033` | Cangaye, uru, eta. *Conſiderar. l. cõputar.* |  |
+| `c1-l033` | Cangaye, uru, eta. *Conſiderar, l, cõputar.* |  |
 | `c1-l034` | Cangue. *Doença de mininos como do baço.* |  |
 | `c1-l035` | Canguen. Iſamuru cotoba. *Reprenção, ou* |  |
 | `c1-l036` | &emsp;*exortação. ¶* Canguenuo yù. *Dar bõ* |  |
@@ -88,14 +88,14 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l008` | Cangiǒ. Cangaye ſadamuru. *O tomar, ou* |  |
 | `c2-l009` | &emsp;*dar conta. Vt,* Cangiǒuo toguru. *Dar* |  |
 | `c2-l010` | &emsp;*contas.* |  |
-| `c2-l011` | Cangiú. Samui uchi. *Nome do inuer-* |  |
+| `c2-l011` | Cangiú. Samui uchi. *No meo do inuer-* |  |
 | `c2-l012` | &emsp;*no, ou tempo frio.* |  |
 | `c2-l013` | Cani. *Cangrejo.* |  |
 | `c2-l014` | Canja. *Mao, ou refalçado.* |  |
 | `c2-l015` | Canji, zuru, ita. *Fazer frio.* |  |
 | `c2-l016` | Canji, zuru, ita. *Louuar conſiderando.* |  |
 | `c2-l017` | Canji. Taitǒno ji. *Letra da China.* |  |
-| `c2-l018` | Canji. Xizzucana coto. *Couſa quieta, ou o-* |  |
+| `c2-l018` | Canji. Xizzcuana coto. *Couſa quieta, ou o-* |  |
 | `c2-l019` | &emsp;*cioſa.* |  |
 | `c2-l020` | Canjiai, ǒ, ǒta. *Louuarem muitos entre ſi al* |  |
 | `c2-l021` | &emsp;*gũa couſa.* |  |
@@ -124,11 +124,10 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l044` | Canman. Cauaqi mitçu. *Vazar, & en-* |  |
 | `c2-l045` | &emsp;*cher a mare. Ordinariamente lhe ajuntão* V*-* |  |
 | `c2-l046` | &emsp;xiuo. *Vt,* Vxiuono canman. *Idem.* |  |
-| `c2-l047` | Canmen. Xizzucana nemuri. *Sono repou-* |  |
-| `c2-l048` | &emsp;*ſado.* |  |
+| `c2-l047` | Canmen. Xizzucani nemuru. *Sono repou-* |  |
 
 ## Catchword
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `catch-l001` |  | Can- |
+| `catch-l001` |  | *ſado,* |

@@ -28,7 +28,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l012` | &emsp;*Fotoques. vide* Aca. |  |
 | `c1-l013` | Acane. *Hũas raizes deruas com que ſe tinge* |  |
 | `c1-l014` | &emsp;*de cor vermelha. ¶* Acane momen. |  |
-| `c1-l015` | Acane coſode. *Canga, ou coſode tinto des-* |  |
+| `c1-l015` | Acane coſode. *Canga, ou* cosode *tinto des-* |  |
 | `c1-l016` | &emsp;*ta cor.* |  |
 | `c1-l017` | Acanomizzu. *Vide* Aca. |  |
 | `c1-l018` | Acanunaca. *Amizade, ou liança como de* |  |
@@ -75,7 +75,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l001` | Acatçuchi. *Terra vermelha.* |  |
 | `c2-l002` | Acatçuqi. *Alua, ou madrugada.* |  |
 | `c2-l003` | Acatçuqigata. *Tempo da madrugada, ou* |  |
-| `c2-l004` | &emsp;*de antemenhaã.* |  |
+| `c2-l004` | &emsp;*de antemenhaã* |  |
 | `c2-l005` | Acatçuqi ide. *Saida pera fora de caſa an-* |  |
 | `c2-l006` | &emsp;*te menhaã.* |  |
 | `c2-l007` | Acatçuqizzuqi. *Lũa que ſaye antemenhaã.* |  |
@@ -95,7 +95,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l021` | &emsp;*Declarar a duuida.* |  |
 | `c2-l022` | Acaxicane, uru, eta. *Paßar anoite, ou tẽ-* |  |
 | `c2-l023` | &emsp;*po com difficuldade como eſperando por al-* |  |
-| `c2-l024` | &emsp;*guem, &c. ¶* Saguiyuqu tçuqi, fi- |  |
+| `c2-l024` | &emsp;*guem, &c. ¶* Suguiyuqu tçuqi, fi- |  |
 | `c2-l025` | &emsp;uomo acaxi cane, curaxi vazzurǒ. *Sõ-* |  |
 | `c2-l026` | &emsp;*tir o tempo comprido polla tristeza, & affli-* |  |
 | `c2-l027` | &emsp;*ção do animo. S.* |  |

@@ -49,7 +49,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l033` | &emsp;*arroz cozido como pera trabalhadores, &c.* |  |
 | `c1-l034` | Daifannha. *Hum liuro dos de* Xaca. |  |
 | `c1-l035` | Daifi. *Grande miſericordia, ou compaixaõ.* |  |
-| `c1-l036` | Daifiǒ. i. Xeibiǒ. *Frecheiro de grandes* |  |
+| `c1-l036` | Daifiǒ. i, Xeibiǒ. *Frecheiro de grandes* |  |
 | `c1-l037` | &emsp;*forças.* |  |
 | `c1-l038` | Daifô. Vôqina nori. *Grandes officios, que* |  |
 | `c1-l039` | &emsp;*celebraõ os Bõzos cõ ceremonias, & ſolemni-* |  |
@@ -117,7 +117,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l043` | &emsp;*das nos veſtidos, &c.* |  |
 | `c2-l044` | Daimon. Vôqina cado. *Grãde porta da rua,* |  |
 | `c2-l045` | &emsp;*ou principal.* |  |
-| `c2-l046` | Daimot. Xiromono. i. Monono cauari. *O* |  |
+| `c2-l046` | Daimot. Xiromono. i, Monono cauari. *O* |  |
 | `c2-l047` | &emsp;*que ſe dà em troco de algũa couſa.* |  |
 
 ## Catchword

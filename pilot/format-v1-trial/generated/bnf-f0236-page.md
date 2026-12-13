@@ -49,7 +49,7 @@ Review lexical aid: Entry Words Data of Nippojisho, NINJAL, Hideyuki Ohshima and
 | `c1-l031` | &emsp;taſu. *Pagar aqui, ou ſer castigado pollos* |  |
 | `c1-l032` | &emsp;*peccados feitos neſta vida, & que hum auia* |  |
 | `c1-l033` | &emsp;*de pagar na outra.* |  |
-| `c1-l034` | Guentô. *Meliùs,* Quẽtô. Qibixij fuyu. |  |
+| `c1-l034` | Guentô. *Meliús,* Quẽtô. Qibixij fuyu. |  |
 | `c1-l035` | &emsp;*Coração, ou força do inuerno.* |  |
 | `c1-l036` | Guenxa. *Vide,* Guenja. |  |
 | `c1-l037` | Guenxi. Moto fajime. *Principio.* |  |

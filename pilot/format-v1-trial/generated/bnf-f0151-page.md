@@ -16,7 +16,7 @@ Scope: `full_dictionary_text_and_furniture`
 | --- | --- | --- |
 | `c1-l001` | Daimot. Vôqina mono. *Couſa grande como* |  |
 | `c1-l002` | &emsp;*pao, pedra, &c.* |  |
-| `c1-l003` | Daimoxi. i. Vôyubi. *Dedo polegar.* |  |
+| `c1-l003` | Daimoxi. i, Vôyubi. *Dedo polegar.* |  |
 | `c1-l004` | Dainagon. *Certa dignidade.* |  |
 | `c1-l005` | Dainan. Vôqina nangui. *Grande perigo, ou* |  |
 | `c1-l006` | &emsp;*trabalho.* |  |
@@ -30,7 +30,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l014` | Daiquan. Cauari tçucaſadoru. *O que està* |  |
 | `c1-l015` | &emsp;*em lugar do ſenhor. ¶ Item, Feitor, ou o q̃* |  |
 | `c1-l016` | &emsp;*adminiſtra algũa renda, &c.* |  |
-| `c1-l017` | Daiquanxocu, l, Potiùs Daiquanxiqi. *Of-* |  |
+| `c1-l017` | Daiquanxocu, l, *Potiùs* Daiquanxiqi. *Of-* |  |
 | `c1-l018` | &emsp;*ficio do que gouerna em lugar do ſenhor actu-* |  |
 | `c1-l019` | &emsp;*almente.* |  |
 | `c1-l020` | Dairi. Vǒ vchi. *Paços del Rei. As vezes* |  |
@@ -58,7 +58,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l042` | Dai vn. Vôqini atatacanari. *Grãde quẽtura.* |  |
 | `c1-l043` | Daiuǒ. Vôqina vǒ. *Grande Rei, ou em-* |  |
 | `c1-l044` | &emsp;*perador.* |  |
-| `c1-l045` | Daiuǒ. i. *Ruibarbo.* |  |
+| `c1-l045` | Daiuǒ. i, *Ruibarbo.* |  |
 | `c1-l046` | Daiuon. Vôqina coye. *Grande voz.* |  |
 | `c1-l047` | Daiuonjǒ. *Idem. ¶* Daiuonjǒuo a- |  |
 
@@ -83,13 +83,13 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l003` | Daixen xecai. Bup. *Grandes mil mundos* |  |
 | `c2-l004` | &emsp;*como ſe conta que ha nas fabulas do Buppô.* |  |
 | `c2-l005` | Daixi. Vôqina xixǒ. *Grande meſtre.* |  |
-| `c2-l006` | Daixô. Vôqinari, chijſaxi. *Grande, &* |  |
+| `c2-l006` | Daixô. Vôqinari, chijſaxi, *Grande, &* |  |
 | `c2-l007` | &emsp;*pequeno.* |  |
-| `c2-l008` | Daixǒ. i. Vôqina xixǒ. *Grande mestre.* |  |
+| `c2-l008` | Daixǒ. i, Vôqina xixǒ. *Grande mestre.* |  |
 | `c2-l009` | Daixǒ. Vôqina fijiri. *Grande letrado, &* |  |
 | `c2-l010` | &emsp;*virtuoſo.* |  |
 | `c2-l011` | Daixǒ. *Certa dignidade em caſa do* Dairi. |  |
-| `c2-l012` | Daixǒcocu. i. Daijǒ daijin. *Certa dignida* |  |
+| `c2-l012` | Daixǒcocu. i, Daijǒ daijin. *Certa dignida* |  |
 | `c2-l013` | &emsp;*de principal, ou primeira na caſa do Dairi.* |  |
 | `c2-l014` | Daiza. Vôqini zaſuru. *Flor de golfão em* |  |
 | `c2-l015` | &emsp;*que dizẽ os gentios eſtar aſſentado o Fotoqe.* |  |
@@ -99,7 +99,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l019` | Daizui. *Oſſo eminente que eſta logo abaixo do* |  |
 | `c2-l020` | &emsp;*touriço, como cabeça do eſpinhaço.* |  |
 | `c2-l021` | Daizzu. Mame. *Grãos, ou feijoẽs de Iapão.* |  |
-| `c2-l022` | Dama. i. Zǒyacu. *Egoa. ¶ Item, Beſ-* |  |
+| `c2-l022` | Dama. i, Zǒyacu. *Egoa. ¶ Item, Beſ-* |  |
 | `c2-l023` | &emsp;*ta de carga.* |  |
 | `c2-l024` | Damari, ru, atta. *Ser refalſado, ou malicioſo.* |  |
 | `c2-l025` | Damarimono. *Refalſado, ou malicioſo, ou diſ-* |  |
@@ -107,8 +107,8 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l027` | Damaxi, ſu, aita. *Enganar.* |  |
 | `c2-l028` | Dami. *Enterramento de defunctos. Vt,* Da- |  |
 | `c2-l029` | &emsp;miuo ſuru. *Enterrar mortos.* |  |
-| `c2-l030` | Dami, u, ǒda. *Por cores, ou dourar. ¶* |  |
-| `c2-l031` | &emsp;Qinguinuo motte monouo damu. *Dou-* |  |
+| `c2-l030` | Dami, u, ǒda. *Por cores, ou dourar.* |  |
+| `c2-l031` | &emsp;¶ Qinguinuo motte monouo damu. *Dou-* |  |
 | `c2-l032` | &emsp;*rar, & pratear. ¶* Yenogude damu. *Pin-* |  |
 | `c2-l033` | &emsp;*tar de cores.* |  |
 | `c2-l034` | Damixo, l, dabixo. *Lugar onde ſe faz en-* |  |
@@ -120,7 +120,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l040` | Danbuto, l, danburito. *Adu. Modo de* |  |
 | `c2-l041` | &emsp;*ſoar a agoa, &c. quando lhe botão algũa pè-* |  |
 | `c2-l042` | &emsp;*dra dentro.* |  |
-| `c2-l043` | Danchǒ. Farauatauo tatçu. i. Vôqina ca- |  |
+| `c2-l043` | Danchǒ. Farauatauo tatçu. i, Vôqina ca- |  |
 | `c2-l044` | &emsp;naximi. *Grande tristeza.* |  |
 | `c2-l045` | Dancǒ. Catari auaſuru. *Conſulta.* |  |
 | `c2-l046` | Dancocu. Atatacana cuni. *Reino quente.* |  |
@@ -136,4 +136,4 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `cw-l001` |  | **Dandan.** |
+| `cw-l001` |  | **Dandã** |

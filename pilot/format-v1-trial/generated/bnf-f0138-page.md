@@ -27,7 +27,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l011` | &emsp;*fazer decer, ou mandar de lugares altos aos* |  |
 | `c1-l012` | &emsp;*baixos.* |  |
 | `c1-l013` | Cudaxibumi. *i.* Yuruxibumi. *Patente, ou* |  |
-| `c1-l014` | &emsp;*prouiſão emque ſe concede algũa couſa.* |  |
+| `c1-l014` | &emsp;*prouiſaõ emque ſe concede algũa couſa.* |  |
 | `c1-l015` | Cuden. Cuchino tçutaye. *Couſa que uem de* |  |
 | `c1-l016` | &emsp;*boca em boca por tradiçaõ.* |  |
 | `c1-l017` | Cǔden. i Sugureta iye. *Paços ricos. Vt,* Cù |  |
@@ -72,7 +72,7 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `c2-l001` | Cuguen. Curuximi, curuxinu. *Tormẽtos.* |  |
+| `c2-l001` | Cuguen. Curuximi, curuximu. *Tormẽtos.* |  |
 | `c2-l002` | Cùgueqi. Munaxij fima. *Tempo, ou hora* |  |
 | `c2-l003` | &emsp;*vaga em que hum não faz nada.* |  |
 | `c2-l004` | Cugui. *Prègo.* |  |
@@ -87,7 +87,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l013` | &emsp;vruxi. |  |
 | `c2-l014` | Cuguiǒ. Vyauyaxicu vyamǒ. *Venerar cõ* |  |
 | `c2-l015` | &emsp;*grande reuerencia.* |  |
-| `c2-l016` | Cuguiǒ. Curuximi vocorǒ. *Aſpera peni-* |  |
+| `c2-l016` | Cuguiǒ. Curuximi voconǒ. *Aſpera peni-* |  |
 | `c2-l017` | &emsp;*tencia. Vt,* Nanguiǒ cuguiǒuo xinogu. |  |
 | `c2-l018` | &emsp;*Paſſar fazendo grande penitencia, ou ſofrendo* |  |
 | `c2-l019` | &emsp;*grandes trabalhos, & aflições pella ſaluação.* |  |
@@ -102,7 +102,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l028` | &emsp;*mundo.* |  |
 | `c2-l029` | Cugu. *Aparelhos como meſas, &c. em que* |  |
 | `c2-l030` | &emsp;*ſe poem, & offerecem algũa couſa aos Camis,* |  |
-| `c2-l031` | &emsp;*& Fotoques.* |  |
+| `c2-l031` | &emsp;*& Fotoqes.* |  |
 | `c2-l032` | Cugu. *Hũa erua de que ſe fazem cordas del-* |  |
 | `c2-l033` | &emsp;*gadas. ¶* Cugunaua. *Corda desta erua.* |  |
 | `c2-l034` | Cugu-i. i. Facuchô. *Cizne.* |  |
@@ -124,4 +124,4 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `cw-l001` | **Miz-** |  |
+| `cw-l001` | **zu** |  |

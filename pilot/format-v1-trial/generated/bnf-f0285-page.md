@@ -135,13 +135,13 @@ Lexical aid: Entry Words Data of Nippojisho, NINJAL, Hideyuki Ohshima and Taichi
 | `c2-l041` | &emsp;*mo, & aproueitarſe do preço.* |  |
 | `c2-l042` | Iibo. Itçucuximu faua. i, Iifino faua. *Mãy* |  |
 | `c2-l043` | &emsp;*piadoſa, ou amoroſa.* |  |
-| `c2-l044` | Iibocu. Mimi, me. *Orelhas, & olho. Vt,* |  |
+| `c2-l044` | Iibocu. Mimi, me. *Orelhas, & olhos. Vt,* |  |
 
 ## Printed signature
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `u2b-l001` | **N n** |  |
+| `u2b-l001` | *N n* |  |
 
 ## Printed catchword
 

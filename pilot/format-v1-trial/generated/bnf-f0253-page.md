@@ -34,7 +34,7 @@ Lexical reference: the supplied NINJAL Entry Words Data of Nippojisho, version 2
 | `c1-l016` | &emsp;ſuru. *Aßẽtar o arrayal.* Ginuo fiqu. *Ale-* |  |
 | `c1-l017` | &emsp;*uantar o arrayal, ou ceßar a guerra.* |  |
 | `c1-l018` | Gin-ai. Chirichiri. *Ciſco. ¶ Item, Im* |  |
-| `c1-l019` | &emsp;*munditia interior.* |  |
+| `c1-l019` | &emsp;*mundicia interior.* |  |
 | `c1-l020` | Ginbarai. *O queimar o lugar, ou campo onde* |  |
 | `c1-l021` | &emsp;*eſteue o exercito. Vt,* Ginbaraiuo ſuru. |  |
 | `c1-l022` | Ginbu. Ginni tçururu nimbu. *Os que a* |  |
@@ -50,7 +50,7 @@ Lexical reference: the supplied NINJAL Entry Words Data of Nippojisho, version 2
 | `c1-l032` | Gindori. *Vt,* Gindoriuo ſuru. *Aſſentar* |  |
 | `c1-l033` | &emsp;*o arrayal, ou alojar o exercito.* |  |
 | `c1-l034` | Gingai. Chiri, acuta. *Ciſco, palhas, &c.* |  |
-| `c1-l035` | &emsp;*¶ Item, permet. Immunditia.* |  *(exercito.* |
+| `c1-l035` | &emsp;*¶ Item, permet. Immundicia.* |  *(exercito.* |
 | `c1-l036` | Gingaye. *O mudar o arrayal, ou poſto do* |  |
 | `c1-l037` | Ginja. *Aguila, & almiſcre.* |  |
 | `c1-l038` | Ginſui. *Agua de cheiro.* |  |

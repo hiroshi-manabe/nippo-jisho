@@ -14,7 +14,7 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `c1-l001` | &emsp;canuo cuuayusu. *Castigar. ¶* Renmin |  |
+| `c1-l001` | &emsp;canuo cuuayuru. *Castigar. ¶* Renmin |  |
 | `c1-l002` | &emsp;uo cuuayuru. *Vſar de miſericordia. ¶* Iqẽ |  |
 | `c1-l003` | &emsp;uo cuuayuru. *Dar conſelho. ¶* Yǒjǒ |  |
 | `c1-l004` | &emsp;uo cuuayuru. *Ter conta com a conuale-* |  |
@@ -56,9 +56,9 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l040` | &emsp;*gentios.* |  |
 | `c1-l041` | Cuxxi, ſuru, ita. *Eſtar encolhido, ou in-* |  |
 | `c1-l042` | &emsp;*clinado como quem eſta diante dalgum ſenhor* |  |
-| `c1-l043` | &emsp;*com reuerencia. ¶* Qiga cuxxuru. *Permet.* |  |
+| `c1-l043` | &emsp;*com reuerencia. ¶* Qiga cuſſuru. *Permet.* |  |
 | `c1-l044` | &emsp;*Eſtar o coração enfaſado, & canſado.* |  |
-| `c1-l045` | Cuxxǒ. Cagemani xǒzuru. *Eſtar com reue-* |  |
+| `c1-l045` | Cuxxǒ. Cagamari xǒzuru. *Eſtar com reue-* |  |
 | `c1-l046` | &emsp;*rencia, & reſpeito diante de alguem com a ca-* |  |
 | `c1-l047` | &emsp;*beça inclinada. ¶* Cuxxǒ ſuru. *Fazer* |  |
 
@@ -96,7 +96,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l022` | Cuyǒ. *Chamar* Bonzos *a comer, & dar lhes eſ-* |  |
 | `c2-l023` | &emsp;*molas pera celebrar algum offiçio, ou dedicação* |  |
 | `c2-l024` | &emsp;*dalgum templo, collocação de idolo, &c.* |  |
-| `c2-l025` | Cuyǒ. *Officios como dedicação do templo,* Fo- |  |
+| `c2-l025` | Cuyǒ. *Officios como dedicação do templo,* Fo |  |
 | `c2-l026` | &emsp;toque*,* &c*. ¶* Dǒno cuyǒuo ſuru. *Ce* |  |
 | `c2-l027` | &emsp;*lebrar a dedicação dalgum templo.* |  |
 | `c2-l028` | Cuyǒji, zuru, ita. *Chamar* Bonzos *a comer* |  |
@@ -105,7 +105,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l031` | &emsp;*Fazer diante do* Fotoqe *alguns officios, ou a* |  |
 | `c2-l032` | &emsp;*preſentar lhe comer, &c.* |  |
 | `c2-l033` | Cuyuracaxi, ſu, aita. *Fazer cheirar. ¶* Ta |  |
-| `c2-l034` | &emsp;qimonouo cuyuracaſu. *Queimar cheiros,* |  |
+| `c2-l034` | &emsp;qimonouo cuyuracaſu. *Queimar cheiro,* |  |
 | `c2-l035` | &emsp;*& fazer cheirar.* |  |
 | `c2-l036` | Cuyuraxi, ſu, ita. *Idem.* |  |
 | `c2-l037` | Cùzan. Munaxij yama. *Mõte ſolitario. S.* |  |

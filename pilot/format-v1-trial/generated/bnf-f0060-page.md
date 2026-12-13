@@ -43,7 +43,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l027` | &emsp;*Teras em Iapão.* |  |
 | `c1-l028` | Bǒja. Bǒzono iye. *Caſa do* Bõzo, *ou er-* |  |
 | `c1-l029` | &emsp;*mida particular.* |  |
-| `c1-l030` | Bǒjacubujin. *Deſauergonhado, & deſafora-* |  |
+| `c1-l030` | Bǒjacubujin. *Deſauergonhado, & deſafora* |  |
 | `c1-l031` | &emsp;*do que lhe não dà de ninguem.* |  |
 | `c1-l032` | Bǒjen. *Estar arrebatado, ou paſmado fora de* |  |
 | `c1-l033` | &emsp;*ſi. ¶* Bǒjento aqire fatete iru. *Idẽ.* |  |
@@ -58,7 +58,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l042` | &emsp;*res, ou vſar muito deste ajuntamento, &c.* |  |
 | `c1-l043` | Bǒji. *Homem de ſeruiço que a carreta fa-* |  |
 | `c1-l044` | &emsp;*to, &c.* |  |
-| `c1-l045` | Bǒjǒ. *Vestido feito de pedaços, ou remendos.* |  |
+| `c1-l045` | Bôjǒ. *Vestido feito de pedaços, ou remendos.* |  |
 | `c1-l046` | &emsp;*¶ Vt,* Fari bôjǒ. *Veſtido remendado, ou* |  |
 | `c1-l047` | &emsp;*feito de pedaços lauado, & eſtendido ao ſol.* |  |
 
@@ -84,7 +84,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l010` | &emsp;*mara particular de alguem.* |  |
 | `c2-l011` | Bonborito. *Adu. Modo de estar a* Vata, |  |
 | `c2-l012` | &emsp;*ou algodão creſpo, & aleuantado, os cabellos* |  |
-| `c2-l013` | &emsp;*da cabeça creſpos, & em pedaços, &c.* |  |
+| `c2-l013` | &emsp;*da cabeça creſpos, & em peçados, &c.* |  |
 | `c2-l014` | Bonbu. *Ignorante, ou ſem letras, & digni-* |  |
 | `c2-l015` | &emsp;*dade.* |  |
 | `c2-l016` | Bonbuno. *Idem. Vt,* Bonbuno mito xi- |  |
@@ -94,7 +94,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l020` | &emsp;*&c. O ſeu oppoſito he* Meichô. |  |
 | `c2-l021` | Bonden. *Hũa laya de meloẽs. ¶ Item,* |  |
 | `c2-l022` | &emsp;*Nome de hum ceo.* |  |
-| `c2-l023` | Bondeniqua. *Nome de hũa flor de aruores* |  |
+| `c2-l023` | Bondenqua. *Nome de hũa flor de aruores* |  |
 | `c2-l024` | &emsp;*zinhas, que plantão nas hortas como em lugar* |  |
 | `c2-l025` | &emsp;*de ſebe.* |  |
 | `c2-l026` | Bongue. i. Bonbu. *¶* Bonguena, l, |  |

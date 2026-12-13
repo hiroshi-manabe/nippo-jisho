@@ -32,11 +32,11 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l016` | Caſaneague, uru, eta. *Acumular. (lar.* |  |
 | `c1-l017` | Caſaneatçume, uru, eta. *Aiũtar, & acumu* |  |
 | `c1-l018` | Caſanegaſane. *Adu. Hũa vez, & outra.* |  |
-| `c1-l019` | Caſane jǒyô. *Banquete que vem hũm ſobre* |  |
+| `c1-l019` | Caſane jǒyô. *Banquete que vem hum ſobre* |  |
 | `c1-l020` | &emsp;*outro no meſmo dia. Vt,* Finſóno caſane |  |
 | `c1-l021` | &emsp;jǒyô. *Banquete de muitas partes que a cõ-* |  |
 | `c1-l022` | &emsp;*tece em hum meſmo tempo ao* Bǒzo *pobre.* |  |
-| `c1-l023` | Caſanegui. *Veſtidos hũs ſobre os outros.* |  |
+| `c1-l023` | Caſanegui. *Veſtidos huns ſobre os outros.* |  |
 | `c1-l024` | &emsp;*¶* Caſaneguiuo ſuru. *Vestir veſtido ſobre* |  |
 | `c1-l025` | &emsp;*veſtido.* |  |
 | `c1-l026` | Caſaneqi, iru, ita. *veſtir huns veſtidos ſo-* |  |
@@ -49,7 +49,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l033` | &emsp;*homem molher. S.* |  |
 | `c1-l034` | Caſu. *Couſa que fica depois de eſprimida a ſuſ* |  |
 | `c1-l035` | &emsp;*tancia, como bagaço das vuas, ou que fica do* |  |
-| `c1-l036` | &emsp;*vinho de Iapão, dazeite, &c. Item,* Fare |  |
+| `c1-l036` | &emsp;*vinho de Iapão, dazeite, &c. Item, Fare* |  |
 | `c1-l037` | &emsp;*los de trigo, &c.* |  |
 | `c1-l038` | Caſucana. *O que ſe vè, ou ouue eſcaçamente,* |  |
 | `c1-l039` | &emsp;*&c. ¶* Caſucana coye. *Voz que eſca-* |  |
@@ -59,8 +59,8 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l043` | Caſucani. *Adu. Eſcaçamente. Vt,* Ca |  |
 | `c1-l044` | &emsp;ſucani miyuru. *Aparecer eſcaçamente, ou* |  |
 | `c1-l045` | &emsp;*mal.* |  |
-| `c1-l046` | Caſuſai, l, Caſuſaqi. *Eſcarro. Vt,* Ca- |  |
-| `c1-l047` | &emsp;ſuſaqiuo ſaqu. *Eſcarrar.* |  |
+| `c1-l046` | Caſufai, l, Caſufaqi. *Eſcarro. Vt,* Ca- |  |
+| `c1-l047` | &emsp;ſufaqiuo faqu. *Eſcarrar.* |  |
 
 ## Column 2 running header
 
@@ -81,7 +81,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l007` | &emsp;*ribeira.* |  |
 | `c2-l008` | Caſume, uru, eta. *Eſcureçer, ou offuſcar,* |  |
 | `c2-l009` | &emsp;*& palear de maneira que não pareça o que he.* |  |
-| `c2-l010` | &emsp;*¶* Riuoji caſumuru. *Palear a rezão.* |  |
+| `c2-l010` | &emsp;*¶* Riuoji caſumuru. *Palear a razão.* |  |
 | `c2-l011` | Caſumetori, u, otta. T*omar algũa couſa por* |  |
 | `c2-l012` | &emsp;*engano.* |  |
 | `c2-l013` | Caſumi. *Neuoa, ou vapor. ¶ Item, Fu-* |  |
@@ -100,7 +100,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l026` | &emsp;ſocouo caſuru. *Rapar o fundo do boyão.* |  |
 | `c2-l027` | Caſuri. *Hũa maneira de pintura como nuuẽs q̃* |  |
 | `c2-l028` | &emsp;*fazem nos veſtidos de Iapão.* |  |
-| `c2-l029` | Caſuuona. Xiroito curoini majiratta coto. |  |
+| `c2-l029` | Caſuuona. Xiroito curoini majiuatta coto. |  |
 | `c2-l030` | &emsp;*Cor branca, & preta miſturada dos cabellos.* |  |
 | `c2-l031` | &emsp;*Vt,* Caſuuona camiuo carauani mague |  |
 | `c2-l032` | &emsp;te, &c. Xid*. Amarrando os cabellos da* |  |
@@ -117,7 +117,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l043` | &emsp;*do com as pernas ſobre os hombros. No* Ca- |  |
 | `c2-l044` | &emsp;mi *em algũas partes ſe diz tambem* Catacu- |  |
 | `c2-l045` | &emsp;mani noru, l*,* noſuru. |  |
-| `c2-l046` | Cata. *Parte. Vt,* Chijno catauo ſuru. |  |
+| `c2-l046` | Cata. *Parte. Vt,* Chijnno catauo ſuru. |  |
 | `c2-l047` | &emsp;*Fazer as partes do amigo.* |  |
 
 ## Catchword

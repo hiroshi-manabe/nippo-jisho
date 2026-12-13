@@ -39,7 +39,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l023` | &emsp;yei. I*magem de Sancto, &c. ¶ Item,* |  |
 | `c1-l024` | &emsp;Cague. *Lugar eſcuro, ou ſecreto. ¶* Mo- |  |
 | `c1-l025` | &emsp;nouo caguede mǒſu. *Falar manſo, ou* |  |
-| `c1-l026` | &emsp;*couſigo ſò algũa couſa. ¶* Caguegotouo |  |
+| `c1-l026` | &emsp;*conſigo ſò algũa couſa.* Caguegotouo |  |
 | `c1-l027` | &emsp;yù. *Murmurar dalguem em abſencia.* |  |
 | `c1-l028` | Cague. *Rayo do ſol, lũa, &c. ¶ Item,* |  |
 | `c1-l029` | &emsp;*Sombra, ou lugar ſombrio onde não dà o ſol.* |  |
@@ -82,12 +82,12 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l002` | &emsp;*ou deſocupação pera fazer algũa couſa.* |  |
 | `c2-l003` | &emsp;*Palaura de liuros.* |  |
 | `c2-l004` | Cagueroi, rô, rôta. *Estar o tempo hũ pouco* |  |
-| `c2-l005` | &emsp;*toldado, ou mudado. Vt,* Tengiga cague- |  |
+| `c2-l005` | &emsp;*toldado, ou mudado. Vt,* Tenqiga cague- |  |
 | `c2-l006` | &emsp;rôta. *o meſmo.* |  |
 | `c2-l007` | Caguerô. *Hum certo bicho. ¶ Itẽ,* |  |
 | `c2-l008` | &emsp;*Sombra, ou fantasma que aparece & logo de* |  |
 | `c2-l009` | &emsp;*ſapareçe.* |  |
-| `c2-l010` | Caguet. Natçuno tçuſui. *Lũa do estio.* |  |
+| `c2-l010` | Caguet. Natçuno tçuqi. *Lũa do estio.* |  |
 | `c2-l011` | Cagui. *Chaue.* |  |
 | `c2-l012` | Cagui. *Ganchos de pao, ou ferro.* |  |
 | `c2-l013` | Cagui, u, aida. *Cheirar.* |  |
@@ -119,10 +119,15 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l039` | &emsp;mi *ſe diz,* Vogami uchi. |  |
 | `c2-l040` | Cagura. *Certos bailos, & tangeres que ſe fa-* |  |
 | `c2-l041` | &emsp;*zem diante do* Cami. |  |
-| `c2-l042` | Cagi. *Certas ceremonias gẽtilicas, oudeprecações* |  |
+| `c2-l042` | Cagi, *Certas ceremonias gẽtilicas, oudeprecações* |  |
 | `c2-l043` | &emsp;*da ſeita* Xingõjǔ. *¶* Cagi ſuru. *Fazer* |  |
 | `c2-l044` | &emsp;*estas deprecações, &c.* |  |
 | `c2-l045` | Cagi. *Ferreiro.* |  |
 | `c2-l046` | Cagi. *Leme. ¶* Cagiuo toru. *Gouer-* |  |
 | `c2-l047` | &emsp;*nar, ou menear o leme. ¶* Cagiga qica- |  |
-| `c2-l048` | &emsp;nu. |  |
+
+## Catchword
+
+| Physical line | Main position | Far right |
+| --- | --- | --- |
+| `c2-l048` |  | nu. |

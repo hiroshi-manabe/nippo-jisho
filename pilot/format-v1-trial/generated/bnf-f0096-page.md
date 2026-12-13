@@ -97,7 +97,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l023` | Catanori. *Certo grude, ou polme großo de* |  |
 | `c2-l024` | &emsp;*arroz, de que vſão os tintureiros.* |  |
 | `c2-l025` | Cataqi. *Inimigo.* Voyano cataqi. *Inimi-* |  |
-| `c2-l026` | &emsp;*go que matou ao pai. ¶* Cataqiuo toru. |  |
+| `c2-l026` | &emsp;*go que matou ao pai. ¶* Cataqiuo toru, |  |
 | `c2-l027` | &emsp;*Determinar a alguem por capital inimigo pera* |  |
 | `c2-l028` | &emsp;*o matar.* |  |
 | `c2-l029` | Cataqin. *Couſa dourada de hũa ſò banda.* |  |

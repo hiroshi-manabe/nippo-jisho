@@ -16,11 +16,11 @@ Scope: `full_dictionary_text_and_furniture`
 | --- | --- | --- |
 | `c1-l001` | &emsp;*do às eſcuras.* Xintǒ. |  |
 | `c1-l002` | Amanozaco. *Nome de hum animal que dizem* |  |
-| `c1-l003` | &emsp;*fallar. ¶ Item, Permet.* Saxidegamaxii |  |
+| `c1-l003` | &emsp;*fallar. ¶ Item, Permet.* Saxidegamaxij |  |
 | `c1-l004` | &emsp;mono. *Homem entremetido, & bacharel.* |  |
 | `c1-l005` | Amaqe. *Deſpoſição do tempo pera chouer. Vt,* |  |
 | `c1-l006` | &emsp;Amaqeni gozaru. *Està o tẽpo pera chouer.* |  |
-| `c1-l007` | Amaqibi. i. Tǒrǒ. *Bilho de ſaude.* |  |
+| `c1-l007` | Amaqibi. i. Tǒrǒ. *Bicho de ſaude.* |  |
 | `c1-l008` | Amaracaxi, ſu, aita. *Fazer ſobejar.* |  |
 | `c1-l009` | Amari. *Sobejo. ¶ Item, Adu. Muito ſo-* |  |
 | `c1-l010` | &emsp;*bejamente. Vſaſe no principio da oração,* |  |
@@ -43,7 +43,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l027` | &emsp;*çado com que hum não pode porſer comprido,ou* |  |
 | `c1-l028` | &emsp;*muito pezado. ¶* Xianni amaru coto. *Cou-* |  |
 | `c1-l029` | &emsp;*ſa que não ſe pode alcançar, com a conſide-* |  |
-| `c1-l030` | &emsp;*ração. ¶* Fiuono meni amaru mono. *Ho-* |  |
+| `c1-l030` | &emsp;*ração. ¶* Fitono meni amaru mono. *Ho-* |  |
 | `c1-l031` | &emsp;*mem eſcandaloſo, & de ruim exemplo.* |  |
 | `c1-l032` | Amarimono. *Peßoa indomauel, como moço* |  |
 | `c1-l033` | &emsp;*muito traueſo.* |  |
@@ -52,12 +52,12 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l036` | &emsp;*poder, ou não auer outro remedio. ¶ Item,* |  |
 | `c1-l037` | &emsp;*Sobre tudo ißo, ou ainda mais.* |  |
 | `c1-l038` | Amarini. *Adu. Vide* Amari. |  |
-| `c1-l039` | Amaſagaru fi, l, Amaſacaru fi. P. *Sol que vai* |  |
+| `c1-l039` | Amaſagaru fi, l, Amaſacaru fi. *P. Sol que vai* |  |
 | `c1-l040` | &emsp;*declinando, ou pondoſe.* |  |
 | `c1-l041` | Amaſagui. *Hũa laya de garça de cor, que* |  |
 | `c1-l042` | &emsp;*tira pera azul.* |  |
 | `c1-l043` | Amaſoſoqi. *Molinha, ou chuua miuda. Vt,* |  |
-| `c1-l044` | &emsp;Amaſotoqiga ſuru. *Chouiſcar.* |  |
+| `c1-l044` | &emsp;Amaſoſoqiga ſuru. *Chouiſcar.* |  |
 | `c1-l045` | Amaſsaye. *Adu. Oque mais he, ou alem* |  |
 | `c1-l046` | &emsp;*dißo, ſobre tudo.* |  |
 | `c1-l047` | Amata. *Muitos.* Fito amata, l, amata- |  |
@@ -85,8 +85,8 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l005` | Amatçumi ſora. l, Amatçu ſora. i. Vôzora. |  |
 | `c2-l006` | &emsp;*Ceo, ou ar.* P*.* |  |
 | `c2-l007` | Amatçuſora. *Idem.* |  |
-| `c2-l008` | Amateraxi, ſu. P. *Alumiar o ſol, ou a lũa ao ceo.* |  |
-| `c2-l009` | Amauobune. P. *Barco pequeno de peſcadores.* |  |
+| `c2-l008` | Amateraxi, ſu. *P. Alumiar o ſol, ou a lũa ao ceo.* |  |
+| `c2-l009` | Amauobune. *P. Barco pequeno de peſcadores.* |  |
 | `c2-l010` | Amauoi. *Melius.* Amauouoi. *Toldo, ou* |  |
 | `c2-l011` | &emsp;*ramada contra a chuua.* |  |
 | `c2-l012` | Amauotome. P. *Molheres moradoras doceo.* |  |
@@ -114,7 +114,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l034` | Amayegui. *O Morder dos caẽs, ou caualos* |  |
 | `c2-l035` | &emsp;*com afago, & caricia.* |  |
 | `c2-l036` | Amayo. i. Ameno furuyo. *Noite chuuoſa.* |  |
-| `c2-l037` | Amazacuro. *Romãa doce.* |  |
+| `c2-l037` | Amazacuro. *Romaã doce.* |  |
 | `c2-l038` | Amazaqe. *Mosto, ou vinho doce que ainda* |  |
 | `c2-l039` | &emsp;*ferue, & esta porſe perfeiçoar.* |  |
 | `c2-l040` | Amazui. *Couſa agra, & doce como vinho* |  |

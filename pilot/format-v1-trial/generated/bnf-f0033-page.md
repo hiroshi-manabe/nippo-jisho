@@ -43,7 +43,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1b-l001` | ARA. Inter. *De eſpanto, deſejo, louuor,* |  |
 | `c1b-l002` | &emsp;*ou compaixão, alegria, &c. Vide* Aa, |  |
 | `c1b-l003` | &emsp;& Aara. |  |
-| `c1b-l004` | Ara ara. *Aduer. Breuemente compendiaria-* |  |
+| `c1b-l004` | Ara ara. *Aduer. Breuemente compediaria-* |  |
 | `c1b-l005` | &emsp;*mente, ou engroſſo, & toſcamente. ¶ Itẽ,* |  |
 | `c1b-l006` | &emsp;*Interieção de compaixão, alegria, &c. i.* |  |
 | `c1b-l007` | &emsp;Ara. |  |
@@ -53,7 +53,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1b-l011` | &emsp;*ſos. ¶* Ara arato cudaqu. *Quebrar, ou* |  |
 | `c1b-l012` | &emsp;*desfazer em pedaçinhos não muito miudos.* |  |
 | `c1b-l013` | Arabaxiri. *Aquelle primeiro vinho turuo q̃ ſe* |  |
-| `c1b-l014` | &emsp;*eſpreme no lagar de Iapão. ¶ Item, O na-* |  |
+| `c1b-l014` | &emsp;*eſpreme no lagar de Iapão. ¶ Item, O na* |  |
 | `c1b-l015` | &emsp;*uegar, ou correr com vento rijo.* |  |
 | `c1b-l016` | Arabito. i. Araqenai fito. *Homem cruel,* |  |
 | `c1b-l017` | &emsp;*& riſpido.* |  |
@@ -102,7 +102,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l013` | &emsp;*de as ondas do mar batem rijo.* |  |
 | `c2-l014` | Arafiǒgui. *Conſulta feita aßi leuemente, aſpe-* |  |
 | `c2-l015` | &emsp;*ra, & reſolutamente.* |  |
-| `c2-l016` | Arafitogami. i. Fitoni tçuqitararu cami. |  |
+| `c2-l016` | Arafitogami. i. Fitoni tçuqitataru cami. |  |
 | `c2-l017` | &emsp;Cami, *ou alma perdida que entra em alguem,* |  |
 | `c2-l018` | &emsp;*& lhe faz mal.* |  |
 | `c2-l019` | Aragai, ǒ, ǒta. *Negar. ¶* Aragai qi |  |

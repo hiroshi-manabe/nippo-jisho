@@ -44,12 +44,12 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l028` | &emsp;*melha, ou encarnada como deſta roſa.* |  |
 | `c1-l029` | Boqe, uru, eta. *Parecerem as cores como de* |  |
 | `c1-l030` | &emsp;*encarnado. ¶ Permet.* Cocorono boqe- |  |
-| `c1-l031` | &emsp;ta fitogira. *He homem apraziuel, & de bõ* |  |
+| `c1-l031` | &emsp;ta fitogia. *He homem apraziuel, & de bõ* |  |
 | `c1-l032` | &emsp;*coração.* |  |
 | `c1-l033` | Boqeboqe. *Adu. Modo de eſtar com esta* |  |
 | `c1-l034` | &emsp;*cor. ¶* Boqe boqeto xita cauo. *Roſto* |  |
 | `c1-l035` | &emsp;*còrado, ou roſado de vinho &c.* |  |
-| `c1-l036` | Bôqei. i. Itçuqarino facaricoto. *Ardil com* |  |
+| `c1-l036` | Bôqei. i. Itçuuarino facaricoto. *Ardil com* |  |
 | `c1-l037` | &emsp;*engano.* |  |
 | `c1-l038` | Boqeno. *Vt,* Boqeno coſode. *Veſtido de* |  |
 | `c1-l039` | &emsp;*cor encarnada.* |  |

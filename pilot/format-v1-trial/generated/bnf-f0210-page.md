@@ -76,9 +76,9 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l002` | &emsp;*por ahi julgarem o ſucceſo, fortuna, inclina-* |  |
 | `c2-l003` | &emsp;*ção, &c. dalguem. ¶* Fonqeuo toru. |  |
 | `c2-l004` | &emsp;*Vendo eſtas linhas, ou pontos conjeiturar ſo-* |  |
-| `c2-l005` | &emsp;*bre a vida, cuſtumes, &c dalguem.* |  |
+| `c2-l005` | &emsp;*bre a vida, cuſtumes, &c. dalguem.* |  |
 | `c2-l006` | Fonqen. *Primeira carta de venda que tinha* |  |
-| `c2-l007` | &emsp;*oque comprou as caſas, & a dà àlem do.* V- |  |
+| `c2-l007` | &emsp;*oque comprou as caſas, & a dà àlem do,* V- |  |
 | `c2-l008` | &emsp;riqen, *a aquelle que as compra delle: & ſe he* |  |
 | `c2-l009` | &emsp;*outra carta mais antigua ſe diz* Coqen. |  |
 | `c2-l010` | Fonqi. Motouo xiruſu. *Eſcritura, ou his-* |  |

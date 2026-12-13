@@ -72,29 +72,29 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `c2-l001` | &emsp;gatçuru. *Correr o ſangue. ¶* Chigato- |  |
+| `c2-l001` | &emsp;ga taru. *Correr o ſangue. ¶* Chigato- |  |
 | `c2-l002` | &emsp;maru. *Eſtancar o ſangue. ¶* Chiuo |  |
-| `c2-l003` | &emsp;tomuru. *Fazer eſtãcar o ſãgue. ¶* Chi- |  |
+| `c2-l003` | &emsp;tomuru. *Fazer eſtãcar o ſãgue. ¶* Chi |  |
 | `c2-l004` | &emsp;uo idaſu. *Tirar, ou botar ſangue, ou ſangrar.* |  |
 | `c2-l005` | &emsp;*Vt,* Vmano fuſono chiuo idaſu, l, toru. |  |
-| `c2-l006` | &emsp;*Sangrar os caualos nos pees. ¶* Chiga cu- |  |
-| `c2-l007` | &emsp;ru. *Alterarſe o ſangue. ¶* Chiga ſaga- |  |
-| `c2-l008` | &emsp;ru. *Correr o ſangue pera baixo. ¶* Chi- |  |
-| `c2-l009` | &emsp;ga agaru. *Subir o ſãgue à cabeça. ¶* Chi- |  |
+| `c2-l006` | &emsp;*Sangrar os caualos nos pees. ¶* Chiga cu |  |
+| `c2-l007` | &emsp;rù. *Alterarſe o ſangue. ¶* Chiga ſaga |  |
+| `c2-l008` | &emsp;ru. *Correr o ſangue pera baixo. ¶* Chi. |  |
+| `c2-l009` | &emsp;ga agaru. *Subir o ſãgue à cabeça. ¶* Chi |  |
 | `c2-l010` | &emsp;ni naru. *Tornarſe algũa couſa em ſangue.* |  |
 | `c2-l011` | &emsp;*¶* Chiuo ayaſu. *Derramar, ou botar o* |  |
 | `c2-l012` | &emsp;*ſangue pollo chão.* |  |
-| `c2-l013` | Chian. i. Cuchina coto. *Pouco ſaber, ou* |  |
+| `c2-l013` | Chian. i. Guchina coto. *Pouco ſaber, ou* |  |
 | `c2-l014` | &emsp;*ignorancia.* |  |
 | `c2-l015` | Chiban. Chino ſan. *Aßinado feito com* |  |
 | `c2-l016` | &emsp;*o ſangue. ¶* Chibanuo ſuyuru. *Por* |  |
 | `c2-l017` | &emsp;*ſeu ſinal, ou aßinarſe com ſangue.* |  |
 | `c2-l018` | Chibana. *Certa erua que tem hum miolo brã-* |  |
-| `c2-l019` | &emsp;*co que comem os meninos.* |  |
+| `c2-l019` | &emsp;*co que comem os mininos.* |  |
 | `c2-l020` | Chibi, iru, l, uru, ita. *Danarſe, ou fazer* |  |
 | `c2-l021` | &emsp;*ſe bota a ponta, ou corte da* catana, *faca,* |  |
 | `c2-l022` | &emsp;*&c. Propriamente ſe diz das penas que ſe* |  |
-| `c2-l023` | &emsp;*çafão, ou ſelhe dana aponta. ¶* Chibi- |  |
+| `c2-l023` | &emsp;*çafão, ou ſelhe dana aponta. ¶* Chibi |  |
 | `c2-l024` | &emsp;fude. *Pena danada, ou bota da ponta.* |  |
 | `c2-l025` | Chibô. Chiyeno facaricoto. *Ardil, ou* |  |
 | `c2-l026` | &emsp;*inuenção engenhoſa.* |  |
@@ -105,7 +105,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l031` | &emsp;*Couſa pouca, ou pequena. Palaura de mo-* |  |
 | `c2-l032` | &emsp;*lheres.* |  |
 | `c2-l033` | Chibun. Xiri vaquru. *Quantidade, ou li-* |  |
-| `c2-l034` | &emsp;*mite do ſaber de cada hum. ¶* Chibun- |  |
+| `c2-l034` | &emsp;*mite do ſaber de cada hum. ¶* Chibun |  |
 | `c2-l035` | &emsp;uo meguraite miru. *Ver diſcorrendo cõ* |  |
 | `c2-l036` | &emsp;*o ſaber quanto hum pode.* |  |
 | `c2-l037` | Chibuſa. *Tetas das molheres. ¶* Chi- |  |
@@ -118,7 +118,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l044` | Chicagicaxij. *Couſa propinqua, ou que ha* |  |
 | `c2-l045` | &emsp;*pouco que paßou.* |  |
 | `c2-l046` | Chicagicaxù. *Aduer.* |  |
-| `c2-l047` | Chicagoro. *Adu. Muito, palaura de encare-* |  |
+| `c2-l047` | Chicagoro. *Adu. Muito. pelaura de encare* |  |
 
 ## Catchword
 

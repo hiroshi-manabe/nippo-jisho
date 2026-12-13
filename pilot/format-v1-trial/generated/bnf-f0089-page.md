@@ -14,7 +14,7 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `c1-l001` | &emsp;Sura caqicumoru. |  |
+| `c1-l001` | &emsp;Sora caqicumoru. |  |
 | `c1-l002` | Caqicuraxi, u, aita. *Eſcureçer. Vt,* Yono- |  |
 | `c1-l003` | &emsp;naca caqicuraſu cocochi. *O mundo feito* |  |
 | `c1-l004` | &emsp;*como às eſcuras. i. O imperio, ou reino per-* |  |
@@ -24,7 +24,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l008` | &emsp;deno atoua namidanicaqicurete, ſoco fa- |  |
 | `c1-l009` | &emsp;catouamiyenu. Feiq*. Lib. 1. Abrĩ* |  |
 | `c1-l010` | &emsp;*do, & vendo a carta eſtauão as letras com as* |  |
-| `c1-l011` | &emsp;*lagrimas apagadas, de maneira que não ſe diſ-* |  |
+| `c1-l011` | &emsp;*lagrimas apagadas, de maneira que não ſe diſ* |  |
 | `c1-l012` | &emsp;*tinguião bem.* |  |
 | `c1-l013` | Caqicuuaye, uru, eta. *Eſcreuer ajuntando* |  |
 | `c1-l014` | &emsp;*ao que eſtà eſcrito. ¶ Item, Permet.* |  |
@@ -66,7 +66,7 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `h2-l001` | **C ANTES DO A.** |  |
+| `h2-l001` | **C ANTES DO . A** |  |
 
 ## Printed page number
 
@@ -84,7 +84,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l004` | Caqinauoxi, ſu, oita. *Tornar a eſcreuer mi* |  |
 | `c2-l005` | &emsp;*lhor o mal eſcrito.* |  |
 | `c2-l006` | Caqinaxi, ſu, aita. *Eſcreuer de maneira que* |  |
-| `c2-l007` | &emsp;*pareça aßi, ou aßi. Vt,* Itçuuarino macoto |  |
+| `c2-l007` | &emsp;*pareça aßi, ou aßi. Vt,* Itçuuariuo macoto |  |
 | `c2-l008` | &emsp;no yǒni caqinaxite. *Eſc*r*endo a mintira* |  |
 | `c2-l009` | &emsp;*de maneira que parecia verdade.* |  |
 | `c2-l010` | Caqine. *Raiz, ou pè da ſebe.* |  |
@@ -107,12 +107,12 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l027` | &emsp;*uidade do canto.* |  |
 | `c2-l028` | Caqiqexi, ſu, eita. *Deſaparecer. Vt,* Ca |  |
 | `c2-l029` | &emsp;qiqeſu yǒni vxeta. *Deſapareceo de todo.* |  |
-| `c2-l030` | Caqiqiri, ru, itta. *Certar com o corte, ou* |  |
+| `c2-l030` | Caqiqiri, ru, itta. *Cortar com o corte, ou* |  |
 | `c2-l031` | &emsp;*ponta pera ſi. ¶* Cubiuo caqiqiru. *Cor* |  |
 | `c2-l032` | &emsp;*tar a cabeça a alguem aferrandolhe com a mão* |  |
 | `c2-l033` | &emsp;*eſquerda dos cabellos, & cortãdo com o corte* |  |
 | `c2-l034` | &emsp;*pera ſi.* |  |
-| `c2-l035` | Caqiuo. *P*. i. Caqi. *Cerca, ou ſebe.* |  |
+| `c2-l035` | Caqiuo. *P*. i, Caqi. *Cerca, ou ſebe.* |  |
 | `c2-l036` | Caqiſagaxi, ſu, aita. *Eſgrauatar, ou reuol* |  |
 | `c2-l037` | &emsp;*uer, & buſcar algũa couſa.* |  |
 | `c2-l038` | Caqiſaqi, u, aita. *Deſpedaçar com as vnhas.* |  |
@@ -124,13 +124,13 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l044` | Caqiſute, tçuru, eta. *Deixar de eſcreuer.* |  |
 | `c2-l045` | Caqiſuye, uru, eta. *Por no chão o que hum* |  |
 | `c2-l046` | &emsp;*leua nas mãos, ou aos hombros. Vt,* Coxi- |  |
-| `c2-l047` | &emsp;uo caqi ſuyeta. *Pazerão às andas no chão.* |  |
+| `c2-l047` | &emsp;uo caqi ſuyeta. *Puzerão às andas no chão.* |  |
 
 ## Printed signature
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `sig-l001` | K 3 |  |
+| `sig-l001` | k 3 |  |
 
 ## Catchword
 

@@ -23,7 +23,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l007` | Cocuchǔ. Cunino uchi. *Dentro no reino.* |  |
 | `c1-l008` | &emsp;¶ Cocuchǔno tçuuamono. *Soldados de* |  |
 | `c1-l009` | &emsp;*dentro do reino* |  |
-| `c1-l010` | Cocuchô, i, cocugiô. Qizami yeru. *eſcul-* |  |
+| `c1-l010` | Cocuchô, i, cocugiô. Qizami yeru. *eſcul* |  |
 | `c1-l011` | &emsp;*pir, ou abrir, em metal, pao, &c.* |  |
 | `c1-l012` | Cocudan. i. comacani uchicudacu. *Fazer* |  |
 | `c1-l013` | &emsp;*algũa couſa em migalhas. Vt,* Cocudanni |  |
@@ -42,17 +42,17 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l026` | Cocufu. Cunino fu. *Cidade principal, ou ca* |  |
 | `c1-l027` | &emsp;*beça dalgum reino.* |  |
 | `c1-l028` | Cocufù. *Custume do reino.* |  |
-| `c1-l029` | Cocuga. i. Cuquereǒ. *Renda, ou terras* |  |
+| `c1-l029` | Cocuga. i. Cuguereǒ. *Renda, ou terras* |  |
 | `c1-l030` | &emsp;*que antiguamente tinhão os Cugues. ¶ Itẽ,* |  |
 | `c1-l031` | &emsp;Cocugai. Xococuno fuchù. *Cidade prin* |  |
 | `c1-l032` | &emsp;*cipal de todo reino.* |  |
 | `c1-l033` | Cocuguen. Toqi, caguiri. *Hora, & ter-* |  |
-| `c1-l034` | &emsp;*mino, ou tempo determinado.* |  |
+| `c1-l034` | &emsp;*mino, ou tempo determinado,* |  |
 | `c1-l035` | Cocugun. Cuni, côri. *Reino, & parte,* |  |
 | `c1-l036` | &emsp;*ou comarca do reino.* |  |
 | `c1-l037` | Cocugiô. i. Yeri qizamu. *Eſculpir, ou abrir* |  |
 | `c1-l038` | &emsp;*em metal, pao, &c.* |  |
-| `c1-l039` | Cocu-i. Cunino cuſuxi. i. Tai-i. *Fiſico* |  |
+| `c1-l039` | Cocu-i. Cunino cuſuxi. i. Tai i. *Fiſico* |  |
 | `c1-l040` | &emsp;*mòr do Rei.* |  |
 | `c1-l041` | Cocu-i. *Sinal que ſe imprime em algum metal,* |  |
 | `c1-l042` | &emsp;*pao, &c. ¶* Cocu-i,uo vtçu. *Impri-* |  |
@@ -82,7 +82,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l002` | &emsp;*ſinal feito com tinta vermelha.* |  |
 | `c2-l003` | Cocumin. Cunino tami. *Pouo, ou gente do* |  |
 | `c2-l004` | &emsp;*reino.* |  |
-| `c2-l005` | Cocumo. *Melius,* Cocubo. Cunino fa- |  |
+| `c2-l005` | Cocumo. *Melius.* Cocubo. Cunino fa- |  |
 | `c2-l006` | &emsp;ua. *Mãy del rei.* |  |
 | `c2-l007` | Cocumu. Cuniyorino xomu. *Rendimẽto,* |  |
 | `c2-l008` | &emsp;*ou renda que ſe paga de todo reino.* |  |
@@ -107,7 +107,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l027` | &emsp;*nador* |  |
 | `c2-l028` | Cocuxi, ſuru, ita. *Contrariarem entre ſi du-* |  |
 | `c2-l029` | &emsp;*as couſas naturalmente, como quẽte, & frio.* |  |
-| `c2-l030` | &emsp;*Vt,* Cannet cocuſuru. *Aquentura, & fri* |  |
+| `c2-l030` | &emsp;*Vt.* Cannet cocuſuru. *Aquentura, & fri* |  |
 | `c2-l031` | &emsp;*aldade ſão contrarios, ou repugnão.* |  |
 | `c2-l032` | Cocuxiqi. Curoi iro. *Cor preta.* |  |
 | `c2-l033` | Cocuxit. Curoi vruxi. *Verniz preto mui-* |  |

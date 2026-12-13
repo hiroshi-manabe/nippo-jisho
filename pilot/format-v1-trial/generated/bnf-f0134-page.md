@@ -82,7 +82,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l008` | Cǒye. Coromogaye. *O mudar, ou trocar os* |  |
 | `c2-l009` | &emsp;*veſtidos.* |  |
 | `c2-l010` | Coye goyeni. *Adu. A uozes, ou cõ gritos* |  |
-| `c2-l011` | &emsp;*de cada hum. Vt* coyegoyeni nanorette vt- |  |
+| `c2-l011` | &emsp;*de cada hum. Vt* coyegoyeni nanotte vt- |  |
 | `c2-l012` | &emsp;te idetariqeru. Taif*. Lib. 23. Nomeandoſe* |  |
 | `c2-l013` | &emsp;*cada hum em alta voz ſahia ferindo, ou dando* |  |
 | `c2-l014` | &emsp;*nos inimigos.* |  |
@@ -124,4 +124,4 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `cw-l001` | **Cozu** |  |
+| `cw-l001` | **Coza-** |  |

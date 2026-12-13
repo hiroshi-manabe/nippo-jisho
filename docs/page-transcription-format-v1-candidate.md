@@ -64,7 +64,9 @@ The allowed trial typefaces are `roman`, `italic`, and `display`. Typeface is re
 
 At six internal alphabetical openings in the current corpus, the first printed character is enlarged and extends beside the following physical line. The first run records that observable layout as `"layout": "large-initial"` with integer `"line_span": 2`; its one-character `text` remains part of the owning line. This annotation does not assert an entry boundary or move any text. The review crop for the owning line includes the complete glyph and may therefore overlap substantially with the next line.
 
-Text is NFC-normalized Unicode. Long `ſ`, printed diacritics, capitalization, word separation, materially anomalous spacing, punctuation, and visible line-end division marks are preserved. Exact variable compositor spacing is not measured; the scan remains the geometric record. Page furniture is retained in its own physical zone. A catchword's relationship to another page is not asserted at Level 1.
+Text is NFC-normalized Unicode. Long `ſ`, printed diacritics, capitalization, word separation, punctuation, and visible line-end division marks are preserved. Page furniture is retained in its own physical zone. A catchword's relationship to another page is not asserted at Level 1.
+
+**Word separation is in scope; the width of a typographical gap is not.** Retain clear word joins and divisions, even when unusual (e.g. `comprecato` at f29/c1-l028). Around punctuation, use conventional spacing when the evidence is ambiguous: normally no space before a comma or full stop and one after it between words. Preserve unmistakable exceptions. A narrow gap in `iyagaru. Dando` (f38/c2b-l026), or a little daylight before a comma, is not by itself evidence for changing the text. The scan records the exact spacing. Do not normalize existing pages retrospectively or propose corrections solely for marginal typographical gaps.
 
 ## Uncertainty
 

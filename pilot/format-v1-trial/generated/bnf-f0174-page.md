@@ -43,7 +43,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l027` | Faruco. *Bichos de ſeda da prima vera.* |  |
 | `c1-l028` | Farugo. *Filho nacido de cão, ou animal ſeme-* |  |
 | `c1-l029` | &emsp;*lhante na prima vera.* |  |
-| `c1-l030` | Farugoma. *Cauallo que na prima vera brinca,* |  |
+| `c1-l030` | Farugoma. *Cauallo que na prima vera brinca.* |  |
 | `c1-l031` | &emsp;*ou anda com o cio.* |  |
 | `c1-l032` | Faruſame. *Chuua da prima vera.* |  |
 | `c1-l033` | Faſami. *Tiſouras, ou troquez, &c.* |  |

@@ -27,7 +27,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l011` | &emsp;*Vt,* Iccagiô, nicagiô. *Hum capitulo, do* |  |
 | `c1-l012` | &emsp;*us, &c. ¶* Cagiôgaqi. *Capitulos, ou* |  |
 | `c1-l013` | &emsp;*apontamentos eſcritos.* |  |
-| `c1-l014` | Cagitoco. *Hum pao em que vai encaixado o* |  |
+| `c1-l014` | Cagitoco. *Hum pao em que vai encaxado o* |  |
 | `c1-l015` | &emsp;*leme dos nauios de Iapão, Iucos, Somas*, *&c.* |  |
 | `c1-l016` | Cagiya. *Caſa de ferreiro.* |  |
 | `c1-l017` | Cagizzuca. *Cana do leme.* |  |
@@ -58,7 +58,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l042` | &emsp;uo faiu. *Estender toldo, &c.* |  |
 | `c1-l043` | Cai, l, caiyǔ. *Canjo f ita de arroz.* |  |
 | `c1-l044` | Cai. *Proueito, ou remedio. Vt,* Iqite cai |  |
-| `c1-l045` | &emsp;mo rai. *Ainda q̃ viua q̃ a proueita? ¶* Mǒ- |  |
+| `c1-l045` | &emsp;mo nai. *Ainda q̃ viua q̃ a proueita? ¶* Mǒ- |  |
 | `c1-l046` | &emsp;xita caiga nai. *Por mais que lho tenha* |  |
 | `c1-l047` | &emsp;*dito não ha remedio.* |  |
 
@@ -81,7 +81,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l007` | &emsp;*¶ Item, Permet. Nas demandas, ou bri-* |  |
 | `c2-l008` | &emsp;*gas por ſe de hũa banda, & ajudar ao que* |  |
 | `c2-l009` | &emsp;*vai enfraquecendo, ou rendendoſe pera que* |  |
-| `c2-l010` | &emsp;*tenha mão, ou não perda, &c. ¶* Sa- |  |
+| `c2-l010` | &emsp;*tenha mão, ou não perdoe, &c. ¶* Sa- |  |
 | `c2-l011` | &emsp;qeuocǒ. *Por pontalete, ou eſpeque pera* |  |
 | `c2-l012` | &emsp;*ſoſtentar algũa couſa. ¶* Cuſabiuocǒ. |  |
 | `c2-l013` | &emsp;*Meter cunha.* |  |
@@ -99,8 +99,8 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l025` | Caica. Curainomoto. *Iunto, ou perto dos* |  |
 | `c2-l026` | &emsp;*que ſobem a dignidades, & graos.* |  |
 | `c2-l027` | Caicanaguri, u, utta. *Arepellar, ou arran-* |  |
-| `c2-l028` | &emsp;*car con o cabellos, eruas, linhas, fios, &c.* |  |
-| `c2-l029` | Caicayexi, ſu, eita. T*ornar a comprar o* |  |
+| `c2-l028` | &emsp;*car como cabellos, eruas, linhas, fios, &c.* |  |
+| `c2-l029` | Caicayexi, ſu, eita. T*ornar a comprar o-* |  |
 | `c2-l030` | &emsp;*uendido.* |  |
 | `c2-l031` | Caicatarai, ǒ, ǒta. *Vide* catarai, *ǒ.* |  |
 | `c2-l032` | Caichô. Vxiuo. *Agua do mar.* |  |
@@ -119,4 +119,9 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l045` | &emsp;*liquor.* |  |
 | `c2-l046` | Caicuri, u, utta. *Enrolar, ou emuoluer, &* |  |
 | `c2-l047` | &emsp;*dar volta a algũa couſa. ¶* Tazzuna- |  |
-| `c2-l048` | &emsp;uo |  |
+
+## Catchword
+
+| Physical line | Main position | Far right |
+| --- | --- | --- |
+| `c2-l048` |  | uo |

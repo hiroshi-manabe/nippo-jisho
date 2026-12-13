@@ -22,7 +22,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l006` | &emsp;*za, ou pelo de papel, &c.* |  |
 | `c1-l007` | Bǒbǒtaru tei. *Modo de muita eſpeßura, ou* |  |
 | `c1-l008` | &emsp;*viço das eruas, ou de estar algum lugar in-* |  |
-| `c1-l009` | &emsp;*culto, & baſto com eruas, &c. ¶* Bǒbǒ |  |
+| `c1-l009` | &emsp;*culto, & baſto com eruas, &. ¶* Bǒbǒ |  |
 | `c1-l010` | &emsp;taru caixǒ. *Mar largo, & comprido.* |  |
 | `c1-l011` | Bǒbǒto. *Adu. Modo de ſoar vento, ou* |  |
 | `c1-l012` | &emsp;*dezunirem as orelhas.* |  |
@@ -54,7 +54,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l038` | &emsp;*tem filho.* |  |
 | `c1-l039` | Bǒcocu. Forobitaru cuni. *Reino deſtrui-* |  |
 | `c1-l040` | &emsp;*do, & aſolado.* |  |
-| `c1-l041` | Bǒcen. *Almas perdidas que paßarão ja deſta* |  |
+| `c1-l041` | Bǒcon. *Almas perdidas que paßarão ja deſta* |  |
 | `c1-l042` | &emsp;*vida.* |  |
 | `c1-l043` | Bocu. *Pao toſco, em que eſtão pegadas algũas* |  |
 | `c1-l044` | &emsp;*aruorezinhas, ou eruas à maneira de ilheozi* |  |
@@ -88,7 +88,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l008` | &emsp;*da vacas.* |  |
 | `c2-l009` | Bocudô. Yatçuco varambe. *Moço de ſer-* |  |
 | `c2-l010` | &emsp;*uiço.* |  |
-| `c2-l011` | Bocufit. Qino fude. *Pincel, ou pena de* |  |
+| `c2-l011` | Bocufit. Qino fude. *Pinçel, ou pena de* |  |
 | `c2-l012` | &emsp;*Iapão pera pintar toda de pao. ¶ Item, Tin-* |  |
 | `c2-l013` | &emsp;*ta, & pena.* |  |
 | `c2-l014` | Bocuguiǔ. i. Maqino vxi. *Vacas que ſe* |  |
@@ -100,8 +100,8 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l020` | Bocujǒ. *Dar o* ſacazzuqi *a peßoa mais al-* |  |
 | `c2-l021` | &emsp;*ta. ¶* Bocujǒ itaſu, l, mǒſu. *Man-* |  |
 | `c2-l022` | &emsp;*dir, ou dar o* ſacazzuqi *a alguem. Falando* |  |
-| `c2-l023` | &emsp;*com reſpeito da peßoa.* |  |
-| `c2-l024` | Bocujũ. i. Guenindomo. *Criados, & ſeruos.* |  |
+| `c2-l023` | &emsp;*com reſpeito da poßoa.* |  |
+| `c2-l024` | Bocujǔ. i. Guenindomo. *Criados, & ſeruos.* |  |
 | `c2-l025` | Bocujǔ. Sumino xiru, l, ſuritaru ſumi. T*ĩta mo* |  |
 | `c2-l026` | &emsp;*ida liquida, como a que esta nos tinteiros de* |  |
 | `c2-l027` | &emsp;*Iapão, ou China.* |  |
@@ -109,7 +109,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l029` | Bocuteqi. Vxicaino fuye. *Frauta de pastor.* |  |
 | `c2-l030` | Bocutǒ. Qigatana. *Eſpada de pao pera* |  |
 | `c2-l031` | &emsp;*eſgrimir.* |  |
-| `c2-l032` | Bocuxeqi. Qi ixi. *Pao, & pedra.* |  |
+| `c2-l032` | Bocuxeqi. Qi jxi. *Pao, & pedra.* |  |
 | `c2-l033` | Bocuxeqi. Sumino ato. l. *Letra que algum* |  |
 | `c2-l034` | &emsp;*antiguo deixou eſcrita.* |  |
 | `c2-l035` | Bocuxô. Toboxiqu ſucunaxi. *Couſa pou-* |  |

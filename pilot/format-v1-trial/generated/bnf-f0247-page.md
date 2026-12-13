@@ -119,16 +119,16 @@ Lexical cross-check: the supplied subset of Entry Words Data of Nippojisho, NINJ
 | `c2-l043` | &emsp;*nobre. ¶* Goxo chǒdai tçucamatçuri |  |
 | `c2-l044` | &emsp;ſoro. *Receber carta do ſenhor da Tenca,* |  |
 | `c2-l045` | &emsp;*ou de outra peßoa nobre. S.* |  |
-| `c2-l046` | Goxǒ. Nochino vmare. *Vida ſu tura, ou* |  |
+| `c2-l046` | Goxǒ. Nochino vmare. *Vida fu tura, ou* |  |
 | `c2-l047` | &emsp;*outro mundo. ¶ Item, Saluaçao. Vt,* |  |
 
 ## Printed gathering signature
 
-The second letter has a closed b-shaped bowl in this impression; H b 2 is retained rather than normalized to a conjectural H h 2.
+The second letter looks nearly closed, but its return stroke and the corresponding signatures on f245 and f249 support H h 2.
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `u2b-l001` | **H b 2** |  |
+| `u2b-l001` | **H h 2** |  |
 
 ## Column 2 catchword
 

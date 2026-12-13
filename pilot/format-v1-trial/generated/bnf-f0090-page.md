@@ -41,7 +41,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l025` | &emsp;*xou eſcrito hũs verſos.* |  |
 | `c1-l026` | Caqitori, u, otta. *Acabar de eſcreuer.* |  |
 | `c1-l027` | Caqitotonoye, uru, eta. *Acabar de eſcre-* |  |
-| `c1-l028` | &emsp;*uer alguã couſa.* |  |
+| `c1-l028` | &emsp;*uer algũa couſa.* |  |
 | `c1-l029` | Caqiutçuxi, ſu, uita. T*rasladar. ¶ Itẽ,* |  |
 | `c1-l030` | &emsp;*Debuxar, ou tirar hũa couſa por outra.* |  |
 | `c1-l031` | Caqiuoi, ô, ôta. *Leuar às coſtas.* |  |
@@ -101,7 +101,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l027` | &emsp;*¶ Itẽ, Permet.* Carabita furumai. *Cõuite* |  |
 | `c2-l028` | &emsp;*de pouco comer, & fauſto.* |  |
 | `c2-l029` | Carabune. *Melius.* Carafune. *Embar-* |  |
-| `c2-l030` | &emsp;*cação vazia. ¶* Caraiye. *Caſa vazia,* |  |
+| `c2-l030` | &emsp;*cação vazia. ¶* Caraiye. *Caſa vazia* |  |
 | `c2-l031` | &emsp;*ſem fato.* |  |
 | `c2-l032` | Caracai, ǒ, ǒta. *Porfiar, ou contender.* |  |
 | `c2-l033` | Caracai. *Contenda, ou porfia.* |  |

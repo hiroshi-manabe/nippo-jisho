@@ -19,7 +19,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l003` | Cocorogaqe, uru, eta. *Ter cuidado, & di-* |  |
 | `c1-l004` | &emsp;*ligencia.* |  |
 | `c1-l005` | Cocorogauari. *Traição, ou deslealdade.* |  |
-| `c1-l006` | Cocorogocoro. *Diuersos pareçeres. ¶* Co |  |
+| `c1-l006` | Cocorogocoro. *Diuerſos pareçeres. ¶* Co |  |
 | `c1-l007` | &emsp;corogoroni ſuru. *Fazer cada hum à ſua* |  |
 | `c1-l008` | &emsp;*vontade, ou a ſeu modo.* |  |
 | `c1-l009` | Cocoroguruxij. *Estar com pena, ou aflição.* |  |
@@ -33,7 +33,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l017` | Cocoromoto. *Peito, ou boca do eſtamago.* |  |
 | `c1-l018` | Cocoromotonai. *Estar ſuſpenſo, ou duuidoſo,* |  |
 | `c1-l019` | &emsp;*& com arreceo dalgum ruim ſucceßo, &c.* |  |
-| `c1-l020` | Cocoromotonaſa. *Perplexidade, & duuida.* |  |
+| `c1-l020` | Cocoromotonaſa, *Perplexidade, & duuida.* |  |
 | `c1-l021` | Cocoromotonǒ. *Adu. Perplexa, ou duuido-* |  |
 | `c1-l022` | &emsp;*ſamente. ¶* Cocoromotonǒ zonzuru. |  |
 | `c1-l023` | &emsp;*Estar ſolicito, & cuidadoſo como ſobre a ſau-* |  |
@@ -46,7 +46,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l030` | &emsp;*ſolicito.* |  |
 | `c1-l031` | Cocoronicui. *Estar duuidoſo, & com concei-* |  |
 | `c1-l032` | &emsp;*to bom dalguem ſobre algũa couſa, &c.* |  |
-| `c1-l033` | &emsp;¶ Fitouo cocoronicù vomǒ. T*er con-* |  |
+| `c1-l033` | &emsp;¶ Fitouo cocoronicù vomô. T*er con-* |  |
 | `c1-l034` | &emsp;*ceito dalguem, ou ſoſpeitar delle algũa couſa* |  |
 | `c1-l035` | &emsp;*boa, ou que terà ſaber, ou fazenda, &c.* |  |
 | `c1-l036` | &emsp;*mais do que mostra.* |  |
@@ -76,7 +76,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l001` | Cocoroyasù. ¶ Cocoroyaſù vomô. |  |
 | `c2-l002` | &emsp;*Eſtar deſcanſado, & confiado, &c.* |  |
 | `c2-l003` | &emsp;Cocoroyaſuſa. |  |
-| `c2-l004` | Cocoroye, uru, eta. *Entender, ou perce-* |  |
+| `c2-l004` | Cocoroye, uru. eta. *Entender, ou perce-* |  |
 | `c2-l005` | &emsp;*ber, & conſentir no que ſe lhe diz, no animo,* |  |
 | `c2-l006` | &emsp;*& vontade.* |  |
 | `c2-l007` | Cocoroye. *O aduirtir, ou entender.* |  |
@@ -105,7 +105,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l030` | &emsp;*mentos ſobre algũa couſa.* |  |
 | `c2-l031` | Cocorozzucuxini. *Adu. Com afflição, &* |  |
 | `c2-l032` | &emsp;*cuidado. ¶* Cocorozzucuxini monouo ſu- |  |
-| `c2-l033` | &emsp;ru, l, vomó. *Fazer algũa couſa com grã-* |  |
+| `c2-l033` | &emsp;ru, l, vomô. *Fazer algũa couſa com grã-* |  |
 | `c2-l034` | &emsp;*de cuidado, & anſia, amar, ou cuidar nella* |  |
 | `c2-l035` | &emsp;*com afflição, &c.* |  |
 | `c2-l036` | Cocorozzuqi, u, ita. *Tomar animo, &* |  |
@@ -117,7 +117,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l042` | Cǒcot. *Hum oſſo junto do pulſo que està ma-* |  |
 | `c2-l043` | &emsp;*is eminente.* |  |
 | `c2-l044` | Cocu. Come. *Arroz.* |  |
-| `c2-l045` | Cǒcu. Yoi cu. *Boa ſentença.* |  |
+| `c2-l045` | Cǒcu Yoi cu. *Boa ſentença.* |  |
 | `c2-l046` | Cocǔ. Munaxij ſora. *Ar.* |  |
 | `c2-l047` | Cucubiacu. Curoxi, xiroxi. *Preto, & brãco.* |  |
 
@@ -125,4 +125,4 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `cw-l001` | **Cocu.** |  |
+| `cw-l001` | **¶ Cocu.** |  |

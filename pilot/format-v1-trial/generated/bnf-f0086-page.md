@@ -33,10 +33,10 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l017` | &emsp;uo caquru. *¶* Michiuo caquru. *An-* |  |
 | `c1-l018` | &emsp;*dar caminho. ¶* No yamauo caquru. *Cor* |  |
 | `c1-l019` | &emsp;*rer, ou andar por montes, & campos. ¶* Ni |  |
-| `c1-l020` | &emsp;dono caqeni couo vtareta. *Nos dous en* |  |
+| `c1-l020` | &emsp;dono caqeni couo vtaxeta. *Nos dous en* |  |
 | `c1-l021` | &emsp;*contros lhe matarão os filhos. ¶* Vanauo |  |
 | `c1-l022` | &emsp;caquru. *Armar laço, ratoeira, &c.* |  |
-| `c1-l023` | &emsp;Ica nadoni cãnauo caquru. *Açepilhar taboa* |  |
+| `c1-l023` | &emsp;Ita nadoni cãnauo caquru. *Açepilhar taboa* |  |
 | `c1-l024` | &emsp;*&c. ¶* Yumini tçuruuo caquru. *Por a* |  |
 | `c1-l025` | &emsp;*corda no arco. ¶* Faxiuo caquru. *Fazer põ* |  |
 | `c1-l026` | &emsp;*te, ou por eſcada pera ſubir. ¶* Fuxinuo |  |
@@ -78,7 +78,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l004` | &emsp;Caqe axini natte yuqu. Fei*. Lib. 4.* |  |
 | `c2-l005` | &emsp;*Hia correndo a redea ſolta.* |  |
 | `c2-l006` | Caqeba. *Carreira de caualos.* |  |
-| `c2-l007` | Caqeban. *Meza alia de Iapão.* |  |
+| `c2-l007` | Caqeban. *Meza alta de Iapão.* |  |
 | `c2-l008` | Caqeberi. *Quebras de pezo na prata, &c.* |  |
 | `c2-l009` | Caqechigaye, uru, eta. *Meterſe a gente de* |  |
 | `c2-l010` | &emsp;*caualo hũa polla outra.* |  |

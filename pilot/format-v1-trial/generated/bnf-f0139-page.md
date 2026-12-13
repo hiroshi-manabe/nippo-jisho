@@ -53,10 +53,10 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l037` | &emsp;*ir laurando o botão do fogo, ou outra queima-* |  |
 | `c1-l038` | &emsp;*dura, & eſtendendoſe. i.* Iboi, ô, ôta. |  |
 | `c1-l039` | Cui canaximi, u, ùda. *Arrependerſe com* |  |
-| `c1-l040` | &emsp;*grãde triſteza. Vt,* Macaxino tçumiuo |  |
-| `c1-l041` | &emsp;cui canaximina qeru namida. *Lagrimas* |  |
+| `c1-l040` | &emsp;*grãde triſteza. Vt,* Mucaxino tçumiuo |  |
+| `c1-l041` | &emsp;cui canaximi qeru namida. *Lagrimas* |  |
 | `c1-l042` | &emsp;*de ſe arrepẽder, ou doer dos peccados ãtigos.* |  |
-| `c1-l043` | Cui cayeri, u, eita. i. Famicayeru. T*or-* |  |
+| `c1-l043` | Cui cayeri, u, etta. i. Famicayeru. T*or-* |  |
 | `c1-l044` | &emsp;*narem os porcos montezes abuſcar o paſto que* |  |
 | `c1-l045` | &emsp;*lhe tinhão poſto por negaça.* |  |
 | `c1-l046` | Cui cayexi, ſu, eita. *O renouaremſe os den-* |  |
@@ -91,7 +91,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l011` | Cuichigaye. i. Xocuchigaye. *O comer* |  |
 | `c2-l012` | &emsp;*por deſaſtre algũa couſa nociua, ou peçonhẽta.* |  |
 | `c2-l013` | Cui coroxi, ſu, oita. *Matar às dentadas.* |  |
-| `c2-l014` | Cuicui. *Adu. Vt,* Cuicuiro vomô. *Cui-* |  |
+| `c2-l014` | Cuicui. *Adu. Vt,* Cuicuito vomô. *Cui-* |  |
 | `c2-l015` | &emsp;*dar, ou trazer no penſamento algũa couſa* |  |
 | `c2-l016` | &emsp;*ſem ſe eſquecer, ou ſem deſcanſar.* |  |
 | `c2-l017` | Cui iri, ru, itta. *X. Morder, ou meter os* |  |

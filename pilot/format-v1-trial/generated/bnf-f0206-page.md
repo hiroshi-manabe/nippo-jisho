@@ -60,7 +60,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l044` | Fodaſare, uru, eta. *Eſtar amarrado, ou pre* |  |
 | `c1-l045` | &emsp;*ſo. ¶* Miǒrini fodaſaruru. *Eſtar preſo* |  |
 | `c1-l046` | &emsp;*de honra, & cubiça.* |  |
-| `c1-l047` | Fodaxi. Axigutçu. *Guilhão, ou braga de* |  |
+| `c1-l047` | Fodaxi. Axigutçu. *Grilhão, ou braga de* |  |
 
 ## Column 2 running header
 

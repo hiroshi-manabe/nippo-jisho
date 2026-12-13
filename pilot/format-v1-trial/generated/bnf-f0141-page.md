@@ -51,7 +51,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l035` | Cumono fadate. *Remates, ou varias feiço-* |  |
 | `c1-l036` | &emsp;*ẽs que fazem as nuuẽs.* |  |
 | `c1-l037` | Cumono fedate. *Interpoſição dalgũa nuuem.* |  |
-| `c1-l038` | Cumono-i. *Tea daranha.* |  |
+| `c1-l038` | Cumono-i. *Tea daranha,* |  |
 | `c1-l039` | Cumono vye. *Paços do Rei de Iapão.* |  |
 | `c1-l040` | Cumono vyebito. *Os grãdes da corte do Rei.* |  |
 | `c1-l041` | &emsp;i. Cugues. |  |
@@ -60,7 +60,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l044` | &emsp;*uoar algũa couſa como o eſpelho, &c.* |  |
 | `c1-l045` | Cumoraxi, ſu. *Idem.* |  |
 | `c1-l046` | Cumori, u, otta. *Eſtar enneuoado, ou tol-* |  |
-| `c1-l047` | &emsp;*dado o ar, tẽpo &c. ¶* Tçuqiga cumotta. |  |
+| `c1-l047` | &emsp;*dado o ar, tẽpo &c. ¶* Tçuqiga cumoru. |  |
 
 ## Column 2 running header
 
@@ -102,7 +102,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l022` | &emsp;*rencia. S.* |  |
 | `c2-l023` | Cunebu. *Certa laya de laranjas doçes.* |  |
 | `c2-l024` | Cunguiô. Qimino xiuaza. *Obras feitas* |  |
-| `c2-l025` | &emsp;*pollo ſenhor. Vt,* Cunguiǒ fibini facan na |  |
+| `c2-l025` | &emsp;*pollo ſenhor. Vt,* Cunguiǒ fibini ſacan na |  |
 | `c2-l026` | &emsp;ri. *As obras, ou feitos do ſenhor cada dia* |  |
 | `c2-l027` | &emsp;*vão milhorando, & proſperando. S.* |  |
 | `c2-l028` | Cuni. *Reino. ¶* Cuniuo tairaguru. *Deſ* |  |

@@ -132,7 +132,7 @@ Lexical review aid: Entry Words Data of Nippojisho, NINJAL, Hideyuki Ohshima and
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `sig-l001` | **H b** |  |
+| `sig-l001` | **H h** |  |
 
 ## Printed catchword
 

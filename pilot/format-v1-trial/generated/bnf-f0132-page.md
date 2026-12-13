@@ -19,7 +19,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l003` | Couaqi. *De baixo do braço, ou ilharga.* |  |
 | `c1-l004` | Couaracana. *Couſa dura, ou cruel.* |  |
 | `c1-l005` | &emsp;Couaracani. *Adu.* |  |
-| `c1-l006` | Couaracaxi, ſu, aita. *Fazer dura algũa cou-* |  |
+| `c1-l006` | Couaracaxi, ſu, aita. *Fazer dura algũa cou* |  |
 | `c1-l007` | &emsp;*ſa. ¶ Item, Algũa vez permet. Fazer* |  |
 | `c1-l008` | &emsp;*algũa couſa difficultoſa, & de má feição, como* |  |
 | `c1-l009` | &emsp;*demanda, &c.* |  |
@@ -35,7 +35,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l019` | Coude. *Braço deſdo cotouelo atè o colo da mão.* |  |
 | `c1-l020` | Covji. *Bezerro.* |  |
 | `c1-l021` | Cǒun. *Grande victoria, ou boa fortuna.* |  |
-| `c1-l022` | Cǒun. Tagayexi, tçuſaguiru. *O cultiuar cã-* |  |
+| `c1-l022` | Cǒun. Tagayexi, cuſaguiru. *O cultiuar cã-* |  |
 | `c1-l023` | &emsp;*pos, & varzeas, & ſegar.* |  |
 | `c1-l024` | Cǒuocu. Tacai ya. *Caſa alta.* |  |
 | `c1-l025` | Cǒuocu. Quenague, vocubôna coto. *For-* |  |
@@ -54,10 +54,10 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l038` | Couori. *Hũa parte de Reino como comarca.* |  |
 | `c1-l039` | Couori. *Caramelo.* |  |
 | `c1-l040` | Couori, ru, otta. *Congelarſe, ou fazerſe du-* |  |
-| `c1-l041` | &emsp;*ro. ¶* Te, axiga couoriru. *Ter os pès,* |  |
+| `c1-l041` | &emsp;*ro. ¶* Te, axiga couoru. *Ter os pès,* |  |
 | `c1-l042` | &emsp;*& mãos enregeladas com frio. ¶ Permet.* |  |
-| `c1-l043` | &emsp;Zaxiuiga couotta. *Ficarão frios, & atoni-* |  |
-| `c1-l044` | &emsp;*tos os do* Zaxiu. |  |
+| `c1-l043` | &emsp;Zaxiqiga couotta. *Ficarão frios, & atoni-* |  |
+| `c1-l044` | &emsp;*tos os do* Zaxiqi. |  |
 | `c1-l045` | Couorimizzu. *Agoa que eſtà de baixo do* |  |
 | `c1-l046` | &emsp;*caramelo.* |  |
 | `c1-l047` | Couorizatǒ. *Açuquere candil.* |  |
@@ -114,7 +114,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l040` | Cǒxi, ſuru, ita. *Chamarſe, ou nomearſe al-* |  |
 | `c2-l041` | &emsp;*gũa couſa. S.* |  |
 | `c2-l042` | Côxi. Qimi, vatacuxi. *Senhor, & eu. Vt,* |  |
-| `c2-l043` | &emsp;Côxi ſima naqini yotte. *Por eu não ter tẽ* |  |
+| `c2-l043` | &emsp;Côxi fima naqini yotte. *Por eu não ter tẽ* |  |
 | `c2-l044` | &emsp;*po com as ocupações, & ſeruiço de meu ſenhor,* |  |
 | `c2-l045` | &emsp;*& de minha peßoa.* |  |
 | `c2-l046` | Coxi. Inixiyeno xi. *Mestre antiguo.* |  |

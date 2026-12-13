@@ -28,22 +28,22 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l012` | &emsp;*ceßo da gerra, ou de outra couſa. ¶* Chùxin |  |
 | `c1-l013` | &emsp;uo mǒſu, l, ſuru. *Dar eſtas nouas, ou fazè* |  |
 | `c1-l014` | &emsp;*las a ſaber.* |  |
-| `c1-l015` | Chùxin. Tadaxijxinca. *Criado de grandes ſer-* |  |
+| `c1-l015` | Chùxin. tadaxijxinca. *Criado de grandes ſer-* |  |
 | `c1-l016` | &emsp;*uiços.* |  |
-| `c1-l017` | Chùxǒ. *Premio dos ſeruiços.* |  |
+| `c1-l017` | Chùxǒ. *Premio dos ſeruiços* |  |
 | `c1-l018` | Chùxocun. *Pena deſcreuer.* |  |
 | `c1-l019` | Chûxu. *Vinho queſe dà na meza.* |  |
-| `c1-l020` | Chùxù. l, chùjù. *Meo do outono, ou,* |  |
-| `c1-l021` | &emsp;*oitaua lũa. vt,* chùxù tenqi fogaraca |  |
+| `c1-l020` | Chùxù, l, chùjù *Meo do outono, ou,* |  |
+| `c1-l021` | &emsp;*oitaua lũa vt,* chùxù tenqi fogaraca |  |
 | `c1-l022` | &emsp;nari. *A lùa do meo do outono he muito clara.* |  |
 | `c1-l023` | Chùxun, l, Chùjun. Niguatno tçuqino coto. |  |
 | `c1-l024` | &emsp;*Segundo mez, ou lũa, ou meo da prima* |  |
 | `c1-l025` | &emsp;*Vera.* |  |
 | `c1-l026` | Chùya. firu, yoru. *De dia, & de noite.* |  |
-| `c1-l027` | Chùyǒ. *Segunda lũa, ou mez.* |  |
+| `c1-l027` | Chùyǒ. *Segunda lũa, ou mez* |  |
 | `c1-l028` | Chùyô. *Meyo, ou mediocridade nas couſas.* |  |
 | `c1-l029` | &emsp;*Vt,* Banji chùyôuo mamore. *Em tudo* |  |
-| `c1-l030` | &emsp;*guardar o meo, ou em tudo ſede temperado.* |  |
+| `c1-l030` | &emsp;*guardai o meo, ou em tudo ſede temperado.* |  |
 | `c1-l031` | &emsp;¶ I*tem, Nome de hum liuro da china que* |  |
 | `c1-l032` | &emsp;*trata deſta temperança, & mediocridade.* |  |
 | `c1-l033` | Chùzon. Fotoqe *que esta no meyo, i. en-* |  |
@@ -59,7 +59,7 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `c1-l035` | Cǒ. *Obediencia de filho pera opay, ou mãy.* |  |
+| `c1-l035` | Cǒ. *Obediencia de filho pera opay, ou mãy* |  |
 | `c1-l036` | &emsp;*Vt,* Qimini chùfucacu, bumoni cǒ |  |
 | `c1-l037` | &emsp;aru fito. *Homem de ſeruiços pera com o* |  |
 | `c1-l038` | &emsp;*ſenhor, & obediente aos pais.* |  |
@@ -68,8 +68,8 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l041` | &emsp;*Eſtar habituado, ou exercitado. ¶* Ien, l, |  |
 | `c1-l042` | &emsp;gacumonno cô uo tçumu. *Ter acquiri* |  |
 | `c1-l043` | &emsp;*do grande habito de virtude, ou das letras.* |  |
-| `c1-l044` | &emsp;¶ *item, cõ ſeruiços grandes que* |  |
-| `c1-l045` | &emsp;*ſe fazem a algum ſenhor. ¶* Cô aru fito. |  |
+| `c1-l044` | &emsp;¶ *item, cô ſeruiços grandes que* |  |
+| `c1-l045` | &emsp;*ſe fazem a algum ſenhor. ¶* Cô *aru* fito |  |
 
 ## Column 2 running header
 
@@ -96,7 +96,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l007` | &emsp;*aguila pera cheirar, ou perfumar. ¶* Cǒ |  |
 | `c2-l008` | &emsp;uo tomuru. *Perfumarſe, ou aos veſtidos* |  |
 | `c2-l009` | &emsp;*com aguila. ¶* Cǒuo qiqu. *Cheirar al* |  |
-| `c2-l010` | &emsp;*gũa aguila, ou calamſa no perfumador, &* |  |
+| `c2-l010` | &emsp;*gũa aguila, ou calamba no perfumador, &* |  |
 | `c2-l011` | &emsp;*ver, ou julgar a qualidade de cheiro.* |  |
 | `c2-l012` | Cǒacu. Yoxi, axi. *Couſa boa, ou apeticiuel,* |  |
 | `c2-l013` | &emsp;*& ruim, ou que não he apeticiuel.* |  |
@@ -126,7 +126,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l037` | Coban. Fiuo tçugǒ Ienqeno mexiuo ſuru fi |  |
 | `c2-l038` | &emsp;taqi. *Homem de ſeruiço que nas Teras dos* |  |
 | `c2-l039` | &emsp;*Ienxùs ſerue de cozinheiro.* |  |
-| `c2-l040` | Cobari. *Traue pequena, ou tirante que atra* |  |
+| `c2-l040` | Cobari. *Traue pequena, cu tirante que atra* |  |
 | `c2-l041` | &emsp;*ueſa no edificio, ou madeiramento.* |  |
 | `c2-l042` | Cǒbari. *Pao, ou bambu, &c. que ſe mete an* |  |
 | `c2-l043` | &emsp;*tre algũa couſa que ſe poema enxugar pera q̃* |  |
@@ -145,4 +145,4 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `cw-l001` | **ent-** |  |
+| `cw-l001` | **entr-** |  |

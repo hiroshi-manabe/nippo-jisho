@@ -59,7 +59,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l043` | &emsp;*me aproueita? ¶* Yǒ arigauona tei. *Mo* |  |
 | `c1-l044` | &emsp;*do, ou geito no rosto de quem traz algũa couſa* |  |
 | `c1-l045` | &emsp;*no penſamento.* |  |
-| `c1-l046` | Arino mama, l, arino mamani. *Adu. Pon-* |  |
+| `c1-l046` | Arino mama, l, arino mamani. *Adu. Pon* |  |
 | `c1-l047` | &emsp;*tualmente, ſem tirar nem por, ou aßi como* |  |
 | `c1-l048` | &emsp;*paſſa.* |  |
 
@@ -116,11 +116,11 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2b-l003` | &emsp;*¶* Aſanouo. *Linho canemo concertado e* |  |
 | `c2b-l004` | &emsp;*feito ia como estriga. ¶* Aſano ito. *Li-* |  |
 | `c2b-l005` | &emsp;*nhas, ou fio de linho canemo.* |  |
-| `c2b-l006` | Aſaaqe. *Menhaã clara.* |  |
+| `c2b-l006` | Aſaaqe. *Manhaã clara.* |  |
 | `c2b-l007` | Aſa aſato. *Ad. Leue, & expeditamente.* |  |
 | `c2b-l008` | Aſaaraxi. *Vento de polamanhaã.* |  |
 | `c2b-l009` | Aſabataqe. *Cãpo onde ſe ſemea linho canemo.* |  |
-| `c2b-l010` | Aſabiyori. *Tẽpo de pelamanhaã bom, ou* |  |
+| `c2b-l010` | Aſabiyori. *Tempo de pelamenhaã bom, ou* |  |
 | `c2b-l011` | &emsp;*mao pera fazer alguã couſa.* |  |
 | `c2b-l012` | Aſaboraqe. P. *Manhaã clara.* |  |
 | `c2b-l013` | Aſaboſa. *Almoço.* |  |

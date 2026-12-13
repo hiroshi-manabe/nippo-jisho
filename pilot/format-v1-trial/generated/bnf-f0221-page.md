@@ -15,7 +15,7 @@ Scope: `full_dictionary_text_and_furniture`
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c1-l001` | &emsp;*ao vento he facil deſe apagar. S.* |  |
-| `c1-l002` | Fuji. Toqinarazu. *Adeshoras, ou fora de tẽ-* |  |
+| `c1-l002` | Fuji. Toqinarazu *Adeshoras, ou fora de tẽ-* |  |
 | `c1-l003` | &emsp;*po. ¶* Fujini mairu. *Vir adeshoras, ou* |  |
 | `c1-l004` | &emsp;*fora de tempo.* |  |
 | `c1-l005` | Fǔji. *Fio de papel torcido com que fechão as* |  |
@@ -98,7 +98,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l024` | &emsp;qen itaſu. *Ler carta cõ reuerẽcia. ¶* Fu- |  |
 | `c2-l025` | &emsp;miuo xitatamuru. *Eſcreuer, & concer-* |  |
 | `c2-l026` | &emsp;*tar, dobrar, & fechar a carta. ¶* Fumi- |  |
-| `c2-l027` | &emsp;uo todoquru. *Entregar a carta pera quem* |  |
+| `c2-l027` | &emsp;uo todoquru, *Entregar a carta pera quem* |  |
 | `c2-l028` | &emsp;*vai.* |  |
 | `c2-l029` | Fumi, u, unda. *Piſar. ¶* Abumiuo |  |
 | `c2-l030` | &emsp;fumu. *Eſtribarſe nos eſtribos. ¶* Nara- |  |

@@ -134,4 +134,4 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `cw-l001` | **Fubijǒ** |  |
+| `cw-l001` | **Fǔbjǒ** |  |

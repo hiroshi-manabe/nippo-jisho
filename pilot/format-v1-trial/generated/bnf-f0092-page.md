@@ -29,7 +29,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l013` | Caraxizu. *Mostarda moida com vinagre.* |  |
 | `c1-l014` | Caraxǒzocu. *Trajo, ou veſtido da China.* |  |
 | `c1-l015` | Carayezzuqi. *O eſcarrar, ou tucir ſeco ſem bo* |  |
-| `c1-l016` | &emsp;*tar nada. ¶* Carayezziqiuo ſuru. *Fa-* |  |
+| `c1-l016` | &emsp;*tar nada. ¶* Carayezzuqiuo ſuru. *Fa-* |  |
 | `c1-l017` | &emsp;*zer que eſcarra, ou quer eſcarrar ſem botar* |  |
 | `c1-l018` | &emsp;*nada.* |  |
 | `c1-l019` | Carayomogui. *Hũa certa erua.* |  |
@@ -44,7 +44,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l028` | Careba. i. Careta fa. *Folhas ſecas.* |  |
 | `c1-l029` | Carecore. *Hũa couſa, & outra, isto, &* |  |
 | `c1-l030` | &emsp;*aquillo, &c.* |  |
-| `c1-l031` | Careſate, tçuru, eta. *Secarſe de todo.* |  |
+| `c1-l031` | Carefate, tçuru, eta. *Secarſe de todo.* |  |
 | `c1-l032` | Caregareni. *Modo de ſe ir ſecando eruas, fo-* |  |
 | `c1-l033` | &emsp;*lhas, &c. ¶ Item, Permet.* Muxino ne |  |
 | `c1-l034` | &emsp;mo caregareni nari. *As vozes dos bichos* |  |
@@ -56,7 +56,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l040` | &emsp;cu. *Segundo o bom cuſtume ordinario.* |  |
 | `c1-l041` | Carei. *Linguado. No* Cami *ſe diz* Care. |  |
 | `c1-l042` | Careiy. *Arroz cozido.* |  |
-| `c1-l043` | Careô. Cuuziye reôgi ſuru. *Curar doen-* |  |
+| `c1-l043` | Careô. Cuuaye reôgi ſuru. *Curar doen-* |  |
 | `c1-l044` | &emsp;*tes, &c.* |  |
 | `c1-l045` | Careqi. *Pao ſeco.* |  |
 | `c1-l046` | Carexiuo. *Agoas mortas, ou marè em tempo* |  |
@@ -90,7 +90,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l016` | &emsp;*ra, oudeixãdo de dar algũas pãcadas do cabo no* |  |
 | `c2-l017` | &emsp;*tanger, &c.* |  |
 | `c2-l018` | Cariague, uru, eta. *Leuantar veſtido, ou* |  |
-| `c2-l019` | &emsp;*arregaçarſe. Vt,* Ixǒuo cariaguru. *B.* |  |
+| `c2-l019` | &emsp;*arregaçarſe. Vt,* Ixǒuo cariaguru. B*,* |  |
 | `c2-l020` | Cariba. *Lugar da caça.* |  |
 | `c2-l021` | Caribito. *Caçador.* |  |
 | `c2-l022` | Caribuxi. *P*. i. Carini inuru coto. *Dor* |  |
@@ -98,7 +98,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l024` | Caricoromo. *P*. i. Carini qiru. *Veſtido* |  |
 | `c2-l025` | &emsp;*que ſe veste como dempreſtado, ou por pouco* |  |
 | `c2-l026` | &emsp;*tempo.* |  |
-| `c2-l027` | Caricoto. *Mentiras, como quando hum diz* |  |
+| `c2-l027` | Caricoto. *Mentiras, Como quando hum diz* |  |
 | `c2-l028` | &emsp;*que o ſenhor, ou* Tono *manda tal couſa ſem ſer* |  |
 | `c2-l029` | &emsp;*aßi. Vt,* Caricotouo yǔ. *Dizer eſtas* |  |
 | `c2-l030` | &emsp;*mintiras.* |  |

@@ -79,8 +79,8 @@ Scope: `full_dictionary_text_and_furniture`
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c2-l001` | &emsp;taye. *Beneficio do ceo.* |  |
-| `c2-l002` | Ataye, uru, eta. *Dar. ¶* Chijocuuo atayuru. |  |
-| `c2-l003` | &emsp;*Injuriar, ou afrontar. ¶* Cuſuriuo atayuru. |  |
+| `c2-l002` | Ataye, uru, eta. *Dar. ¶* chijocuuo atayuru. |  |
+| `c2-l003` | &emsp;*Injuriar, ou afrontar. ¶* cuſuriuo atayuru. |  |
 | `c2-l004` | &emsp;*Aplicar, ou dar mezinha aodoente.* |  |
 | `c2-l005` | Atayete. *Oque dà, ou faz merçe dalgũa couſa.* |  |
 | `c2-l006` | Atçù. *Adu. Quente.* |  |

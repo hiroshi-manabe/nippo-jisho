@@ -38,7 +38,7 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `c1-l015` | **A**CA *çujidade do corpo: ¶* Acauo caqu. |  |
+| `c1-l015` | **A**CA *çujidade do corpo. ¶* Acauo caqu. |  |
 | `c1-l016` | &emsp;*Tirar a çujidade do corpo cõ as vnhas la-* |  |
 | `c1-l017` | &emsp;*uandoſe. ¶* Acaga tçuqu. *Pegarſe a* |  |
 | `c1-l018` | &emsp;*çujidade.* Acauo votoſu. *Tirar a çuji-* |  |
@@ -69,7 +69,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l043` | &emsp;*¶ Item, Per met. Ficar nu, & deſpojado* |  |
 | `c1-l044` | &emsp;*do fato, &c.* |  |
 | `c1-l045` | Acafadacana. *Peßoa nua. ¶ Per met.* |  |
-| `c1-l046` | Acafadacani naſareta. *Tornarão lhe* |  |
+| `c1-l046` | Acafadacani naſareta. *Tomarão lhe* |  |
 
 ## Column 2 running header and printed page number
 
@@ -84,7 +84,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l001` | &emsp;*tudo, & deſpojarão no.* |  |
 | `c2-l002` | Acafata. *Bandeira vermelha.* |  |
 | `c2-l003` | Acafigue. *Barba ruiua.* |  |
-| `c2-l004` | Acagai. *Certa laya de briguigoĩs vermelhos.* |  |
+| `c2-l004` | Acagai. *Certa laya de briguigoĩs vermelhos..* |  |
 | `c2-l005` | &emsp;Acagaiuo toru. *Apanhar estes briguigoĩs* |  |
 | `c2-l006` | Acagane. *Cobre.* |  |
 | `c2-l007` | Acagari. *Gretas grandes cauſadas do frio, ou* |  |
@@ -100,7 +100,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l017` | &emsp;*melhos, que chamão comballas que poem na* |  |
 | `c2-l018` | &emsp;*cimeira do capacete. ¶ Item, Hum paßa-* |  |
 | `c2-l019` | &emsp;*ro dagoa.* |  |
-| `c2-l020` | Acagi. *Campo vermelho empeças. Vt* Aca- |  |
+| `c2-l020` | Acagi. *Campo vermelho empeças. Vt* Aca |  |
 | `c2-l021` | &emsp;gino nixiqi. *Peça como brocadilho que* |  |
 | `c2-l022` | &emsp;*tem varios lauores em campo vermelho.* |  |
 | `c2-l023` | Acaguizzuca. *Cabos, ou empunhadura de* |  |
@@ -110,7 +110,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l027` | Acagome. *Arroz vermelho.* |  |
 | `c2-l028` | Acai. *Couſa vermelha.* |  |
 | `c2-l029` | Acai. *Couſa clara, l, lucida. ¶* Acai |  |
-| `c2-l030` | &emsp;vchini tçugu. *Chegar com dedia.* |  |
+| `c2-l030` | &emsp;vchini tçuqu. *Chegar com dedia.* |  |
 | `c2-l031` | &emsp;Acaſa. |  |
 | `c2-l032` | &emsp;Acǒ. |  |
 | `c2-l033` | Acajimi, u, jǔda. *çujarſe o veſtido com a* |  |
@@ -124,7 +124,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l041` | Acame, uru, eta. *Fazer vermelho. ¶* Vo |  |
 | `c2-l042` | &emsp;moteuo acamuru, l, Acameuo tçuru. |  |
 | `c2-l043` | &emsp;*Enuergonharſe, ou fazerſe vermelho de ver* |  |
-| `c2-l044` | &emsp;*gonha. ¶ Tambem ſe diz no* Ximo *aca-* |  |
+| `c2-l044` | &emsp;*gonha. ¶ Tambem ſe diz no* Ximo aca- |  |
 | `c2-l045` | &emsp;meuo faru. |  |
 | `c2-l046` | Acamedai. *Hũ peixe vermelho aſsi chamado.* |  |
 | `c2-l047` | Acami, u. *Fazerſe vermelho.* |  |

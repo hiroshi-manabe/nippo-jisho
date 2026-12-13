@@ -45,7 +45,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l029` | &emsp;*to no veſtido comer, &c. á maneira de caſa de* |  |
 | `c1-l030` | &emsp;*palha toſca que não ſe a para ao redor nẽ te ama* |  |
 | `c1-l031` | &emsp;*deira bem laurada.* |  |
-| `c1-l032` | Bôxi. Cazzugu mono. *Couſa com que ſe co* |  |
+| `c1-l032` | Bôxi. Cazzuqu mono. *Couſa com que ſe co* |  |
 | `c1-l033` | &emsp;*bre, ou amarra a cabeça, como chapeo, carapu* |  |
 | `c1-l034` | &emsp;*ça, barrete, pano da cabeça. ¶* Vatabô- |  |
 | `c1-l035` | &emsp;xi. *Pano da cabeça feito de borra. ¶* Bi- |  |
@@ -54,9 +54,9 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l038` | &emsp;*ra com hũas pontas compridas.* |  |
 | `c1-l039` | Bôxin. *Coração atreiçoado de criado pera* |  |
 | `c1-l040` | &emsp;*com o ſenhor. ¶* Bôxinuo cuua- |  |
-| `c1-l041` | &emsp;tatçuru. *Armar traição contra ſeu ſe-* |  |
+| `c1-l041` | &emsp;tatçuru. *Armar treição contra ſeu ſe-* |  |
 | `c1-l042` | &emsp;*nhor.* |  |
-| `c1-l043` | Bôxin. *Criado treido ao ſenhor.* |  |
+| `c1-l043` | Bôxin. *Criado tredo ao ſenhor.* |  |
 | `c1-l044` | Bǒxit. Vaſure vxinǒ. *Eſquecimento.* |  |
 | `c1-l045` | Bǒxo. Forobitaru tocoro. *Lugar deſtruido.* |  |
 | `c1-l046` | Bôxo. Facaricotono fumi, l, xo. *Carta* |  |
@@ -117,7 +117,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2b-l016` | &emsp;Fotoqe. |  |
 | `c2b-l017` | Buccacu. Fotoqeno iye. *Caſa do* Fotoqe, *ou* |  |
 | `c2b-l018` | &emsp;*varela.* |  |
-| `c2b-l019` | Bucchi. Fotoqeno chiye. *Saber do idolo, ou* |  |
+| `c2b-l019` | Bucchi Fotoqeno chiye. *Saber do idolo, ou* |  |
 | `c2b-l020` | &emsp;Fotoqe. |  |
 | `c2b-l021` | Bucchi. *Lugar onde eſtão os* Fotoqes. |  |
 | `c2b-l022` | Bucchocu. Fotoqeno micotonori. *Pala-* |  |
@@ -128,7 +128,6 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2b-l027` | &emsp;*poem diante do* Fotoqe, *mas pronuncia ſe* Bu |  |
 | `c2b-l028` | &emsp;cu *com hum ſò C.* |  |
 | `c2b-l029` | Buchi. *Vara, ou bordão. ¶ Item, Cor de* |  |
-| `c2b-l030` | &emsp;*caualo.* |  |
 
 ## Catchword
 

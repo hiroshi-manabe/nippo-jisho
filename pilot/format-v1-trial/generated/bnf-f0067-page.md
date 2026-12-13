@@ -24,7 +24,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l008` | &emsp;toqe. |  |
 | `c1-l009` | Butmiǒ. Fotoqeno na. *Nome do* Fotoqe. |  |
 | `c1-l010` | &emsp;*¶ Item, Certas ceremonias que faz o* Dairi *no* |  |
-| `c1-l011` | &emsp;*duodecimo mez inuocando os* Fotoqes. |  |
+| `c1-l011` | &emsp;*duodeçimo mez inuocando os* Fotoqes. |  |
 | `c1-l012` | Butmo. Fotoqeno faua. *Mãy do* Fotoqe. |  |
 | `c1-l013` | Butmot. Fotoqeno mono. *Couſas do* Fotoqe. |  |
 | `c1-l014` | Butǒ. Michi naxi. *Sem rezão, iniustiça,* |  |
@@ -32,7 +32,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l016` | Butǒ. Buxino michi. *Arte, ou ſciencia* |  |
 | `c1-l017` | &emsp;*militar.* |  |
 | `c1-l018` | Butocu. Buxinotocu. *Boa fortuna, ou* |  |
-| `c1-l019` | &emsp;*ſucceßo do ſoldado.* |  |
+| `c1-l019` | &emsp;*ſuceßo do ſoldado.* |  |
 | `c1-l020` | Butǒjin. Michinaqi fito. *Homem deſal-* |  |
 | `c1-l021` | &emsp;*mado, ou deſaforado.* |  |
 | `c1-l022` | &emsp;Butǒni. |  |
@@ -41,20 +41,20 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l025` | &emsp;fotoqe, *ou receber dignidade do* fotoqe. |  |
 | `c1-l026` | &emsp;*¶* Butquauo vru. *Receber dignidade* |  |
 | `c1-l027` | &emsp;*do* fotoqe. |  |
-| `c1-l028` | But rai. Fotoqe *qitaru. Vinda do fotoqe*. |  |
+| `c1-l028` | But rai. Fotoqe qitaru. *Vinda do fotoqe*. |  |
 | `c1-l029` | But reô. Fotoqeno ſatori. *O entender o* fo- |  |
 | `c1-l030` | &emsp;toqe *o ultimo fim, ou couſas altas por con-* |  |
 | `c1-l031` | &emsp;*templação, ou outra peßoa que por este cami-* |  |
 | `c1-l032` | &emsp;*nho ſe quer fazer* fotoqe. |  |
 | `c1-l033` | Butrio. Fotoqeno micocoro. *Coração, ou* |  |
 | `c1-l034` | &emsp;*interior do* fotoqe. |  |
-| `c1-l035` | Butriqi. Fotoqeno chicara. *Forças, ou* |  |
+| `c1-l035` | Butriqj. Fotoqeno chicara. *Forças, ou* |  |
 | `c1-l036` | &emsp;*virtude do* totoqe. |  |
 | `c1-l037` | Buttai. Fotoqeno tai. *Subſtancia, ou peßoa* |  |
-| `c1-l038` | &emsp;*do* fotoqe. *¶ Item, Figura, ou estatua* |  |
+| `c1-l038` | &emsp;*do* Fotoqe. *¶ Item, Figura, ou estatua* |  |
 | `c1-l039` | &emsp;*do* fotoqe. |  |
 | `c1-l040` | Butten. Fotoqe ten. Fotoqe, *& outros* |  |
-| `c1-l041` | &emsp;*idolos comprehendidos de baixo de ten ¶* |  |
+| `c1-l041` | &emsp;*idolos comprendidos de baixo de* ten *¶* |  |
 | `c1-l042` | &emsp;Buttenni ſomuqu. *Offender os* fotoqes, |  |
 | `c1-l043` | &emsp;*& eßes idolos, ou moradores do ceo.* |  |
 | `c1-l044` | Butteqi. Fotoqeno teqi. *Inimigo do* fotoqe. |  |
@@ -105,16 +105,16 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l025` | Buxi. *Soldado.* |  |
 | `c2-l026` | Buxi, ſuru. i. Nazzuru. *Afagar, ou fazer* |  |
 | `c2-l027` | &emsp;*mimos. Vt,* Sono couo buxite varu- |  |
-| `c2-l028` | &emsp;xi. *Afagando eſte menino he couſa ruim.* |  |
+| `c2-l028` | &emsp;xi. *S. Afagando eſte menino he couſa ruim.* |  |
 | `c2-l029` | Buxian. Cangayuru coto naxi. *Inconſide-* |  |
 | `c2-l030` | &emsp;*ração, ou couſa mal conſiderada. ¶* Bu- |  |
 | `c2-l031` | &emsp;xian, l, buxianna cotouo itaſu. *Fazer* |  |
 | `c2-l032` | &emsp;*algũa couſa mal feita, & que não deuia de fa* |  |
 | `c2-l033` | &emsp;*zer. ¶* Buxianna fito. *Homẽ q̃ conſi-* |  |
 | `c2-l034` | &emsp;*dera mal as couſas.* |  |
-| `c2-l035` | Buxianni. *Adu. Inconſiderada, & impru-* |  |
+| `c2-l035` | Buxiannì. *Adu. Inconſiderada, & impru-* |  |
 | `c2-l036` | &emsp;*dentemente.* |  |
-| `c2-l037` | Buxiauaxe. *Ruim ſucceſſo.* |  |
+| `c2-l037` | Buxiauaxe. *Ruim ſuceſſo.* |  |
 | `c2-l038` | Buxin. *Soldados, criados do* Cubǒ. |  |
 | `c2-l039` | Buxinjin. Xinjin naxi. *Pouca deuação, ou* |  |
 | `c2-l040` | &emsp;*tibieza nas couſas da ſaluação.* |  |
@@ -125,7 +125,6 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l045` | &emsp;*imprudencia.* |  |
 | `c2-l046` | Buxitçuqe. *Mao enſino, deſcortezia. ¶ Itẽ,* |  |
 | `c2-l047` | &emsp;*O não ſaber bem as ceremonias pertencentes* |  |
-| `c2-l048` | &emsp;*corte* |  |
 
 ## Catchword
 

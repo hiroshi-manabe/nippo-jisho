@@ -66,7 +66,7 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `h2-l001` | **F ANTES DO A.** |  |
+| `h2-l001` | **F NTES DO A** |  |
 
 ## Printed page number
 

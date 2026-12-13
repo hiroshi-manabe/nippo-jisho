@@ -36,7 +36,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l020` | &emsp;*ou luzir. Vt,* Ficariuo cacayacaſu. *Fa* |  |
 | `c1-l021` | &emsp;*zer reſplandecer.* |  |
 | `c1-l022` | Cacayaqi, u, aita. *Reſplandecer, ou luzir.* |  |
-| `c1-l023` | Cacayaqi vatari, ru, atta. *Reſplandecer* |  |
+| `c1-l023` | Cacayaqi *v*atari, ru, atta. *Reſplandecer* |  |
 | `c1-l024` | &emsp;*muito, ou por todas as partes.* |  |
 | `c1-l025` | Cacaye, uru, eta. T*er mão em algũa couſa,* |  |
 | `c1-l026` | &emsp;*ou ſostentar a couſa que quer cair. ¶ Item,* |  |
@@ -47,7 +47,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l031` | Cacaye voqi, u, oita. *Sostentar a alguem* |  |
 | `c1-l032` | &emsp;*& tomalo em ſeu ſeruiç o.* |  |
 | `c1-l033` | Caccacu. *Cada hum por ſi, ou couſa differen* |  |
-| `c1-l034` | &emsp;*te, ou distinta. Vt,* Caccacude gozaru. |  |
+| `c1-l034` | &emsp;*te, ou distinta. Vt,* Caccacude gozaru, |  |
 | `c1-l035` | &emsp;*São differentes, ou diſtintos.* |  |
 | `c1-l036` | Caccacuni. *Adu. Distinta, ou differentemẽ* |  |
 | `c1-l037` | &emsp;*te, cada hum por ſi.* |  |
@@ -113,7 +113,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l032` | &emsp;*pareçe, ou tem geito de vençer.* |  |
 | `c2-l033` | Cachimaqe. *Ganho, & perda, vençer, &* |  |
 | `c2-l034` | &emsp;*ſer vençido.* | *(nha.* |
-| `c2-l035` | Cachime. *Pontos dos dedos com que hũga-* |  |
+| `c2-l035` | Cachime. *Pontos dos dados com que hũga-* |  |
 | `c2-l036` | Cachimuxa. *Soldado de pè.* |  |
 | `c2-l037` | Cachin. i. Iyeno tacara. *Riqueza, ou peças* |  |
 | `c2-l038` | &emsp;*de caſa.* |  |
@@ -124,7 +124,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l043` | &emsp;*cama por amor dos moſquitos.* |  |
 | `c2-l044` | Cacho. Buta. *Porco do meſtico.* |  |
 | `c2-l045` | Cachǒ. *Alegria, & gratulação dalgum bẽ.* |  |
-| `c2-l046` | Cachǔ. Iyeno vchi. *Dentro de caſa. ¶ Itẽ,* |  |
+| `c2-l046` | Cachǔ. Iyeno vhi. *Dentro de caſa. ¶ Itẽ,* |  |
 | `c2-l047` | &emsp;*Familia, ou criados de algũ ſenhor.* |  |
 
 ## Printed signature

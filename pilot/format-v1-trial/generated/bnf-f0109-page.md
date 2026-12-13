@@ -31,7 +31,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l015` | Chitomeguſa. *Erua de eſtancar o ſangue.* |  |
 | `c1-l016` | Chitomeguſuri. *Mezinha pera estancar o* |  |
 | `c1-l017` | &emsp;*ſangue.* |  |
-| `c1-l018` | Chitto. *Hum poucachinho.* |  |
+| `c1-l018` | Chitto. *Hum poucochinho.* |  |
 | `c1-l019` | Chitto chito. *Idem.* |  |
 | `c1-l020` | Chiuaragi. *Certos çapatos de palha bem feitos* |  |
 | `c1-l021` | &emsp;*de que vſão as molheres.* |  |
@@ -49,9 +49,9 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l033` | &emsp;*que tem ſaber.* |  |
 | `c1-l034` | Chixiqi. *Mestre do caminho da virtude.* |  |
 | `c1-l035` | Chixiuo. *Mil vezes tinto. ¶* Curenaino |  |
-| `c1-l036` | &emsp;chixiuono facamauo tori idaita. Voi*. Ti-* |  |
-| `c1-l037` | &emsp;*rando fora hũs calções de cor carmezim muito* |  |
-| `c1-l038` | &emsp;*eſpeßa.* |  |
+| `c1-l036` | &emsp;chixiuono facamauo tori idaita. Voi*. Ti* |  |
+| `c1-l037` | &emsp;*rando fora hũs calçoẽs de cor carmezim muito* |  |
+| `c1-l038` | &emsp;*eſpeßa* |  |
 | `c1-l039` | Chixǒ. Chino vye. *Sobre a terra. ¶* Chi |  |
 | `c1-l040` | &emsp;xǒni firefuſu. *Eſtar deitado de bruços ſo-* |  |
 | `c1-l041` | &emsp;*bre a terra.* |  |
@@ -92,10 +92,10 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l012` | Chô. *Parez como dous, quatro, &c.* |  |
 | `c2-l013` | &emsp;*¶* Chôga vorita. *Sairão pares nos dados* |  |
 | `c2-l014` | &emsp;*como dous, quatro, ternos, &c. ¶* Fan, |  |
-| `c2-l015` | &emsp;*Nones*, *como tres, ſinco, &c. ¶* Chô- |  |
+| `c2-l015` | &emsp;*Nonez*, *como tres, ſinco, &c. ¶* Chô |  |
 | `c2-l016` | &emsp;fan. *Pares, & nonez.* |  |
 | `c2-l017` | Chôacu. Acuuo coraſu. *Mortificar os viçi-* |  |
-| `c2-l018` | &emsp;*os, ou eſcarmentarſe delles. Vt,* Quanjẽ- |  |
+| `c2-l018` | &emsp;*os, ou eſcarmentarſe delles. Vt,* Quanjẽ |  |
 | `c2-l019` | &emsp;chôacu. *Seguir a virtude, & mortificar os* |  |
 | `c2-l020` | &emsp;*viçios.* |  |
 | `c2-l021` | Chôai. Moteaſobi, aiſuru. *Affeição, ou* |  |
@@ -110,17 +110,17 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l030` | Chôbǒ. *Viſta apraſiuel.* |  |
 | `c2-l031` | Chôbo. Aſayù. *Pollamenhaã, & àtarde.* |  |
 | `c2-l032` | Chǒbon. *Cabeça, ou principio. Vt,* Areua |  |
-| `c2-l033` | &emsp;mufonninno chǒbongia. *Aquelle he a ca-* |  |
+| `c2-l033` | &emsp;mufonninno chǒbongia. *Aquelle he a ca* |  |
 | `c2-l034` | &emsp;*beça, & capitão dos tredos.* |  |
 | `c2-l035` | Chǒbonnin. *Idem.* |  |
-| `c2-l036` | Chôbucu. i. Fitouo axiqu inoru coto. *De-* |  |
+| `c2-l036` | Chôbucu. i. Fitouo axiqu inoru coto. *De* |  |
 | `c2-l037` | &emsp;*precações com que fazem em feitiçar a alguẽ,* |  |
 | `c2-l038` | &emsp;*ou tomalo do diabo com que por derradeiro a* |  |
-| `c2-l039` | &emsp;*doece, & morre, &c. ¶* Chôbucu ſu- |  |
+| `c2-l039` | &emsp;*doeçe, & morre, &c. ¶* Chôbucu ſu- |  |
 | `c2-l040` | &emsp;ru. *Fazer eſtas deprecações pera este effeito.* |  |
 | `c2-l041` | Chǒca. Nagai vta. *Certo genero de verſos.* |  |
 | `c2-l042` | Chôca. *Rei, ou couſa pertencente ao Rei.* |  |
-| `c2-l043` | &emsp;*¶* Chôcauo catamuquru. *Deſtruir, ou a-* |  |
+| `c2-l043` | &emsp;*¶* Chôcauo catamuquru. *Deſtruir, ou a* |  |
 | `c2-l044` | &emsp;*poderarſe do imperio. ¶* Chôcani tçuca- |  |
 | `c2-l045` | &emsp;uaruru. *Seruir ao Rei.* |  |
 | `c2-l046` | Chôca. Aſa caſumi. *Neuoeiro de pollame-* |  |

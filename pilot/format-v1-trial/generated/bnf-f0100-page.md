@@ -22,7 +22,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l006` | &emsp;ta, &c. Feiq*. Lib. 4. Estaua hũa aruo* |  |
 | `c1-l007` | &emsp;*re de boas flores junto das beiras do telhado q̃* |  |
 | `c1-l008` | &emsp;*com o vento cheiraua muito.* |  |
-| `c1-l009` | Cauoyebana. *P*. i. Caqitçubata. *Lirio.* |  |
+| `c1-l009` | Cauoyobana. *P*. i. Caqitçubata. *Lirio.* |  |
 | `c1-l010` | Cauoyoguſa. *P*. *Idem.* |  |
 | `c1-l011` | Caxacu. Xeme, uru. *Açoutes, pancadas,* |  |
 | `c1-l012` | &emsp;*& tormentos. ¶* Xujin vchino monouo |  |
@@ -34,7 +34,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l018` | Caxegui. *Canas, ou paos que estão amarra-* |  |
 | `c1-l019` | &emsp;*dos aos liços dependentes dos pès do tear.* |  |
 | `c1-l020` | Caxegui, u, eida. *Por diligencia, & induſ-* |  |
-| `c1-l021` | &emsp;*tria. Vt,* Xigoto, ſuxinnadouo caxegu. |  |
+| `c1-l021` | &emsp;*tria. Vt,* Xigoto, fuxinnadouo caxegu. |  |
 | `c1-l022` | &emsp;*Por diligencia, & cuidado ſobre algum ſerui-* |  |
 | `c1-l023` | &emsp;*ço, obras, &c.* |  |
 | `c1-l024` | Caxei. Xeiuo cuuayuru. *Socorro de gente* |  |
@@ -48,7 +48,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l032` | &emsp;*renda.* |  |
 | `c1-l033` | Caxet. Yoqi xet. *Dia festiual. ¶ Item,* |  |
 | `c1-l034` | &emsp;*Bom tempo.* |  |
-| `c1-l035` | Caxe. Vt, Caxeta fito. *Homem magro,* |  |
+| `c1-l035` | Caxe. *Vt,* Caxeta fito. *Homem magro,* |  |
 | `c1-l036` | &emsp;*& desfeito. ¶ Item, Permet. Pobre, &* |  |
 | `c1-l037` | &emsp;*ſem fato. Vſaſe tambem no gerundio* Ca- |  |
 | `c1-l038` | &emsp;xete. *E*ſ*tando magro, &c.* |  |
@@ -58,7 +58,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l042` | Caxi, ſu, aita. *Meter nagoa o arroz pera a* |  |
 | `c1-l043` | &emsp;*molecer,* |  |
 | `c1-l044` | Caxi, ſuru, ita. T*er copula carnal.* |  |
-| `c1-l045` | Caxicamaxij, i. Caximaxij. *Couſa de reuol-* |  |
+| `c1-l045` | Caxicamaxij. i. Caximaxij. *Couſa de reuol* |  |
 | `c1-l046` | &emsp;*ta, ou traquinada.* |  |
 | `c1-l047` | Caxico. *Adu. Ali, ou acolà.* |  |
 
@@ -96,13 +96,13 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l022` | &emsp;*que he como carualho.* |  |
 | `c2-l023` | Caxiqe, uru, eta. *Ser magro, deſfeito, ou* |  |
 | `c2-l024` | &emsp;*eſteril. ¶* Fanamo vazzucani, codachi |  |
-| `c2-l025` | &emsp;mo caxige tatçu. Fox*. Lib. 1. As fu-* |  |
-| `c2-l026` | &emsp;*lhas nacião ja pequenas, & os ramos fracos, &* |  |
+| `c2-l025` | &emsp;mo caxiqe tatçu. Fox*. Lib. 1. As fu-* |  |
+| `c2-l026` | &emsp;*las nacião ja pequenas, & os ramos fracos, &* |  |
 | `c2-l027` | &emsp;*magros. ¶* Caxiqeta fito. *Homem des* |  |
 | `c2-l028` | &emsp;*feito, & magro ſem cores, & forças. ¶* Ca |  |
 | `c2-l029` | &emsp;xigeta nari. *Modo, ou maneira de hum eſ* |  |
 | `c2-l030` | &emsp;*tar pobre, ou com pouco cabedal, & fato.* |  |
-| `c2-l031` | Caxiqi, u, xijta. *Cozer, ou concertar arroz.* |  |
+| `c2-l031` | Caxiqi, u, xijta. *Cozer, ou concertar arroz,* |  |
 | `c2-l032` | &emsp;*Vt,* Fiǒrǒmo nǒte mexiuomo caxicanu |  |
 | `c2-l033` | &emsp;vchini vyeta. *Não auendo mantimentos ẽ* |  |
 | `c2-l034` | &emsp;*quanto não cozião arroz tiue fome.* |  |

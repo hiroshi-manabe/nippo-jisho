@@ -21,8 +21,8 @@ Lexical aid consulted after scan reading: Entry Words Data of Nippojisho, NINJAL
 | `c1-l003` | Incô. Nodo. *Garganta, ou gu ella. S.* |  |
 | `c1-l004` | Inco. *Papagayo.* |  |
 | `c1-l005` | Indacu. Momi tçuifamu. *Comer, & beber.* |  |
-| `c1-l006` | &emsp;*Vt,* Indacuuo cototo ſubecarazu. *Nã* |  |
-| `c1-l007` | &emsp;*vos entregueis todo a comer, & beber. S*. |  |
+| `c1-l006` | &emsp;*Vt,* Indacuuo cototo ſubecarazu. *Não* |  |
+| `c1-l007` | &emsp;*vos entregueis todo a comer, & beber. S*, |  |
 | `c1-l008` | Indǒ. Michibiqu. *Guiar: particularmente ſe* |  |
 | `c1-l009` | &emsp;*diz dos Bonzos que encaminhão as almas pera* |  |
 | `c1-l010` | &emsp;*o outro mundo com lhes fazerem exequias; &* |  |

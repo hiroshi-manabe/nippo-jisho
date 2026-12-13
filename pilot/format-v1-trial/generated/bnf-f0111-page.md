@@ -17,7 +17,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l001` | Chôfô. Yomoqi tacara. *Couſa eſtimada,* |  |
 | `c1-l002` | &emsp;*& precioſa, ou proueitoſa.* |  |
 | `c1-l003` | Chôfǒ. *O concertar, ou aparelhar. Vt,* |  |
-| `c1-l004` | &emsp;Sacanauo chôfǒſuru. *Aparelhar* ſacana. |  |
+| `c1-l004` | &emsp;Sacanauo chôfǒſuru. *aparelhar* ſacana. |  |
 | `c1-l005` | &emsp;*¶* Chôfǒno yoifito. *Peßoa induſtrioſa,* |  |
 | `c1-l006` | &emsp;*& que ſabe aparelhar as couſas, & negoci-* |  |
 | `c1-l007` | &emsp;*arſe, &c.* |  |
@@ -28,7 +28,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l012` | &emsp;*caſeira, &c.* |  |
 | `c1-l013` | Chôga. *A*ru yamaino na. *Hũa certa doença.* |  |
 | `c1-l014` | Chôgai. Coyuru caguiri. *Toda a vida.* |  |
-| `c1-l015` | Chôguet. Axitano tçuqi. *Lũa de pollamenhaã.* |  |
+| `c1-l015` | Chôguet. Axitano tçuqi. *Lũa de pollamenhãa.* |  |
 | `c1-l016` | Chôgui. Totonoyuru gui. *Ardil, ou in-* |  |
 | `c1-l017` | &emsp;*uenção. Vt,* Chôguiuo ſuru. *Fazer ar-* |  |
 | `c1-l018` | &emsp;*dil. ¶* Chôguiuo auaſuru. *Fazer q̃* |  |
@@ -36,7 +36,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l020` | Chôguin. Nagacu guinzuru. i. Xijcauo |  |
 | `c1-l021` | &emsp;guinzuru. *Conſiderar cantando verſos da* |  |
 | `c1-l022` | &emsp;*China, & Iapão.* |  |
-| `c1-l023` | Chǒguiǒ. Fari, voconǒ. Vt, Chǒguiǒ |  |
+| `c1-l023` | Chǒguiǒ. Fari, voconǒ. *Vt,* Chǒguiǒ |  |
 | `c1-l024` | &emsp;ſuru. *Fazendo ſe cabeça perſuadir, ou gui-* |  |
 | `c1-l025` | &emsp;*ar aoſoutros em algũa obra.* |  |
 | `c1-l026` | Chôguio. Vuouo tçuru. *O peſcar cõ cana.* |  |
@@ -80,29 +80,29 @@ Scope: `full_dictionary_text_and_furniture`
 | --- | --- | --- |
 | `c2-l001` | &emsp;*bido em algũa couſa. Vt,* Acuni chǒ- |  |
 | `c2-l002` | &emsp;zuru. *eſtar metido na maldade.* |  |
-| `c2-l003` | Chǒjibucuro. *Saquinho de crauo que metem* |  |
+| `c2-l003` | Chǒjibucuro. *Saquinhos de crauo que metem* |  |
 | `c2-l004` | &emsp;*dentro no forro do ueſtido.* |  |
 | `c2-l005` | Chǒjit. Nagai fi. *Dia comprido.* |  |
 | `c2-l006` | Chôjit. Aſa fi. *Sol de pollamenhaã.* |  |
 | `c2-l007` | Chǒjǒ. Itadaqino vye. *Cucuruta da cabeça.* |  |
 | `c2-l008` | &emsp;*¶ Item, per met, couſa ſuprema, & excel-* |  |
 | `c2-l009` | &emsp;*lente.* |  |
-| `c2-l010` | Chǒju. Qiqu xu. *Auditorio, ouuintes.* |  |
-| `c2-l011` | Chôjù. Tori qedamono. *Paßaros, & ani-* |  |
+| `c2-l010` | Chǒju. Qiqu xu. *Auditorio, ouuintes* |  |
+| `c2-l011` | Chôjù. Tori qedamono. *Paßaros, & ani* |  |
 | `c2-l012` | &emsp;*maes.* |  |
 | `c2-l013` | Chojut. i. Xirenguno coto. *Compor certa* |  |
 | `c2-l014` | &emsp;*laya de verſos.* |  |
 | `c2-l015` | Chǒman. Faremitçuru. *Hidropizia.* |  |
-| `c2-l016` | Chǒmei. Nagai inochi. *Vida comprida.* |  |
-| `c2-l017` | Chômi. Totonoye agiuô. i. Reôrinocoto. |  |
+| `c2-l016` | Chǒmei. Nagai inochi, *Vida comprida.* |  |
+| `c2-l017` | Chômi. Totonoye agiuǒ. i. Reôrinocoto. |  |
 | `c2-l018` | &emsp;*Tempera, ou concerto de comer. ¶* Chô- |  |
 | `c2-l019` | &emsp;miſuru. *Temperar.* |  |
-| `c2-l020` | Chômin. i. Tamiuo aiſurucoto. *Apiadar-* |  |
+| `c2-l020` | Chômin. i. Tamiuo aiſurucoto. *Apiadar* |  |
 | `c2-l021` | &emsp;*ſe, & ter compaixão do pouo.* |  |
 | `c2-l022` | Chômocu. Ienino coto. *Caixas, ou moedas* |  |
 | `c2-l023` | &emsp;*de cobre.* |  |
-| `c2-l024` | Chǒmon. Qiqi, u. *Ouuir. ¶* Dangui- |  |
-| `c2-l025` | &emsp;uo chǒmon ſuru. *Ouuir a pregação.* |  |
+| `c2-l024` | Chǒmon. Qiqi, u. *Ouuir. ¶* Dangui |  |
+| `c2-l025` | &emsp;uo chǒmon ſuru, *Ouuir a pregação.* |  |
 | `c2-l026` | Chǒnai. Machi vchi. *Dentro da rua.* |  |
 | `c2-l027` | Chǒnen. Nagai toxi. *Muitos annos, ou vi-* |  |
 | `c2-l028` | &emsp;*da comprida. He palaura com que tambem ſe* |  |

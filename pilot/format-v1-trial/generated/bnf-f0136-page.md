@@ -59,7 +59,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l043` | Cuchibiru. *Beiços.* |  |
 | `c1-l044` | Cuchiburi. i. Cuchibiqi. *Modo de falar,* |  |
 | `c1-l045` | &emsp;*ou ſonſonete das palauras.* |  |
-| `c1-l046` | Cuchicu. Nigatçqe. *Certa laya de bambus.* |  |
+| `c1-l046` | Cuchicu. Nigataqe. *Certa laya de bambus.* |  |
 | `c1-l047` | Cuchicuxe. *Cuſtume de dizer algũa couſa ſem* |  |
 | `c1-l048` | &emsp;*pre.* |  |
 
@@ -92,12 +92,12 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l017` | &emsp;*do que lhe impoem. ¶* Cuchigotayeuo ſu |  |
 | `c2-l018` | &emsp;ru. *Dar eſtas repostas, ou eſcuſas.* |  |
 | `c2-l019` | Cuchiguchini. *Adu. Cada hum com ſua* |  |
-| `c2-l020` | &emsp;*voz. Vt,* Atarino xu maſsô maſsoto cu- |  |
+| `c2-l020` | &emsp;*voz. Vt,* Atarino xu maſsǒ maſsǒto cu- |  |
 | `c2-l021` | &emsp;chiguchini mǒxita. Mon*. Os que eſta-* |  |
 | `c2-l022` | &emsp;*uão alì perto todos cada hum por ſi diſſerão que* |  |
 | `c2-l023` | &emsp;*aßi era.* |  |
 | `c2-l024` | Cuchiguſuri. *Poluara de poluarinho, que ſe po* |  |
-| `c2-l025` | &emsp;*em na boca da eſcoua.* |  |
+| `c2-l025` | &emsp;*em na boca da eſcorua.* |  |
 | `c2-l026` | Cuchimamena. *Peßoa amiga de falar muito,* |  |
 | `c2-l027` | &emsp;*ou que ſe naõ pode ter que naõ fale.* |  |
 | `c2-l028` | Cuchimane. *O arremedar o falar de alguem.* |  |

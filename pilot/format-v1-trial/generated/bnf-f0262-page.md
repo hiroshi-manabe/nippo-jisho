@@ -98,7 +98,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l024` | Icuſa buguiǒ. *Meſtre de campo, ou ſargẽto, &c.* |  |
 | `c2-l025` | Icuſadate. *Ordem, & deſpoſição, & aßento* |  |
 | `c2-l026` | &emsp;*do arrayal, ou gente de guerra.* |  |
-| `c2-l027` | Icuſagami. *Marte, ou* Cami *das guerras.* |  |
+| `c2-l027` | Icuſagami. *Marte, ou Cami das guerras.* |  |
 | `c2-l028` | Icuſama. *De quantas maneiras?* |  |
 | `c2-l029` | Icutabi. *Quantas vezes?* |  |
 | `c2-l030` | Icutari. *Quantas peßoas? &c.* |  |

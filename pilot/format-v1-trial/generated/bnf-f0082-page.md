@@ -46,7 +46,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l030` | Canba. Axe vma. i. Axe caita vma. *Caua-* |  |
 | `c1-l031` | &emsp;*lo cançado, & ſuado. ¶* Canbauo yaſu- |  |
 | `c1-l032` | &emsp;muru. *Fazer deſcançar o caualo ſuado.* |  |
-| `c1-l033` | Canbachi. *Grande ſeca. i.* Canbat. |  |
+| `c1-l033` | Canbachi. *Grande ſeca.* i. Canbat. |  |
 | `c1-l034` | Canban. Fuda ita. T*aboa vruxada, ou pa-* |  |
 | `c1-l035` | &emsp;*pel em que ſe eſcreue, & borra facilmente* |  |
 | `c1-l036` | &emsp;*ſem ficar ſinal.* |  |
@@ -82,22 +82,22 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l007` | Canbun. *Cartas ou eſcritos da China de boa no* |  |
 | `c2-l008` | &emsp;*ta, eſtillo, &c.* |  |
 | `c2-l009` | Canbut. Foxi mono. *Couſa ſeca como peixe,* |  |
-| `c2-l010` | &emsp;*mariſco, a bobora, &c.* |  |
+| `c2-l010` | &emsp;*mariſco, a bobara, &c.* |  |
 | `c2-l011` | Canca. Canno iye. *China.* |  |
 | `c2-l012` | Canca. Xizzucana fima. *Estar deſocupado.* |  |
 | `c2-l013` | Canchicu. Carano taqe. *Canas da China, de* |  |
 | `c2-l014` | &emsp;*que ſe fazem frautas.* |  |
 | `c2-l015` | Canchicuno yôgiô. *Frauta aßi chamada.* |  |
 | `c2-l016` | Canchô. *Reino da China.* |  |
-| `c2-l017` | Canchù. Samui naca. *Nome do frio. A* |  |
-| `c2-l018` | &emsp;*propria palaura que corre he Cangiù.* |  |
+| `c2-l017` | Canchù. Samui naca. *Nomeo do frio. A* |  |
+| `c2-l018` | &emsp;*propria palaura que corre he* Cangiù*.* |  |
 | `c2-l019` | Canchùren. Facqeno coroba. *Certa manei* |  |
 | `c2-l020` | &emsp;*ra de ver, & cotejar hũas riſcas, ou linhas* |  |
 | `c2-l021` | &emsp;*por onde conjeiturão os que a diuinhão em* |  |
 | `c2-l022` | &emsp;*Iapão.* |  |
 | `c2-l023` | Cancocu. Samui cuni. *Reino frio.* |  |
 | `c2-l024` | Cancu. i. Canni curuximu. *Tormento de* |  |
-| `c2-l025` | &emsp;*frio. ¶* Cancuni xemeraiuru. *Ser a* |  |
+| `c2-l025` | &emsp;*frio. ¶* Cancuni xemeraruru. *Ser a* |  |
 | `c2-l026` | &emsp;*tormentado do frio.* |  |
 | `c2-l027` | Cancu. Amaxi nigaxi. *Doçe, & amargo.* |  |
 | `c2-l028` | Cancuchô. *Hum paßaro q̃ de noite ſe queixa, &* |  |

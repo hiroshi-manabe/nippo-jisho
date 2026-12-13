@@ -8,7 +8,7 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `h1-l001` | **C ANTES DO H.** |  |
+| `h1-l001` | **C ANTES DO A.** |  |
 
 ## Column 1
 
@@ -27,11 +27,11 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l011` | Chicaifodo. *Adu. Idem.* |  |
 | `c1-l012` | Chicamichi. *Caminho breue, ou atalho.* |  |
 | `c1-l013` | Chicara. *Força. ¶* Chicaraga votçuru. |  |
-| `c1-l014` | &emsp;*Cairem as forças, & o animo, &c. ¶* Chi- |  |
+| `c1-l014` | &emsp;*Cairem as forças, & o animo, &c. ¶* Chi |  |
 | `c1-l015` | &emsp;carauo ſoyuru, l, auaſuru. *Ajudar a* |  |
 | `c1-l016` | &emsp;*alguem. ¶* Chicarauo votoſu. *Perder* |  |
-| `c1-l017` | &emsp;*o animo. ¶* Chicara votoxi de gozaru. *Es-* |  |
-| `c1-l018` | &emsp;*tar triſte, & deſanimado com a morte dal-* |  |
+| `c1-l017` | &emsp;*o animo.* Chicara votoxi de gozaru. *Es-* |  |
+| `c1-l018` | &emsp;*tar triſte, & deſanimado com a morte dal* |  |
 | `c1-l019` | &emsp;*guem, &c. ¶* Chicarauo vxinǒ. *Per-* |  |
 | `c1-l020` | &emsp;*der as forças, & animo. ¶* Chicara |  |
 | `c1-l021` | &emsp;ni voyobu. *Poder. ¶* Chicarani vo- |  |
@@ -51,8 +51,8 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l035` | Chicayori, u, otta. *Chegar ſe perto.* |  |
 | `c1-l036` | Chicayoxe, ſuru, eta. *Chegar algũa couſa* |  |
 | `c1-l037` | &emsp;*perto deſi.* |  |
-| `c1-l038` | Chicazzuqe, uru, eta. *Chegar a algũa cou-* |  |
-| `c1-l039` | &emsp;*ſa perto. Vt,* Fitouo chicazzuqe, l, chi- |  |
+| `c1-l038` | Chicazzuqe, uru, eta. *Chegar a algũa cou* |  |
+| `c1-l039` | &emsp;*ſa perto. Vt,* Fitouo chicazzuqe, l. chi- |  |
 | `c1-l040` | &emsp;cayoxete catari naguſamuru. *Ajuntan-* |  |
 | `c1-l041` | &emsp;*do gente perto recreàia praticando.* |  |
 | `c1-l042` | Chicazzuqi, u, uita. *Chegarſe, ou vir per-* |  |
@@ -79,7 +79,7 @@ Scope: `full_dictionary_text_and_furniture`
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c2-l001` | Chicazzuqi yori, u, otta. *Chegarſe.* |  |
-| `c2-l002` | Chicco. Vt, Chiccoto xitaru varanbe. |  |
+| `c2-l002` | Chicco. *Vt,* Chiccoto xitaru varanbe |  |
 | `c2-l003` | &emsp;*Menino que eſta encolhido, mas viuo, & eſ-* |  |
 | `c2-l004` | &emsp;*perto no modo de estar. ¶* Chiccoto xi- |  |
 | `c2-l005` | &emsp;te yru. *Eſtar encolhido, mas bem concer-* |  |
@@ -95,11 +95,11 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l015` | Chichi faua. *Pay, & may.* |  |
 | `c2-l016` | Chichigo. *Pay, palaura de molheres.* |  |
 | `c2-l017` | Chichi voya. *Pay.* |  |
-| `c2-l018` | Chichù. *P*. Iyeno vchi. *Dentro da alagoa.* |  |
+| `c2-l018` | Chichù. *P*. Iqeno vchi. *Dentro da alagoa.* |  |
 | `c2-l019` | Chichù. Cumocumo. *Aranhas.* |  |
 | `c2-l020` | Chico. Vonoreuo xiru. i. Xiru fito. *A-* |  |
 | `c2-l021` | &emsp;*migo, ou conhecido.* |  |
-| `c2-l022` | Chicomeqi, u, eita. *Andar viuo, & eſper-* |  |
+| `c2-l022` | Chicomeqi, u, eita. *Andar viuo, & eſper* |  |
 | `c2-l023` | &emsp;*to, ou muito alegre como quando hu esta qua-* |  |
 | `c2-l024` | &emsp;*ſi bebado.* |  |
 | `c2-l025` | Chicqio. Muxigomori iru. *Estar eſcondi-* |  |
@@ -108,9 +108,9 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l028` | Chicuba. Taqe vma. *Caualo de cana de que* |  |
 | `c2-l029` | &emsp;*vzão os meninos.* |  |
 | `c2-l030` | Chicubi. P*ontas das tetas. ¶* Chicubiuo |  |
-| `c2-l031` | &emsp;ſuqumuru. *Meter as pontas das tetas na* |  |
+| `c2-l031` | &emsp;fuqumuru. *Meter as pontas das tetas na* |  |
 | `c2-l032` | &emsp;*boca dalguem. i. Dar de mamar. ¶* Chi |  |
-| `c2-l033` | &emsp;cubiuo ſuqumu, l, cuuayuru. T*omar as* |  |
+| `c2-l033` | &emsp;cubiuo fuqumu, l, cuuayuru. T*omar as* |  |
 | `c2-l034` | &emsp;*tetas na boca, ou mamar.* |  |
 | `c2-l035` | Chicubocu. Taqe, qi. *Bambu, & aruore, ou* |  |
 | `c2-l036` | &emsp;*paos.* |  |
@@ -121,10 +121,10 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l041` | Chicuchicuto. *Idem.* |  |
 | `c2-l042` | Chicufu. *Hum* Nuno *da China feito de bambus* |  |
 | `c2-l043` | &emsp;*miudos, & desfiados.* |  |
-| `c2-l044` | Chicugi. Taqeno tçuye. *Bordão de bãbu.* |  |
-| `c2-l045` | Chicuin. Taqeno cague. *Sombra de* |  |
+| `c2-l044` | Chicugiǒ. Taqeno tçuye. *Bordão de bãbu.* |  |
+| `c2-l045` | Chicuin, Taqeno cague. *Sombra de* |  |
 | `c2-l046` | &emsp;*banbus. S.* |  |
-| `c2-l047` | Chicujt. Ichichiuo toguru. *Tudo do pri* |  |
+| `c2-l047` | Chicujt. Ichiichiuo toguru. *Tudo do pri* |  |
 
 ## Printed signature
 

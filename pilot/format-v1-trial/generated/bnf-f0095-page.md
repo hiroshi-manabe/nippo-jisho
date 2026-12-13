@@ -14,11 +14,11 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `c1-l001` | Cata. *Forma, ou molde. ¶* Ato cata- |  |
+| `c1-l001` | Cata. *Forma, ou molde'. ¶* Ato cata- |  |
 | `c1-l002` | &emsp;monai. *Não ha reſto, nem ſinal.* |  |
 | `c1-l003` | Cata axi. *Hum pè.* |  |
-| `c1-l004` | Catabami. *Hũa erua da gẽa. (tornar.* |  |
-| `c1-l005` | Catabingui. *Portador q̃ vai, ou vem pera não.* |  |
+| `c1-l004` | Catabami. *Hũa erua da gea. (tornar.* |  |
+| `c1-l005` | Catabingui. *Portador q̃ vai, ou vem pera não* |  |
 | `c1-l006` | Catabira. *Veſtido ſingelo aberto pello meo que* |  |
 | `c1-l007` | &emsp;*ſerue no verão.* |  |
 | `c1-l008` | Catabuqe, ru. *Vide* Catamuqe, ru. *Por* |  |
@@ -31,10 +31,10 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l015` | Catacata. *Hũa daquellas couſas que ſe con-* |  |
 | `c1-l016` | &emsp;*tão apares, como beǒbus, çapatos, &c* |  |
 | `c1-l017` | Catacunana, l, catacunanaru. *Peſſoa alei* |  |
-| `c1-l018` | &emsp;*jada, ou falta de algũ mẽbro. ¶ Item, Peſſoa* |  |
+| `c1-l018` | &emsp;*jada, ou falta de algũ mẽbro. ¶ Itẽ, Peſſoa* |  |
 | `c1-l019` | &emsp;*hũ pouco ſeca de condição, & falta, ou curta* |  |
 | `c1-l020` | &emsp;*nos cõprimẽtos.* |  |
-| `c1-l021` | Catacunaxij. *Idem. Mais uſado. ¶ Itẽ, No* |  |
+| `c1-l021` | Catacunaxij. *Idem. Mais uſado ¶ Itẽ, No* |  |
 | `c1-l022` | &emsp;ximo *peßoa acanhada, & coitada.* |  |
 | `c1-l023` | Catachi. *Figura, ou parecer do roſto. ¶* Mi- |  |
 | `c1-l024` | &emsp;me, catachi yoni ſugureta fito. *Peßoa* |  |
@@ -42,7 +42,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l026` | Catachigu. *Hũa de duas couſas queſe contão* |  |
 | `c1-l027` | &emsp;*por pares como hum çapato, hum bude, &c.* |  |
 | `c1-l028` | &emsp;*quando he differente do outro.* |  |
-| `c1-l029` | Catacoma. Alichibi, Catacuma. *Hom-* |  |
+| `c1-l029` | Catacoma. Alicubi, Catacuma. *Hom-* |  |
 | `c1-l030` | &emsp;*bros, ou peſcoço que ſerue de hum ir nelle como* |  |
 | `c1-l031` | &emsp;*em caualo. Vide,* Cata. |  |
 | `c1-l032` | Catadori, u, otta. T*omar parte do nome de* |  |
@@ -82,7 +82,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l001` | Catafara. *Hũa ilharga. ¶* Catafara itai. |  |
 | `c2-l002` | &emsp;*Doi me hũa ilharga de rizo, ou he couſa* |  |
 | `c2-l003` | &emsp;*de rizo, ou zombaria.* |  |
-| `c2-l004` | Catafaxi. *Hum paozinho dos dous com que* |  |
+| `c2-l004` | Catafaxi *Hum paozinho dos dous com que* |  |
 | `c2-l005` | &emsp;*comem os Iapoẽs. ¶ Item, Hũa banda.* |  |
 | `c2-l006` | &emsp;*¶* Iyeno catafaxiga cuzzururu. *Irſe* |  |
 | `c2-l007` | &emsp;*deſtruindo, & desfazẽdo a caſa por hũa parte.* |  |
@@ -120,7 +120,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l039` | Catajiro. *Hũa erua.* |  |
 | `c2-l040` | Cata inaca. *Aldea, ou lugar fora do* Miyaco. |  |
 | `c2-l041` | Catamame. *Vt,* Catamamede cù. *Comer* |  |
-| `c2-l042` | &emsp;*arroz ſem* xiru. |  |
+| `c2-l042` | &emsp;*arros ſem* xiru. |  |
 | `c2-l043` | Catama●i, u, atta. *Fazerſe a couſa dura,* |  |
 | `c2-l044` | &emsp;*ou forte, ou coalharſe. ¶ Item, Vnirſe.* |  |
 | `c2-l045` | &emsp;*Vt,* Vchiuaga catamaru. *Vnirſe a familia,* |  |

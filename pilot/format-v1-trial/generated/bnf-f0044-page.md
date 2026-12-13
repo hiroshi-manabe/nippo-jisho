@@ -73,7 +73,7 @@ Scope: `full_dictionary_text_and_furniture`
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c2-l001` | Axigaqi. *O cauar o caualo o chão com os pès.* |  |
-| `c2-l002` | &emsp;*¶* Axigagiuo ſuru. *Idem.* |  |
+| `c2-l002` | &emsp;*¶* Axigaqiuo ſuru. *Idem.* |  |
 | `c2-l003` | Axigaru. *Soldados ligeiros que na batalha vão* |  |
 | `c2-l004` | &emsp;*na vãguarda, & de quando em quãdo dão* |  |
 | `c2-l005` | &emsp;*aßaltos nos imigos, ou vão a deſcubrir o cãpo.* |  |

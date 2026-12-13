@@ -48,7 +48,7 @@ Lexical cross-check: Entry Words Data of Nippojisho, NINJAL, Hideyuki Ohshima an
 | `c1-l030` | Icata. *Forma de pilouros, veronicas, &c.* |  |
 | `c1-l031` | Icatei. *De qualquer maneira.* |  |
 | `c1-l032` | Icateino. *Qualquer. Vt,* Icateino coto |  |
-| `c1-l033` | &emsp;naritomo. *Quelquer couſa que ſeja.* |  |
+| `c1-l033` | &emsp;naritomo. *Qualquer couſa que ſeja.* |  |
 | `c1-l034` | Icayexi, u, eita. *Tornar a tirar, ou reſponder* |  |
 | `c1-l035` | &emsp;*com tiro de frecha, eſpingarda, &c.* |  |
 | `c1-l036` | Icayǒna. *Qualquer, ou de qualquer maneira.* |  |

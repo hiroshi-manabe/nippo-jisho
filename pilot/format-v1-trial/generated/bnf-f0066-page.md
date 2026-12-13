@@ -16,49 +16,49 @@ Scope: `full_dictionary_text_and_furniture`
 | --- | --- | --- |
 | `c1-l001` | &emsp;*amarrão no cabo com algum cordel, ou fita, &* |  |
 | `c1-l002` | &emsp;*andando as voltas com elle no ar, como funda* |  |
-| `c1-l003` | &emsp;*dão em hũa eſcola como boleo. ¶* Bunburi- |  |
-| `c1-l004` | &emsp;de vtçu. *Iugar a eſcola, ou vſar de boleo* |  |
+| `c1-l003` | &emsp;*dão em hũa choca como boleo. ¶* Bunburi- |  |
+| `c1-l004` | &emsp;de vtçu. *Iugar a choca, ou vſar de boleo* |  |
 | `c1-l005` | &emsp;*desta maneira.* |  |
 | `c1-l006` | Buriocu. Chicaranaxi. i. fin. *Pobreza,* |  |
 | `c1-l007` | &emsp;*& pouca poße. ¶* Buriocu xenban na- |  |
-| `c1-l008` | &emsp;xi. *He ſumma pobreza.* |  |
+| `c1-l008` | &emsp;ri. *He ſumma pobreza.* |  |
 | `c1-l009` | Buriocujin. *Pobre.* |  |
 | `c1-l010` | Buriocuna. *Idem.* |  |
 | `c1-l011` | Buriocuni. *Adu.* |  |
 | `c1-l012` | Buriqi. Buxinochicara. *Forças, ou esforço* |  |
 | `c1-l013` | &emsp;*de ſoldado.* |  |
-| `c1-l014` | Burui. Iuburu taguy. i. ichizocu. *Fami-* |  |
+| `c1-l014` | Burui. ſuburu taguy. i. ichizocu. *Fami-* |  |
 | `c1-l015` | &emsp;*lia, ou gente da meſma caſa.* |  |
-| `c1-l016` | Busai. Sainaxi. *Poucas iguarias. ¶* Bu- |  |
-| `c1-l017` | &emsp;ſaina ſurumai. *Conuite de poucos manjares.* |  |
-| `c1-l018` | Busaicacu. *Pouca industria, ou cuidado nas* |  |
+| `c1-l016` | Buſai. Sainaxi. *Poucas iguarias. ¶* Bu- |  |
+| `c1-l017` | &emsp;ſaina furumai. *Cõuite de poucos manjares.* |  |
+| `c1-l018` | Buſaicacu. *Pouca industria, ou cuidado nas* |  |
 | `c1-l019` | &emsp;*couſas.* |  |
-| `c1-l020` | Busaicacuna. *De pouca industria, & negocio.* |  |
-| `c1-l021` | &emsp;Busaicacuni. |  |
+| `c1-l020` | Buſaicacuna. *De pouca industria, & negocio.* |  |
+| `c1-l021` | &emsp;Buſaicacuni. |  |
 | `c1-l022` | &emsp;Buſaicacuſa. |  |
-| `c1-l023` | Busaicu. *Pouco engenhoſo de maõs.* |  |
-| `c1-l024` | Busaicuna. *Idem.* |  |
-| `c1-l025` | Busaicuni. *Adu.* |  |
-| `c1-l026` | Busata. *Falta nos comprimentos, & viſitas.* |  |
+| `c1-l023` | Buſaicu. *Pouco engenhoſo de maõs.* |  |
+| `c1-l024` | Buſaicuna. *Idem.* |  |
+| `c1-l025` | Buſaicuni. *Adu.* |  |
+| `c1-l026` | Buſata. *Falta nos comprimentos, & viſitas.* |  |
 | `c1-l027` | &emsp;*¶* Buſataſuru. *Faltar com ſeu deuer.* |  |
-| `c1-l028` | Busǒ. Narabinaxi. *Sem igual.* |  |
-| `c1-l029` | Busǒna. *Couſa ſem igual. ¶* Tenca bu- |  |
+| `c1-l028` | Buſǒ. Narabinaxi. *Sem igual.* |  |
+| `c1-l029` | Buſǒna. *Couſa ſem igual. ¶* Tenca bu- |  |
 | `c1-l030` | &emsp;ſǒna. *Supremo, ou ſem igual.* |  |
-| `c1-l031` | Busǒuô. Sǒuô ſurucoto naxi. *Couſa não* |  |
+| `c1-l031` | Buſǒuô. Sǒuô ſurucoto naxi. *Couſa não* |  |
 | `c1-l032` | &emsp;*conueniente, ou que não quadra.* |  |
-| `c1-l033` | Busu. *Peçonha que mata.* |  |
-| `c1-l034` | Bussacu. Fotoqeno ſacu. *Obras feitas por* |  |
-| `c1-l035` | &emsp;*mão do* Fotoqe. |  |
-| `c1-l036` | Busso. Fotoqe foxi. Fotoqe, *& ſeus ſo-* |  |
+| `c1-l033` | Buſu. *Peçonha que mata.* |  |
+| `c1-l034` | Buſsacu. Fotoqeno ſacu. *Obras feitas por* |  |
+| `c1-l035` | &emsp;*mão do* fotoqe. |  |
+| `c1-l036` | Buſso. Fotoqe foxi. Fotoqe, *& ſeus ſo-* |  |
 | `c1-l037` |  | *(ceſſores.* |
-| `c1-l038` | Bussô. Mono itçuuaxi. *Perturbação,* |  |
+| `c1-l038` | Buſsô. Mono iſogauaxi. *Perturbação,* |  |
 | `c1-l039` | &emsp;*& preßa.* |  |
-| `c1-l040` | Buta. Vyeno inoxixi. *Porco criado em caſa.* |  |
-| `c1-l041` | Butai. Maino vten. *Teatro, onde repre-* |  |
-| `c1-l042` | &emsp;*ſentão autos, &c. ¶* Butaiuo ſuru. *Fa-* |  |
+| `c1-l040` | Buta. Vyeno inoxixi. *Porco criado ẽ caſa.* |  |
+| `c1-l041` | Butai. Maino vtena. *Teatro, onde repre-* |  |
+| `c1-l042` | &emsp;*ſentão autos, &c. ¶* Butaiuo faru. *Fa-* |  |
 | `c1-l043` | &emsp;*zer eſte theatro.* |  |
 | `c1-l044` | Butai fai, l, Butai faina. *Peßoa deſmaze-* |  |
-| `c1-l045` | &emsp;*lada, ou deſconcertada na compoſição, ou esta* |  |
+| `c1-l045` | &emsp;*lada, ou deſconſertada na compoſição, ou esta* |  |
 | `c1-l046` | &emsp;*tura do corpo.* |  |
 | `c1-l047` | Butaxinami. *Pouco resguardo, & cautella,* |  |
 | `c1-l048` | &emsp;*ou deſcuido.* |  |
@@ -78,14 +78,14 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l003` | Butbat. *Idem.* |  |
 | `c2-l004` | Butçuji. *Exequias que ſe fazẽ ao modo gen-* |  |
 | `c2-l005` | &emsp;*tilico lendo o* Foqeqiǒ, &c*. ¶* Butçu- |  |
-| `c2-l006` | &emsp;jiuo ſuru. *Fazerẽ os* Buzos *estas exequi-* |  |
+| `c2-l006` | &emsp;jiuo ſuru. *Fazerẽ os* Bozos *estas exequi-* |  |
 | `c2-l007` | &emsp;*as, ou comendação pollos defuntos. ¶ Itẽ,* |  |
 | `c2-l008` | &emsp;*Fazerem os ſeculares eſte aparelho de exequi* |  |
-| `c2-l009` | &emsp;*as chamando os* Bõzos, *fazendo ler oliuro do* |  |
+| `c2-l009` | &emsp;*as chamando os* Bǒzos *fazendo ler oliuro do* |  |
 | `c2-l010` | &emsp;Fotoqe *dando eſmola, &c.* |  |
-| `c2-l011` | Butçuyaqigoto, l, Potius, Tçubuyaqigoto. |  |
+| `c2-l011` | Butçuyaqigoto, l, *Potius*, Tçubuyaqigoto. |  |
 | `c2-l012` | &emsp;*O falar antre os dentes como murmurando.* |  |
-| `c2-l013` | Butçuyaqi, u, aita, l, Potius, Tçubuyaqu. |  |
+| `c2-l013` | Butçuyaqi, u, aita, l, *Potius*, Tçubuyaqu. |  |
 | `c2-l014` | &emsp;*Falar manſo, ou entre os dentes dizendo mal.* |  |
 | `c2-l015` | Butda. i. Fotoqe. *He palaura de Sião mas* |  |
 | `c2-l016` | &emsp;*Vſada.* |  |
@@ -99,8 +99,8 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l024` | &emsp;Fotoqe. |  |
 | `c2-l025` | Butgan, l. butguen. Fotoqeno manaco. |  |
 | `c2-l026` | &emsp;*Olhos do* Fotoqe. |  |
-| `c2-l027` | Butguen. Fotoqeno manaco. *Olhos do Fo-* |  |
-| `c2-l028` | &emsp;*toqe.* |  |
+| `c2-l027` | Butguen. Fotoqeno manaco. *Olhos do* Fo- |  |
+| `c2-l028` | &emsp;toqe. |  |
 | `c2-l029` | Butguen, l, butgon. Fotoqeno cotoba. *Pa* |  |
 | `c2-l030` | &emsp;*laura do* Fotoqe. |  |
 | `c2-l031` | Butguen. Fotoqe arauaruru. *Manifeſtar* |  |

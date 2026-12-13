@@ -33,7 +33,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l017` | Faca. *Sepultura.* |  |
 | `c1-l018` | Facabacaxij. *Couſaboa, ou de importancia.* |  |
 | `c1-l019` | &emsp;*Vt,* Tçuini facabacaxij cotoua nacatta. |  |
-| `c1-l020` | &emsp;*Nã ouue couſa boa, nem de momẽto. ¶* Fa- |  |
+| `c1-l020` | &emsp;*Não ouue couſa boa, nem de momẽto. ¶* Fa- |  |
 | `c1-l021` | &emsp;cabacaxiǔmo nai. *Não ſe vai por diante,* |  |
 | `c1-l022` | &emsp;*ou não ſe faz couſa de importancia.* |  |
 | `c1-l023` | Facadocoro. *Adro, ou cimiterio.* |  |
@@ -72,7 +72,7 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `p-l001` | **75** |  |
+| `p-l001` | **75.** |  |
 
 ## Column 2
 

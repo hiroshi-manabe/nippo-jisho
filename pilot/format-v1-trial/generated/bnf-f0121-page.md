@@ -117,7 +117,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l037` | Cogui, u, oida. *Melius,* Coqi, u. *Tirar* |  |
 | `c2-l038` | &emsp;*acaſca ao linho canemo, ou tirar o grão do eſ-* |  |
 | `c2-l039` | &emsp;*pigado arroz, &c.* X*.* |  |
-| `c2-l040` | Cogui ariqi, u, uita. *Ir a remo de cà pera là.* |  |
+| `c2-l040` | Cogui ariqi, u, uita *Ir a remo de cà pera là.* |  |
 | `c2-l041` | Cogui idaxi, ſu, aita. *Ir ſe ſaindo a remo. ou* |  |
 | `c2-l042` | &emsp;*botar a Fune remando.* |  |
 | `c2-l043` | Coguimodoxi, ſu, oita. *Virar, ou tornar com* |  |

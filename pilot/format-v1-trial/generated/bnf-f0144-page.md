@@ -20,7 +20,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l004` | Curaxi, ſu, aita. *Paſſar, ou gaſtar o tempo.* |  |
 | `c1-l005` | &emsp;*Vt,* Fiuo curaſu. *Paſſar, ou gaſtar o dia.* |  |
 | `c1-l006` | &emsp;*¶* Cari curaſu. *Gaſtar todo o dia em ca-* |  |
-| `c1-l007` | &emsp;*çar. ¶* Aſubi curaſu. *Folgar todo dia,* |  |
+| `c1-l007` | &emsp;*çar. ¶* Aſobi curaſu. *Folgar todo dia,* |  |
 | `c1-l008` | &emsp;*ou grande parte do dia.* |  |
 | `c1-l009` | Curaxi vazzurai, ǒ, ǒta. *Paſſar com difi-* |  |
 | `c1-l010` | &emsp;*culdade. Vt,* Fiuo curaxi vazzurǒ. *Paſ-* |  |
@@ -73,7 +73,7 @@ Scope: `full_dictionary_text_and_furniture`
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c2-l001` | &emsp;*das, & amarras. ¶* Itouo curu. *De* |  |
-| `c2-l002` | &emsp;*bar fio, &c. ¶* Contas uo curu. *Cor-* |  |
+| `c2-l002` | &emsp;*bar fio. &c. ¶* Contas uo curu. *Cor-* |  |
 | `c2-l003` | &emsp;*rer as cõtas pellos dedos como quem reza.* |  |
 | `c2-l004` | Curibayaxi. *Souto de caſtanheiros.* |  |
 | `c2-l005` | Curicata. *Azeilha da bainha por onde metem* |  |

@@ -32,7 +32,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1a-l016` | &emsp;*& mui apertadamente muita gente, &c.* |  |
 | `c1a-l017` | Cozorifa. *Hũa certa alabarda pequena.* |  |
 | `c1a-l018` | Cozǒxi. *Molheres baixas que ſeruem em caſa* |  |
-| `c1a-l019` | &emsp;*do Dajri*. |  |
+| `c1a-l019` | &emsp;*do Dairi*. |  |
 | `c1a-l020` | Côzui. Vouoi mizzu. *Grande enchente, ou* |  |
 | `c1a-l021` | &emsp;*diluuio dagua.* |  |
 | `c1a-l022` | Cozuye. *Raminhos do alto da aruore.* |  |
@@ -87,7 +87,7 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `c2-l001` | &emsp;*qualquer outra couſa no fogo. Vt,* Funi taqi- |  |
+| `c2-l001` | &emsp;*qualquer outra couſa no fogo. Vt,* Fini taqi- |  |
 | `c2-l002` | &emsp;guiuo cuburu. *Meter, ou por lenha no fogo.* |  |
 | `c2-l003` | Cubeſoye, uru, eta. *Accrecentar lenha à* |  |
 | `c2-l004` | &emsp;*que eſtà ardendo.* |  |
@@ -96,7 +96,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l007` | &emsp;*cabeças naguerra. ¶* Cubiuo cucuru, l, |  |
 | `c2-l008` | &emsp;cubiru. *Enforcarſe. ¶* Cubiuo qiru, |  |
 | `c2-l009` | &emsp;vtçu, cacu, l, fanuru, *l*, vchi fanaſu, *l*, |  |
-| `c2-l010` | &emsp;votoru. *Cortar a cabeça. ¶* Cubiuo ca- |  |
+| `c2-l010` | &emsp;votoſu. *Cortar a cabeça. ¶* Cubiuo ca- |  |
 | `c2-l011` | &emsp;quru. *Dependurar a cabeça, ou polla em* |  |
 | `c2-l012` | &emsp;*alto. ¶ Item,* Cubiuo caquru. *A-* |  |
 | `c2-l013` | &emsp;*poſtar pondo a cabeça.* |  |

@@ -33,7 +33,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l017` | &emsp;*de hũa parte, ou membro em outro.* |  |
 | `c1-l018` | Cotçutçumi. *Hũs papeis em que emburulhão* |  |
 | `c1-l019` | &emsp;*varios cheiros.* |  |
-| `c1-l020` | Cotdǒ. Fonenodǒ. i. Foneuo veſtimuru dǒ. |  |
+| `c1-l020` | Cotdǒ. Fonenodǒ. i. Foneuo voſamuru dǒ. |  |
 | `c1-l021` | &emsp;*Carneiro, ou caſa õde ſe enterra a oßada de cor* |  |
 | `c1-l022` | &emsp;*pos mortos.* |  |
 | `c1-l023` | Cote. *Certo modo de amarrar homẽs pellos col-* |  |
@@ -61,13 +61,13 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l045` | &emsp;*tença.* |  |
 | `c1-l046` | Cotjiqi. Xocuuo cô. *Pedinte.* |  |
 | `c1-l047` | Cotnen. Tachimachi xicanari. *Logo de re* |  |
-| `c1-l048` | &emsp;*pente, ou a ceßohoras.* |  |
+| `c1-l048` | &emsp;*pente, ou a deshoras.* |  |
 
 ## Column 2 running header
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `h2-l001` | **C ANTES DO O.** |  |
+| `h2-l001` | **C NTES DO O.** |  |
 
 ## Column 2
 
@@ -83,7 +83,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l008` | &emsp;*meſmo Ventre.* |  |
 | `c2-l009` | Cotô. *Bronzo. Vt,* Cotônomono. *Cou-* |  |
 | `c2-l010` | &emsp;*ſa feita de bronzo.* |  |
-| `c2-l011` | Cǒtô. Yeno ſotori. *Borda do rio, ou enſeada P.* |  |
+| `c2-l011` | Cǒtô. Yeno fotori. *Borda do rio, ou enſeada P.* |  |
 | `c2-l012` | Côtǒ. *Certa dignidade dos cegos. Item, Cer-* |  |
 | `c2-l013` | &emsp;*ta dignidade que o* Dairi *concede aos Bon-* |  |
 | `c2-l014` | &emsp;*zos de* xǒdǒ. |  |
@@ -125,4 +125,4 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `cw-l001` | **Coro.** |  |
+| `cw-l001` | **Coto.** |  |

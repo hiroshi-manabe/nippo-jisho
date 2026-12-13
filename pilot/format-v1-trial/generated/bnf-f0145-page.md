@@ -16,7 +16,7 @@ Scope: `full_dictionary_text_and_furniture`
 | --- | --- | --- |
 | `c1-l001` | Curobǒ. *Cafre. Ou homem negro.* |  |
 | `c1-l002` | Curobǒ. *Hum genero de perfumes.* |  |
-| `c1-l003` | Curocaua. *Pelle preta.* |  |
+| `c1-l003` | Curocaua. *Pele preta.* |  |
 | `c1-l004` | Curocauarague. *Certa cor de caualo preto,* |  |
 | `c1-l005` | &emsp;*que tem a coma, & o rabo preto, & ode mais* |  |
 | `c1-l006` | &emsp;*cabello branco com algũa miſtura de cabellos* |  |
@@ -41,7 +41,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l025` | Curoi. *Couſa preta.* |  |
 | `c1-l026` |  | Curô. |
 | `c1-l027` |  | Curoſa. |
-| `c1-l028` | Curomame. *Feijões pretos.* |  |
+| `c1-l028` | Curomame. *Feijoẽs pretos.* |  |
 | `c1-l029` | Curomanaco. *O preto dos olhos.* |  |
 | `c1-l030` | Curome. *Hũa erua do mar.* |  |
 | `c1-l031` | Curome, uru, eta. *Fazer preto.* |  |
@@ -124,7 +124,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l044` | Curuxime, uru, eta. *Atormentar.* |  |
 | `c2-l045` | Curuximi. *Tormento, ou pena.* |  |
 | `c2-l046` | Curuximi, u, ùda. *Afligirſe, ou ter pena.* |  |
-| `c2-l047` | Cusa. *Erua. ¶* Cuſaga voye xigueru. |  |
+| `c2-l047` | Cuſa. *Erua. ¶* Cuſaga voye xigueru. |  |
 
 ## Printed signature
 

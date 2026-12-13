@@ -46,10 +46,10 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l030` | &emsp;fotoqe. |  |
 | `c1-l031` | Bucqiǒ. Fotoqeno qiǒ. *Liuro do* fotoqe. |  |
 | `c1-l032` | Bucqiǒ. Monogurui. *Doudo.* |  |
-| `c1-l033` | Bucqua. Fotoqeni naru curai. *Dignidade* |  |
+| `c1-l033` | Bucqua. Fotoqeni natta curai. *Dignidade* |  |
 | `c1-l034` | &emsp;*do* fotoqe, *ou ſer feito* fotoqe. |  |
 | `c1-l035` | Bucu. *Não ſe uſa porſi, ſenão com* xi, ſuru*.* |  |
-| `c1-l036` | &emsp;*¶ Vt,* Bucuxuru. *Comer. Item, Beber* |  |
+| `c1-l036` | &emsp;*¶ Vt,* Bucuſuru. *Comer. Item, Beber* |  |
 | `c1-l037` | &emsp;*mezinhas, & cha*. |  |
 | `c1-l038` | Bucu. i. Fotoqeni cǔzuru mono. *Couſa* |  |
 | `c1-l039` | &emsp;*como comer, de que ſe offerece ao* fotoqe. |  |
@@ -85,7 +85,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l004` | &emsp;*Valentia, & eſforço de animo na guerra.* |  |
 | `c2-l005` | Bufenxa. *Bom ſoldado, ou valente, caualeiro.* |  |
 | `c2-l006` | Bufiǒ. Cachidachino muxa. *Pião peça do* |  |
-| `c2-l007` | &emsp;*enxadrez. ¶ Item,* Bumaru. *Homem* |  |
+| `c2-l007` | &emsp;*enxadres. ¶ Item,* Bumaru. *Homem* |  |
 | `c2-l008` | &emsp;*que leua o fato de carreto na guerra, traba-* |  |
 | `c2-l009` | &emsp;*lhador, ou gastador. Item, Soldado de pee.* |  |
 | `c2-l010` | Bufôcô. *Falta ou negligencia no ſeruiço.* |  |

@@ -16,7 +16,7 @@ Scope: `full_dictionary_text_and_furniture`
 | --- | --- | --- |
 | `c1-l001` | Dandan. *Degraos. ¶ Permet.* Dandã |  |
 | `c1-l002` | &emsp;ni cataru. *Contar as couſas por ordem.* |  |
-| `c1-l003` | &emsp;*¶* Curaino dandan. *Graos de honrras,* |  |
+| `c1-l003` | &emsp;*¶* Curaino dandan. *Graos de honrras* |  |
 | `c1-l004` | &emsp;*ou dignidades.* |  |
 | `c1-l005` | Dandaramecaxi, ſu, aita. *Ler corrẽte, &* |  |
 | `c1-l006` | &emsp;*expeditamente.* |  |
@@ -53,10 +53,10 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l037` | Danua. Catari, cataru. *Praticar.* |  |
 | `c1-l038` | Danxen. *Hũa laya de abanos redondos, que* |  |
 | `c1-l039` | &emsp;*ſe não abrem nem fecham.* |  |
-| `c1-l040` | Danzai. Tçumi aru mononuo qiri ſutçuru |  |
+| `c1-l040` | Danzai, Tçumi aru mononuo qiri ſutçuru |  |
 | `c1-l041` | &emsp;coto. *Sentençiar à morte, ou matar por* |  |
 | `c1-l042` | &emsp;*juſtiça. S.* |  |
-| `c1-l043` | Daqe. i, Yamano itadagi. *Cume do monte.* |  |
+| `c1-l043` | Daqe. i, Yamano itadaqi. *Cume do monte.* |  |
 | `c1-l044` | Daqi, u, aita. *Abraçar, ou ter nos braços.* |  |
 | `c1-l045` | &emsp;*melius.* Idaqi, u. |  |
 | `c1-l046` | Daqi ague, uru, eta. *Tomando nos braços* |  |
@@ -104,7 +104,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l030` | &emsp;*¶ Item, Modo de estar froxo, ou canſado,* |  |
 | `c2-l031` | &emsp;*& deleixado. Vt,* Dararito xita nari. *Ma-* |  |
 | `c2-l032` | &emsp;*neira, ou feição de estar aſsi canſado, &c.* |  |
-| `c2-l033` | Dari, u, atta. *Canſar,* B. *Melius.* Cuta- |  |
+| `c2-l033` | Dari, u, . atta. *Canſar,* B. *Melius.* Cuta- |  |
 | `c2-l034` | &emsp;bire, uru. |  |
 | `c2-l035` | Darumi, u, unda. *Diſsimular, ou eſtar re-* |  |
 | `c2-l036` | &emsp;*falçado pera enganar. ¶ Vt,* Darumi |  |
@@ -124,4 +124,4 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `cw-l001` |  | **Date.** |
+| `cw-l001` |  | **Date** |

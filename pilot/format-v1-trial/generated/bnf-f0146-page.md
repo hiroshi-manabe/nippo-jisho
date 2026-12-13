@@ -21,7 +21,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l005` | &emsp;*gem.* |  |
 | `c1-l006` | Cuſa. *Doença como de febre que vem de re-* |  |
 | `c1-l007` | &emsp;*pente.* X*. Vt,* Cuſauo fuiù. *Estar do* |  |
-| `c1-l008` | &emsp;*ente deſta maneira. ¶* Ximogusa. *Do-* |  |
+| `c1-l008` | &emsp;*ente deſta maneira. ¶* Ximoguſa. *Do-* |  |
 | `c1-l009` | &emsp;*ença como inchação que dà nas verilhas, ou teſ* |  |
 | `c1-l010` | &emsp;*ticulos. Nas molheres,* Camicuſa. *He dor* |  |
 | `c1-l011` | &emsp;*de cabeça.* X*.* |  |
@@ -51,7 +51,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l035` | Cusamochi, l, *Potius,* Cuſano mochi. *Cer* |  |
 | `c1-l036` | &emsp;*tos Mochis verdes que fazem com hũa erua.* |  |
 | `c1-l037` | Cuſamura. *Lugar onde ha muita erua.* |  |
-| `c1-l038` | Cusa muxiro. *Eſteira feita de eruas. ¶ Itẽ,* |  |
+| `c1-l038` | Cuſa muxiro. *Eſteira feita de eruas. ¶ Itẽ,* |  |
 | `c1-l039` | &emsp;*P. Estar fora de caſa.* |  |
 | `c1-l040` | Cuſanaguino qen. *Hũa certa eſtada de que* |  |
 | `c1-l041` | &emsp;*ſe fala no Xiniǒ.* |  |
@@ -124,4 +124,4 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `cw-l001` | **zuru.** |  |
+| `cw-l001` | **zuru,** |  |

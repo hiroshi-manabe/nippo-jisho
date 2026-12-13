@@ -35,7 +35,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l019` | &emsp;*ou aruore. ¶ Item, Estar azul, ou* |  |
 | `c1-l020` | &emsp;*tinto dazul.* |  |
 | `c1-l021` | Auomidori. *Limos do rio. ¶ Itẽ, Muſgos, ou* |  |
-| `c1-l022` | &emsp;*eruas q̃ cõ a chuua, ou humidade nace nos pa-* |  |
+| `c1-l022` | &emsp;*eruas q̃ cõ a chuua, ou humidade nacẽ nos pa-* |  |
 | `c1-l023` | &emsp;*teos, &* niuas*.* |  |
 | `c1-l024` | Auomigachina. *Couſa que tem mais de azul,* |  |
 | `c1-l025` | &emsp;*ou verde que de outra cor.* |  |

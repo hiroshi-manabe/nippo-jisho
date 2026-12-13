@@ -8,7 +8,7 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `h1-l001` | **C ANTES DO A.** |  |
+| `h1-l001` | **B ANTES DO V.** |  |
 
 ## Column 1
 
@@ -37,7 +37,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l021` | Cabe. *Parede de barro.* |  |
 | `c1-l022` | Cabeguiua. *Borda da parede.* |  |
 | `c1-l023` | Cabi. *Bolor, ou Mofo.* |  |
-| `c1-l024` | Cabi, ru, ita. *Aboloreçer, ou estar com* |  |
+| `c1-l024` | Cabi. ru, ita. *Aboloreçer, ou estar com* |  |
 | `c1-l025` | &emsp;*mofo. ¶* Cabiga neru. *Estar a couſa* |  |
 | `c1-l026` | &emsp;*bolorenta, ou com mofo. ¶* Cabiuo ne- |  |
 | `c1-l027` | &emsp;ſaſuru, l, ſaſuru. *Fazer tomar bolor.* |  |
@@ -80,7 +80,7 @@ Scope: `full_dictionary_text_and_furniture`
 | --- | --- | --- |
 | `c2-l001` | &emsp;*couſa, ou em querer reſponder mais depreßa,* |  |
 | `c2-l002` | &emsp;*& açodadamente do que conuem. ¶* Ca- |  |
-| `c2-l003` | &emsp;buita fito, l, cabuqimono. *Peßoa que* |  |
+| `c2-l003` | &emsp;buita fito, l, cabuqimono. *Poßoa que* |  |
 | `c2-l004` | &emsp;*ſe deſmanda muito, ou toma mais licença do* |  |
 | `c2-l005` | &emsp;*que lhe dão, ou que reſponde depreßa, & a-* |  |
 | `c2-l006` | &emsp;*codadamente, ou ſe alegra mais do que con-* |  |
@@ -93,10 +93,10 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l013` | &emsp;*zes ſe toma por raiz, ou cabeça ſomẽte de nabo.* |  |
 | `c2-l014` | Caburanaxi. *Hũ vazo q̃ ſerue de porẽ roſas nelle.* |  |
 | `c2-l015` | Caburaya. *Certa feição do ferro da ſeta.* |  |
-| `c2-l016` | Caburi, u, utta. *Roer.* |  |
+| `c2-l016` | Caburi. u, utta. *Roer.* |  |
 | `c2-l017` | Caburi, u, utta. *Cobrirſe com algũa couſa.* |  |
 | `c2-l018` | &emsp;*Vt,* Zzuqinuo caburu. *Por o barrete na* |  |
-| `c2-l019` | &emsp;*cabeça. ¶* Yoguino caburu. *Cobrirſe* |  |
+| `c2-l019` | &emsp;*cabeça. ¶* Yoguiuo caburu. *Cobrirſe* |  |
 | `c2-l020` | &emsp;*na cama com cobertor, &c. ¶* Bachiuo |  |
 | `c2-l021` | &emsp;caburu. *Receber caſtigo merecido, quer* |  |
 | `c2-l022` | &emsp;*ſeja caſtigo do ceo, quer do ſenhor, &c.* |  |
@@ -136,4 +136,4 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `catch-l001` |  | outra. |
+| `catch-l001` |  | *outra* |

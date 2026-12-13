@@ -27,7 +27,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l011` | &emsp;*faz mal pera algũa doença, &c. Vt,* Qin |  |
 | `c1-l012` | &emsp;cǒmot. *Couſa que faz mal, ou não dana pe-* |  |
 | `c1-l013` | &emsp;*ra algũa infirmidade, ou mezinhas que hum* |  |
-| `c1-l014` | &emsp;*toma, &c. Si dana dizſe* Qinmot. *Se não* |  |
+| `c1-l014` | &emsp;*toma, &c. Se dana dizſe* Qinmot. *Se não* |  |
 | `c1-l015` | &emsp;*dana,* Cǒmot. |  |
 | `c1-l016` | Comozzutçumi. *Couſa enfardelada em es-* |  |
 | `c1-l017` | &emsp;*teira großa.* |  |
@@ -56,7 +56,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l040` | Conaxi, ſu, aita. *Apertar, ou mortificar.* |  |
 | `c1-l041` | &emsp;¶ Tçuchiuo conaſu. *Amaßar barro.* |  |
 | `c1-l042` | &emsp;Muguino co uo conaſu. *Amaßar pão.* |  |
-| `c1-l043` | Conban. Qeǒnocure. *Esta tarde deſte dia.* |  |
+| `c1-l043` | Conban. Qeônocure. *Esta tarde deſte dia.* |  |
 | `c1-l044` | Conbǒ. Nengoroni nozomu. *Pedir perdão,* |  |
 | `c1-l045` | &emsp;*ou miſericordia ſogeitando ſe.* |  |
 | `c1-l046` | Conbon. Nemoto. *Origem, ou principio.* |  |
@@ -136,4 +136,4 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `cw-l001` | **Co** |  |
+| `cw-l001` | **Con** |  |

@@ -14,14 +14,14 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `c1-l001` | &emsp;aisôraxij aixirǒ. *Tratar a hum brãdo ou af* |  |
+| `c1-l001` | &emsp;aisôraxǔ aixirǒ. *Tratar a hum brãdo ou af* |  |
 | `c1-l002` | &emsp;*fabilmente. ¶* |  |
 | `c1-l003` | &emsp;Aiſoraxiſa. |  |
 | `c1-l004` | &emsp;Aiſoraxǔ. |  |
 | `c1-l005` | Aiſoye, uru, eta. *Vide* Soye, uru. |  |
 | `c1-l006` | Aiſumaxi, ſu, aita. *Concluir algũa couſa.* |  |
 | `c1-l007` | &emsp;*¶ Item, Terſe encontrado com algũa peſoa* |  |
-| `c1-l008` | &emsp;*a ſua vontade, & a ſeu gosto.* |  |
+| `c1-l008` | &emsp;*à ſua vontade, & a ſeu gosto.* |  |
 | `c1-l009` | Aiſuſume, ru, eta. *Vide* Suſume, ru. |  |
 | `c1-l010` | Aiſuſumi, u, unda. *Vide* Suſumi, u. |  |
 | `c1-l011` | Aitabacari, ru, atta. *Vide* Tabacari, ru. |  |
@@ -77,11 +77,11 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l003` | Aiuoi. *Vt,* Aiuoino matçu. *Pinheiros que* |  |
 | `c2-l004` | &emsp;*juntamente forão plantados, & juntamente cre* |  |
 | `c2-l005` | &emsp;*cerão como huns que estão na arraya do reino* |  |
-| `c2-l006` | &emsp;*de Farima, &* Tçunocuni. |  |
+| `c2-l006` | &emsp;*de* Farima*, &* Tçunocuni. |  |
 | `c2-l007` | Aiuomoi, ôta. *Vide* Vomoi, ô. |  |
 | `c2-l008` | Aiuon. Aixi megumu. *Fazer bem a al-* |  |
 | `c2-l009` | &emsp;*guem tendo delle compaixão.* |  |
-| `c2-l010` | Aiuqegai, ǔ, ǒta. *Vide* Vqegai, ǒ. |  |
+| `c2-l010` | Aiuqegai, ǒ, ǒta. *Vide* Vqegai, ǒ. |  |
 | `c2-l011` | Aiutçuri, ru, utta. *Vide* Vtçuri, u. |  |
 | `c2-l012` | Aiutçuxi, ſu, uita. *Vide* Vtçuxi ſu, |  |
 | `c2-l013` | Aixei. Canaxij coye. *Voz triste, & mauioſa.* |  |
@@ -116,7 +116,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l042` | Aixirizoqi, u, oita. *Vide* Xirizoqi, u. |  |
 | `c2-l043` | Aixiro. *Padraſto,ou forte que fazem os inimi-* |  |
 | `c2-l044` | &emsp;*gos q̃ tem de cerco algũa fortaleza pera a com-* |  |
-| `c2-l045` | &emsp;*baterem. ¶* A. xirouo tçǔqete xirouo xe |  |
+| `c2-l045` | &emsp;*baterem. ¶* Aixirouo tçuqete xirouo xe |  |
 | `c2-l046` | &emsp;muru. *Fazendo eſte forte combater a for-* |  |
 | `c2-l047` | &emsp;*taleza.* |  |
 

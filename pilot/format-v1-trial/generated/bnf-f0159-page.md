@@ -39,7 +39,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l023` | &emsp;*ferro.* |  |
 | `c1-l024` | Dǒtǒ. *Templos, & torres de madeira dentro* |  |
 | `c1-l025` | &emsp;*das quaes eſtão Fotoques.* |  |
-| `c1-l026` | Dǒtocu. Dǒuo vru. *Perfeito nas couſas, ou a* |  |
+| `c1-l026` | Dǒtocu. Dǒuo vru. *Perfeito nas couſas, ou* |  |
 | `c1-l027` | &emsp;*meditaçoẽs do Buppô. ¶ Item, Perfeição* |  |
 | `c1-l028` | &emsp;*nas couſas do* Buppô*, & virtude, ou exerci-* |  |
 | `c1-l029` | &emsp;*cio della. ¶* Dǒtocu tomoni ſonauaru. |  |
@@ -114,7 +114,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l034` | &emsp;*da, ou pouſar na meſma caſa.* |  |
 | `c2-l035` | Doyô. *Certa conjunção de tempo que ha na deſ* |  |
 | `c2-l036` | &emsp;*pedida dos quatro tempos do anno em Iapão.* |  |
-| `c2-l037` | Dôyô. Vgoqi vgoqu, l, fataraqu. *Mouerſe.* |  |
+| `c2-l037` | Dôyô. Vgoqi, vgoqu, l, fataraqu. *Mouerſe.* |  |
 | `c2-l038` | &emsp;¶ Daigi dôyô ſu. *Mouerſe a terra.* |  |
 | `c2-l039` | Dôyocu. *Crueldade. ¶* Dôyocuna. *Ho-* |  |
 | `c2-l040` | &emsp;*mem cruel, & ſem piedade.* |  |
@@ -124,7 +124,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l044` | &emsp;*nhia com outros.* |  |
 | `c2-l045` | Dôyǔ. Vonaji tomo. *A meſma companhia.* |  |
 | `c2-l046` | Dôyui. i, Maqiuara. *Feixe, ou molho de* |  |
-| `c2-l047` | &emsp;*palha que ſe tem em caſa pera ſe exercitar nel-* |  |
+| `c2-l047` | &emsp;*palha que ſe tem em caſa pera ſe exercitar ne-* |  |
 | `c2-l048` | &emsp;*le com o arco.* |  |
 
 ## Signature
