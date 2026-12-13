@@ -82,7 +82,7 @@ Lexical cross-check aid: NINJAL, Hideyuki Ohshima and Taichi Aida, *Entry Words 
 | `c2-l006` | &emsp;*Pontas dos raminhos das aruores.* |  |
 | `c2-l007` | Qiguicu. *Boninas, ou flores de cor amarela.* |  |
 | `c2-l008` | Qiguiǒ. *Viuentes ſenſitiuos. S.* |  |
-| `c2-l009` | Qiguiſu. i, Qiji. *Galinha do mato.* B. |  |
+| `c2-l009` | Qiguiſu. i, Qiji. *Galinha do mato. B.* |  |
 | `c2-l010` | Qiguiua. *Condição boa, ou ruim, ou poſtura.* |  |
 | `c2-l011` | &emsp;*Vt,* Qiguiuano yoi fito. *Homem de boa* |  |
 | `c2-l012` | &emsp;*condição, & largo. ¶* Facamano qigui- |  |
