@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Second proof · Nippo Jisho</title>
+  <link rel="stylesheet" href="proof.css">
+  <script defer src="proof.js"></script>
+</head>
+<body>
+<main>
+  <header>
+    <a href="../../">← All pages</a>
+    <h1>Second proof</h1>
+    <p id="scope">Loading suggestions…</p>
+    <p>Accept the proposed change, keep the original, or flag it to revisit. Tap the selected button again to undo. Tap a scan to enlarge.</p>
+    <p>Decisions stay in this browser only. Export a JSON file to save a copy or move to another device. Nothing is submitted or applied here.</p>
+  </header>
+  <nav aria-label="Review tools" id="tools" hidden>
+    <div class="row">
+      <strong id="count" role="status"></strong>
+      <button id="export">Export decisions</button>
+      <button id="import">Import</button>
+      <input id="file" type="file" accept=".json,application/json" hidden>
+    </div>
+    <div class="row filters">
+      <input type="search" id="search" placeholder="Page, line or text" aria-label="Search suggestions">
+      <select id="category" aria-label="Change type"><option value="">All changes</option></select>
+      <select id="confidence" aria-label="Confidence"><option value="">All confidence</option><option>high</option><option>medium</option></select>
+      <select id="filter" aria-label="Decisions"><option value="">All decisions</option><option>Unmarked</option><option>Accept</option><option>Keep</option><option>Revisit</option></select>
+    </div>
+  </nav>
+  <p id="warning" role="alert"></p>
+  <p id="notice" role="status"></p>
+  <div class="row pager"></div>
+  <section id="cards" aria-label="Suggestions"></section>
+  <div class="row pager"></div>
+  <details id="summary" hidden>
+    <summary>Coverage and retained readings</summary>
+    <div id="pages"></div>
+  </details>
+  <footer>Scan excerpts: Source gallica.bnf.fr / Bibliothèque nationale de France. Supplement: Bodleian Library, Arch. B d.13. Photo © Bodleian Libraries, University of Oxford · CC BY-NC 4.0.
+    Reference: <a href="https://www2.ninjal.ac.jp/textdb_dataset/en/nipp/index.html">NINJAL, Hideyuki Ohshima &amp; Taichi Aida, Entry Words Data of Nippojisho, 202510</a> · CC BY 4.0.</footer>
+</main>
+</body>
+</html>
