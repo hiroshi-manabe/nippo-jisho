@@ -102,7 +102,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l022` | Naricodare, uru, eta. *Eſtar a fruita depen-* |  |
 | `c2-l023` | &emsp;*durada da aruore.* |  *(honra, &c.* |
 | `c2-l024` | Naricudari, u, atta. *Ir deſcaindo do eſtado,* |  |
-| `c2-l025` | Naricudari, u, atta. *Soando decer, ou ſoar* |  |
+| `c2-l025` | Naricudari, u, atta, *Soando decer, ou ſoar* |  |
 | `c2-l026` | &emsp;*em baixo.* |  |
 | `c2-l027` | Naricuxe. *Feiçaõ natural, ou manha. ¶* Fi- |  |
 | `c2-l028` | &emsp;tono naricuxe. *Manha, cuſtume, ou geito* |  |
