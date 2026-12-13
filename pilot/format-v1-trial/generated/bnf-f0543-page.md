@@ -106,7 +106,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l032` | Vǒco. *Pao cõ que leuão algũa couſa à pinga.* |  |
 | `c2-l033` | Vocobito. *Moços, ou homens menos que deſpo-* |  |
 | `c2-l034` | &emsp;*ras do Cubǒ, ou Yacata.* |  |
-| `c2-l035` | Vocoje. *Peixe do mar aſi chamado, cuja eſpi-* |  |
+| `c2-l035` | Vocoje. *Peixe do mar aßi chamado, cuja eſpi-* |  |
 | `c2-l036` | &emsp;*nha picando faz inchar, & doer muito.* |  |
 | `c2-l037` | Voconai. *Ceremonia, ou celebridade, officio,* |  |
 | `c2-l038` | &emsp;*ou obra ſanta, &c.* |  *(oſas.* |

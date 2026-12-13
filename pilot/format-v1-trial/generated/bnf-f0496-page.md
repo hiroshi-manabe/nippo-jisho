@@ -116,7 +116,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l042` | &emsp;*viuo aquelle homem. T*ac. |  |
 | `c2-l043` | *T*edori. *Aſas da panela de ferro do Chanoyu.* |  |
 | `c2-l044` | *T*edouoi. *Couſa que eſtà longe, & afaſtada* |  |
-| `c2-l045` | &emsp;*pera lhe apontar, ou atirar com arco. ¶* I*te,* |  |
+| `c2-l045` | &emsp;*pera lhe apontar, ou atirar com arco. ¶* I*tẽ,* |  |
 | `c2-l046` | &emsp;*Couſa afastada das mãos.* |  |
 | `c2-l047` | *T*efen. *Hum buraco q̃ tem o capecete na cimeira* |  |
 

@@ -58,7 +58,7 @@ Lexical cross-check after independent reading: NINJAL, Hideyuki Ohshima and Taic
 | `c1-l040` | &emsp;*do algũa couſa com o ſentido noutras partes co-* |  |
 | `c1-l041` | &emsp;*mo deſenfadandoſe.* |  |
 | `c1-l042` | *R*uri. *Certa pedra precioſa azul.* |  |
-| `c1-l043` | *R*uri. *Paſarinho de cor azul eſcuro.* |  |
+| `c1-l043` | *R*uri. *Paßarinho de cor azul eſcuro.* |  |
 | `c1-l044` | *R*uri iro. *Cor da zul eſcuro.* |  |
 | `c1-l045` | *R*urǒ. *Deſterro. ¶ R*urǒ ſuru. *An* |  |
 | `c1-l046` | &emsp;*dar deſterrado ſem caſa, nem lugar certo.* |  |

@@ -57,7 +57,7 @@ Lexical aid: NINJAL, Hideyuki Ohshima and Taichi Aida, Entry Words Data of Nippo
 | `c1-l039` | &emsp;*ro no caminho em algũa pouca dagoa, ou lama.* |  |
 | `c1-l040` | &emsp;*Traz ſe por comparação do que eſcapa dalgum* |  |
 | `c1-l041` | &emsp;*grande perigo, &c. Vt, T*etguio mizzuuo |  |
-| `c1-l042` | &emsp;Vruga gotocu yorocôda. *Alegrou ſe como* |  |
+| `c1-l042` | &emsp;vruga gotocu yorocôda. *Alegrou ſe como* |  |
 | `c1-l043` | &emsp;*peixe que paßado o carro acha algũa agoa com* |  |
 | `c1-l044` | &emsp;*que folga.* |  |
 | `c1-l045` | *T*et*g*uiǔ. Curoganeno vxi. *Boy, ou vaca* |  |

@@ -102,7 +102,7 @@ Review sources: Native scan, Bibliothèque nationale de France / Gallica. Second
 | `c2-l026` | Sandoiri. *Certa feição de testo de barro.* |  |
 | `c2-l027` | Sane. *Caroço, ou peuide de fruita.* |  |
 | `c2-l028` | Sane. *Ferros vruxados de preto como cabeças* |  |
-| `c2-l029` | &emsp;*de prègos das armas, entre os quaes fazem aie-* |  |
+| `c2-l029` | &emsp;*de prègos das armas, entre os quaes fazem ate-* |  |
 | `c2-l030` | &emsp;*cedura de varias cores.* |  |
 | `c2-l031` | Sanecazzura. *Hũa erua como era.* |  |
 | `c2-l032` | Sanga. l, Xenga. Yama, caua. *Montes, rios.* |  |

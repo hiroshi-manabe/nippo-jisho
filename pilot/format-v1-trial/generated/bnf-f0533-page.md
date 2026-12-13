@@ -112,7 +112,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l038` | Vchimuqi, qu, ita. *Virarſe pera algũa parte,* |  |
 | `c2-l039` | &emsp;*ou eſtar de fronte.* |  |
 | `c2-l040` | Vchimure, ru, eta. *Eſtar muita gente junta:* |  |
-| `c2-l041` | &emsp;*particularmẽte ſe diz de paßaros, ou animues.* |  |
+| `c2-l041` | &emsp;*particularmẽte ſe diz de paßaros, ou animaes.* |  |
 | `c2-l042` | Vchinabicaxi, ſu, aita. *Inclinar, ou dobrar* |  |
 | `c2-l043` | &emsp;*como faz o vento às eruas, ou ramos. ¶ Itẽ,* |  |
 | `c2-l044` | &emsp;*Render, ou fazer ſujeitar. Vt,* Sono xei |  |

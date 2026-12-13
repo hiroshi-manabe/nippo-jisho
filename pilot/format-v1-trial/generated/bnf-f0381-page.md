@@ -104,7 +104,7 @@ Lexical aid consulted after independent scan reading: Entry Words Data of Nippoj
 | `c2-l027` | Qenen. *O vir, ou o correr ao penſamento. S.* |  |
 | `c2-l028` | Qengacu. Farucani fedataru. *Differença.* |  |
 | `c2-l029` | &emsp;*¶* Vndeino qengacu nari. *He differen-* |  |
-| `c2-l030` | &emsp;*ça como de nuuẽs, & lama. S.* |  |
+| `c2-l030` | &emsp;*ça como de nuuẽs,* & *lama. S.* |  |
 | `c2-l031` | Qengacu. Canete manabu. *Eſtudo, ou ter* |  |
 | `c2-l032` | &emsp;*estudado dantes. S.* |  |
 | `c2-l033` | Qengio. Caxicoqi vonna. *Molher prudẽ-* |  |

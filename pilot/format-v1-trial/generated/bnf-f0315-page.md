@@ -17,7 +17,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l001` | Meitet. i, Meixǒ. *Letrado afamado. Vt,* |  |
 | `c1-l002` | &emsp;Furuqiuo tazzune, ataraxiqiuo xiruua |  |
 | `c1-l003` | &emsp;meitetno conomu tocoro nari. *T*aif. *Lib.* |  |
-| `c1-l004` | &emsp;*28. Eſcudrinhar as couſas antiguas, & ſa* |  |
+| `c1-l004` | &emsp;*28. Eſcudrinhar as couſas antîguas, & ſa* |  |
 | `c1-l005` | &emsp;*ber as nouas he couſa que os letrados apetecem.* |  |
 | `c1-l006` | Meitocu. *Grandes partes, ou calidades, &* |  |
 | `c1-l007` | &emsp;*virtudes. Vt,* Meitocuno cunxi. i, To- |  |

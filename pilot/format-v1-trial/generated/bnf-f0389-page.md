@@ -107,7 +107,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l033` | Qicuzzuqi. *Nona lũa.* |  |
 | `c2-l034` | Qidafaxi. *Eſcada de pedra, ou pao.* |  |
 | `c2-l035` | Qidaruqi. *Aguieiros de pao.* |  |
-| `c2-l036` | Qiden. Tattoqi tono. *Voſſa merce, ſenhe-* |  |
+| `c2-l036` | Qiden. Tattoqi tono. *Voſſa merce, ſenho-* |  |
 | `c2-l037` | &emsp;*ria, reuerencia, &c.* |  |
 | `c2-l038` | Qido. *Cancella.* |  |
 | `c2-l039` | Qido. Yorocobi, icaru. *O alegrarſe, & irar-* |  |

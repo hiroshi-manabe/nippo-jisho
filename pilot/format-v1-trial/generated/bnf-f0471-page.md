@@ -31,7 +31,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l015` | &emsp;*na terra.* |  |
 | `c1-l016` | *T*anen. Vouoi toxi. *Muitos annos.* |  |
 | `c1-l017` | *T*anen. *Outros penſamentos, ou cuidar outras* |  |
-| `c1-l018` | &emsp;*co iſas. ¶* Tanen naquxite Oraciouo mǒ- |  |
+| `c1-l018` | &emsp;*couſas. ¶* Tanen naquxite Oraciouo mǒ- |  |
 | `c1-l019` | &emsp;xe. *Orai ſem cuidar outras couſas, ou ſem* |  |
 | `c1-l020` | &emsp;*vos deſtrahir com o penſamento.* |  |
 | `c1-l021` | *T*ango. i, Goguat itçuca. *Aos cinco dias* |  |

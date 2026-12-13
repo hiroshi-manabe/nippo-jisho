@@ -106,7 +106,7 @@ Lexical aid consulted after independent scan reading: Entry Words Data of Nippoj
 | `c2-l030` | &emsp;*cuidar, nem lançar conta, &c. i, Facillima-* |  |
 | `c2-l031` | &emsp;*mente.* |  |
 | `c2-l032` | Mocuſanmonǒ. i, Temamo irazu. *Sem* |  |
-| `c2-l033` | &emsp;*muito negocio, ou trabalho. X.* |  |
+| `c2-l033` | &emsp;*muito negocio, ou trabalho.* X. |  |
 | `c2-l034` | Mocutçǔ. *Certa mezinha feita de hũa erua,* |  |
 | `c2-l035` | &emsp;*como era.* |  |
 | `c2-l036` | Mocuxei. *Aruore de flores cheiroſas aßi cha-* |  |

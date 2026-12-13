@@ -25,7 +25,7 @@ Lexical reference consulted after independent scan reading: NINJAL, *Entry Words
 | `c1-l007` | Tçutayeqitari, u, atta. *Vir por deſcendẽcia,* |  |
 | `c1-l008` | &emsp;*ou tradição dos que vem enſinãdo.* |  |
 | `c1-l009` | Tçutayezzutaye. *De mão em mão, ou por* |  |
-| `c1-l010` | &emsp;*tradiçio. ¶* T*ç*utayezzutayeni yǔ. *Di-* |  |
+| `c1-l010` | &emsp;*tradição. ¶* T*ç*utayezzutayeni yǔ. *Di-* |  |
 | `c1-l011` | &emsp;*zer hum a outro por tradição, ou deſcendencia.* |  |
 | `c1-l012` | T*ç*ut*ç*u. *Canudo de bambu.* |  |
 | `c1-l013` | T*ç*utçudori. *Hum certo paſſaro.* |  |
@@ -37,7 +37,7 @@ Lexical reference consulted after independent scan reading: NINJAL, *Entry Words
 | `c1-l019` | &emsp;*guachi. Item, A meſma aruorezinha que dà* |  |
 | `c1-l020` | &emsp;*eſta flor.* |  |
 | `c1-l021` | Tçutçujin. *Canudozinho de metal pera meter* |  |
-| `c1-l022` | &emsp;*nos inchaços, ou noutras partes leſas pera por* |  |
+| `c1-l022` | &emsp;*nos inchaços. ou noutras partes leſas pera por* |  |
 | `c1-l023` | &emsp;*elle ſayr algũ humor, ou materia.* |  |
 | `c1-l024` | Tçutçumi. *Vallos, ou marachões que ſeruem* |  |
 | `c1-l025` | &emsp;*pera ter mãonos rios, &c. ¶* Tçutçumi- |  |

@@ -35,7 +35,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l019` | &emsp;*do apertado. ¶* Cotobani t*ç*umaru. *Fi-* |  |
 | `c1-l020` | &emsp;*car concluido cõ palauras. ¶* Rini t*ç*uma- |  |
 | `c1-l021` | &emsp;ru. *Ser conuencido da razão. ¶* Cate, |  |
-| `c1-l022` | &emsp;fiǒrǒni tçumaru. *Faltarem os ma timẽtos.* |  |
+| `c1-l022` | &emsp;fiǒrǒni tçumaru. *Faltarem os mantimẽtos.* |  |
 | `c1-l023` | &emsp;*¶ Q*iga tçumaru. *Eſtar afrontado, ou a-* |  |
 | `c1-l024` | &emsp;*bafado do coração. ¶* Riga tçumaru. |  |
 | `c1-l025` | &emsp;*Nãopoder fazer camara.* |  |

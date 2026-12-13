@@ -110,7 +110,7 @@ Lexical coverage was checked after independent scan reading against Entry Words 
 | `c2-l034` | &emsp;nin tǒjenno mononari. *Hum tem pormil.* |  |
 | `c2-l035` | *T*ojen. l, tojenna. *O eſtar ſò, & ſolitario.* |  |
 | `c2-l036` | &emsp;*¶* Tojenna tei. *Solidão, ou maneira de* |  |
-| `c2-l037` | &emsp;*eſtar ſolitario. ¶ Item, permet.* Tojena. |  |
+| `c2-l037` | &emsp;*eſtar ſolitario. ¶ Item, permet.* Tojẽna. |  |
 | `c2-l038` | &emsp;*Ter fome.* |  |
 | `c2-l039` | &emsp;Tojenni. |  |
 | `c2-l040` | &emsp;*T*ojenſa. |  |

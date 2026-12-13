@@ -59,7 +59,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l043` | Tǒrai. i, raixe. *Mundo vindouro, ou ou-* |  |
 | `c1-l044` | &emsp;*tro mundo.* |  |
 | `c1-l045` | Toramadara. *Couſa malhada, ou de cor de ti-* |  |
-| `c1-l046` | &emsp;*gre. ¶* Toramadar. no yenoco. *Cachor-* |  |
+| `c1-l046` | &emsp;*gre. ¶* Toramadarano yenoco. *Cachor-* |  |
 | `c1-l047` | &emsp;*rinho malhado como tigre.* |  |
 
 ## Column 2 running header
@@ -115,7 +115,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l041` | &emsp;*as pontas no cinto. ¶* Chiuo toru. *San-* |  |
 | `c2-l042` | &emsp;*grar: particularmente ſe diz de caualos. ¶* Te |  |
 | `c2-l043` | &emsp;uo totte voxiyuru. *Enſinar ao aprendiz* |  |
-| `c2-l044` | &emsp;*tomando lhe a mão, & guiando. ¶* Aca- |  |
+| `c2-l044` | &emsp;*tomando lhe a mão, & guiandoo. ¶* Aca- |  |
 | `c2-l045` | &emsp;uo toru. *Dar à bomba. ¶* Miuo toru. |  |
 | `c2-l046` | &emsp;T*omar, ou recolher fruito dos campos, ou das* |  |
 | `c2-l047` | &emsp;*aruores, &c. ¶ Itẽ, per met.* Miuo toru. |  |

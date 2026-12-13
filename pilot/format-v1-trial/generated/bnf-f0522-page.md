@@ -27,7 +27,7 @@ Lexical checks used Entry Words Data of Nippojisho, NINJAL, Hideyuki Ohshima and
 | `c1-l009` | &emsp;*tambem a homens que quando eſtão brigando não* |  |
 | `c1-l010` | &emsp;*tem conta com ſenhor, nem com ninguem.* |  |
 | `c1-l011` | *T*ǒxei. Ataruyo. l, imano jidai. *Eſta ida-* |  |
-| `c1-l012` | &emsp;*de, ou eſte mundo de agora. ¶ Item, Cou* |  |
+| `c1-l012` | &emsp;*de, ou eſte mundo de agora. ¶ Item, Cou-* |  |
 | `c1-l013` | &emsp;*ſa que corre agora de preſente.* |  |
 | `c1-l014` | *T*oxei. Youo vataru. *Paſſar a vida. Vt, T*o- |  |
 | `c1-l015` | &emsp;xeiuo naguequ. *Negocear a vida com tra-* |  |
@@ -82,7 +82,7 @@ Lexical checks used Entry Words Data of Nippojisho, NINJAL, Hideyuki Ohshima and
 | `c2-l006` | &emsp;*do derradeiro dia do Xiuaſu: estes dous tem-* |  |
 | `c2-l007` | &emsp;*pos chamão Rixxun que ſão duas maneiras de* |  |
 | `c2-l008` | &emsp;*começar o Faru.* |  |
-| `c2-l009` | Toxicoxi. *Cada anno.* |  |
+| `c2-l009` | Toxidoxi. *Cada anno.* |  |
 | `c2-l010` | *T*oxifiſaxij. *Couſa de muitos annos.* |  |
 | `c2-l011` | Toxigoro. *O que ha muitos annos que eſtà em* |  |
 | `c2-l012` | &emsp;*hua caſa, ou lugar, ou o que ha muito que ſer-* |  |

@@ -33,7 +33,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l017` | &emsp;*da, ou por ordem. Vt,* Zani tçuranaru. |  |
 | `c1-l018` | &emsp;*Eſtar no Zaxiqui por ordem. ¶* Ichimon- |  |
 | `c1-l019` | &emsp;ni t*ç*uranaru fito. *Homem aparentado com* |  |
-| `c1-l020` | &emsp;*algũa familia, ou que he daqu lla gèração, &* |  |
+| `c1-l020` | &emsp;*algũa familia, ou que he daquella gèração, &* |  |
 | `c1-l021` | &emsp;*linhagem.* |  |
 | `c1-l022` | T*ç*urane, uru, eta. *Enfiar, ou por por ordem* |  |
 | `c1-l023` | &emsp;*algũa couſa. ¶* Vtauo t*ç*uranuru. *Com-* |  |
@@ -85,7 +85,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l005` | &emsp;*¶* Co. l, Comonouo mexitçureôzu. |  |
 | `c2-l006` | &emsp;*Leuarei comigo os filhos, ou moços.* |  |
 | `c2-l007` | Tçuredachi, tçu, atta. *Ir, ou leuar em cõ-* |  |
-| `c2-l008` | &emsp;*panhia. Vt,* Fucari tçuredachi atte vo- |  |
+| `c2-l008` | &emsp;*panhia. Vt,* Futari tçuredachi atte vo- |  |
 | `c2-l009` | &emsp;giare. Mon. *Trazei ambos com voſco.* |  |
 | `c2-l010` | *T*çǔrei. i, Tçuneno catagui. *Cuſtume or-* |  |
 | `c2-l011` | &emsp;*dinario.* |  |

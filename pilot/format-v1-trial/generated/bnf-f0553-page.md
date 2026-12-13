@@ -138,4 +138,4 @@ Lexical cross-check: NINJAL, Entry Words Data of Nippojisho, version 202510, dev
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `u2b-l001` |  | *caſa* |
+| `u2b-l001` |  | *caſas* |

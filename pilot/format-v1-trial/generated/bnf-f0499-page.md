@@ -56,7 +56,7 @@ Lexical aid: [NINJAL, Entry Words Data of Nippojisho, version 202510](https://ww
 | `c1-l038` | *T*enami. *Força, ou valentia com q̃ hum joga* |  |
 | `c1-l039` | &emsp;*as armas, ou faz façanhas. ¶ T*enamiuo vo- |  |
 | `c1-l040` | &emsp;boyeta. *Ia ſei as forças que tendes, ou que* |  |
-| `c1-l041` | &emsp;*eu tenho. ¶ T*enamino rodouo mixôzo. |  |
+| `c1-l041` | &emsp;*eu tenho. ¶ T*enamino fodouo mixôzo. |  |
 | `c1-l042` | &emsp;*Moſtrar vos ei quanto poßo com meu braço.* |  |
 | `c1-l043` | *T*enare, ru, eta. *Trazer ordinariamente al* |  |
 | `c1-l044` | &emsp;*gũa couſa na mão. ¶* Cono monodomo- |  |

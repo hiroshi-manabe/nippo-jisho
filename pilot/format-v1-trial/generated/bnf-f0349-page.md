@@ -14,7 +14,7 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `c1-l001` | Naigaxiro. *O naõ eſtimar. Vt,* Fitouo nai |  |
+| `c1-l001` | Naigaxiro. *O naõ eſtimar. Vt* Fitouo nai |  |
 | `c1-l002` | &emsp;gaxironi ſuru. *Naõ fazer caſo dalguem.* |  |
 | `c1-l003` | Naigue. Vchi, foca. *Dentro, & fora. Vt,* |  |
 | `c1-l004` | &emsp;Naigue tomoni jinjǒni gozaru. *No in-* |  |

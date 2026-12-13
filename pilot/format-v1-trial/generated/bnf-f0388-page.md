@@ -35,7 +35,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l019` | &emsp;*ualo, ou que acompanhão ao ſenhor.* |  |
 | `c1-l020` | Qibaraxi. *Recreação, ou deſabafamento do* |  |
 | `c1-l021` | &emsp;*coração.* |  |
-| `c1-l022` | Qibari, u, atta. *Efforçarſe pera fazer algũa* |  |
+| `c1-l022` | Qibari, u, atta. *Eſforçarſe pera fazer algũa* |  |
 | `c1-l023` | &emsp;*couſa mais. ¶ Item, per met. Sofrer.* |  |
 | `c1-l024` | Qibayai. *Peßoa açodada, & reſoluta em re-* |  |
 | `c1-l025` | &emsp;*ſponder logo, &c.* |  |
@@ -116,7 +116,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l042` | &emsp;*a cor verde eſcuro tem pouca diſferença.* |  |
 | `c2-l043` | Qichicu. Voni, chicuxǒ. *Diabo, & A-* |  |
 | `c2-l044` | &emsp;*nimaes.* |  |
-| `c2-l045` | Qichiji. *Boa couſa, ou boa ocaßião. Vt,* Qi- |  |
+| `c2-l045` | Qichiji. *Boa couſa, ou boa ocaſião. Vt,* Qi- |  |
 | `c2-l046` | &emsp;chijiua iſoguegia fodoni, fenximo iſogui- |  |
 | `c2-l047` | &emsp;tǒ voriaru. *Por quanto ſe diz que a boa* |  |
 

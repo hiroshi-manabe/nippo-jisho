@@ -20,7 +20,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l004` | &emsp;taneni naru. *Ser, ou fazerſe em materia,* |  |
 | `c1-l005` | &emsp;*& occaſião de cuidados, tristezas, &c.* |  |
 | `c1-l006` | Vomoi, ô, ôta. *Cuidar, ou amar, & ter ſau-* |  |
-| `c1-l007` | &emsp;*dades. ¶* Taixetui vomô. *Amar. ¶* Vre- |  |
+| `c1-l007` | &emsp;*dades. ¶* Taixetni vomô. *Amar. ¶* Vre- |  |
 | `c1-l008` | &emsp;xǔ vomô. *Alegrarſe. ¶* Tanomoxǔ |  |
 | `c1-l009` | &emsp;vomô. *Ter eſperança, & confiança. E aſ-* |  |
 | `c1-l010` | &emsp;*ſi conforme à ſignificação de varios adjectiuos* |  |

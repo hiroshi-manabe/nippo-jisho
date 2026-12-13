@@ -108,7 +108,7 @@ Lexical-aid attribution for all three pages: Entry Words Data of Nippojisho, NIN
 | `c2-l032` | &emsp;*preſo da hipocreſia, & proprio intereſe que* |  |
 | `c2-l033` | &emsp;*ſão dous laços.* |  |
 | `c2-l034` | Miǒriô. Aqiracani ſatoru. *Penetrar clara-* |  |
-| `c2-l035` | &emsp;*mente as couſas do* Buppò. |  |
+| `c2-l035` | &emsp;*mente as couſas do Buppò.* |  |
 | `c2-l036` | Miǒrio i, Cami fotoqeno naixô. *O interi-* |  |
 | `c2-l037` | &emsp;*or, & vontade dos Camis, & Fotoques.* |  |
 | `c2-l038` | Miǒtan. *Cabeça. Vt,* Miǒtan vchi vara- |  |

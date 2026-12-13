@@ -27,7 +27,7 @@ Lexical aid consulted after reading the scan: NINJAL, Hideyuki Ohshima and Taich
 | `c1-l009` | &emsp;*o fogo de caruão.* |  |
 | `c1-l010` | Sumi. *Canto da caſa, ou de outra couſa diuidi-* |  |
 | `c1-l011` | &emsp;*da em quatro partes, ou mais.* |  |
-| `c1-l012` | *S*umiacano faco. *Caxinha das poſturas, ou a-* |  |
+| `c1-l012` | *S*umiacano faco. *Caixinha das poſturas, ou a-* |  |
 | `c1-l013` | &emsp;*feites das molheres.* |  |
 | `c1-l014` | *S*umiaraxi, ſu, aita. *Deixar ir desfazendoſe* |  |
 | `c1-l015` | &emsp;*a caſa em que hum mora por não a concertar, nẽ* |  |

@@ -61,7 +61,7 @@ Lexical aid: Entry Words Data of Nippojisho, NINJAL, Hideyuki Ohshima and Taichi
 | `c1-l032` | &emsp;*alguem que eſpere mais tempo.* |  |
 | `c1-l033` | Nobecu. *Dilação, ou modos, & eſcuſas pera* |  |
 | `c1-l034` | &emsp;*dilatar a execução dalgũa couſa. ¶* Nobe- |  |
-| `c1-l035` | &emsp;cuuo yù. *Dilatar dedia em dia com eſcuſas,* |  |
+| `c1-l035` | &emsp;cuuo yǔ. *Dilatar dedia em dia com eſcuſas,* |  |
 | `c1-l036` | &emsp;*ou achaques, &c.* |  |
 | `c1-l037` | Nobetçuqe, uru, eta. *Estendendo pegar.* |  |
 | `c1-l038` | &emsp;*Vt,* Fitato caneuo nobe tçuqetaga, &c. |  |

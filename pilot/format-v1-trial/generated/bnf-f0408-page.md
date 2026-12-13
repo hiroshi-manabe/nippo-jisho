@@ -62,7 +62,7 @@ Lexical coverage was cross-checked after independent scan reading against the su
 | `c1-l044` | &emsp;*do. Vt,* Quanri zǒuo vonajǔ xezu. *Co* |  |
 | `c1-l045` | &emsp;*roa, & çapatos não ſe poem no meſmo gudão. i* |  |
 | `c1-l046` | &emsp;*Os altos, & os baixos não tem o meſmo lugar* |  |
-| `c1-l047` | Quanſat. Mi ſaſſuru. *O conjeiutar, ou ve* |  |
+| `c1-l047` | Quanſat. Mi ſaſſuru. *O conjeiturar, ou ve* |  |
 | `c1-l048` | &emsp;*com a conſideração.* |  |
 
 ## Column 2 running header

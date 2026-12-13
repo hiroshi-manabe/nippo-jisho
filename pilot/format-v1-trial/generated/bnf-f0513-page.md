@@ -42,7 +42,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l026` | &emsp;*chamado, Tǒ, boas pera frechas.* |  |
 | `c1-l027` | Tonoi. *Vigias. ¶ T*onoibaramaqi. *Ar-* |  |
 | `c1-l028` | &emsp;*mas que vestem eſtas vigias.* |  |
-| `c1-l029` | *T*onoibito. i, Banxu. *Vigia.* |  |
+| `c1-l029` | *T*onoibito. i, Banxu. *Vigias.* |  |
 | `c1-l030` | *T*onoidoqi. *Grita dos ſoldados quando estão* |  |
 | `c1-l031` | &emsp;*na guerra com que acodem todos às tardes com* |  |
 | `c1-l032` | &emsp;*as Catanas nuas depois de ouuirem o ſinal da* |  |

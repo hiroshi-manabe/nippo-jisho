@@ -23,7 +23,7 @@ Lexical review aid: [Entry Words Data of Nippojisho](https://www2.ninjal.ac.jp/t
 | `c1-l005` | &emsp;guiuo ſuru. *Imprimir.* |  |
 | `c1-l006` | *S*uriagari, u, atta. *Dormindo reuoluerſe pera* |  |
 | `c1-l007` | &emsp;*cima, ou eſtando deitado chegarſe pera cima.* |  |
-| `c1-l008` | Suriague, uru. *Fazer mai curta a Catana* |  |
+| `c1-l008` | Suriague, uru. *Fazer mais curta a Catana* |  |
 | `c1-l009` | &emsp;*limando o ferro polla parte dos cabos. Vt,* |  |
 | `c1-l010` | &emsp;Catanauo ſuriaguru. *¶ Item, Permet.* |  |
 | `c1-l011` | &emsp;*Aleuantar pera cima hũa couſa que ſe abaixou* |  |

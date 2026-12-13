@@ -40,7 +40,7 @@ Lexical cross-check aid: NINJAL, Hideyuki Ohshima and Taichi Aida, *Entry Words 
 | `c1-l022` | Qifô. *Ponta da frecha feita de cana.* |  |
 | `c1-l023` | Qifu. *O dar à Tera, ou mosteiro renda de ter-* |  |
 | `c1-l024` | &emsp;*ras, ou varzeas, ou outra couſa. ¶* Qifu |  |
-| `c1-l025` | &emsp;ſuru. *Dar Chiguiô à Tera, ou outra couſa.* |  |
+| `c1-l025` | &emsp;ſuru. *Dar Chiguiô á Tera, ou outra couſa.* |  |
 | `c1-l026` | Qifu. Fadaye fadaye. *Superficie da carne, ou* |  |
 | `c1-l027` | &emsp;*corpo humano.* |  |
 | `c1-l028` | Qifucu. *Vide,* Qibucu. *¶* Xiſot coto- |  |

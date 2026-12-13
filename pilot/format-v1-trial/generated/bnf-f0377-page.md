@@ -91,7 +91,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l011` | Qecqe. *Conta, ou computaçaõ. Vt,* Qecqeſuru. |  |
 | `c2-l012` | Qecqi. *Vigor do ſangue. Vt,* Qecqi ſa- |  |
 | `c2-l013` | &emsp;can na. *Eſtar o ſangue em ſeu vigor.* |  |
-| `c2-l014` | Qecquan. *Vt,* Qecquan chǒnin. *O* |  |
+| `c2-l014` | Qecquan. Vt, Qecquan chǒnin. *O* |  |
 | `c2-l015` | &emsp;*ſer priuado de officios, & dignidades, ou bor-* |  |
 | `c2-l016` | &emsp;*rado do rol, & liuro deſtas dignidades, que* |  |
 | `c2-l017` | &emsp;*dà, ou tira o Dayri.* |  |

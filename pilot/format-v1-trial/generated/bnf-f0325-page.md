@@ -27,7 +27,7 @@ Lexical cross-check after independent scan reading: Entry Words Data of Nippojis
 | `c1-l009` | &emsp;Miyazzucaino nhôbǒtachi. *Molheres que* |  |
 | `c1-l010` | &emsp;*ſeruem a peßoa nobre principalmente a Cũgues.* |  |
 | `c1-l011` | Miyazzucai, ǒ, ǒta. *Seruir a peßoa nobre,* |  |
-| `c1-l012` | &emsp;*principalmente a cũgues.* |  |
+| `c1-l012` | &emsp;*principalmente a Cũgues.* |  |
 | `c1-l013` | Miye, uru, eta. *Aparecer, ou parecer.* |  |
 | `c1-l014` | Miyeqitari, u, atta. *Aparecer, ou vir de fo-* |  |
 | `c1-l015` | &emsp;*ra. Vt,* Miyeqitariſoro aida xinjiſoro. |  |

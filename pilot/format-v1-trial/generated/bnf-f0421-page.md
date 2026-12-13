@@ -58,7 +58,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l042` | &emsp;*Vt,* Riqiriǒna mono. *Homem de grandes* |  |
 | `c1-l043` | &emsp;*forças.* |  |
 | `c1-l044` | Riqixa. *Homem forçoſo.* |  *(*Riqi |
-| `c1-l045` | Riqixa. *Hũ homẽ pagẽ da lança. Vide ſupra,* |  |
+| `c1-l045` | Riqixa. *Hũ homẽ pagẽ da lança. Vide ſuprà,* |  |
 | `c1-l046` | Riqua. Naxino fana. *Flor de pereira. S.* |  |
 | `c1-l047` | Riquan. Cutçu, camuri. *Calçado, & co-* |  |
 

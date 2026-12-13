@@ -37,7 +37,7 @@ Lexical cross-checks use Entry Words Data of Nippojisho, NINJAL, Hideyuki Ohshim
 | `c1-l019` | &emsp;*de lhe tirar em as tripas pera o fazer duras mui-* |  |
 | `c1-l020` | &emsp;*to tempo, porque ſe não corrompa. Vt,* Vata- |  |
 | `c1-l021` | &emsp;gomiuo ſuru. |  |
-| `c1-l022` | Vataito. *Fio de berra. ¶* I*tẽ aliquando,* |  |
+| `c1-l022` | Vataito. *Fio de borra. ¶* I*tẽ aliquando,* |  |
 | `c1-l023` | &emsp;*Seda branda, ou cozida: poſto que mais corrẽ-* |  |
 | `c1-l024` | &emsp;*te he,* Tçuqeito, l, Neriguri. |  |
 | `c1-l025` | Vatamaxi. *Mudãça pera a caſa noua. ¶* Va- |  |

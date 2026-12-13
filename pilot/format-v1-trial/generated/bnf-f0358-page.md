@@ -119,7 +119,7 @@ Lexical aid consulted after independent scan reading: Entry Words Data of Nippoj
 | `c2-l033` | &emsp;*toſquenejando.* |  |
 | `c2-l034` | Neburi, u, utta. *Meliùs,* Nemuri, u. *Lãber.* |  |
 | `c2-l035` | Neburitçuqi, u, uita. *Lambendo pegar. Vt,* |  |
-| `c2-l036` | &emsp;Inuua neburitçuqi caburitçuqi, xujinno qi |  |
+| `c2-l036` | &emsp;Inuua neburitçuqi, caburitçuqi, xujinno qi |  |
 | `c2-l037` | &emsp;uo toru monogia. Fab. *O cão lamben-* |  |
 | `c2-l038` | &emsp;*do, & pegando com a boca contenta ao ſenhor.* |  |
 | `c2-l039` | Nebuto. *Leicenſo, ou postema. ¶* Nebu- |  |

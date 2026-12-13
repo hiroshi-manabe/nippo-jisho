@@ -26,13 +26,13 @@ Lexical checkpoint after independent scan reading: NINJAL, Hideyuki Ohshima and 
 | `c1-l008` | &emsp;*¶* Vazzucani fiacuni taranu. *Faltaua* |  |
 | `c1-l009` | &emsp;*pouco pera cento.* |  |
 | `c1-l010` | Vazzurai, ǒ, ǒta. *Adoecer, ou eſtar doente.* |  |
-| `c1-l011` | &emsp;*¶* Me. l, zzutçǔ nadono vazzurǒ. *Eſtar* |  |
+| `c1-l011` | &emsp;*¶* Me. l, zzutçǔ nadouo vazzurǒ. *Eſtar* |  |
 | `c1-l012` | &emsp;*doente dos olhos, ou de enxaqueca, &c. Item,* |  |
 | `c1-l013` | &emsp;*junto com outros verbos de cuidar, &c. ſig-* |  |
 | `c1-l014` | &emsp;*nifica ter afflição, & perplexidade. Vt,* An- |  |
 | `c1-l015` | &emsp;jivazzurǒ, vomoi vazzurǒ. *¶* Xiua- |  |
 | `c1-l016` | &emsp;zzurǒ. *Eſtar com amão na obra duuidoſo,* |  |
-| `c1-l017` | &emsp;*& perpleco do que farà, ou como farà* |  |
+| `c1-l017` | &emsp;*& perplexo do que farà, ou como farà* |  |
 | `c1-l018` | *V*azzurai. *Doença. Item. Cuſto, & trabalho.* |  |
 | `c1-l019` | Vazzuraigachina. l, Vazzuraigachini go- |  |
 | `c1-l020` | &emsp;zaru. *Eſtar, ou ſer frequentemente doente.* |  |

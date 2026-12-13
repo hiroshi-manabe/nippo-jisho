@@ -17,7 +17,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l001` | Namacabe. *Parede, ou taipa ainda freſca* |  |
 | `c1-l002` | Namaco. i, Tauarago. *Leſmas do mar que* |  |
 | `c1-l003` | &emsp;*ſe comem cruas em Iapão.* |  |
-| `c1-l004` | Namachi l, namagi. *Sangue freſco.* |  |
+| `c1-l004` | Namachi. l, namagi. *Sangue freſco.* |  |
 | `c1-l005` | Namadaicon. *Rabãos crus.* |  |
 | `c1-l006` | Namadara. *Hum peixe como peſcada freſco.* |  |
 | `c1-l007` | Namagane. *Ferro brando na tempera, como o* |  |
@@ -75,7 +75,7 @@ Scope: `full_dictionary_text_and_furniture`
 | --- | --- | --- |
 | `c2-l001` | Namaqe, uru, eta. *Ser molle, efeminado, &* |  |
 | `c2-l002` | &emsp;*deſmazelado.* |  |
-| `c2-l003` | Namaqemono l, namaqeta fito. *Homem* |  |
+| `c2-l003` | Namaqemono. l, namaqeta fito. *Homem* |  |
 | `c2-l004` | &emsp;*molle, efeminado, & pera pouco.* |  |
 | `c2-l005` | Namaqi. *Pao, ou lenha que ainda està verde.* |  |
 | `c2-l006` | Namari. *Chumbo.* |  |

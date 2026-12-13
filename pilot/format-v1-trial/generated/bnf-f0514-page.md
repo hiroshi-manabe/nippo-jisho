@@ -21,7 +21,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l005` | &emsp;*logio darea.* |  |
 | `c1-l006` | *T*ǒqen. Catana, qen. *Catana, & eſpada.* |  |
 | `c1-l007` | &emsp;*¶ T*ǒqen mujun. *Armas offenſiuas.* |  |
-| `c1-l008` | *T*ǒqen. Carano inu. *Cãoda china.* |  |
+| `c1-l008` | *T*ǒqen. Carano inu. *Cãoda China.* |  |
 | `c1-l009` | *T*oqen. *Paßaro chamado Fototoguiſu.* |  |
 | `c1-l010` | Toqet. Chiuo faqu yamai. *Doença de lan-* |  |
 | `c1-l011` | &emsp;*çar ſangue polla boca.* |  |

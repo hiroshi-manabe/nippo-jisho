@@ -61,7 +61,7 @@ Secondary lexical reference: *Entry Words Data of Nippojisho*, NINJAL, Hideyuki 
 | `c1-l043` | *R*ǒmai. *Matalotagem de arroz.* |  |
 | `c1-l044` | *R*omei. Tçuyuno inochi. *Vida breue.* |  |
 | `c1-l045` | *R*ǒmô. Voi foruru. *Velho deſtempado, ou* |  |
-| `c1-l046` | &emsp;*que cedura: ou idade decrepita. Vt,* Rǒ- |  |
+| `c1-l046` | &emsp;*que caduca: ou idade decrepita. Vt,* Rǒ- |  |
 | `c1-l047` | &emsp;mô ſuru. |  |
 
 ## Column 2 running header
@@ -86,7 +86,7 @@ Typeface recheck: every capital R was compared individually with the native scan
 | `c2-l009` | Rǒnen. Voita toxi. *Velhice.* |  |
 | `c2-l010` | Rongo. *Nome de hum liuro da China que tra-* |  |
 | `c2-l011` | &emsp;*ta de couſas moraes.* |  |
-| `c2-l012` | Rongui. Ronzuru cotcuari. *Diſputa.* |  |
+| `c2-l012` | Rongui. Ronzuru cotouari. *Diſputa.* |  |
 | `c2-l013` | Rǒnhacu. Voitari, vacaxi. *Velhos, &* |  |
 | `c2-l014` | &emsp;*mancebos.* |  |
 | `c2-l015` | Rǒni. Voitaru ama. *Molher rapada como* |  |

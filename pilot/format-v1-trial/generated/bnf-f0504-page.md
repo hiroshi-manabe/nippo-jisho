@@ -118,7 +118,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l033` | To. *Porta. ¶* Touo tatçuru. l, Saſu. |  |
 | `c2-l034` | &emsp;*Fechar a porta. ¶* Toguchi. *Entrada* |  |
 | `c2-l035` | &emsp;*da porta.* |  |
-| `c2-l036` | To. i. Foca. *Vſa ſe principalmente quando ſe* |  |
+| `c2-l036` | To. i, Foca. *Vſa ſe principalmente quando ſe* |  |
 | `c2-l037` | &emsp;*vai aslatrinas. Vt,* Toye mairu. *Ir às* |  |
 | `c2-l038` | &emsp;*latrinas.* |  |
 | `c2-l039` | To. *Golfão que ſe atraueſa. Vt,* Touo va- |  |

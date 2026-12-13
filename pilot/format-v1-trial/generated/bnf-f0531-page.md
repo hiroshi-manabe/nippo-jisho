@@ -59,7 +59,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l043` | Vchi. *Dentro, ou em quanto. Vt,* Iyeno |  |
 | `c1-l044` | &emsp;vchi. *Dentro da caſa. ¶* Mairanu vchi |  |
 | `c1-l045` | &emsp;ni. *Em quanto não vou.* |  |
-| `c1-l046` | Vchi. *Eſterco de falcões. ¶* Vchiuo tçu. |  |
+| `c1-l046` | Vchi. *Eſterco de falcões. ¶* Vchiuo tçu- |  |
 | `c1-l047` | &emsp;qu. *Botarem os falcões o eſterco, ou excre-* |  |
 | `c1-l048` | &emsp;*mentos.* |  |
 

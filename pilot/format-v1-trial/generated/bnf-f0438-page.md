@@ -59,7 +59,7 @@ Lexical aid: Entry Words Data of Nippojisho, NINJAL, Hideyuki Ohshima and Taichi
 | `c1-l041` | &emsp;*Alimpar o poço. ¶* Foriuo ſarayuru. |  |
 | `c1-l042` | &emsp;*Alimpar a caua.* |  |
 | `c1-l043` | Sareba. *Aduerb. Aßi que ſendo aßi.* |  |
-| `c1-l044` | Sarebacoſo. *Aduerb. Pois poriſſo.* |  |
+| `c1-l044` | Sarebacoſo. *Aduerb. Pois porißo.* |  |
 | `c1-l045` | Saredomo. *Aduerb. Porem, todauia, &c* |  |
 | `c1-l046` | Sarei. C*h*ano rei. *Corteſias, ou comprimento* |  |
 | `c1-l047` | &emsp;*que ſe fazem antes. de beber o Cha.* |  |

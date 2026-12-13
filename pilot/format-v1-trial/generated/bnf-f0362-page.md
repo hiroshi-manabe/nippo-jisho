@@ -47,7 +47,7 @@ Lexical checkpoint: Entry Words Data of Nippojisho, NINJAL, Hideyuki Ohshima and
 | `c1-l029` | Nezumi. *Rato.* |  |
 | `c1-l030` | Nezumido. *Poſtigo que ſe deixa ſò aberto pera* |  |
 | `c1-l031` | &emsp;*entrar a gente nalgum theatro, &c.* |  |
-| `c1-l032` | Nezumitori. *Ratoeira, ou laçõ de tomar ratos.* |  |
+| `c1-l032` | Nezumitori. *Ratoeira, ou laço de tomar ratos.* |  |
 | `c1-l033` | Nezumivana. *Idem. X.* |  |
 | `c1-l034` | Nezumochi. *Aruore aßi chamada.* |  |
 | `c1-l035` | Nezunaqi. *O Fazer certo ſom com aboca ar-* |  |

@@ -123,7 +123,7 @@ Lexical cross-check: Entry Words Data of Nippojisho, NINJAL, Hideyuki Ohshima an
 | `c2-l040` | &emsp;*terito, preſente, & futuro.* |  |
 | `c2-l041` | Quaguet. Fana, tçuqi. *Roſas, ou flores,* |  |
 | `c2-l042` | &emsp;*& lũa. S.* |  |
-| `c2-l043` | Quaguiǔ. i. Catatçuburi. *Caracol.* |  |
+| `c2-l043` | Quaguiǔ. i, Catatçuburi. *Caracol.* |  |
 | `c2-l044` | Quago. Suguru nochi. *Depois de paßada a* |  |
 | `c2-l045` | &emsp;*couſa. Vt,* Zocuquagono chǒqiù. *Ar-* |  |
 | `c2-l046` | &emsp;*mar o arco depois do ladrão acolhido. i, Acu-* |  |

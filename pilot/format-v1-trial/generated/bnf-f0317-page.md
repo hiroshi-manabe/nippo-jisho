@@ -117,7 +117,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l043` | Mexi atçume, uru, eta. *Ajuntar como gen-* |  |
 | `c2-l044` | &emsp;*te, &c. No Cami ſe diz,* Mexiatçumera- |  |
 | `c2-l045` | &emsp;ruru. *Falando de peſſoa nobre. Vt,* Nin |  |
-| `c2-l046` | &emsp;juo mexi atçumeraruru. *Chamando a-* |  |
+| `c2-l046` | &emsp;juuo mexi atçumeraruru. *Chamando a-* |  |
 | `c2-l047` | &emsp;*juntar, ou conuocar gente.* |  |
 
 ## Printed catchword

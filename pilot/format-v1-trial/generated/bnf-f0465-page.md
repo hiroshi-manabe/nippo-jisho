@@ -80,7 +80,7 @@ Lexical aid: Entry Words Data of Nippojisho, NINJAL, Hideyuki Ohshima and Taichi
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `c2-l001` | Taicǒ. *Couſa de grande alegria, & bom ſuc* |  |
+| `c2-l001` | Taicǒ. *Couſa de grande alegria, & bom ſuc-* |  |
 | `c2-l002` | &emsp;*ceßo. S.* |  |
 | `c2-l003` | Taicô. Vôqina chǔcô. *Grandes ſeruiços.* |  |
 | `c2-l004` | &emsp;*¶* Taicôuo tçumu. *Acumular muitos ſer-* |  |

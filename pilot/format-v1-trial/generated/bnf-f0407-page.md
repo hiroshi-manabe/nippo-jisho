@@ -61,7 +61,7 @@ Lexical cross-check: Entry Words Data of Nippojisho, NINJAL, Hideyuki Ohshima an
 | `c1-l043` | Quandǒ. Tçuranuqu michi. *Arte, ou* |  |
 | `c1-l044` | &emsp;*doutrina que esta como enfiada, & dependẽ-* |  |
 | `c1-l045` | &emsp;*te em algũa couſa como de letras, ou liuro em* |  |
-| `c1-l046` | &emsp;*que eſta eſcrita. Vt,* Mǒnjiua quandǒ- |  |
+| `c1-l046` | &emsp;*que eſta eſcrita. Vt,* Monjiua quandǒ- |  |
 | `c1-l047` | &emsp;no vtçuuamono nari. *As letras ſão ins-* |  |
 
 ## Column 2 running header

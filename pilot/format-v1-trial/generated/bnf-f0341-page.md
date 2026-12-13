@@ -54,7 +54,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l038` | &emsp;*ta maneira em magòtes.* |  |
 | `c1-l039` | Muraſame. *Chuua que vem rija, & derepẽte.* |  |
 | `c1-l040` | Muraſaqi. *Cor roxa.* |  |
-| `c1-l041` | Muraſaqi ſuſogo. *Cor roxa quẽ dão ao fio com* |  |
+| `c1-l041` | Muraſaqi ſuſogo. *Cor roxa que dão ao fio com* |  |
 | `c1-l042` | &emsp;*que tecem as armas.* |  |
 | `c1-l043` | Muraſuzume. *Bando de pardais.* |  |
 | `c1-l044` | Murataqe. i, Taqe. *Bambu.* |  |

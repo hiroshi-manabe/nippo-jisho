@@ -88,7 +88,7 @@ Lexical cross-checks used the supplied Entry Words Data of Nippojisho, NINJAL, H
 | `c2-l006` | &emsp;*quem queria, & tomaua de quem queria, tomã-* |  |
 | `c2-l007` | &emsp;*do cada hum por ſi officio de eſcanção, ora bai* |  |
 | `c2-l008` | &emsp;*lauão ora cantauã, & bebiam.* |  |
-| `c2-l009` | Namima. *Eſpaço das ondas. S.* |  |
+| `c2-l009` | Namima. *Eſpaço das ondas.. S.* |  |
 | `c2-l010` | Namimacura. *P. O dormir no nauio, ou* |  |
 | `c2-l011` | &emsp;*ſobre as ondas.* |  |
 | `c2-l012` | Namiſuye, uru, eta. *Por por ordem, ou em* |  |

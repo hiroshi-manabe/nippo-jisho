@@ -80,7 +80,7 @@ Lexical cross-check after independent scan reading: Entry Words Data of Nippojis
 | `c2-l004` | &emsp;*os quatro rumos principaes, & aparte do Ceo* |  |
 | `c2-l005` | &emsp;*ſobre a cabeça, & a inferior da terra.* |  |
 | `c2-l006` | Ricuguei. Mutçuno guei. *Seis artes liberaes* |  |
-| `c2-l007` | &emsp;*que ha em Iapão, & na China. ſ.* Rei, ga- |  |
+| `c2-l007` | &emsp;*que ha em Iapão, & na China. ſ.* Rei. ga- |  |
 | `c2-l008` | &emsp;cu, xa, guio, xo, ſu. *Vide,* Gueinô. |  |
 | `c2-l009` | Ricuriô. *Andas, ou carro em que caualga o* |  |
 | `c2-l010` | &emsp;*Rey.* |  |

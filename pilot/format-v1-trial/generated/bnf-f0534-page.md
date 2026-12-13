@@ -58,7 +58,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l042` | &emsp;*Vt,* Yumito yauo vchitçugǒ. I*dem.* |  |
 | `c1-l043` | Vchitçuqena. *Couſa de atreuimento, ou deſa-* |  |
 | `c1-l044` | &emsp;*tentada. ¶* Vchitçuqena cotonaredo- |  |
-| `c1-l045` | &emsp;mo, goyǒuo mǒsǒzu. *Ainda que ſeja* |  |
+| `c1-l045` | &emsp;mo, goyôuo mǒsǒzu. *Ainda que ſeja* |  |
 | `c1-l046` | &emsp;*muita liberdade, ou atreuimento pedirei hũa* |  |
 | `c1-l047` | &emsp;*mercè, ou graça.* |  |
 | `c1-l048` | Vchitçuqeni. *Adu.* |  |
@@ -87,7 +87,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l012` | Vchitodome, uru, eta. i, vchicoroſu. *Matar.* |  |
 | `c2-l013` | Vchitome, uru, eta. *Idem.* |  |
 | `c2-l014` | Vchitoqe, uru, eta. *Manifestarſe todo, ou* |  |
-| `c2-l015` | &emsp;*deſcubrirſe familiarmente, & ſem peio. Vt,* |  |
+| `c2-l015` | &emsp;*deſcubrirſe familiarmente, & ſem pejo. Vt,* |  |
 | `c2-l016` | &emsp;Cocoroga vchitoquru. *O meſmo. ¶ Itẽ,* |  |
 | `c2-l017` | &emsp;*Desfazerſe de todo, ou derreterſe como cara-* |  |
 | `c2-l018` | &emsp;*melo, &c. ¶* Vchitoqete iru. *Eſtar* |  |

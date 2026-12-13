@@ -104,7 +104,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l030` | &emsp;roqenimo xiranu. *Não ſaber nem hum ta-* |  |
 | `c2-l031` | &emsp;*manino, &c.* |  |
 | `c2-l032` | Voborozzuqi. *Lũa enneuoada, ou que eſca-* |  |
-| `c2-l033` | &emsp;*ſamente apàrece.* |  |
+| `c2-l033` | &emsp;*ſamente aparece.* |  |
 | `c2-l034` | Voborozzuqiyo. *Noite pouco clara, ou de* |  |
 | `c2-l035` | &emsp;*lũar pouco claro.* |  |
 | `c2-l036` | Vobotçucanai. *Couſa duuidoſa, ou incerta.* |  |

@@ -89,7 +89,7 @@ The scan prints an anomalous initial T in this V-before-O running header; it is 
 | `c2-l013` | &emsp;chiraſu. |  |
 | `c2-l014` | Voccomi, mu, ôda. *Meter dentro, ou en-* |  |
 | `c2-l015` | &emsp;*cerrar, & cercar. ¶* Fitouo voccomu. |  |
-| `c2-l016` | &emsp;*Meter alguem dentro dalgũa caſa, ou encerra.* |  |
+| `c2-l016` | &emsp;*Meter alguem dentro dalgũa caſa, ou encerra-* |  |
 | `c2-l017` | &emsp;*lo como preſo.* |  |
 | `c2-l018` | Voccudaxi, ſu, aita. *Botar per força de ri-* |  |
 | `c2-l019` | &emsp;*ba pera baixo, ou fazer decer.* |  |

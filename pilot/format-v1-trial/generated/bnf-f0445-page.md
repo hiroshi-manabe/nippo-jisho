@@ -56,7 +56,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l040` | &emsp;*¶* Vôxeuo ſomuqu. *Quebrãtar o manda-* |  |
 | `c1-l041` | &emsp;*do do ſenhor. ¶* Tenmeini, l, Tenniſo- |  |
 | `c1-l042` | &emsp;muqu. *Offender a Deos. ¶* Youo- |  |
-| `c1-l043` | &emsp;ſomuqu. *Deſprezar o mundo. ¶* Dori- |  |
+| `c1-l043` | &emsp;ſomuqu. *Deſprezar o mundo. ¶* Dǒri- |  |
 | `c1-l044` | &emsp;ni ſomuqu. *Ir contra a rezão.* |  |
 | `c1-l045` | Son. *Perda, ou dano. Vt, S*onuo ſuru. |  |
 | `c1-l046` | &emsp;*Receber dano.* |  |

@@ -61,7 +61,7 @@ Lexical review aid: NINJAL, Hideyuki Ohshima and Taichi Aida, [Entry Words Data 
 | `c1-l043` | &emsp;monono nega nuqeta. *Arrancarſe a raiz* |  |
 | `c1-l044` | &emsp;*daruore, ou dalgum inchaço, &c.* |  |
 | `c1-l045` | Nuqegai. *O comprar algũa couſa às escondi-* |  |
-| `c1-l046` | &emsp;*das fora da armação, ou peço corrente.* |  |
+| `c1-l046` | &emsp;*das fora da armação, ou preço corrente.* |  |
 | `c1-l047` | &emsp;¶ Nuqegai. l, nuqevriuo ſuru. *Coprar,* |  |
 
 ## Column 2 running header

@@ -48,7 +48,7 @@ After the independent scan reading, headword identifications were compared with 
 | `c1-l030` | &emsp;*Variedade, ou copia de iguarias. ¶* Voma- |  |
 | `c1-l031` | &emsp;uari. l, vocazuga nǒte meiuacugia. *Não* |  |
 | `c1-l032` | &emsp;*auer muitas iguarias, he pena, & deſgoſto.* |  |
-| `c1-l033` | Vome, eta, ete. *Verbo defect. Ter pejo. &* |  |
+| `c1-l033` | Vome, eta, ete. *Verbo defect. Ter pejo, &* |  |
 | `c1-l034` | &emsp;*medo, ou arreceo. Vt,* Vomezu, vocuxe- |  |
 | `c1-l035` | &emsp;zu cacaru. *Arremeter ſem pejo, nẽ medo.* |  |
 | `c1-l036` | Vǒmei. *Mandado del Rey.* |  |
@@ -56,7 +56,7 @@ After the independent scan reading, headword identifications were compared with 
 | `c1-l038` | &emsp;*dado dalgum ſenhor. Vt,* Vômei degozaru. |  |
 | `c1-l039` | &emsp;*Obedecer ao que manda o ſenhor.* |  |
 | `c1-l040` | Vomeqi, qu, eita. *Bradar, Vt,* Futaco- |  |
-| `c1-l041` | &emsp;ye micoye fodo vomecareta. *Deu duas,* |  |
+| `c1-l041` | &emsp;ye micoye fodo vomecareta. *Deu dous,* |  |
 | `c1-l042` | &emsp;*ou tres brados.* |  |
 | `c1-l043` | Vomeq ſaqebi, bu, ſaqenda. *Gritar alto.* |  |
 | `c1-l044` | Vome vometo. *Adu. Modo de ſe rencer, ou* |  |
@@ -103,7 +103,7 @@ After the independent scan reading, headword identifications were compared with 
 | `c2-l027` | Vomofayuguena. i, Vomofayui. |  |
 | `c2-l028` | Vomogai. *Cabeçadas do cabreſto do caualo.* |  |
 | `c2-l029` | Vǒmǒgatoqi. *Hora mà, ou de ruim agouro,* |  |
-| `c2-l030` | &emsp;*principalmente no aprender a eſcreuer na hoa* |  |
+| `c2-l030` | &emsp;*principalmente no aprender a eſcreuer na hora* |  |
 | `c2-l031` | &emsp;*da tarde, como cuidão alguns gentios.* |  |
 | `c2-l032` | Vomoi. *Couſa peſada. ¶ Item, Couſa grã-* |  |
 | `c2-l033` | &emsp;*de, ou graue falando de couſas incorporeas.* |  |

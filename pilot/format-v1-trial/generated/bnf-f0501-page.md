@@ -18,7 +18,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l002` | Tenmon. *Porta dos paços del Rey.* |  |
 | `c1-l003` | Tennai. Tenno vchi. *Dentro ao ceo.* |  |
 | `c1-l004` | Tennen. *Naturalmente, ou couſa natural.* |  |
-| `c1-l005` | Tennho. Tenno vonna. i. Quengio. *Mo-* |  |
+| `c1-l005` | Tennho. Tenno vonna. i, Quengio. *Mo-* |  |
 | `c1-l006` | &emsp;*lher de grande dignidade que ſerue em caſa do* |  |
 | `c1-l007` | &emsp;*Dairi. ¶ Item, Molher celestial.* |  |
 | `c1-l008` | Tennin. Tenno fito. *Anjo, ou peßoa ce-* |  |

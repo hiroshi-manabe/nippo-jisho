@@ -112,7 +112,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l031` | Torifixigui, u, da. D*esbaratar, ou deſtruir,* |  |
 | `c2-l032` | &emsp;*& eſmiuçar.* |  |
 | `c2-l033` | Torifodoqi, u, oita. *Deſmanchar, deſatar,* |  |
-| `c2-l034` | &emsp;*ou desfazir.* |  |
+| `c2-l034` | &emsp;*ou desfazer.* |  |
 | `c2-l035` | Torigai. *Certo mariſco.* |  |
 | `c2-l036` | *T*origaye. *O tomar hũa couſa por outra. Vt, T*o- |  |
 | `c2-l037` | &emsp;rigayeni ſuru. |  |

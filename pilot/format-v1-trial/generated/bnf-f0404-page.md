@@ -127,7 +127,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l042` | QVa. Fi. *Fogo. Vt,* Fǔ, qua. *Vẽto* |  |
 | `c2-l043` | &emsp;*& fogo.* |  |
 | `c2-l044` | Qua. Toga. *Peccado. Maisſe vſa,* Zai- |  |
-| `c2-l045` | &emsp;qua. *¶* Ayamatte aratamezaru corouo |  |
+| `c2-l045` | &emsp;qua. *¶* Ayamatte aratamezaru coreuo |  |
 
 ## Printed catchword
 

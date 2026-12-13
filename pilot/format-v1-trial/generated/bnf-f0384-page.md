@@ -109,7 +109,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l034` | &emsp;*quem diz, indigno de vos eſcreuer, &c. S.* |  |
 | `c2-l035` | Qeôqin. Voſore tçutçuximu. *Temor, &* |  |
 | `c2-l036` | &emsp;*reuerencia. S.* |  |
-| `c2-l037` | Qeôquai. Majiuari, vǒ. *Ajuntamento de* |  |
+| `c2-l037` | Qeôquai. Majiuari, *v*ǒ. *Ajuntamento de* |  |
 | `c2-l038` | &emsp;*marido, & molher. Vt,* Fǔfuno qeô- |  |
 | `c2-l039` | &emsp;quai. *S.* |  |
 | `c2-l040` | Qeǒri. *Patria. Vt,* Qeǒriuo ſaru. *A-* |  |

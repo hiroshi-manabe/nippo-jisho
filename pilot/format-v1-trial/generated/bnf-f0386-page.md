@@ -97,7 +97,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l023` | Qexicaqe, uru, eta. *Aſſular, ou prouocar* |  |
 | `c2-l024` | &emsp;*caẽs, ou outras feras pera que mordão, &c.* |  |
 | `c2-l025` | &emsp;*No Ximo ſe diz* Foximecaxi, ſu. *Am-* |  |
-| `c2-l026` | &emsp;*bos eſtes verbos ordinariamenteſe vſão em ma-* |  |
+| `c2-l026` | &emsp;*bos eſtes verbos ordinariamenteſe vsão em ma-* |  |
 | `c2-l027` | &emsp;*teria de caẽs.* |  |
 | `c2-l028` | Qexicaranu. i, Fanafadaxiqu. *Muito, em* |  |
 | `c2-l029` | &emsp;*boa, ou mà parte. Vt,* Qexicaranu tei. |  |

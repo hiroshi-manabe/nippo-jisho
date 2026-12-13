@@ -84,7 +84,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l003` | Mite, uru, eta. *Encher.* |  |
 | `c2-l004` | Mitet. Imada touorazu. i, Texxezaru co- |  |
 | `c2-l005` | &emsp;to. *O não eſtar ainda a couſa determinada,* |  |
-| `c2-l006` | &emsp;*& reſoluta. Vt,* Miretna cotouo yǔna. |  |
+| `c2-l006` | &emsp;*& reſoluta. Vt,* Mitetna cotouo yǔna. |  |
 | `c2-l007` | &emsp;*Não digais couſas que não tendes ainda bem* |  |
 | `c2-l008` | &emsp;*ſabidas, & aueriguadas.* |  |
 | `c2-l009` | Mitgǒ. *Nome ſecreto, & que não he ordina-* |  |
@@ -124,7 +124,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l043` | &emsp;*ſa como liuro, amigos, & c. por muito tẽpo.* |  |
 | `c2-l044` | Mitouoxi, ſu, oita. *Penetrar, ou paßar com* |  |
 | `c2-l045` | &emsp;*a vista.* |  |
-| `c2-l046` | Mit rino fiſǒ. *Peçonha adoçada com mel. Vt,* |  |
+| `c2-l046` | Mit rino fiſô. *Peçonha adoçada com mel. Vt,* |  |
 | `c2-l047` | &emsp;Mit rini fiſǒuo tçutçumu. *Emburulhar a* |  |
 
 ## Gathering signature

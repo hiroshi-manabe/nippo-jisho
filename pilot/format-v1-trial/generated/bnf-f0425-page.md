@@ -128,7 +128,7 @@ Typeface recheck: every capital R was compared individually with the native scan
 | `c2-l037` | &emsp;*cinza de pois da prata fundida.* |  |
 | `c2-l038` | Rucat. Tçuzzuri, ru. *Veſtido roto, remenda-* |  |
 | `c2-l039` | &emsp;*do, &c.* |  |
-| `c2-l040` | Rufu. i, Firomaru. *Dilatarſe algũa couſo, ou* |  |
+| `c2-l040` | Rufu. i, Firomaru. *Dilatarſe algũa couſa, ou* |  |
 | `c2-l041` | &emsp;*diuulgarſe. ¶* Voxiye xejǒni rufu ſuru. |  |
 | `c2-l042` | &emsp;*Diuulgarſe no mundo algũa doctrina.* |  |
 | `c2-l043` | Rui.. Tagu-i. *Eſpecie, ou laya de couſas.* |  |

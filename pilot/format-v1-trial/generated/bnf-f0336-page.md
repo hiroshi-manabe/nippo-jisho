@@ -56,11 +56,11 @@ Lexical aid consulted after independent reading: NINJAL, Hideyuki Ohshima and Ta
 | `c1-l038` | &emsp;*ou afeiçoado a peccado, preſo de ſuas paixõ-* |  |
 | `c1-l039` | &emsp;*es, &c.* |  |
 | `c1-l040` | Mǒxǔ. Xichiguat. *Septima lũa, ou mes.* |  |
-| `c1-l041` | Môxun. Fajimeno faru. *Principio da pri-* |  |
+| `c1-l041` | Mǒxun. Fajimeno faru. *Principio da pri-* |  |
 | `c1-l042` | &emsp;*mauera.* |  |
 | `c1-l043` | Moxxu. i, Fitono atouo qexxo ſuru. *Con-* |  |
 | `c1-l044` | &emsp;*fiſcar os bens dalguem.* |  |
-| `c1-l045` | Moyai, ǒ, ǒta. i. Tçunaguiauaſuru. *Da-* |  |
+| `c1-l045` | Moyai, ǒ, ǒta. i, Tçunaguiauaſuru. *Da-* |  |
 | `c1-l046` | &emsp;*rem os cabos hũas Funes as outras pera ſe pode-* |  |
 | `c1-l047` | &emsp;*rem cõmunicar, & paßar de hũa Fune à outra.* |  |
 

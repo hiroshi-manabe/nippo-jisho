@@ -99,7 +99,7 @@ Lexical cross-check for this three-page review: Entry Words Data of Nippojisho, 
 | `c2-l008` | &emsp;*nas do arco.* |  |
 | `c2-l009` | Nibuguiǒ. *Homem que tem cuidado do fato.* |  |
 | `c2-l010` | Nibui. *Couſa vagaroſa, ou tardia. ¶* Ni- |  |
-| `c2-l011` | &emsp;bui vma. *Caualo vagaroſo. ¶* Nibui |  |
+| `c2-l011` | &emsp;bui vma.. *Caualo vagaroſo. ¶* Nibui |  |
 | `c2-l012` | &emsp;fito. *Homem vagaroſo, ou homem rude, &* |  |
 | `c2-l013` | &emsp;*tardo de engenho.* |  |
 | `c2-l014` | &emsp;Nibǔ. Nibuſa. |  |

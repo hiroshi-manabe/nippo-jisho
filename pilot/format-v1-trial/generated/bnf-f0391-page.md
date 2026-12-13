@@ -38,7 +38,7 @@ Lexical cross-check aid: NINJAL, Hideyuki Ohshima and Taichi Aida, *Entry Words 
 | `c1-l020` | Qimen. Tattoqi vomote. *Roſto venera-* |  |
 | `c1-l021` | &emsp;*uel, ou preſença falando cõ reſpeito. ¶* Qi- |  |
 | `c1-l022` | &emsp;menuo motte mǒxita gotoqu. *Aßi como* |  |
-| `c1-l023` | &emsp;*diße preſencialmente o voßa mercè.* |  |
+| `c1-l023` | &emsp;*diße preſencialmente a voßa mercè.* |  |
 | `c1-l024` | Qimeô. *Couſa marauilhoſa.* |  |
 | `c1-l025` | Qimeô fuxigui. *Idem.* |  |
 | `c1-l026` | Qimeôna. *Idem.* |  |

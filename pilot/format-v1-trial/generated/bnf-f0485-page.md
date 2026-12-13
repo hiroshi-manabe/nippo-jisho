@@ -43,7 +43,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l027` | &emsp;corouo tçǔzuru. i, Cocorozaxiuo cayo- |  |
 | `c1-l028` | &emsp;uaſu. *Communicarenſe, ou combinarem os* |  |
 | `c1-l029` | &emsp;*corações, & vontades. ¶* Inxinuo t*ç*ǔzu- |  |
-| `c1-l030` | &emsp;ru. *Mandar preſentes entre ſi, ou de hua ſô* |  |
+| `c1-l030` | &emsp;ru. *Mandar preſentes entre ſi, ou de hũa ſô* |  |
 | `c1-l031` | &emsp;*parte.* Cuchiga t*ç*ǔzuru. *Entenderſe en-* |  |
 | `c1-l032` | &emsp;*treſi no falar. ¶ Item, Fazer ſuas neceßida-* |  |
 | `c1-l033` | &emsp;*des liuremente. Vt,* Daiben. l, Xôbenga |  |

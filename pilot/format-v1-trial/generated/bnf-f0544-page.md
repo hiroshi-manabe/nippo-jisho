@@ -47,7 +47,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l031` | &emsp;monouo vocoſu. *Eſpertar ao que dorme.* |  |
 | `c1-l032` | &emsp;*¶ Item, Acender, ou excitar. Vt,* Fiuo |  |
 | `c1-l033` | &emsp;vocoſu. *Acender fogo de caruão. ¶* A- |  |
-| `c1-l034` | &emsp;cùnenuo vocoſu. *Virem a alguem ruins* |  |
+| `c1-l034` | &emsp;cunenuo vocoſu. *Virem a alguem ruins* |  |
 | `c1-l035` | &emsp;*penſamentos. ¶* Tenguga acunen, l, Tẽ- |  |
 | `c1-l036` | &emsp;taçaouo vocoſu. *O diabo faz vir maos pẽ-* |  |
 | `c1-l037` | &emsp;*ſamentos, ou moue a tentação. ¶* Corôda |  |
@@ -81,7 +81,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l007` | Vocoxigome. *Arroz feito como pinhoada.* |  |
 | `c2-l008` | Vocoxitate, tçuru, teta. *Aleuantar direito* |  |
 | `c2-l009` | &emsp;*o que estaua cahido no chão. Vt, F*uxitaru |  |
-| `c2-l010` | &emsp;faxirauo ocoxitatçuru. *Aleuantar direi-* |  |
+| `c2-l010` | &emsp;faxirauo vocoxitatçuru. *Aleuantar direi-* |  |
 | `c2-l011` | &emsp;*ta a columna que estaua deitada. ¶ Item,* |  |
 | `c2-l012` | &emsp;*Eſpertar. Vt,* Yoifuxite itauo vocoxita |  |
 | `c2-l013` | &emsp;tçuru. *Eſpertar ao que estaua deitado bebado.* |  |

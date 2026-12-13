@@ -58,7 +58,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l042` | &emsp;ni gacumonuo ſuru. *Estudar com toda* |  |
 | `c1-l043` | &emsp;*diligencia, & cuidado, &c. ¶ T*ajǒ ip- |  |
 | `c1-l044` | &emsp;penni goxǒuo negǒ. *Deſejar a ſaluação* |  |
-| `c1-l045` | &emsp;*com todas as forças, penſametos, cuidado, &c.* |  |
+| `c1-l045` | &emsp;*com todas as forças, penſamẽtos, cuidado, &c.* |  |
 | `c1-l046` | *T*ama. *Pedra precioſa. ¶ T*amauo miga |  |
 | `c1-l047` | &emsp;qu. *Laurar pedras precioſas. ¶ T*amauo |  |
 
@@ -99,7 +99,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l025` | &emsp;*lhas muito fermoſas.* |  |
 | `c2-l026` | *T*amago. *Ouo. No Cami,* Caigo. |  |
 | `c2-l027` | *T*amaguiri, u. *Eſpantarſe, ou ficar atonito.* |  |
-| `c2-l028` | *T*amaguqi. *Virga genitalis. He palaura limpa* |  |
+| `c2-l028` | *T*amaguqi. *Virga genitalis. He palaura limpa.* |  |
 | `c2-l029` | *T*amai, ǒ. *Particula que ſe conjuga polla ter-* |  |
 | `c2-l030` | &emsp;*ceira conjugação: dà a ſuprema honra aos ver-* |  |
 | `c2-l031` | &emsp;*bos com que ſe ajunta. ¶* Deus tẽchiuo tçu- |  |

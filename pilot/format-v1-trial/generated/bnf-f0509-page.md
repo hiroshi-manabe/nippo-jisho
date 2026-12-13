@@ -55,7 +55,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l039` | &emsp;*les nagoa, & moidos.* |  |
 | `c1-l040` | Toga. *Peccado. ¶* Togauo vocaſu. *Co-* |  |
 | `c1-l041` | &emsp;*meter peccados. ¶* Togauo yamuru. *Ceſ-* |  |
-| `c1-l042` | &emsp;*ſar de peccar. ¶* Togauo caiumuru. *En* |  |
+| `c1-l042` | &emsp;*ſar de peccar. ¶* Togauo caiumuru. *En-* |  |
 | `c1-l043` | &emsp;*cobrir, ou eſcuſar os peccados. ¶* Togani |  |
 | `c1-l044` | &emsp;votçuru. *Cair em peccados. ¶* Togani |  |
 | `c1-l045` | &emsp;qiuamaru. *Estar conſumado nos peccados.* |  |
@@ -103,11 +103,11 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l023` | Togavocuri. *Satisfação dos peccados.* |  |
 | `c2-l024` | Togayeri. *Mudar o falcão as penas. ¶* To- |  |
 | `c2-l025` | &emsp;gayeru taca. *Falcão que muda as penas.* |  |
-| `c2-l026` | Togue. *Cume do monte, ou alto da ladeira tè* |  |
+| `c2-l026` | Tǒgue. *Cume do monte, ou alto da ladeira tè* |  |
 | `c2-l027` | &emsp;*onde ſobem, & donde tornão a decer.* |  |
 | `c2-l028` | Togue, ru, eta. *Gozar, cõprir, &c. ¶* Fõ- |  |
 | `c2-l029` | &emsp;mǒuo toguru. *Cõprir ſeus deſejos. ¶* Sã- |  |
-| `c2-l030` | &emsp;jǒuo togue. *S. Ir ter com alguem viſitãdco.* |  |
+| `c2-l030` | &emsp;jǒuo togue. *S. Ir ter com alguem viſitãdoo.* |  |
 | `c2-l031` | &emsp;*¶* Muronuo toguru. *Sair contraição, ou* |  |
 | `c2-l032` | &emsp;*polla em effeito. ¶* Tẽno yorocobiuo to- |  |
 | `c2-l033` | &emsp;guru. *Gozar das alegrias celeſtiaes.* |  |

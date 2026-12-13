@@ -25,7 +25,7 @@ Lexical aid consulted after the independent scan reading: Entry Words Data of Ni
 | `c1-l007` | &emsp;*Chano yǔ. Ideſt, abaixarẽ ſe as braſas, & des-* |  |
 | `c1-l008` | &emsp;*fazerem ſe em cinza.* |  |
 | `c1-l009` | Nade, zzuru, eta. *Por a mão brandamente* |  |
-| `c1-l010` | &emsp;*por cima de algũa couſa. ¶* Per met. Ta- |  |
+| `c1-l010` | &emsp;*por cima de algũa couſa. ¶ Per met.* Ta- |  |
 | `c1-l011` | &emsp;miuo nazzuru. *Ter compaixão dos laurado-* |  |
 | `c1-l012` | &emsp;*res, ou pouo fazendo lhe fauor. ¶* Come |  |
 | `c1-l013` | &emsp;uo nazzuru. *Pilar arroz. ¶* Nadez- |  |

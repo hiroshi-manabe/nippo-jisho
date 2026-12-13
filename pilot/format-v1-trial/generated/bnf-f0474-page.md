@@ -87,7 +87,7 @@ Lexical aid consulted after independent scan reading: Entry Words Data of Nippoj
 | `c2-l011` | Tarenaritomo. *Quem quer que ſeja.* |  |
 | `c2-l012` | Tarenuno. *Guardaporta de linho canemo.* |  |
 | `c2-l013` | Tari, ru, atta. *Correr como ſangue, ſuor, &c.* |  |
-| `c2-l014` | Tari, ru, ata. *Verb. defect. Estar a couſa* |  |
+| `c2-l014` | Tari, ru, atta. *Verb. defect. Estar a couſa* |  |
 | `c2-l015` | &emsp;*perfeita, & juſta. Vt,* Cazuni tatta. *Estar* |  |
 | `c2-l016` | &emsp;*o numero perfeito. O ſeu negatiuo,* Taranu. |  |
 | `c2-l017` | &emsp;*Significa faltar. ¶* Gojǔni taranu. *A-* |  |

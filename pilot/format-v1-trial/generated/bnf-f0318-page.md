@@ -117,7 +117,7 @@ Lexical aid: the supplied Entry Words Data of Nippojisho, NINJAL, Hideyuki Ohshi
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c2-l031` | MI. i, Vo. *Particula de honra. Vt,* |  |
-| `c2-l033` | &emsp;Mite, miaxi, *&c. Mãos, & pes de* |  |
+| `c2-l033` | &emsp;Mite, miaxi, *&c. Mãos, & pees de* |  |
 | `c2-l034` | &emsp;*peßoa alta, ou ſancta.* |  |
 | `c2-l035` | Mi. Soregaxi. *Eu. ¶ Item, Corpo.* |  |
 | `c2-l036` | &emsp;*¶* Miuo mattǒ xite qimini tçucayeyo. |  |

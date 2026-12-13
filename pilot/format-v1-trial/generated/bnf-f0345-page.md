@@ -32,7 +32,7 @@ Lexical aid consulted after the independent scan reading: Entry Words Data of Ni
 | `c1-l014` | &emsp;*por roſto que tem o nariz aleuantado, & mais* |  |
 | `c1-l015` | &emsp;*ſaido pera fora.* |  |
 | `c1-l016` | Nacadachi. *Terceiro. Caſamenteiro. Al-* |  |
-| `c1-l017` | &emsp;*couiteiro. ¶* Nacadachiuo ſuru. *Fa-* |  |
+| `c1-l017` | &emsp;*couuiteiro. ¶* Nacadachiuo ſuru. *Fa-* |  |
 | `c1-l018` | &emsp;*zer eſtes officios.* |  |
 | `c1-l019` | Nacagaqi. *Sebe que ſe faz no meo pera di-* |  |
 | `c1-l020` | &emsp;*uiſão dalgũa couſa. Vt,* Nacagaqiuo ſuru. |  |
@@ -87,7 +87,7 @@ Lexical aid consulted after the independent scan reading: Entry Words Data of Ni
 | `c2-l004` | Nacanzzucu. *Adu. Eſpecialmente.* |  |
 | `c2-l005` | Nacara. *Mea medida de qualquer couſa.* |  |
 | `c2-l006` | Nacarabi. *Marè mea vazia. Vt,* Nacara- |  |
-| `c2-l007` | &emsp;bi de gozaru. *He marẽ mea vazia. ¶ Itẽ,* |  |
+| `c2-l007` | &emsp;bi de gozaru. *He marè mea vazia. ¶ Itẽ,* |  |
 | `c2-l008` | &emsp;*Couſa que eſta mea enxuta, ou ſeca. Vt,* Na- |  |
 | `c2-l009` | &emsp;carabini fita. *Eſtar algũa couſa mea enxuta,* |  |
 | `c2-l010` | &emsp;*ou ſeca.* |  |

@@ -57,7 +57,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l041` | &emsp;*modo, ou eſtado de vida, &c.* |  |
 | `c1-l042` | Torinaxi, ſu, ita. *Falar bem, ou arrezoar,* |  |
 | `c1-l043` | &emsp;*ou interceder.* |  |
-| `c1-l044` | To*r*inaxi. *Interceſão.* |  |
+| `c1-l044` | To*r*inaxi. *Interceßão.* |  |
 | `c1-l045` | Torinaxite. *Interceßor.* |  |
 | `c1-l046` | Torinobe, uru, eta. *Tomando eſtender. i,* |  |
 | `c1-l047` | &emsp;*Fazer comprido. ¶* Nagunatauo tori- |  |

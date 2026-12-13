@@ -144,7 +144,7 @@ Lexical review aid: NINJAL, Hideyuki Ohshima and Taichi Aida, Entry Words Data o
 | `c2-l040` | Racuji. i, Iiuo caqivotoſu. *Letra que ſe não* |  |
 | `c2-l041` | &emsp;*eſcreueo por eſquecimento.* |  |
 | `c2-l042` | Racujit. Votçuru fi. i, Figa catamuqu. *O ir-* |  |
-| `c2-l043` | &emsp;*ſe pondo o ſol, ou ſol que ſ vai pondo.* |  |
+| `c2-l043` | &emsp;*ſe pondo o ſol, ou ſol que ſe vai pondo.* |  |
 | `c2-l044` | Racujǒ. Votçuru xiro. *Fortaleza rendida.* |  |
 | `c2-l045` | Racuracuto. *Adu. Aſeu prazer, ou deſ-* |  |
 | `c2-l046` | &emsp;*canſadamente. ¶* Racuracuto ſuguru. *Pa* |  |

@@ -24,7 +24,7 @@ Lexical identifications were checked after independent scan reading against Entr
 | `c1-l006` | Vabixij. *Estar, ou ſer pobre, & miſerauel,* |  |
 | `c1-l007` | &emsp;*ou triste, & ſolitario.* |  |
 | `c1-l008` | &emsp;Vabixiſa. Vabixǔ. |  |
-| `c1-l009` | Vabizuqi. *Inclinado a Chanyu de poucos pe-* |  |
+| `c1-l009` | Vabizuqi. *Inclinado a Chanoyu de poucos pe-* |  |
 | `c1-l010` | &emsp;*trechos, & cobitos, ou pobres paredes, &c.* |  |
 | `c1-l011` | Vaca. *Verſos, ou cantigas de Iapão.* |  |
 | `c1-l012` | Vacaba. *Folhas nouas de aruores, & eruas.* |  |

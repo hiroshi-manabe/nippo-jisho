@@ -34,7 +34,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l018` | Vacuraua. *P.* i, Marena. *Couſa rara.* |  |
 | `c1-l019` | Vacurauani. *Adu.* |  |
 | `c1-l020` | Vadacamari, ru, atta. *Ser fingido, & refo-* |  |
-| `c1-l021` | &emsp;*lhado. ¶* Cocoruno vadacamatta mono. |  |
+| `c1-l021` | &emsp;*lhado. ¶* Cocorono vadacamatta mono. |  |
 | `c1-l022` | &emsp;*Homem malicioſo, & refolhado. ¶* Iaga |  |
 | `c1-l023` | &emsp;vadacamatte voru. *Eſtar a cobra, ou ſer-* |  |
 | `c1-l024` | &emsp;*pente enroſcada, & malicioſamente.* |  |

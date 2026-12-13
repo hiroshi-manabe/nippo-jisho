@@ -52,7 +52,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l036` | &emsp;*¶* Maſſacaſamano vttayede atta. *Foi* |  |
 | `c1-l037` | &emsp;*acuſação totalmente ao contrario do que paßou.* |  |
 | `c1-l038` | Maſsaichǔ. *Meo, vigor, ou força da couſa.* |  |
-| `c1-l039` | &emsp;*Vt,* Iſcuo touoruni Guenpeino caxxẽ maſ |  |
+| `c1-l039` | &emsp;*Vt,* Iſouo touoruni Guenpeino caxxẽ maſ |  |
 | `c1-l040` | &emsp;ſaichǔde atta. Yax. *Paßando polla pra* |  |
 | `c1-l041` | &emsp;*ya era conjunção em que o Feique, & Guenji* |  |
 | `c1-l042` | &emsp;*eſtauão no meo, ou fragrante da batalha.* |  |
@@ -83,7 +83,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l009` | &emsp;*Alli muito perto, ou junto.* |  |
 | `c2-l010` | Maſſore, maſsore. *Aßi he, aßi he.* |  |
 | `c2-l011` | Maſsuguna. *Couſa muito direita, ou recta.* |  |
-| `c2-l012` | Maſu. *Medida de medir arroz, trigo, &c.* |  |
+| `c2-l012` | Maſu. *Medida de medir arroz, trigo, &c* |  |
 | `c2-l013` | Maſu. *Hum certo peixe do rio.* |  |
 | `c2-l014` | Maſugata. *Vt,* Faxirano maſugata. *Ca-* |  |
 | `c2-l015` | &emsp;*pitel da columna.* |  |

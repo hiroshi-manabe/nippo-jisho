@@ -120,7 +120,7 @@ Lexical aid consulted after independent scan reading: Entry Words Data of Nippoj
 | `c2-l044` | Teri, ru, etta. *Alumiar, ou reſplandecer o* |  |
 | `c2-l045` | &emsp;*ſol, ou lũa. ¶ Item, per met. Reſplande-* |  |
 | `c2-l046` | &emsp;*cer a cor vermelha de algum paßaro. ¶* Te- |  |
-| `c2-l047` | &emsp;ru fi. *Sol claro. ¶* Teru tçuqi. *Lua clara.* |  |
+| `c2-l047` | &emsp;ru fi. *Sol claro. ¶* Teru tçuqi. *Lũa clara.* |  |
 
 ## Printed catchword
 

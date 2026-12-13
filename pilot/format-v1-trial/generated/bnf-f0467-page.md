@@ -92,7 +92,7 @@ Lexical aid: Entry Words Data of Nippojisho, NINJAL, Hideyuki Ohshima and Taichi
 | `c2-l010` | Taito. Vôqina michi. *Grarde caminho.* |  |
 | `c2-l011` | &emsp;*¶ Item, Polla mòr parte, ou parte principal.* |  |
 | `c2-l012` | Taitǒ. *Reino da China.* |  |
-| `c2-l013` | Taitǒ. *Eſtar igual ou ſer da meſma qualidade.* |  |
+| `c2-l013` | Taitǒ. *Eſtar igual, ou ſer da meſma qualidade.* |  |
 | `c2-l014` | &emsp;*¶* Taitǒ xita aite gia. *São competidores* |  |
 | `c2-l015` | &emsp;*iguaes como os que lutão, &c.* |  |
 | `c2-l016` | Taitocu. *Grande proueito.* |  |

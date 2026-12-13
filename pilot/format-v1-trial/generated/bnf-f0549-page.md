@@ -115,7 +115,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l041` | &emsp;*na cinta.* |  |
 | `c2-l042` | Vǒjacu. Youai youai. *Couſa muito fraca, ou* |  |
 | `c2-l043` | &emsp;*muito pouca.* |  |
-| `c2-l044` | Vôjacuna. *Idem. Vt,* Vǒjacuna coto na- |  |
+| `c2-l044` | Vǒjacuna. *Idem. Vt,* Vǒjacuna coto na- |  |
 | `c2-l045` | &emsp;redomo. *Ainda que ſeja couſa pouca, ou* |  |
 | `c2-l046` | &emsp;*de pouca ſuſtancia.* |  |
 | `c2-l047` | Vǒjacu. l, Vǒjacuno, i, Sono cami. *Cou-* |  |

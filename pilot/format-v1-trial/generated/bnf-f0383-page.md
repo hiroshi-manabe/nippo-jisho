@@ -122,9 +122,15 @@ Lexical aid consulted after independent scan reading: Entry Words Data of Nippoj
 | `c2-l046` | Qenzocu. *Familia.* |  |
 | `c2-l047` | Qenzui. *Vinho que bebem os carpinteiros, ou* |  |
 
+## Isolated bottom mark
+
+| Physical line | Main position | Far right |
+| --- | --- | --- |
+| `mark-l001` | : |  |
+
 ## Catchword
 
-Two small vertically aligned ink marks near the centre of the lower margin are visible as a copy feature; no legible signature or additional word is inferred from them. The stroke after outros is the vertical column rule, not a letter l.
+The stroke after outros is the vertical column rule, not a letter l.
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |

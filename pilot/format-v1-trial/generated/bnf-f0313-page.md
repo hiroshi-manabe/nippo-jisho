@@ -23,7 +23,7 @@ Lexical reference consulted: Entry Words Data of Nippojisho, NINJAL, Hideyuki Oh
 | `c1-l005` | &emsp;xezu. i, Meuo fanaſazu. *Sem tirar, ou* |  |
 | `c1-l006` | &emsp;*apartar os olhos.* |  |
 | `c1-l007` | Megataqi. *Inimigo adultero que vſa, ou toma* |  |
-| `c1-l008` | &emsp;*amolher alhea. ¶* Megataqiuo vtçu. *Ma-* |  |
+| `c1-l008` | &emsp;*amolher alhea. ¶* Megataqiuo *v*tçu. *Ma-* |  |
 | `c1-l009` | &emsp;*tar ao inimigo quelhe anda com ſua molher.* |  |
 | `c1-l010` | Megue, guru, eta. *Que vem de* Megui, |  |
 | `c1-l011` | &emsp;gu. *Quebrarſe, & des fazer ſe algũa couſa.* |  |
@@ -109,7 +109,7 @@ Lexical reference consulted: Entry Words Data of Nippojisho, NINJAL, Hideyuki Oh
 | `c2-l027` | Meibut. Sugureta mono. *Boa, ou excellen-* |  |
 | `c2-l028` | &emsp;*te couſa.* |  |
 | `c2-l029` | Meica. *Bons verſos, ou cantigas.* |  |
-| `c2-l030` | Meicai. Aqiracana imaxime. i, *Prohibição,* |  |
+| `c2-l030` | Meicai. Aqiracana imaxime. *i, Prohibição,* |  |
 | `c2-l031` | &emsp;*ou mandamento puro, & recto.* S. |  |
 | `c2-l032` | Meican, l, meǒcan. Aqiracani caganmiru. |  |
 | `c2-l033` | &emsp;*Eſpelho claro. Vt,* Meican cumori naxi. *O* |  |

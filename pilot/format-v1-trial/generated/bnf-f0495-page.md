@@ -8,7 +8,7 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `h1-l001` | **T ANTES LO I.** |  |
+| `h1-l001` | **T ANTES DO E.** |  |
 
 ## Column 1, part 1
 

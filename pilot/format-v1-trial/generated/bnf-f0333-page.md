@@ -100,7 +100,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l026` | Moteatçucai, ǒ, ǒta. *Tratar. Vt,* Saiaino |  |
 | `c2-l027` | &emsp;fitorigo narixicaba, chiriuomo fumaxe- |  |
 | `c2-l028` | &emsp;ji, araqi cajenimo atejito motte atçucai, |  |
-| `c2-l029` | &emsp;&c. Tai *Lib. 29. Sedo filho dãtre ambos. ſ.* |  |
+| `c2-l029` | &emsp;&c. Tai *Lib. 29. Sẽdo filho dãtre ambos. ſ.* |  |
 | `c2-l030` | &emsp;*de marido, & molher, o tratauão de maneira q̃* |  |
 | `c2-l031` | &emsp;*nẽ tocaße cõ os pès ẽ terra, nẽ o vẽto lhe deße,* |  |
 | `c2-l032` | &emsp;*ou fizeſſe nojo. ¶ Itẽ, Enfadarſe, ou canſar* |  |

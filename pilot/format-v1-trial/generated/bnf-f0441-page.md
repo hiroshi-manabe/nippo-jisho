@@ -26,7 +26,7 @@ Lexical aid: Entry Words Data of Nippojisho, NINJAL, Hideyuki Ohshima and Taichi
 | `c1-l008` | &emsp;*garenſe eſtas eruas.* |  |
 | `c1-l009` | Saxi, ſu, aita. *Apontar, ou moſtrar. Vt,* |  |
 | `c1-l010` | &emsp;Yubiuo ſaſu. *Apontar com o dedo. ¶* A- |  |
-| `c1-l011` | &emsp;m*e*no furuga gotuqu yatçubouo ſaxitezo |  |
+| `c1-l011` | &emsp;m*e*no furuga gotoqu yatçubouo ſaxitezo |  |
 | `c1-l012` | &emsp;itariqeru. Taif. *Lib. 26. Apontando* |  |
 | `c1-l013` | &emsp;*com o arco no lugar onde queria dar, atirou tan-* |  |
 | `c1-l014` | &emsp;*tas ſetas que parecia chuua. ¶* Caſauo ſa- |  |

@@ -19,7 +19,7 @@ Lexical aid consulted after independent scan reading: Entry Words Data of Nippoj
 | `c1-l001` | &emsp;*Catana. ¶* Sorazayamo naifito. *Homẽ* |  |
 | `c1-l002` | &emsp;*ſingelo, & ſẽ dobrez. ¶ Itẽ, Homẽ apreßado* |  |
 | `c1-l003` | &emsp;*& ſofrego ẽ tudo, & q̃ não da lugar, ou vagar* |  |
-| `c1-l004` | Sore. *Iſſo, eſſe, &c.* | *(pera nada.* |
+| `c1-l004` | Sore. *Ißo, eſſe, &c.* | *(pera nada.* |
 | `c1-l005` | Sore, uru, eta. *Fugir o gauião, ou falcão.* |  |
 | `c1-l006` | Sorearuqi, qu, uita. *Andar como fugindo* |  |
 | `c1-l007` | &emsp;*decà peralà da conuerſação, & trato dos ho-* |  |
@@ -88,7 +88,7 @@ Lexical aid consulted after independent scan reading: Entry Words Data of Nippoj
 | `c2-l011` | &emsp;*dando as vozes da muſica, & dos inſtrumẽtos* |  |
 | `c2-l012` | &emsp;*em hum compaßo he pera ouuir. ¶* Fiǒ- |  |
 | `c2-l013` | &emsp;xiga ſorouanu. *Não concordarem as vo-* |  |
-| `c2-l014` | &emsp;*zes em hum compaßo. ¶* Cocoroga ſoro. |  |
+| `c2-l014` | &emsp;*zes em hum compaßo. ¶* Cocoroga ſoro- |  |
 | `c2-l015` | &emsp;uanu. *Não concordarem os coraçoẽs, &* |  |
 | `c2-l016` | &emsp;*vontades.* |  |
 | `c2-l017` | Sôron. Ai, ronzuru. *Diſputa, altercação, ou* |  |
@@ -128,4 +128,4 @@ Lexical aid consulted after independent scan reading: Entry Words Data of Nippoj
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `cw-l001` |  | Sǒsǒ |
+| `cw-l001` |  | Sǒsô |

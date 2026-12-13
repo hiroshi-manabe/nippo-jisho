@@ -28,7 +28,7 @@ Lexical reference consulted after independent scan reading: NINJAL, *Entry Words
 | `c1-l010` | &emsp;tçuya fenjiuo mǒſazu. *Não reſpondendo* |  |
 | `c1-l011` | &emsp;*nada.* |  |
 | `c1-l012` | T*ç*uyaxi, ſu, aita. *Eſperdiçar. ¶* Taca- |  |
-| `c1-l013` | &emsp;rauo tçuyaſu. *Eſperdiçar, ou geſtar mal a* |  |
+| `c1-l013` | &emsp;rauo tçuyaſu. *Eſperdiçar, ou gaſtar mal a* |  |
 | `c1-l014` | &emsp;*fazenda. ¶ Per met.* Coccauo t*ç*uyaſu. |  |
 | `c1-l015` | &emsp;*Desbaratar o Reino, & as caſas.* |  |
 | `c1-l016` | T*ç*uye. *Bordão, ou vara. ¶* T*ç*uyeuo a- |  |

@@ -26,7 +26,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l010` | &emsp;*mãos.* X. |  |
 | `c1-l011` | Tegame. *Certo vaſo, ou boceta em que metẽ* |  |
 | `c1-l012` | &emsp;*Cha moido.* |  |
-| `c1-l013` | *T*egara. *Obra aſinalada, ou façanha. ¶* Te |  |
+| `c1-l013` | *T*egara. *Obra aſinalada, ou façanha. ¶* Te- |  |
 | `c1-l014` | &emsp;garauo ſuru, l, arauaſu. *Fazer façanhas.* |  |
 | `c1-l015` | &emsp;*¶* I*tem, Obra prima de mãos. Vt,* Tega- |  |
 | `c1-l016` | &emsp;rauo t*ç*ucuſu. *Eſmerarſe em fazer algũa* |  |
@@ -136,4 +136,4 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `cw-l001` |  | Teifi. |
+| `cw-l001` |  | Teifat. |

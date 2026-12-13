@@ -122,7 +122,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l039` | &emsp;*os Bonzos ſobre o vestido.* |  |
 | `c2-l040` | Qiara. *Calambà.* |  |
 | `c2-l041` | Qiatat. l, Qiatatçu. Axitçugui. *Banco* |  |
-| `c2-l042` | &emsp;*alto de quatro pees de que vſão nas obras pe* |  |
+| `c2-l042` | &emsp;*alto de quatro pees de que vſão nas obras pe-* |  |
 | `c2-l043` | &emsp;*ra chegar a lugares altos.* |  |
 | `c2-l044` | Qiatatçu. *Meliùs,* Qiatat. *Idem.* |  |
 | `c2-l045` | Qiatçumari, u, atta. *Vindo ajuntarſe. Vt,* |  |

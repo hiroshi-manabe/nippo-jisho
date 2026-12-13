@@ -99,7 +99,7 @@ Review sources: Native scan, Bibliothèque nationale de France / Gallica. Second
 | `c2-l023` | Saiuǒ. i, Futatabi. *Segunda vez. Vt,* Sai- |  |
 | `c2-l024` | &emsp;uǒ, ſaifen mǒxita. *Falei hũa vez, &* |  |
 | `c2-l025` | &emsp;*outra, ou muitas vezes.* |  |
-| `c2-l026` | Saixacu. Furatabi yerabu. *O comentar, &* |  |
+| `c2-l026` | Saixacu. Futatabi yerabu. *O comentar, &* |  |
 | `c2-l027` | &emsp;*explicar algum liuro, &c. Vt,* Qiòuo ſai- |  |
 | `c2-l028` | &emsp;xacu ſuru. |  |
 | `c2-l029` | Saixen. *Caxas que ſe offerecem, & deitão di-* |  |

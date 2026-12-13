@@ -18,7 +18,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l002` | &emsp;*cerca de paos q̃ ſe faz ao derredor da fortaleza.* |  |
 | `c1-l003` | Sacu-i. *Obra, ou inuẽção, ou traça. Vt,* Rẽ- |  |
 | `c1-l004` | &emsp;ga, dangui nadono ſacuiga yoi. *Acompo-* |  |
-| `c1-l005` | &emsp;*ſição ou traça dos verſos, pregaçaõ, &c. he boa.* |  |
+| `c1-l005` | &emsp;*ſição, ou traça dos verſos, pregaçaõ, &c. he boa.* |  |
 | `c1-l006` | Sacui. *Couſa teſa, & facil de quebrar, como* |  |
 | `c1-l007` | &emsp;*pao, &c. ¶* Sacui fito. *Homem viuo,* |  |
 | `c1-l008` | &emsp;*& expedito.* |  |

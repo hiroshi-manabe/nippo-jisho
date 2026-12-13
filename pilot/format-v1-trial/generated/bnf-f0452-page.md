@@ -105,7 +105,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l031` | &emsp;*certa rede como còuão. ¶ Itẽ,* Sucui, ǔ. *Li-* |  |
 | `c2-l032` | &emsp;*urar, ou ſaluar. Vt,* Banmino vreiuo ſucǔ. |  |
 | `c2-l033` | &emsp;*Liurar o pouo de moleſtias, & triſtezas.* |  |
-| `c2-l034` | *S*ucui ami. *Certa rede como cõuão que tem hum* |  |
+| `c2-l034` | *S*ucui ami. *Certa rede como còuão que tem hum* |  |
 | `c2-l035` | &emsp;*cabo comprido de tomar peixe.* |  |
 | `c2-l036` | *S*ucui tori, ru, otta. *Peſcar, ou tomar pei-* |  |
 | `c2-l037` | &emsp;*xe com eſta rede, ou còuão. Itẽ, Permet. Li-* |  |

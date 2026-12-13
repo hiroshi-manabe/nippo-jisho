@@ -112,7 +112,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l038` | Sonxi. *Liuro que trata da arte militar.* |  |
 | `c2-l039` | Sonxin. Tattoqi cocoro. *Coração de peßoa* |  |
 | `c2-l040` | &emsp;*nobre. S.* |  |
-| `c2-l041` | sonxit. i, Son. *Perda, ou dano.* |  |
+| `c2-l041` | Sonxit. i, Son. *Perda, ou dano.* |  |
 | `c2-l042` | Sonxo. Tattoqi xo. *Carta de peßoa nobre. S.* |  |
 | `c2-l043` | Sonxu. *Santo ſenhor: não ſe vſa ſe não falã-* |  |
 | `c2-l044` | &emsp;*do de Deos nos liuros da Igreja.* |  |

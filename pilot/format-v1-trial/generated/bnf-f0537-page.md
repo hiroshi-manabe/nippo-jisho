@@ -14,7 +14,7 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `c1-l001` | &emsp;*uelo. ¶* Vmaga qeuo cayuru. *Mudar* |  |
+| `c1-l001` | &emsp;*ualo. ¶* Vmaga qeuo cayuru. *Mudar* |  |
 | `c1-l002` | &emsp;*os cabelos o caualo. ¶* Vmauo tçucurô. |  |
 | `c1-l003` | &emsp;*Curar ao caualo ſangrandoo, &c. ¶* Vma- |  |
 | `c1-l004` | &emsp;uo fayamuru. *Dar de eſporas ao caualo, ou* |  |
@@ -44,7 +44,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l028` | Vmadaqei. *Ser o caualo brioſo, ou que logo* |  |
 | `c1-l029` | &emsp;*ſe encreſpa, ou rincha vendo a outros. ¶* V- |  |
 | `c1-l030` | &emsp;madaqei vmagia. *He caualo brioſo, &c.* |  |
-| `c1-l031` | Vmafada. *Esteira großa, & brãnda que poẽ* |  |
+| `c1-l031` | Vmafada. *Esteira großa, & branda que poẽ* |  |
 | `c1-l032` | &emsp;*de baixo da ſela do caualo.* |  |
 | `c1-l033` | Vmafiqi. *Almocreue, ou moço que leua o* |  |
 | `c1-l034` | &emsp;*caualo pollo cabreſto, ou pollas rideas.* |  |

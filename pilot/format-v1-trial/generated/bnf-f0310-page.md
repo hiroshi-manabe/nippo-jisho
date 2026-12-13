@@ -99,7 +99,7 @@ Lexical cross-check, consulted after independent scan reading: Entry Words Data 
 | `c2-l024` | &emsp;*ſa vez, ou pertence vos. ¶* Micca ma- |  |
 | `c2-l025` | &emsp;yeni ſoreuo tçucamatçutte gozaru. *Ha* |  |
 | `c2-l026` | &emsp;*tres dias que fiz ißo. ¶* Coreua dǒrino |  |
-| `c2-l027` | &emsp;nayede gozaru. *Iſto he conforme à rezão,* |  |
+| `c2-l027` | &emsp;mayede gozaru. *Iſto he conforme à rezão,* |  |
 | `c2-l028` | &emsp;*ou he rezão clara.* |  |
 | `c2-l029` | Maye. Aſano coromo. i, Nunono coromo. |  |
 | `c2-l030` | &emsp;*Veſtido de linho canemo. ¶* Maye sǒza- |  |

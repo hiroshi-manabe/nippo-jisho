@@ -102,7 +102,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l028` | &emsp;*contenda.* |  |
 | `c2-l029` | Mǒxicanaye, yuru, eta. *Comprir o deſejo,* |  |
 | `c2-l030` | &emsp;*&c. a alguem intercedendo por elle, ou con-* |  |
-| `c2-l031` | &emsp;*cedendolhe algũa couſa. Vt,* Cono cotouo |  |
+| `c2-l031` | &emsp;*cedendolhe algũa couſa. V*t, Cono cotouo |  |
 | `c2-l032` | &emsp;comacani catatte vaga vyeno ſoxôuo mǒ- |  |
 | `c2-l033` | &emsp;xicanayete cudaſareyo. Qir. *Praticã-* |  |
 | `c2-l034` | &emsp;*do eſtas couſas miudamente peço vos q̃ me fa-* |  |

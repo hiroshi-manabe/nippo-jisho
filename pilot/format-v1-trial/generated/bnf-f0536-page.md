@@ -92,7 +92,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l008` | &emsp;*lhos de Cũgues mudão o nome, & poem hua* |  |
 | `c2-l009` | &emsp;*certa carapuça na cabeça.* |  |
 | `c2-l010` | V-idachi. *Aprimeira vez que o minino ſetem* |  |
-| `c2-l011` | &emsp;*em pè, ou começa a ãdar. Ite, Aprimeira vez* |  |
+| `c2-l011` | &emsp;*em pè, ou começa a ãdar. Itẽ, Aprimeira vez* |  |
 | `c2-l012` | &emsp;*que o doente ſe aleuanta da cama, ou ſae de ca* |  |
 | `c2-l013` | &emsp;*ſa. ¶ Itẽ, A primeira vez que hum vai a* |  |
 | `c2-l014` | &emsp;*algum lugar, reino, ou cidade. Vt,* V-i |  |

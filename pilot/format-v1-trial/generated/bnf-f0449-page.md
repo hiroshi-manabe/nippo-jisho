@@ -62,7 +62,7 @@ Lexical aid consulted after independent scan reading: Entry Words Data of Nippoj
 | `c1-l044` | Sôtaixǒ. *Capitão mòr, ou general.* |  |
 | `c1-l045` | Sǒtan. l, ſǒten. Fayaqi axita. *Polamenhãa* |  |
 | `c1-l046` | &emsp;*cedo, ou de madrugada.* |  |
-| `c1-l047` | Sôtat. Sôxi taſuru. *Falar ao Rey.* |  |
+| `c1-l047` | Sôtat. Sôxi taſſuru. *Falar ao Rey.* |  |
 
 ## Column 2 running header
 

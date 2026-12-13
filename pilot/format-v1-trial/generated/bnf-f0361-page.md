@@ -28,7 +28,7 @@ Lexical checkpoint: Entry Words Data of Nippojisho, NINJAL, Hideyuki Ohshima and
 | `c1-l010` | Nenrio. Vomoi vomonbacaru. *Conſidera-* |  |
 | `c1-l011` | &emsp;*ção, ou prouidencia. S.* |  |
 | `c1-l012` | Nenriqi. Vomô chicara. *Força do penſamẽ-* |  |
-| `c1-l013` | &emsp;*to, ou con ideração. Vt,* Nenriqi iuauo |  |
+| `c1-l013` | &emsp;*to, ou conſideração. Vt,* Nenriqi iuauo |  |
 | `c1-l014` | &emsp;touoſu. *A força da imaginação, ou penſa-* |  |
 | `c1-l015` | &emsp;*mento penetra rochas. i, pode muito.* |  |
 | `c1-l016` | Nenrǒ. Toxiyori. *Velho.* |  |
@@ -103,11 +103,11 @@ Lexical checkpoint: Entry Words Data of Nippojisho, NINJAL, Hideyuki Ohshima and
 | `c2-l020` | Netaba. *Fio ſeco. ¶* Netabauo auaſuru, |  |
 | `c2-l021` | &emsp;l, tçuquru. *Dar fio ſeco pera cortar derepen-* |  |
 | `c2-l022` | &emsp;*te, ou de preßa.* |  |
-| `c2-l023` | Netamagari, u, atta. *Epertar com medo, ou* |  |
+| `c2-l023` | Netamagari, u, atta. *Eſpertar com medo, ou* |  |
 | `c2-l024` | &emsp;*eſpanto. X.* |  |
 | `c2-l025` | Netami, u, ǒda. *Ter enueja, ou emulação.* |  |
 | `c2-l026` | Netami. *Emulação, ou enueja.* |  |
-| `c2-l027` | Netbiǒ. i, Netqino vazzurai. *Doença de* |  |
+| `c2-l027` | Netbiǒ. i, Necqino vazzurai. *Doença de* |  |
 | `c2-l028` | &emsp;*febres.* |  |
 | `c2-l029` | Netçu. *Babas, que ſaem polla boca ao que eſtà* |  |
 | `c2-l030` | &emsp;*dormindo. Vt,* Netçuuo taruru. l, faqu. |  |

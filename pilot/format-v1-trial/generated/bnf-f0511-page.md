@@ -84,7 +84,7 @@ Lexical cross-check after independent scan reading: the supplied National Instit
 | `c2-l008` | &emsp;*ſente, & o futuro.* |  |
 | `c2-l009` | Tomaya. Tomano iye. *Caſa cuberta de cer-* |  |
 | `c2-l010` | &emsp;*tas esteiras de palha, ou pobre, & baixa.* |  |
-| `c2-l011` | Tome, uru, eta. *Deter a alguem, ou al.* |  |
+| `c2-l011` | Tome, uru, eta. *Deter a alguem, ou al-* |  |
 | `c2-l012` | &emsp;*gũa couſa.* |  |
 | `c2-l013` | Tomebari. *Agulha que ſe mete em certa par-* |  |
 | `c2-l014` | &emsp;*te do corpo pera impedir as camaras. ¶* To- |  |

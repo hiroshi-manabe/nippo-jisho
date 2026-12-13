@@ -127,7 +127,7 @@ Lexical cross-check after the independent scan reading: Entry Words Data of Nipp
 | `c2-l044` | Suiqiǒjin. *Bebado que faz deſordens, & de-* |  |
 | `c2-l045` | &emsp;*ſatinos com a bebedice.* |  |
 | `c2-l046` | Suiqua. *Agoa, & fogo. Vt,* Suiqua vt- |  |
-| `c2-l047` | &emsp;çuamonouo fitotçuni xezu. *Fogo, &* |  |
+| `c2-l047` | &emsp;çuuamonouo fitotçuni xezu. *Fogo, &* |  |
 
 ## Printed signature
 

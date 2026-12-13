@@ -16,7 +16,7 @@ Scope: `full_dictionary_text_and_furniture`
 | --- | --- | --- |
 | `c1-l001` | *V*anare, *meliùs, V*uanari. *Manceba de ho-* |  |
 | `c1-l002` | &emsp;*mem caſado. Palaura de que vſa algũa gente* |  |
-| `c1-l003` | &emsp;*baixa de Ximo: a propria palaura he Vuanari.* |  |
+| `c1-l003` | &emsp;*baixa do Ximo: a propria palaura he Vuanari.* |  |
 | `c1-l004` | Vanbaco. *Caixa em q̃ metem eſcudelas de arroz.* |  |
 | `c1-l005` | Vancot. Vdebone. *Oßo dos braços.* |  |
 | `c1-l006` | Vani. *Peixe aßi chamado que dizẽ come gente.* |  |

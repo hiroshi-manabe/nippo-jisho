@@ -90,7 +90,7 @@ Lexical cross-check, after independent scan reading: the supplied *Entry Words D
 | `c2-l014` | Qintei. i, Dairino niua. *Pateo, ou lugar* |  |
 | `c2-l015` | &emsp;*de alegretes del Rey.* |  |
 | `c2-l016` | Qintet. Cogane, curogane. *Ouro, &* |  |
-| `c2-l017` | &emsp;*ferro. Vt,* Qintet ataiuo vonajǔ xezu. |  |
+| `c2-l017` | &emsp;*ferro. Vt,* Qintet ataiuo *v*onajǔ xezu. |  |
 | `c2-l018` | &emsp;*Ouro, & ferro não tem o meſmo preço.* |  |
 | `c2-l019` | Qintǒ. Firugayeri tauoru. *Virandoſe ca-* |  |
 | `c2-l020` | &emsp;*ir. S.* |  |
@@ -107,7 +107,7 @@ Lexical cross-check, after independent scan reading: the supplied *Entry Words D
 | `c2-l031` | &emsp;*delgadas de ſeda.* |  |
 | `c2-l032` | Qinxa. *Certa laya de peças delgadas.* |  |
 | `c2-l033` | Qinxa. Coganeno iſago. *Area de ouro.* |  |
-| `c2-l034` | Qinxẽ. Coganeno vǒgui. *Abano dourado.* |  |
+| `c2-l034` | Qinxẽ. Coganeno vogui. *Abano dourado.* |  |
 | `c2-l035` | Qinxen. Coganeno jeni. *Moedas de ouro.* |  |
 | `c2-l036` | Qinxenqua. *Certo genero de roſas.* |  |
 | `c2-l037` | Qinxeqi. Cogane, ixi. *Metal, & pedras.* |  |

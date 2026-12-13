@@ -123,7 +123,7 @@ Lexical aid consulted after independent scan reading: Entry Words Data of Nippoj
 | `c2-l041` | &emsp;*¶* Axi, tega nayuru. *Ter algũa parle-* |  |
 | `c2-l042` | &emsp;*ſia, ou aleijão nos pees, ou nas mãos. ¶ I-* |  |
 | `c2-l043` | &emsp;*tem, per met. Eſtar como morto, ou ſem* |  |
-| `c2-l044` | &emsp;*ſe bulir. Vt,* Deini nayetaru vuono go- |  |
+| `c2-l044` | &emsp;*ſe bulir. Vt,* Deini nayetaru *v*uono go- |  |
 | `c2-l045` | &emsp;tocunite iqedoraruru mono ſanbiacu yo- |  |
 | `c2-l046` | &emsp;nin. Taif. *Lib. 18. Mais de trezen-* |  |
 | `c2-l047` | &emsp;*tos, que forão tomados viuos eſtauão como pei* |  |
