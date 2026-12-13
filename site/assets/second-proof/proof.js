@@ -1,6 +1,8 @@
 const get = id => document.getElementById(id);
 const decisions = ['Accept', 'Keep', 'Revisit'];
 const batch = 16;
+// The cards are fetched after navigation, too late for native restoration.
+if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
 
 function el(tag, text, cls) {
   const node = document.createElement(tag);
@@ -59,13 +61,23 @@ function original(q) {
 
 function start(data) {
   const storeKey = 'nippo-proof:' + data.baseline;
-  const keys = new Set(data.proposals.map(q => q.key));
+  const positionKey = storeKey + ':from-f305:position';
+  // Keep the full, frozen proof for comparison and old decision files.
+  const allKeys = new Set(data.proposals.map(q => q.key));
+  const proposals = data.proposals.filter(q =>
+    Number(q.view.slice(1)) > 304 && q.category !== 'Spacing' &&
+    (q.confidence === 'medium' || q.category === 'Typeface'));
+  const keys = new Set(proposals.map(q => q.key));
+  const pageCounts = new Map();
+  for (const q of proposals) pageCounts.set(q.id, (pageCounts.get(q.id) || 0) + 1);
   const choices = new Map();
   const filters = ['search', 'category', 'confidence', 'filter'].map(get);
   let visible;
+  let pageOffset = 0;
 
+  const readDecisions = () => JSON.parse(localStorage.getItem(storeKey) || '{}');
   try {
-    const saved = JSON.parse(localStorage.getItem(storeKey) || '{}');
+    const saved = readDecisions();
     for (const [key, decision] of Object.entries(saved)) {
       if (keys.has(key) && decisions.includes(decision)) choices.set(key, decision);
     }
@@ -81,7 +93,10 @@ function start(data) {
 
   function save() {
     try {
-      localStorage.setItem(storeKey, JSON.stringify(Object.fromEntries(choices)));
+      const saved = readDecisions();
+      for (const key of keys) delete saved[key];
+      Object.assign(saved, Object.fromEntries(choices));
+      localStorage.setItem(storeKey, JSON.stringify(saved));
     } catch {
       get('warning').textContent = 'Storage unavailable. Export your decisions before leaving.';
     }
@@ -127,20 +142,24 @@ function start(data) {
 
   // Keep a filtered list stable during marking so the next card doesn't jump
   // under a finger. Refilter on a new search, import, or revisit.
-  function filter() {
+  function filter(position) {
     const [term, type, confidence, decision] = filters.map(n => n.value.trim());
     const search = term.toLowerCase();
     const pageOnly = /^f\d+$/.test(search);
-    visible = data.proposals.filter(q =>
+    visible = proposals.filter(q =>
       (!type || q.category === type) &&
       (!confidence || q.confidence === confidence) &&
       (!decision || (choices.get(q.key) || 'Unmarked') === decision) &&
       (pageOnly ? q.view === search :
         !search || [q.view + '/' + q.line, q.before, q.after, q.reason].join(' ').toLowerCase().includes(search)));
-    show(0);
+    const index = visible.findIndex(q => q.key === position?.key);
+    const fallback = Number.isInteger(position?.pageOffset) ? position.pageOffset : 0;
+    const target = index >= 0 ? index : Math.max(0, Math.min(fallback, visible.length - 1));
+    show(Math.floor(target / batch) * batch);
   }
 
   function show(offset) {
+    pageOffset = offset;
     const end = Math.min(offset + batch, visible.length);
     get('cards').replaceChildren(...visible.slice(offset, end).map(card));
     if (!visible.length) get('cards').append(el('p', 'No matching suggestions.'));
@@ -151,7 +170,8 @@ function start(data) {
       next.disabled = end === visible.length;
       function go(to) {
         show(to);
-        window.scrollTo(0, document.querySelector('.pager').offsetTop - get('tools').offsetHeight);
+        window.scrollTo(0, document.querySelector('.pager').offsetTop - readingEdge());
+        remember();
       }
       prev.onclick = () => go(offset - batch);
       next.onclick = () => go(end);
@@ -160,12 +180,56 @@ function start(data) {
     }
   }
 
+  function readingEdge() {
+    const tools = get('tools');
+    return getComputedStyle(tools).position === 'sticky' ? tools.offsetHeight : 0;
+  }
+
+  // Save the card as well as the pixel position: a change in iPad width
+  // can reflow every preceding line. Scans reserve their size before loading.
+  let saveTimer;
+  function remember() {
+    clearTimeout(saveTimer);
+    const edge = readingEdge();
+    const anchor = [...get('cards').children].find(node =>
+      node.id && node.getBoundingClientRect().bottom > edge);
+    const position = {
+      filters: filters.map(n => n.value), pageOffset, scrollY: window.scrollY,
+      key: anchor?.id, top: anchor && anchor.getBoundingClientRect().top - edge,
+      summary: get('summary').open,
+    };
+    try {
+      localStorage.setItem(positionKey, JSON.stringify(position));
+    } catch {
+      get('warning').textContent = 'Could not save your reading position in this browser.';
+    }
+  }
+
+  function resume() {
+    let position;
+    try { position = JSON.parse(localStorage.getItem(positionKey)); } catch { /* Start at the top. */ }
+    if (Array.isArray(position?.filters)) {
+      filters.forEach((n, i) => { n.value = position.filters[i] || ''; });
+    }
+    if (position?.summary) {
+      get('summary').open = true;
+      renderSummary();
+    }
+    filter(position);
+    if (!Number.isFinite(position?.scrollY)) return;
+    const anchor = keys.has(position.key) && get(position.key);
+    const y = anchor && position.scrollY > 0 && Number.isFinite(position.top)
+      ? window.scrollY + anchor.getBoundingClientRect().top - readingEdge() - position.top
+      : position.scrollY;
+    window.scrollTo(0, y);
+  }
+
   get('export').onclick = () => {
-    const records = data.proposals.filter(q => choices.has(q.key)).map(q => ({...q, decision: choices.get(q.key)}));
+    const records = proposals.filter(q => choices.has(q.key)).map(q => ({...q, decision: choices.get(q.key)}));
     const blob = new Blob([JSON.stringify({baseline: data.baseline, records}, null, 2)], {type: 'application/json'});
     const a = el('a');
     a.href = URL.createObjectURL(blob);
-    a.download = 'nippo-proof-' + data.baseline.slice(0, 8) + '.json';
+    a.download = 'nippo-proof-' + data.baseline.slice(0, 8) + '-f305-on.json';
     document.body.append(a);
     a.click();
     a.remove();
@@ -182,8 +246,8 @@ function start(data) {
       const saved = JSON.parse(await file.text());
       if (saved.baseline !== data.baseline || !Array.isArray(saved.records)) throw Error();
       for (const {key, decision} of saved.records) {
-        if (!keys.has(key) || incoming.has(key) || !decisions.includes(decision)) throw Error();
-        incoming.set(key, decision);
+        if (!allKeys.has(key) || incoming.has(key) || !decisions.includes(decision)) throw Error();
+        if (keys.has(key)) incoming.set(key, decision);
       }
     } catch {
       get('notice').textContent = 'Not a valid decisions file for this proof. No changes made.';
@@ -193,34 +257,49 @@ function start(data) {
     if (conflicts && !confirm('Replace ' + conflicts + ' different local decisions with those in the file?')) return;
     for (const [k, v] of incoming) choices.set(k, v);
     save();
-    filter();
-    get('notice').textContent = 'Imported ' + incoming.size + ' decisions. Other local choices were kept.';
+    get('notice').textContent = 'Imported ' + incoming.size + ' decisions in this queue. Other local choices were kept.';
+    filter({pageOffset});
+    remember();
   };
 
-  get('scope').textContent = data.pages.length + ' pages rechecked · ' + data.body.toLocaleString('en') +
-    ' body lines · ' + keys.size.toLocaleString('en') + ' suggestions · baseline ' + data.baseline.slice(0, 8);
-  for (const category of [...new Set(data.proposals.map(q => q.category))].sort()) {
-    const n = data.proposals.filter(q => q.category === category).length;
+  get('scope').textContent = 'After f304 · ' + keys.size + ' suggestions on ' + pageCounts.size +
+    ' pages · medium confidence and all typeface changes · no spacing-only changes';
+  for (const category of [...new Set(proposals.map(q => q.category))].sort()) {
+    const n = proposals.filter(q => q.category === category).length;
     get('category').add(new Option(category + ' · ' + n, category));
   }
   for (const control of filters) {
     control.oninput = () => {
       filter();
       window.scrollTo(0, 0);
+      remember();
     };
   }
-  get('summary').ontoggle = () => {
+  function renderSummary() {
     if (get('pages').childElementCount) return;
     for (const p of data.pages) {
+      if (!pageCounts.has(p.id)) continue;
       const row = el('p');
-      row.append(el('b', p.view + ' · ' + p.body + ' lines · ' + p.proposals + ' suggestions. '), p.summary);
+      row.append(el('b', p.view + ' · ' + p.body + ' lines · ' + pageCounts.get(p.id) + ' in queue. '), p.summary);
       if (p.watch) row.append(el('div', typeof p.watch === 'string' ? p.watch : JSON.stringify(p.watch)));
       get('pages').append(row);
     }
+  }
+  get('summary').ontoggle = () => {
+    if (get('summary').open) renderSummary();
+    remember();
   };
   get('summary').hidden = get('tools').hidden = false;
-  filter();
   count();
+  resume();
+  window.addEventListener('scroll', () => {
+    clearTimeout(saveTimer);
+    saveTimer = setTimeout(remember, 150);
+  }, {passive: true});
+  window.addEventListener('pagehide', remember);
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) remember();
+  });
 }
 
 fetch('proposals.json')
