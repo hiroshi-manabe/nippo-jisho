@@ -12,8 +12,6 @@ Scope: `full_dictionary_text_and_furniture`
 
 ## Column 1
 
-Lexical cross-check after independent scan reading: Entry Words Data of Nippojisho, NINJAL, Hideyuki Ohshima and Taichi Aida, version 202510, supplied page subset, CC BY 4.0. Dataset: https://www2.ninjal.ac.jp/textdb_dataset/en/nipp/index.html ; license: https://creativecommons.org/licenses/by/4.0/ . Used as a vocabulary aid, not as a replacement transcription; this copy’s spelling and typography remain scan-grounded.
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c1-l001` | Iraira. *Adu. Modo de tocar, ou picar algũa* |  |

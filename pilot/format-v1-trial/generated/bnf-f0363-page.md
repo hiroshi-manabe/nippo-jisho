@@ -12,8 +12,6 @@ Scope: `full_dictionary_text_and_furniture`
 
 ## Column 1, part 1
 
-Lexical cross-check for this three-page review: Entry Words Data of Nippojisho, NINJAL, Hideyuki Ohshima and Taichi Aida, version 202510 (CC BY 4.0), supplied with the input package. Dataset: https://www2.ninjal.ac.jp/textdb_dataset/en/nipp/index.html ; license: https://creativecommons.org/licenses/by/4.0/ . Consulted after independent readings; the native BnF scans govern the diplomatic text.
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c1-l001` | &emsp;*Tomar poße da rẽda, ou terras a primeira vez.* |  |

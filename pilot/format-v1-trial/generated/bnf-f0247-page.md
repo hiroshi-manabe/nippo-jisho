@@ -12,8 +12,6 @@ Scope: `full_dictionary_text_and_furniture`
 
 ## Column 1
 
-Lexical cross-check: the supplied subset of Entry Words Data of Nippojisho, NINJAL, Hideyuki Ohshima and Taichi Aida, version 202510 (CC BY 4.0), was consulted after independent scan reading. Release: https://www2.ninjal.ac.jp/textdb_dataset/en/nipp/index.html . These diplomatic readings and comments are the reviewer's scan-based work, not a reproduction of the lexical dataset.
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c1-l001` | Gorǒjerare, ruru, eta. *Meliùs,* Goranj*e*ra- |  |

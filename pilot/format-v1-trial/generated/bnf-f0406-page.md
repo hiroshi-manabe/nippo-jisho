@@ -12,8 +12,6 @@ Scope: `full_dictionary_text_and_furniture`
 
 ## Column 1
 
-Lexical cross-check: Entry Words Data of Nippojisho, NINJAL, Hideyuki Ohshima and Taichi Aida, version 202510, CC BY 4.0 (supplied page subset). The supplied native BnF scan remains the authority for text, typeface and physical placement.
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c1-l001` | Quagon. Suguitaru cotaba. *Palauras dema-* |  |

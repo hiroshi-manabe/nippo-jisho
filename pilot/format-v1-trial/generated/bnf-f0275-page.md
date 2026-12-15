@@ -12,8 +12,6 @@ Scope: `full_dictionary_text_and_furniture`
 
 ## Column 1
 
-Lexical cross-check aid: [Entry Words Data of Nippojisho, version 202510](https://www2.ninjal.ac.jp/textdb_dataset/en/nipp/index.html), NINJAL, Hideyuki Ohshima and Taichi Aida, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The supplied page subset was consulted after independent scan reading; the transcription and review notes here are this reviewer’s work, not a reproduction of that dataset. Native scans: Source gallica.bnf.fr / Bibliothèque nationale de France.
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c1-l001` | &emsp;rimo qibun axǔ gozaru. *Agora particu* |  |

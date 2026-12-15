@@ -12,8 +12,6 @@ Scope: `full_dictionary_text_and_furniture`
 
 ## Column 1
 
-Lexical cross-check: Entry Words Data of Nippojisho, NINJAL, Hideyuki Ohshima and Taichi Aida, version 202510, CC BY 4.0. Used only as a secondary identification aid, not as a diplomatic transcription. https://www2.ninjal.ac.jp/textdb_dataset/en/nipp/index.html https://creativecommons.org/licenses/by/4.0/
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c1-l001` | Icanimo. *Muito.* |  |

@@ -12,8 +12,6 @@ Scope: `full_dictionary_text_and_furniture`
 
 ## Column 1, part 1
 
-Lexical coverage was cross-checked after the independent scan reading against Entry Words Data of Nippojisho, NINJAL, Hideyuki Ohshima and Taichi Aida, version 202510 (CC BY 4.0): https://www2.ninjal.ac.jp/textdb_dataset/en/nipp/index.html . Its normalized headwords were not used as diplomatic authority.
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c1-l001` | Vmigoxi. l, Vmigoxini. *Da outra banda* |  |

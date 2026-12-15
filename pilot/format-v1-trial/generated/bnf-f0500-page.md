@@ -12,8 +12,6 @@ Scope: `full_dictionary_text_and_furniture`
 
 ## Column 1
 
-Lexical aid: [NINJAL, Entry Words Data of Nippojisho, version 202510](https://www2.ninjal.ac.jp/textdb_dataset/en/nipp/index.html), developed by Hideyuki Ohshima with assistance from Taichi Aida, licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Consulted after independent scan reading; the transcription and English review notes are reviewer-authored, and the supplied scan remains the authority.
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c1-l001` | Tenchǔ xu. *Criados honrados como moços da* |  |

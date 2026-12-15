@@ -12,8 +12,6 @@ Scope: `full_dictionary_text_and_furniture`
 
 ## Column 1
 
-Lexical cross-check: NINJAL, Entry Words Data of Nippojisho, version 202510; Hideyuki Ohshima and Taichi Aida; CC BY 4.0. Supplied index: https://www2.ninjal.ac.jp/textdb_dataset/en/nipp/index.html ; license: https://creativecommons.org/licenses/by/4.0/ . The transcription and explanatory notes are this reviewer's scan-based work; the index is an identification aid, not diplomatic authority.
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c1-l001` | &emsp;*mãos poſto que cada hum enteado em reſpeito* |  |

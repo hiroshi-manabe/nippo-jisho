@@ -12,8 +12,6 @@ Scope: `full_dictionary_text_and_furniture`
 
 ## Column 1
 
-Lexical identifications were checked after independent scan reading against Entry Words Data of Nippojisho, NINJAL, Hideyuki Ohshima and Taichi Aida, version 202510, CC BY 4.0; https://www2.ninjal.ac.jp/textdb_dataset/en/nipp/index.html. The scan-derived transcription and English notes are this review's work.
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c1-l001` | Vabibito. *Homem triste, pobre, & miſerauel.* |  |

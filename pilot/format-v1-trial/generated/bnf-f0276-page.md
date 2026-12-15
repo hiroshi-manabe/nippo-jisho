@@ -6,8 +6,6 @@ Scope: `full_dictionary_text_and_furniture`
 
 ## Column 1 running header
 
-Lexical coverage was cross-checked against the supplied Entry Words Data of Nippojisho, NINJAL, Hideyuki Ohshima and Taichi Aida, version 202510 (CC BY 4.0). This is a lexical aid, not a substitute transcription; the supplied BnF scan remains the authority. Source: https://www2.ninjal.ac.jp/textdb_dataset/en/nipp/index.html ; license: https://creativecommons.org/licenses/by/4.0/ .
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `h1-l001` | **I ANTES DO T.** |  |

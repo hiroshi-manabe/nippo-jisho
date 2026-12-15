@@ -12,8 +12,6 @@ Scope: `full_dictionary_text_and_furniture`
 
 ## Column 1
 
-Lexical cross-check after independent scan reading: Entry Words Data of Nippojisho, NINJAL, Hideyuki Ohshima and Taichi Aida, version 202510, CC BY 4.0. Supplied page subset used for entry identification, not as authority for this copy’s typography or spelling. Source: https://www2.ninjal.ac.jp/textdb_dataset/en/nipp/index.html ; license: https://creativecommons.org/licenses/by/4.0/ . Transcription corrections and English notes are independently based on the supplied BnF scans.
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c1-l001` | &emsp;*peçonha dentro do mel*: *diz ſe de hum homem* |  |

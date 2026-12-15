@@ -12,8 +12,6 @@ Scope: `full_dictionary_text_and_furniture`
 
 ## Column 1
 
-Lexical reference consulted after independent scan reading: NINJAL, *Entry Words Data of Nippojisho*, version 202510, developed by Hideyuki Ohshima with assistance from Taichi Aida ([official release](https://www2.ninjal.ac.jp/textdb_dataset/en/nipp/index.html)), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). This review’s transcription corrections and explanatory notes are distinct from the supplied dataset.
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c1-l001` | &emsp;*continuarſe de idade em idade como algũa pe-* |  |

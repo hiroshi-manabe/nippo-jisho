@@ -12,8 +12,6 @@ Scope: `full_dictionary_text_and_furniture`
 
 ## Column 1
 
-Lexical cross-check, after independent scan reading: the supplied *Entry Words Data of Nippojisho*, NINJAL, Hideyuki Ohshima and Taichi Aida, version 202510, licensed CC BY 4.0 (https://www2.ninjal.ac.jp/textdb_dataset/en/nipp/index.html; https://creativecommons.org/licenses/by/4.0/). The scan-based transcription and English notes are this reviewer's work; the index is not a diplomatic authority.
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c1-l001` | Qinnen. Chicaqi toxi. *Annos que ha pou-* |  |

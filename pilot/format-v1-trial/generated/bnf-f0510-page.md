@@ -12,8 +12,6 @@ Scope: `full_dictionary_text_and_furniture`
 
 ## Column 1
 
-Lexical coverage was checked after independent scan reading against Entry Words Data of Nippojisho, NINJAL, Hideyuki Ohshima and Taichi Aida, version 202510, CC BY 4.0 (https://www2.ninjal.ac.jp/textdb_dataset/en/nipp/index.html). The supplied index is used only as a lexical aid; all diplomatic readings and notes are this review’s own.
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c1-l001` | Tôgocu. Figaxino cuni. *Reinos da parte* |  |

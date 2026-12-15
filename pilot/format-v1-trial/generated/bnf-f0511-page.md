@@ -12,8 +12,6 @@ Scope: `full_dictionary_text_and_furniture`
 
 ## Column 1
 
-Lexical cross-check after independent scan reading: the supplied National Institute for Japanese Language and Linguistics (NINJAL) Entry Words Data of Nippojisho, version 202510 (Hideyuki Ohshima; assisting developer Taichi Aida), licensed CC BY 4.0, https://www2.ninjal.ac.jp/textdb_dataset/en/nipp/index.html. The diplomatic readings and English notes here are reviewer-authored; this index does not determine the copy’s spelling or typography.
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c1-l001` | *T*ǒji. Imano toqi. *Agora, ou esta hora* |  |

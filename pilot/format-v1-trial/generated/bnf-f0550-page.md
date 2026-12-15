@@ -12,8 +12,6 @@ Scope: `full_dictionary_text_and_furniture`
 
 ## Column 1
 
-After the independent scan reading, headword identifications were compared with the National Institute for Japanese Language and Linguistics, Entry Words Data of Nippojisho v202510, Hideyuki Ohshima with Taichi Aida, CC BY 4.0: https://www2.ninjal.ac.jp/textdb_dataset/en/nipp/index.html. This is a lexical aid, not the source of the diplomatic forms.
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c1-l001` | Vôje. *Coſtas grandes à maneira de corcoua.* |  |

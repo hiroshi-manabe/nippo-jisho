@@ -12,8 +12,6 @@ Scope: `full_dictionary_text_and_furniture`
 
 ## Column 1
 
-Typeface recheck: every capital R in this column was compared individually with the native scan. Swash italic R sorts within otherwise roman Japanese words are retained as italic; genuine roman R sorts, including the large decorated initial, remain roman. The distinction is based on the letterform and long curved leg, not linguistic role or slope alone.
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c1-l001` | *R*iun. *Victoria, triumpho. ¶ R*iunuo fi- |  |
@@ -73,8 +71,6 @@ Typeface recheck: every capital R in this column was compared individually with 
 
 ## Column 2, part 1
 
-Typeface recheck: every capital R in this column was compared individually with the native scan. Swash italic R sorts within otherwise roman Japanese words are retained as italic; genuine roman R sorts, including the large decorated initial, remain roman. The distinction is based on the letterform and long curved leg, not linguistic role or slope alone.
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c2-l001` | *R*iyǒ. *Proueito, ou intereße proprio que hum* |  |
@@ -94,8 +90,6 @@ Typeface recheck: every capital R in this column was compared individually with 
 | `s2-01-l001` | **R ANTES DO O.** |  |
 
 ## Column 2, part 2
-
-Typeface recheck: every capital R in this column was compared individually with the native scan. Swash italic R sorts within otherwise roman Japanese words are retained as italic; genuine roman R sorts, including the large decorated initial, remain roman. The distinction is based on the letterform and long curved leg, not linguistic role or slope alone.
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |

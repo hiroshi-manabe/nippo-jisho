@@ -12,8 +12,6 @@ Scope: `full_dictionary_text_and_furniture`
 
 ## Column 1
 
-Lexical aid: NINJAL, Hideyuki Ohshima and Taichi Aida, Entry Words Data of Nippojisho, version 202510, CC BY 4.0, as supplied in this package. https://www2.ninjal.ac.jp/textdb_dataset/en/nipp/index.html ; https://creativecommons.org/licenses/by/4.0/ . The scan remains the authority for this transcription.
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c1-l001` | Tericacayaqi, u, aita. *Reſplandecer.* |  |

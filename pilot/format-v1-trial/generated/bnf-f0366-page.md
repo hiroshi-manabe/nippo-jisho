@@ -6,8 +6,6 @@ Scope: `full_dictionary_text_and_furniture`
 
 ## Column 1 running header
 
-Lexical aid: Entry Words Data of Nippojisho, NINJAL, Hideyuki Ohshima and Taichi Aida, version 202510, supplied page subset (CC BY 4.0). Dataset: https://www2.ninjal.ac.jp/textdb_dataset/en/nipp/index.html ; license: https://creativecommons.org/licenses/by/4.0/ . Used for lexical cross-checks only; the native BnF scan governs the diplomatic text.
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `h1-l001` | **N ANTES DO I.** |  |

@@ -12,8 +12,6 @@ Scope: `full_dictionary_text_and_furniture`
 
 ## Column 1
 
-Lexical review aid: [Entry Words Data of Nippojisho](https://www2.ninjal.ac.jp/textdb_dataset/en/nipp/index.html), NINJAL, Hideyuki Ohshima and Taichi Aida, version 202510, supplied page subset, licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Consulted after independent visual reading; the scan governs this transcription.
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c1-l001` | &emsp;*lugem. ¶* Suſufaqi. *O tirar eſta felugẽ,* |  |

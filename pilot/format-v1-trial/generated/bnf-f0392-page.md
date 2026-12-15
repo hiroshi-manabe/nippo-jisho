@@ -12,8 +12,6 @@ Scope: `full_dictionary_text_and_furniture`
 
 ## Column 1
 
-Lexical cross-check aid: NINJAL, Hideyuki Ohshima and Taichi Aida, *Entry Words Data of Nippojisho*, version 202510, supplied page subset, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); [dataset documentation](https://www2.ninjal.ac.jp/textdb_dataset/en/nipp/index.html). The transcription and physical lineation are based on the supplied BnF scan, not copied from the lexical index.
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c1-l001` | Qincǒmot. *Couſas que ſe prohibem ao do-* |  |

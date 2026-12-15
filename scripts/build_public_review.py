@@ -581,6 +581,10 @@ def main() -> int:
     shutil.copytree(root / "site/assets", output / "assets", ignore=shutil.ignore_patterns('ss-review'))
     reference_dir = output / "reference"
     reference_dir.mkdir()
+    (reference_dir / "commentary-sources.html").write_text(
+        render_reference(root / "docs/commentary-sources.md", "Reader commentary and sources"),
+        encoding="utf-8",
+    )
     (reference_dir / "cheat-sheet.html").write_text(
         render_reference(root / "docs/transcription-cheat-sheet.md", "Transcription Cheat Sheet"),
         encoding="utf-8",

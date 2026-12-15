@@ -12,8 +12,6 @@ Scope: `full_dictionary_text_and_furniture`
 
 ## Column 1
 
-Review sources: Native scan, Bibliothèque nationale de France / Gallica. Secondary lexical check: NINJAL, Entry Words Data of Nippojisho, version 202510, developed by Hideyuki Ohshima with assistance from Taichi Aida, licensed CC BY 4.0 (official release: https://www2.ninjal.ac.jp/textdb_dataset/en/nipp/index.html). The transcription corrections and English notes are original scan-grounded review work; the lexical data and generated reading hints do not determine diplomatic spelling.
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c1-l001` | Saimon. Futatabi tô. *O perguntar a ſegunda* |  |

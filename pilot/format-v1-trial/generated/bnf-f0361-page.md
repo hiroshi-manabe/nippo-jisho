@@ -12,8 +12,6 @@ Scope: `full_dictionary_text_and_furniture`
 
 ## Column 1
 
-Lexical checkpoint: Entry Words Data of Nippojisho, NINJAL, Hideyuki Ohshima and Taichi Aida, version 202510; supplied page subset consulted after independent scan reading. The scan remains authoritative. Source: https://www2.ninjal.ac.jp/textdb_dataset/en/nipp/index.html ; license: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ .
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c1-l001` | &emsp;*nos, como de ſeruiço, &c. ¶* Nenqiga |  |

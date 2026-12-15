@@ -12,8 +12,6 @@ Scope: `full_dictionary_text_and_furniture`
 
 ## Column 1
 
-Lexical checkpoint after independent scan reading: NINJAL, Entry Words Data of Nippojisho, Hideyuki Ohshima and Taichi Aida, version 202510, CC BY 4.0. Supplied page subset used for headword coverage only; diplomatic readings and commentary are this review's own. Source: https://www2.ninjal.ac.jp/textdb_dataset/en/nipp/index.html ; license: https://creativecommons.org/licenses/by/4.0/
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c1-l001` | &emsp;*porta aquem primeiro chegaria, eſperauão que* |  |

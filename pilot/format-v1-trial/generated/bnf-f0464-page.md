@@ -12,8 +12,6 @@ Scope: `full_dictionary_text_and_furniture`
 
 ## Column 1
 
-Lexical aid (consulted after independent scan reading): NINJAL, Entry Words Data of Nippojisho, Hideyuki Ohshima and Taichi Aida, version 202510, supplied page subset, CC BY 4.0. Source: https://www2.ninjal.ac.jp/textdb_dataset/en/nipp/index.html ; license: https://creativecommons.org/licenses/by/4.0/ . Its headwords and derived kana do not establish this copy’s spelling or typography; the transcription follows the supplied BnF native scan.
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c1-l001` | &emsp;*¶ Item, per met. Chamuſcar a Fune pera* |  |

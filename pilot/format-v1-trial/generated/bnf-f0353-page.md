@@ -12,8 +12,6 @@ Scope: `full_dictionary_text_and_furniture`
 
 ## Column 1
 
-Lexical cross-checks used the supplied Entry Words Data of Nippojisho, NINJAL, Hideyuki Ohshima and Taichi Aida, version 202510, licensed CC BY 4.0 (release: https://www2.ninjal.ac.jp/textdb_dataset/en/nipp/index.html; license: https://creativecommons.org/licenses/by/4.0/). The scan-grounded readings and English review notes are this review's own work, not a replacement NINJAL transcription.
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c1-l001` | &emsp;*Dizendo varias eſcuſas, ou outras couſas.* |  |

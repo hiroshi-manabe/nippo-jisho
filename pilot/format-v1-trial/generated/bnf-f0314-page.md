@@ -12,8 +12,6 @@ Scope: `full_dictionary_text_and_furniture`
 
 ## Column 1
 
-Lexical reference consulted: Entry Words Data of Nippojisho, NINJAL, Hideyuki Ohshima and Taichi Aida, version 202510, supplied page subset. Source: https://www2.ninjal.ac.jp/textdb_dataset/en/nipp/index.html ; licensed CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ . Diplomatic readings are based on the supplied BnF scan; corrections and English review notes are this reviewer’s work, not a transcription supplied by NINJAL.
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c1-l001` | &emsp;*A intereiza do gouerno he virtude, & boa* |  |

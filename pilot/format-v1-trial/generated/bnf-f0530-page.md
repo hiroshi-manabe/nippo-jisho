@@ -12,8 +12,6 @@ Scope: `full_dictionary_text_and_furniture`
 
 ## Column 1
 
-Lexical checkpoint after independent scan reading: NINJAL, Hideyuki Ohshima and Taichi Aida, Entry Words Data of Nippojisho, version 202510, CC BY 4.0, https://www2.ninjal.ac.jp/textdb_dataset/en/nipp/index.html . The transcription and explanatory notes here are scan-based editorial work, not a copy of that index.
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c1-l001` | Vazauaza. *Obras, ou ocupações de varias* |  |

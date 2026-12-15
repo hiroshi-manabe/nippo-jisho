@@ -12,8 +12,6 @@ Scope: `full_dictionary_text_and_furniture`
 
 ## Column 1
 
-Lexical checks used Entry Words Data of Nippojisho, NINJAL, Hideyuki Ohshima and Taichi Aida, version 202510, CC BY 4.0; https://www2.ninjal.ac.jp/textdb_dataset/en/nipp/index.html . The scan-derived transcription and English review notes are this review’s work.
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c1-l001` | Tǒura. *Esta praya, ou lugar maritimo.* |  |

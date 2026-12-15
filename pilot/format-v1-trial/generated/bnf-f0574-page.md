@@ -12,8 +12,6 @@ Scope: `full_dictionary_text_and_furniture`
 
 ## Column 1
 
-Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https://www2.ninjal.ac.jp/textdb_dataset/en/nipp/index.html), NINJAL; Hideyuki Ohshima and Taichi Aida; version 202510; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The transcription and review notes are based on this page’s scan; the index is a lexical aid.
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c1-l001` | &emsp;xeiuo atçumuru. *Fazer alardo, ou gente* |  |

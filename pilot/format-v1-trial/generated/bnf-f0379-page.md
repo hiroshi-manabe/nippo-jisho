@@ -12,8 +12,6 @@ Scope: `full_dictionary_text_and_furniture`
 
 ## Column 1
 
-Lexical cross-check: supplied [Entry Words Data of Nippojisho](https://www2.ninjal.ac.jp/textdb_dataset/en/nipp/index.html), NINJAL, Hideyuki Ohshima and Taichi Aida, version 202510, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Consulted after independent scan reading; the transcription corrections and English notes are this reviewer's work, not a reproduction of the lexical dataset.
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c1-l001` | Qeidacu. *Promeßa. S.* |  |

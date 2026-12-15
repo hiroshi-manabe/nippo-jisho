@@ -12,8 +12,6 @@ Scope: `full_dictionary_text_and_furniture`
 
 ## Column 1
 
-Lexical aid consulted after independent scan reading: Entry Words Data of Nippojisho, NINJAL, Hideyuki Ohshima and Taichi Aida, version 202510, supplied page subset, CC BY 4.0. Source: https://www2.ninjal.ac.jp/textdb_dataset/en/nipp/index.html ; license: https://creativecommons.org/licenses/by/4.0/ . The transcription follows the supplied BnF scan; lexical data do not determine damaged glyphs.
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c1-l001` | Sǒsǒ. Fajimurugui. *O começar a fazer.* |  |

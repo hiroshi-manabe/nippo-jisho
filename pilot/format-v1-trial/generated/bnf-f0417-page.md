@@ -6,8 +6,6 @@ Scope: `full_dictionary_text_and_furniture`
 
 ## Column 1 running header
 
-Lexical cross-check after independent scan reading: Entry Words Data of Nippojisho, NINJAL, Hideyuki Ohshima and Taichi Aida, version 202510, CC BY 4.0. Only the supplied page subset was consulted; its headwords are lexical evidence, not a replacement transcription. Source: https://www2.ninjal.ac.jp/textdb_dataset/en/nipp/index.html ; license: https://creativecommons.org/licenses/by/4.0/ . Corrections and English review notes are by the external AI reviewer identified in result.json.
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `h1-l001` | **R ANTES DO E.** |  |

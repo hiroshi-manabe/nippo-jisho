@@ -12,8 +12,6 @@ Scope: `full_dictionary_text_and_furniture`
 
 ## Column 1
 
-Lexical aid consulted after scan reading: Entry Words Data of Nippojisho, NINJAL, Hideyuki Ohshima and Taichi Aida, version 202510, CC BY 4.0, https://www2.ninjal.ac.jp/textdb_dataset/en/nipp/index.html. Transcription and review notes are based on this BnF scan; the index is not a diplomatic authority.
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c1-l001` | Vari. l, xiuono vari. *Marè vazia, ou baixa mar.* |  |

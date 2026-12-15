@@ -14,8 +14,6 @@ The typeset running header begins with A, not G. A pale handwritten G at its lef
 
 ## Column 1
 
-Lexical cross-check: the supplied NINJAL Entry Words Data of Nippojisho, version 202510 (Hideyuki Ohshima; assisting developer Taichi Aida), CC BY 4.0, https://www2.ninjal.ac.jp/textdb_dataset/en/nipp/index.html, was consulted after independent scan reading. It is an attributed lexical aid; the BnF scan governs the transcription and the English notes are reviewer-authored.
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c1-l001` | Gugo. i, Mexi. *Arroz cozido. He pala-* |  |

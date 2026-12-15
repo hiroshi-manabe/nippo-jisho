@@ -12,8 +12,6 @@ Scope: `full_dictionary_text_and_furniture`
 
 ## Column 1
 
-Lexical cross-check: NINJAL, Entry Words Data of Nippojisho, version 202510, Hideyuki Ohshima and Taichi Aida, supplied package subset; CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Dataset: https://www2.ninjal.ac.jp/textdb_dataset/en/nipp/index.html. The scan, not the lexical index or generated kana hints, determines the diplomatic text.
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c1-l001` | Ganyei. *Neuoa dos olhos.* |  |

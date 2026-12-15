@@ -135,8 +135,6 @@ Scope: `full_dictionary_text_and_furniture`
 
 ## Printed page number
 
-Lexical aid consulted after independent scan reading: Entry Words Data of Nippojisho, NINJAL, Hideyuki Ohshima and Taichi Aida, version 202510 (supplied page subset), CC BY 4.0. Used to prompt lexical reinspection, not as authority for this copy's spelling or typography. Source: https://www2.ninjal.ac.jp/textdb_dataset/en/nipp/index.html ; license: https://creativecommons.org/licenses/by/4.0/ .
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `pn-l001` | **166.** |  |

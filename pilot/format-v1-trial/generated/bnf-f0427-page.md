@@ -12,8 +12,6 @@ Scope: `full_dictionary_text_and_furniture`
 
 ## Column 1
 
-Lexical cross-check after independent reading: NINJAL, Hideyuki Ohshima and Taichi Aida, Entry Words Data of Nippojisho, version 202510, licensed CC BY 4.0 (https://www2.ninjal.ac.jp/textdb_dataset/en/nipp/index.html; https://creativecommons.org/licenses/by/4.0/). The returned transcription and review notes are separate scan-based work, not a reproduction of that index.
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c1-l001` | Sabaqite. *Negociador, ou o que adminiſtra.* |  |

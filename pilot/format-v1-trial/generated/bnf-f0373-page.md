@@ -12,8 +12,6 @@ Scope: `full_dictionary_text_and_furniture`
 
 ## Column 1, part 1
 
-Lexical review aid: NINJAL, Hideyuki Ohshima and Taichi Aida, [Entry Words Data of Nippojisho, version 202510](https://www2.ninjal.ac.jp/textdb_dataset/en/nipp/index.html), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The supplied page subset was consulted after independent scan reading for lexical and coverage comparison. Corrections and English comments are reviewer-authored; this copy's printed forms are determined from its scan.
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c1-l001` | &emsp;*pouco encolhidas com que os falcões arremetem* |  |

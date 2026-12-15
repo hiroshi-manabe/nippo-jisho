@@ -12,8 +12,6 @@ Scope: `full_dictionary_text_and_furniture`
 
 ## Column 1
 
-Review aid (not transcribed): The supplied page subset of Entry Words Data of Nippojisho was consulted after an independent scan reading for lexical identification and coverage. NINJAL, Hideyuki Ohshima and Taichi Aida, version 202510; CC BY 4.0. Source: https://www2.ninjal.ac.jp/textdb_dataset/en/nipp/index.html ; license: https://creativecommons.org/licenses/by/4.0/ . The returned transcription choices and English line notes are this reviewer’s scan-based work, not a copied NINJAL transcription.
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c1-l001` | Guioxǔ. Vonfune. *Embarcação em que* |  |

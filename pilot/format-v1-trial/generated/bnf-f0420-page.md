@@ -12,8 +12,6 @@ Scope: `full_dictionary_text_and_furniture`
 
 ## Column 1
 
-Lexical aid consulted after independent scan reading: NINJAL, Entry Words Data of Nippojisho, Hideyuki Ohshima and Taichi Aida, version 202510, CC BY 4.0 (https://www2.ninjal.ac.jp/textdb_dataset/en/nipp/index.html; https://creativecommons.org/licenses/by/4.0/). Its spellings are not treated as authority for the printed glyphs.
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c1-l001` | &emsp;Tenxino chuinuo ſaſu. *Eſpaço, ou tempo* |  |

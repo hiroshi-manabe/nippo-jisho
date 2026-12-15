@@ -12,8 +12,6 @@ Scope: `full_dictionary_text_and_furniture`
 
 ## Column 1
 
-Review reference: Entry Words Data of Nippojisho, National Institute for Japanese Language and Linguistics (NINJAL), Hideyuki Ohshima and Taichi Aida, version 202510; CC BY 4.0. https://www2.ninjal.ac.jp/textdb_dataset/en/nipp/index.html ; https://creativecommons.org/licenses/by/4.0/ . The supplied lexical index was consulted as a secondary aid; the transcription and English review notes are scan-based reviewer work, not a reproduction of that dataset.
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c1-l001` | &emsp;*pois da guerra. ¶* Maitte nochi. *Depois* |  |

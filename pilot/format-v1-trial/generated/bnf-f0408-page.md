@@ -6,8 +6,6 @@ Scope: `full_dictionary_text_and_furniture`
 
 ## Column 1 running header
 
-Lexical coverage was cross-checked after independent scan reading against the supplied NINJAL, Hideyuki Ohshima and Taichi Aida, Entry Words Data of Nippojisho, version 202510 (CC BY 4.0). The scan, not the lexical index, determines this transcription’s spelling, typeface, and lineation.
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `h1-l001` | **Q ANTES DO V.** |  |

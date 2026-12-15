@@ -12,8 +12,6 @@ Scope: `full_dictionary_text_and_furniture`
 
 ## Column 1
 
-Lexical aid consulted after independent scan reading: Entry Words Data of Nippojisho, NINJAL, Hideyuki Ohshima and Taichi Aida, version 202510, CC BY 4.0 ([source](https://www2.ninjal.ac.jp/textdb_dataset/en/nipp/index.html); [license](https://creativecommons.org/licenses/by/4.0/)). The diplomatic readings and English notes in this return are scan-based review work, not a reproduction of that index.
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c1-l001` | &emsp;ni coxite. *Eſtando humildemente. S.* |  |

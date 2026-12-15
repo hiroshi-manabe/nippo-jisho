@@ -12,8 +12,6 @@ Scope: `full_dictionary_text_and_furniture`
 
 ## Column 1
 
-Lexical aid consulted after independent scan reading: Entry Words Data of Nippojisho, NINJAL, Hideyuki Ohshima and Taichi Aida, version 202510 (supplied page subset), CC BY 4.0. Used for entry identification, not as a substitute transcription. https://www2.ninjal.ac.jp/textdb_dataset/en/nipp/index.html ; https://creativecommons.org/licenses/by/4.0/
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c1-l001` | Taſo. *Quem, ou quem he? quem eſtà ahi.* |  |

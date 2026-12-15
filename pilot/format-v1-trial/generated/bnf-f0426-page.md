@@ -12,8 +12,6 @@ Scope: `full_dictionary_text_and_furniture`
 
 ## Column 1
 
-Lexical cross-check after independent reading: NINJAL, Hideyuki Ohshima and Taichi Aida, Entry Words Data of Nippojisho, version 202510, licensed CC BY 4.0 (https://www2.ninjal.ac.jp/textdb_dataset/en/nipp/index.html; https://creativecommons.org/licenses/by/4.0/). The returned transcription and review notes are separate scan-based work, not a reproduction of that index. Typeface recheck: every capital R was compared individually with the native scan. Swash italic R sorts in otherwise roman Japanese words are represented as italic initials; genuine roman R sorts remain roman. The decision follows the letterform, not the language or slope alone. This mixed-sort usage continues through the R entries on f426; the R occurrences on f427–f429 were also checked and require no changes.
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c1-l001` | Ruichô. Tçucareta tori. *Paßaro canſado,* |  |
@@ -72,8 +70,6 @@ Lexical cross-check after independent reading: NINJAL, Hideyuki Ohshima and Taic
 
 ## Column 2, part 1
 
-Typeface recheck: every capital R was compared individually with the native scan. Swash italic R sorts in otherwise roman Japanese words are represented as italic initials; genuine roman R sorts remain roman. The decision follows the letterform, not the language or slope alone. This mixed-sort usage continues through the R entries on f426; the R occurrences on f427–f429 were also checked and require no changes.
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c2-l001` | *R*uſu. Todomari mamoru. *O eſtar abſente* |  |
@@ -115,8 +111,6 @@ Typeface recheck: every capital R was compared individually with the native scan
 | `s2-04-l001` | **S ANTES DO A.** |  |
 
 ## Column 2, part 2
-
-Typeface recheck: every capital R was compared individually with the native scan. Swash italic R sorts in otherwise roman Japanese words are represented as italic initials; genuine roman R sorts remain roman. The decision follows the letterform, not the language or slope alone. This mixed-sort usage continues through the R entries on f426; the R occurrences on f427–f429 were also checked and require no changes.
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |

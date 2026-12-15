@@ -12,8 +12,6 @@ Scope: `full_dictionary_text_and_furniture`
 
 ## Column 1
 
-Lexical reference: the supplied NINJAL Entry Words Data of Nippojisho, version 202510, developed by Hideyuki Ohshima with assistance from Taichi Aida (CC BY 4.0; https://www2.ninjal.ac.jp/textdb_dataset/en/nipp/index.html). It was consulted after independent scan reading. The scan governs spelling, allographs, typography and lineation; the revised transcription and English notes are this review's own. Scan source: BnF Gallica / Bibliothèque nationale de France.
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c1-l001` | &emsp;*dà preſencialmente por palaura, ou por eſcrito* |  |

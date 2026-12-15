@@ -12,8 +12,6 @@ Scope: `full_dictionary_text_and_furniture`
 
 ## Column 1
 
-Lexical aid: Entry Words Data of Nippojisho, NINJAL, Hideyuki Ohshima and Taichi Aida, version 202510, CC BY 4.0. Consulted after independent scan reading; its readings do not determine this copy's typography. https://www2.ninjal.ac.jp/textdb_dataset/en/nipp/index.html ; https://creativecommons.org/licenses/by/4.0/
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c1-l001` | Saqiyaburi, ru, utta. *Raſgando romper, ou* |  |

@@ -12,8 +12,6 @@ Scope: `full_dictionary_text_and_furniture`
 
 ## Column 1
 
-Secondary lexical reference: *Entry Words Data of Nippojisho*, NINJAL, Hideyuki Ohshima and Taichi Aida, version 202510, supplied page subset, CC BY 4.0. Release: https://www2.ninjal.ac.jp/textdb_dataset/en/nipp/index.html License: https://creativecommons.org/licenses/by/4.0/ The BnF scan remains the primary evidence; review corrections and chosen readings are distinguished in the line notes. Typeface recheck: every capital R was compared individually with the native scan. Swash italic R sorts in otherwise roman Japanese words are represented as italic initials; genuine roman R sorts remain roman. The decision follows the letterform, not the language or slope alone. This mixed-sort usage continues through the R entries on f426; the R occurrences on f427–f429 were also checked and require no changes.
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c1-l001` | &emsp;chiribamete cǔden cumoni ſobiye qeri. |  |
@@ -71,8 +69,6 @@ Secondary lexical reference: *Entry Words Data of Nippojisho*, NINJAL, Hideyuki 
 | `h2-l001` | **R ANTES DO O.** | **212.** |
 
 ## Column 2
-
-Typeface recheck: every capital R was compared individually with the native scan. Swash italic R sorts in otherwise roman Japanese words are represented as italic initials; genuine roman R sorts remain roman. The decision follows the letterform, not the language or slope alone. This mixed-sort usage continues through the R entries on f426; the R occurrences on f427–f429 were also checked and require no changes.
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |

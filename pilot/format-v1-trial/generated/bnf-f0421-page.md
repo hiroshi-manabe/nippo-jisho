@@ -76,8 +76,6 @@ Scope: `full_dictionary_text_and_furniture`
 
 ## Column 2
 
-Typeface recheck: every capital R in this column was compared individually with the native scan. Swash italic R sorts within otherwise roman Japanese words are retained as italic; genuine roman R sorts, including the large decorated initial, remain roman. The distinction is based on the letterform and long curved leg, not linguistic role or slope alone.
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c2-l001` | &emsp;*roa, ou outra couſa com que ſe cobre, & orna* |  |

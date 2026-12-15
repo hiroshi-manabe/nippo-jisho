@@ -12,8 +12,6 @@ Scope: `full_dictionary_text_and_furniture`
 
 ## Column 1
 
-Lexical cross-check only, after independent scan reading: NINJAL, Entry Words Data of Nippojisho, version 202510; Hideyuki Ohshima, with Taichi Aida; source licensed CC BY 4.0 (https://www2.ninjal.ac.jp/textdb_dataset/en/nipp/index.html). Transcription choices and English review notes here are this reviewer's scan-based work, not a reproduction of the headword dataset.
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c1-l001` | &emsp;gon ſuruua qenquano motoigia. *No jo-* |  |

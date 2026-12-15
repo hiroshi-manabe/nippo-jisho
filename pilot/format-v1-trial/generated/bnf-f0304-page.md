@@ -12,8 +12,6 @@ Scope: `full_dictionary_text_and_furniture`
 
 ## Column 1
 
-Lexical cross-check after scan reading: NINJAL, Entry Words Data of Nippojisho, version 202510; developed by Hideyuki Ohshima with assistance from Taichi Aida, CC BY 4.0 (https://www2.ninjal.ac.jp/textdb_dataset/en/nipp/index.html). The index is an aid, not the authority for this copy's typography or wording.
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c1-l001` | Mame. *Empola que nace nas mãos de traba-* |  |

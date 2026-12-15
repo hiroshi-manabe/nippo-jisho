@@ -6,8 +6,6 @@ Scope: `full_dictionary_text_and_furniture`
 
 ## Column 1 running header
 
-Lexical review aid: NINJAL, Hideyuki Ohshima and Taichi Aida, Entry Words Data of Nippojisho, version 202510, CC BY 4.0. Source: https://www2.ninjal.ac.jp/textdb_dataset/en/nipp/index.html ; license: https://creativecommons.org/licenses/by/4.0/ . Consulted after independent scan reading; the diplomatic readings and English notes here are reviewer-authored, not an imported transcription.
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `h1-l001` | **Q ANTES DO I.** |  |

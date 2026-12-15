@@ -36,8 +36,6 @@ Scope: `full_dictionary_text_and_furniture`
 
 ## Column 1, part 1
 
-Lexical aid (consulted after independent scan reading): NINJAL, Entry Words Data of Nippojisho, Hideyuki Ohshima and Taichi Aida, version 202510, supplied page subset, CC BY 4.0. Source: https://www2.ninjal.ac.jp/textdb_dataset/en/nipp/index.html ; license: https://creativecommons.org/licenses/by/4.0/ . Its headwords and derived kana do not establish this copy’s spelling or typography; the transcription follows the supplied BnF native scan.
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c1-l001` | TA. Bechi. *Outro, ou outra,* |  |
@@ -140,8 +138,6 @@ Lexical aid (consulted after independent scan reading): NINJAL, Entry Words Data
 | `c2-l047` | Taburi. *O ſacudir das penas que fazem os fal* |  |
 
 ## Printed catchword
-
-The catchword completes falcões. The next supplied scan, f463, begins elsewhere: the supplied NINJAL index maps f462 to 233c–d and f463 to 236a–b, so adjacent Gallica views here do not imply continuous original text. No intervening text is supplied or reconstructed.
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |

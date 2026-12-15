@@ -12,8 +12,6 @@ Scope: `full_dictionary_text_and_furniture`
 
 ## Column 1
 
-Lexical cross-check: supplied NINJAL Entry Words Data of Nippojisho, version 202510, Hideyuki Ohshima and Taichi Aida (CC BY 4.0). The scan, not the lexical index, determines the transcription. Source: https://www2.ninjal.ac.jp/textdb_dataset/en/nipp/index.html ; license: https://creativecommons.org/licenses/by/4.0/
-
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c1-l001` | &emsp;cayeuo ſuru. *Por pontaletes a algũa pare-* |  |
