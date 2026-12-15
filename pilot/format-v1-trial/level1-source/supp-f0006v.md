@@ -1,0 +1,128 @@
+---
+format: nippo-level1-markdown
+version: 1
+id: supp-f0006v
+source: Bodleian Library Arch. B d.13
+view: supp-f0006v
+url: https://digital.bodleian.ox.ac.uk/objects/462146c4-dadb-4aa5-b324-2d45e30e5ddd/
+sha256: 8fb859353db0806494596db98463e29745d95c15d365b2f1ac6f274c7ddadd33
+scope: full_dictionary_text_and_furniture
+origin: calamari_v2_machine_provisional
+wikisource: false
+lineation: unchecked
+status: visual_draft
+---
+
+## header-column-1 [running_header] Column 1 running header
+
+[c1-l001] *S*V*PPL*FM*E*NT*O*
+
+## column-1 [column] Column 1
+
+[c1-l002 >] *com que ſe atiça o ſogo, & concarião as bra-*
+[c1-l003 >] *ſas, tições, ou caruões.*
+[c1-l004 >] anameya. *Caſa onde ſe fazem os eixos, ou*
+[c1-l005 >] *aquelles paozinhos em que ſe rematão as canas*
+[c1-l006 >] *dos abanos.*
+[c1-l007] Cunbǒ. *Doença cauſada de hum ſe esfrar.*
+[c1-l008] Canco. *Certo atambor que ſe vſa nas caſas,*
+[c1-l009 >] *& paços del R*e*y.*
+[c1-l010] Cancodori. l. Campedori. *Hum paßaro*
+[c1-l011 >] *como pouoa.*
+[c1-l012] Cancu. *Senterça propria, & que parece ſe*
+[c1-l013 >] *não podit deixar de dizer em tal paſſo por lhe*
+[c1-l014 >] *quadrar muito.*
+[c1-l015] Cana, uru, eta. *¶ Item, Participar de*
+[c1-l016 >] *duas couſas. Vt,* Riǒbǒuo canuru. *Par-*
+[c1-l017 >] *tiripar dam bas as partes.*
+[c1-l018] Canobucuro. *Saro, ou bolſa de dinheiro.*
+[c1-l019] Canecoto. *Couſa dita ja dunte mão.*
+[c1-l020] Cauog ye. *O trocar prata por ouro, ouro por*
+[c1-l021 >] *prata, &c.*
+[c1-l022] Cane ire, uru, eta. *Dar a hum rò muitos of*
+[c1-l023 >] *iuijuntamente. S.*
+[c1-l024] Cuneme. *Vt,* Canemeno mono. *Couſa cõ-*
+[c1-l025 >] *prada por dinheiro.*
+[c1-l026] nemochi. *Rico, afazendado.*
+[c1-l027] Canetataqibôzu. *Bonzo gentio que inuoca a*
+[c1-l028 >] *Amida batendo em certa batega pequena.*
+[c1-l029] Canetçuqui. *Sinero.*
+[c1-l030] Canetçuqidǒ. *Campanario, ou torre de ſi-*
+[c1-l031 >] *nos.* B*. A propria palaura he* Xurô.
+[c1-l032] Caneqiri. *Eſcopro com que ſe corta a prata.*
+[c1-l033] Caneuari. *Talhadeira instrumento com que os*
+[c1-l034 >] *ferreiros cortão, & diuidem o ferro.*
+[c1-l035] Canoyaqi. *Marca feita com ferro quente.*
+[c1-l036] Cangocufen. *Vocabulario de letra China.*
+[c1-l037] Canji. *Laranja doce.*
+[c1-l038] Canju. *Certa pedra precioſa com aqual creem*
+[c1-l039 >] *os Iapoẽs gentios, que podem fazer ſecar quã-*
+[c1-l040 >] *to do mar quiſerem.*
+[c1-l041] Cannabe. *Caldeiranſinho, em q̃ ſe aquenta o*
+[c1-l042 >] *vinho.*
+[c1-l043] Canno ſaqe. *Vinho quente.*
+[c1-l044] Canpu. i. Cannin, Bucannin. *Paciencia*
+[c1-l045 >] *& impaciencia.*
+[c1-l046] Canqi. *¶ Item, Frio.*
+[c1-l047] Canqua. Amai conomi. *Fruita doce.*
+[c1-l048] Cunran. *Perurbição, motime ou reuoltacou*
+
+## header-column-2 [running_header] Column 2 running header
+
+[c2-l001] D*O* V*O*CABV*L*ARI*O*
+
+## column-2 [column] Column 2
+
+[c2-l002 >] *ſada de algum, que andou ordindo, & me-*
+[c2-l003 >] *xendo o negocio.*
+[c2-l004] Canſo. *Comer groſſeiro, & de pouca ſuſtãcia.*
+[c2-l005] Canſona. *Vt,* Cauſona rurumai. *Banque-*
+[c2-l006 >] *te de iguarias großeiras, & de pouca fustãcia*
+[c2-l007] Canſui. Tanino mizzu. *Agoa de valles. S.*
+[c2-l008] Cantei. Samui miguiua. *Ribeira do rio,*
+[c2-l009 >] *ou praya de mar fria. S.*
+[c2-l010] Canxit. *Certa mezinha.*
+[c2-l011] Coqe. *Pedacinho pequeno de algũa couſa que*
+[c2-l012 >] *ſe quebra.*
+[c2-l013] Caqe. *Paga que ſe deue ao vendedor de algũa*
+[c2-l014 >] *couſa que ſe to mou fiada. ¶* Caqega aru.
+[c2-l015 >] *O deuer o cõp ador a paga do que tomou fiado.*
+[c2-l016] Caqe, uru, eta. *Venderfiado.*
+[c2-l017] Caqe,uru, era. *Multiplicar, eſpecite de cõ-*
+[c2-l018 >] *tar. Vt,* Cucuuo caquru.
+[c2-l019] Caqeariqi, u, ita. *Ir a caualo correndo, ou*
+[c2-l020 >] *com andar apreſado. ¶ Item per met.*
+[c2-l021 >] *ſe diz tumbem dos homens que cominhão com*
+[c2-l022 >] *paſſo apreßado.*
+[c2-l023] Caqefedatari, ru, atta. *Meterſe no meo de*
+[c2-l024 >] *dous, que eſtão brigando pera emparar, &*
+[c2-l025 >] *deſender a hum delles.*
+[c2-l026] Caqegane. *¶* Aguino caqegane. *Fun-*
+[c2-l027 >] *tura, ou engonço dos queixos.*
+[c2-l028] Caqegaua. *Aquella parte daljaua de Iapão q̃*
+[c2-l029 >] *fica em nente quando a poem na centa.*
+[c2-l030] Caqemacumo, catajiqemacumo. *Adu*
+[c2-l031 >] *com que ſe agradece, ou dão as graças por ol-*
+[c2-l032 >] *gũa couſa. Vſaſe em pregaçoens, ou liuros.*
+[c2-l033] Caqemeguri, uru, utta. *Rodear, ou deſ*
+[c2-l034 >] *correr por varias partes.*
+[c2-l035] Caqenaua. *Vt,* Coxino caqenana. *Certa-*
+[c2-l036 >] *corda que ſe amarra em duas canas que tem al*
+[c2-l037 >] *guns palanquins de Iapão.*
+[c2-l038] Caqexen. *Sinal que ſe dà dante mão ao offic.*
+[c2-l039 >] *al, pera depels que atabar o que ſe encomen*
+[c2-l040 >] *da ſe lhe refa ger o restante da paga. ¶ Itẽ,*
+[c2-l041 >] *Reſtante da paga que fica depoi de terpago-*
+[c2-l042 >] *mòr quantia. ¶ Item, Sinal que ſe dà nas*
+[c2-l043 >] *compras, & vendas.*
+[c2-l044] Caqeyeboxi. *Certo barrete de pao de que v*
+[c2-l045 >] *ſem os Iapoens em alguas jolennidades, ou*
+[c2-l046 >] *festas.*
+[c2-l047] Caqezzuo. *Cana, ou pao ſobre que dependu*
+[c2-l048 >] *rão os veſtidos.* X*.*
+
+## bottom-furniture-column-2 [unclassified_furniture] Provisional bottom furniture, column 2
+
+> OCR bootstrap retained this material without assigning a final page role.
+
+[c2-l049] Caqez

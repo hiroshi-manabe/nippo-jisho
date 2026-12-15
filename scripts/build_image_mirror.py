@@ -109,6 +109,9 @@ def add_supplements(root: Path, output: Path, registry: Path | None = None) -> N
     if not registry.exists():
         return
     pages = json.loads(registry.read_text())['pages']
+    appendix = root / 'sources/appendix.json'
+    if registry == root / 'sources/supplemental-pages.json' and appendix.exists():
+        pages.extend(json.loads(appendix.read_text())['pages'])
     for page in pages:
         source = root / page['cache_path'] if page.get('cache_path') else root / '.cache/sources/bodleian/pilot-110-111' / f"{page['printed_page']}-native.jpg"
         stem = output / page['image_stem']

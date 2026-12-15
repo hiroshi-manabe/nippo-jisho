@@ -214,6 +214,14 @@ assert.equal(label({processed: true, commentary_review: {completed_at: '2026-09-
         self.assertEqual({p['page_id'] for p in corpus['pages'] if p['data_state'] == 'machine_provisional'}, candidate_ids)
         self.assertEqual({p['page_id'] for p in corpus['pages'] if p['data_state'] == 'scan_only'}, set(pages) - canonical_ids - candidate_ids)
         supplements = [page for page in corpus['pages'] if page.get('supplemental')]
+        appendix = [page for page in corpus['pages'] if page.get('appendix')]
+        self.assertEqual([p['page_id'] for p in appendix],
+                         [f'supp-f{i:04d}{side}' for i in range(1,73) for side in 'rv'])
+        self.assertEqual(corpus['pages'][-144:], appendix)
+        for page in appendix:
+            self.assertTrue(page['processed'])
+            self.assertTrue(page['iiif_highres'].endswith('/appendix/'+page['page_id']+'-full.jpg'))
+            self.assertFalse(page['supplemental'])
         expected_supplements = json.loads((ROOT / 'sources/supplemental-pages.json').read_text())['pages']
         self.assertEqual({p['page_id'] for p in supplements}, {p['id'] for p in expected_supplements})
         for page in supplements:

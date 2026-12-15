@@ -378,11 +378,12 @@ def main() -> int:
     commit = git_commit(root)
     image_records = load_json(root / "pilot/human-review/page-images.json")["pages"]
     supplements = load_json(root / "sources/supplemental-pages.json")["pages"]
+    appendix = load_json(root / "sources/appendix.json")["pages"]
     if args.bundle_supplements:
-        build_supplement_images(root, output, supplements)
+        build_supplement_images(root, output, supplements + appendix)
     image_records = [item for record in image_records for item in (
         [record] + [s for s in supplements if s["insert_after"] == f"bnf-f{record['leaf']:04d}"]
-    )]
+    )] + appendix
     config = tile_configuration(root / "pilot/tile-config-v1-trial.json")
     review_record = load_json(root / "pilot/human-review/review-status.json")
     reviews = {page["id"]: page["units"] for page in review_record["pages"]}
@@ -424,7 +425,8 @@ def main() -> int:
             "iiif": f"{supplement_stem}-2200.jpg" if supplement else f"{IMAGE_BASE_URL}/{stem.format(size='2200')}.jpg",
             "iiif_highres": f"{supplement_stem}-full.jpg" if supplement else f"{IMAGE_BASE_URL}/{stem.format(size='native')}.jpg",
             "gallica": image_record["source_url"] if supplement else f"https://gallica.bnf.fr/{ARK}/{view}.item",
-            "supplemental": supplement,
+            "supplemental": supplement and not page_id.startswith("supp-"),
+            "appendix": page_id.startswith("supp-"),
             "reading_order": len(pages),
             "corrections": corrections.get(
                 page_id,

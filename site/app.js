@@ -282,7 +282,7 @@ function toast(message) {
 }
 
 function route() {
-  const match = location.hash.match(/^#(f\d+|bodleian-f\d{4}[rv])(?::(page|column-1|column-2|furniture))?$/);
+  const match = location.hash.match(/^#(f\d+|(?:bodleian|supp)-f\d{4}[rv])(?::(page|column-1|column-2|furniture))?$/);
   if (match && state.byLeaf.has(pageKey(match[1]))) {
     showPage(pageKey(match[1]), match[2] || 'page', false);
     restorePageReadingPosition();
@@ -450,6 +450,7 @@ function renderGrid() {
   const filter = $('#filter').value;
   const sort = $('#sort').value;
   let pages = state.corpus.pages.filter(page => filter === 'all'
+    || (filter === 'appendix' && page.appendix)
     || (filter === 'processed' && page.processed)
     || (filter === 'canonical' && page.data_state === 'canonical_level1')
     || (filter === 'provisional' && page.data_state === 'machine_provisional')
@@ -458,6 +459,13 @@ function renderGrid() {
     || (filter === 'corrected' && page.corrections.issues_applied));
   if (sort === 'recent') pages.sort((a, b) => String(b.corrections.last_applied || '').localeCompare(String(a.corrections.last_applied || '')) || a.reading_order - b.reading_order);
   $('#page-grid').innerHTML = pages.map(page => `<button class="page-card ${pageStateClass(page)}" type="button" data-leaf="${page.leaf}"><img loading="lazy" src="${page.thumbnail}" alt="Thumbnail of ${page.view}"><span class="card-copy"><span class="card-title">${page.view}${page.corrections.issues_applied ? `<span class="mini-badge">${page.corrections.issues_applied} issue${page.corrections.issues_applied === 1 ? '' : 's'}</span>` : ''}</span><span class="card-state">${pageStateLabel(page)}${page.corrections.distinct_lines ? ` · ${page.corrections.distinct_lines} lines corrected` : ''}</span></span></button>`).join('');
+  const first = sort === 'page' && pages.find(p => p.appendix);
+  if (first) {
+    const heading = document.createElement('h2');
+    heading.textContent = 'Supplement · 1604';
+    heading.style.gridColumn = '1 / -1';
+    document.querySelector(`#page-grid [data-leaf="${first.leaf}"]`).before(heading);
+  }
   decorateSelectionCards();
 }
 
@@ -807,6 +815,7 @@ function updateRebaseNotice() {
 function showPage(leaf, unit = 'page', update = true) {
   const page = state.byLeaf.get(leaf);
   if (!page) return;
+  if (page.appendix && unit === 'column-2' && !zonesFor(page, unit).length) unit = 'column-1';
   if (state.currentPage && (state.currentPage !== page || state.unit !== unit)) savePageReadingPosition();
   if (overviewDisplayed && !state.currentPage) saveOverviewPosition();
   overviewDisplayed = false;
@@ -828,6 +837,10 @@ function showPage(leaf, unit = 'page', update = true) {
     ? `${page.page_id} · machine-provisional OCR · physical lineation not yet checked`
     : page.processed ? `${page.page_id} · Level 1 ${page.status.replaceAll('_', ' ')}` : `${page.page_id} · transcription not yet processed`;
   if (page.supplemental) $('#page-meta').textContent += ` · Supplement for missing Paris leaves · ${page.source_credit}`;
+  if (page.appendix) {
+    $('#page-kicker').textContent = `Supplement · 1604 · ${page.canvas_label}`;
+    $('#page-meta').textContent += ` · ${page.source_credit}`;
+  }
   renderReviewStatus(page);
   document.querySelector('#pending-review-notice')?.remove();
   if (page.pending_questions?.length) {
@@ -848,7 +861,7 @@ function showPage(leaf, unit = 'page', update = true) {
     $('#page-meta').after(warning);
   }
   const notice = $('#provisional-notice');
-  const unreviewedSupplement = page.supplemental && !page.ai_checked;
+  const unreviewedSupplement = (page.supplemental || page.appendix) && !page.ai_checked;
   notice.classList.toggle('hidden', page.data_state !== 'machine_provisional' && !unreviewedSupplement);
   if (unreviewedSupplement) {
     notice.textContent = 'Bodleian supplement · OCR only. AI review has not been performed. Text, typefaces, line crops and furniture classification are provisional; normal corrections can be submitted.';

@@ -12,6 +12,7 @@ from scripts.process_correction_issue import (
     extract_payload,
     finalize,
     parse_correction_notation,
+    page_id,
     prepare,
     report_path,
     resume_publication,
@@ -23,6 +24,14 @@ from scripts.compile_level1_markdown import export_markdown, parse_markdown
 
 
 class CorrectionIssueProcessorTests(unittest.TestCase):
+    def test_appendix_identifiers_survive_batch_submission(self):
+        views = ['supp-f0001r', 'supp-f0072v', 'bodleian-f0090r', 'f651']
+        validate_payload(dict(schema=4, pages=[
+            dict(schema=3, page=view, base_commit='a'*40,
+                 base_transcription_version='v1', changes=[], reviewed_no_changes=True)
+            for view in views]))
+        self.assertEqual([page_id(v) for v in views], views[:3]+['bnf-f0651'])
+
     def test_resume_publication_verifies_then_closes_without_reapplying(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
