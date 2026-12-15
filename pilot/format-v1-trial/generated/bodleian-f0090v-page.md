@@ -26,8 +26,8 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l011` | &emsp;*extraordinario perdão como Indulgençia que ſe* |  |
 | `c1-l012` | &emsp;*não concede a todos.* |  |
 | `c1-l013` | Fijut. *Feiticeria, ou nigromancia, ou outra arte* |  |
-| `c1-l014` | &emsp;*do demonio. Item, Arte que ſe enſina emſe-* |  |
-| `c1-l015` | &emsp;*gredo. ¶ Item, Marauilha, ou couſa extra* |  |
+| `c1-l014` | &emsp;*do demonio.* I*tem, Arte que ſe enſina emſe-* |  |
+| `c1-l015` | &emsp;*gredo. ¶ Item, Marauilha, ou couſa e*x*tra* |  |
 | `c1-l016` | &emsp;*ordinaria q̃ hũ faz ſàrando algũa doença incu-* |  |
 | `c1-l017` | &emsp;*rauel, ou liurando ſe dosin imigos, ou matãdo* |  |
 | `c1-l018` | &emsp;*os com algum ſecreto talho de eſgrima, &c.* |  |
@@ -82,9 +82,9 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l009` | &emsp;*à viſta.* |  |
 | `c2-l010` | Fimemiya. *Filha de grande ſenhor, princi-* |  |
 | `c2-l011` | &emsp;*palmente del Rey.* |  |
-| `c2-l012` | Fimemuſu. *Todo dia. Vt,* Sono tçugui |  |
+| `c2-l012` | Fimemuſu. *Todo dia. Vt,* Son*o* tçugui |  |
 | `c2-l013` | &emsp;no fi fimemuſu yomoſugara taiv furi, *&c.* |  |
-| `c2-l014` | &emsp;*Tai. li. 28. Todo dia, & toda noue cho-* |  |
+| `c2-l014` | &emsp;*Tai. li. 28.* T*odo dia, & toda neite cho-* |  |
 | `c2-l015` | &emsp;*uendo hũa grande chuua, &c.* |  |
 | `c2-l016` | Fimetçubaqi. *Hũa certa aruore que da hũ-* |  |
 | `c2-l017` | &emsp;*as flores brancas.* |  |
@@ -98,7 +98,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l025` | &emsp;*ra entrar o peixe, e depois aſeu tempo ſe fe-* |  |
 | `c2-l026` | &emsp;*chão, pera que de pois de vazar a marè fique* |  |
 | `c2-l027` | &emsp;*o peixe em ſeco, & não ſe poſſa acolher.* |  |
-| `c2-l028` | Fimit. Cacuxi, cacuſu. *Segredo. ¶* Fimit |  |
+| `c2-l028` | Fimit. *C*acuxi, cacuſu. *Segredo. ¶* Fimit |  |
 | `c2-l029` | &emsp;uo arauaſu. *Deſcubrir o ſegredo. ¶* Fi- |  |
 | `c2-l030` | &emsp;mit ſuru. *Ter algũa couſa em ſegredo.* |  |
 | `c2-l031` | Fimizu. *Hum certo animalſinho como rato que* |  |
@@ -114,7 +114,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l041` | Fimǒde. i, Fimairi. *O ir de cada dia à va-* |  |
 | `c2-l042` | &emsp;*rela, por deuação. ¶* Fimǒdeuo ſuru. |  |
 | `c2-l043` | &emsp;*Idem.* |  |
-| `c2-l044` | Fimodori. *O tornar no meſmo dia: ordinaria-* |  |
+| `c2-l044` | *F*imodori. *O tornar no meſmo dia: ordinaria-* |  |
 | `c2-l045` | &emsp;*mente ſe vſa em viagem por mar por que tem* |  |
 | `c2-l046` | &emsp;*medo osgentios de nomear Cayeru, q̃ quer dizer* |  |
 | `c2-l047` | &emsp;*tambem virarſe a fune.* |  |

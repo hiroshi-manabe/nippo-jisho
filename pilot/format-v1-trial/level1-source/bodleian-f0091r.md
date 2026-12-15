@@ -23,7 +23,7 @@ status: context_reviewed
 [c1-l002 note] Eſculpido continues the epitaph in Fimon on the verso. Deſunto would be anomalous: the tall f of defunto is faint but the inscription is left by the deceased.
 [c1-l003 >] *ra memoria.*
 [c1-l003 note] Ra finishes pera with no hyphen after pe; the inscription preserves a memory.
-[c1-l004] Fimonoya. *Caſa onde ſe fazem caixas redõ*
+[c1-l004] Fimon*o*ya. *Caſa onde ſe fazem caixas redõ*
 [c1-l004 note] Fimonoya denotes the workshop. Redõ carries the nasal ending of the adjective completed below.
 [c1-l005 >] *das, bocetas, &c. ¶ Item, O meſmo of-*
 [c1-l005 note] Das completes redõdas, round boxes; the next sense transfers the term to the maker.
@@ -33,7 +33,7 @@ status: context_reviewed
 [c1-l007 note] Fimoto means where a fire began. The faint I of Iômǒno matches the fire precaution at f293 c2-l006.
 [c1-l008 >] *de ſe começou atear o fogo.*
 [c1-l008 note] The verb is atear, to kindle. Dõ-de gives the point of origin of the fire.
-[c1-l009] Fimotoqi. *Feſta que ſe faz quando trocão aos*
+[c1-l009] Fimotoqi. *F*e*ſta que ſe faz quando trocão aos*
 [c1-l009 note] Fimotoqi is the children's girdle festival, the practice described under Fimo on the preceding verso.
 [c1-l010 >] *meninos o cingidouro. Meliùs,* Vobi-
 [c1-l010 note] Meninos is the recipient of the change of girdle. Meliùs introduces a preferred Japanese expression.
@@ -53,13 +53,13 @@ status: context_reviewed
 [c1-l017 note] Outside the court, the person resides somewhere unfamiliar; cuſtumou repeats the idea in Narauanu.
 [c1-l018] Fina. *Boneca. ¶* Fina aſobi ſuru. *Brin-*
 [c1-l018 note] A new Fina denotes a doll. The broken tall ſ in aſobi is supported by the example of play.
-[c1-l019 >] *car com bonecas. ¶* Finauo tçucuru. *Fa-*
+[c1-l019 >] *car com bonecas. ¶* Finauo tçucuru. F*a-*
 [c1-l019 note] Car completes Brincar; playing with dolls contrasts with the following tçucuru.
 [c1-l020 >] *zer bonecas.*
 [c1-l020 note] Zer completes Fazer, making the dolls rather than playing with them.
 [c1-l021] Fina. *Pintaõ, ou filho dalgum outro paßaro grãde,*
 [c1-l021 note] A third Fina is the young of a bird. The faint t of Pintaõ precedes the nasal ending.
-[c1-l022 >] *mas particularmẽte ſe toma por perdigoto, ou fi*
+[c1-l022 >] *mas particular mẽte ſe toma por perdigoto, ou fi*
 [c1-l022 note] Perdigoto restricts the broader sense particularly to a young partridge.
 [c1-l023 >] *lho de gallinha do mato. ¶* Finagariuo ſu-
 [c1-l023 note] Fi-lho specifies the young of a wild hen. Finagariuo starts a hunting expression.
@@ -73,7 +73,7 @@ status: context_reviewed
 [c1-l027 note] Finabito refers to someone from outside the court, recalling rural Fina.
 [c1-l028] Finami. *Continuaçaõ de dias. ¶* Finamino
 [c1-l028 note] Finami expresses a succession of days. The short final s in dias is very faint.
-[c1-l029 >] renga. *Verſos que ſe fazem continuada men-*
+[c1-l029 >] ren*g*a. *Verſos que ſe fazem continuada men-*
 [c1-l029 note] Finamino renga refers to linked verses composed day by day.
 [c1-l030 >] *te cada dia. ¶* Finamiga yoi, l, varui.
 [c1-l030 note] Te completes continuada men-te. Yoi and varui offer contrasting assessments of successive days.

@@ -43,9 +43,9 @@ status: context_reviewed
 [c1-l012 note] Não concede a todos means the concession is not made universally.
 [c1-l013] Fijut. *Feiticeria, ou nigromancia, ou outra arte*
 [c1-l013 note] Fijut first denotes sorcery or necromancy. The final t belongs to the word, not a truncated continuation.
-[c1-l014 >] *do demonio. Item, Arte que ſe enſina emſe-*
+[c1-l014 >] *do demonio.* I*tem, Arte que ſe enſina emſe-*
 [c1-l014 note] The first interpretation ends with demonio. Another art is distinguished by how it is taught.
-[c1-l015 >] *gredo. ¶ Item, Marauilha, ou couſa extra*
+[c1-l015 >] *gredo. ¶ Item, Marauilha, ou couſa e*x*tra*
 [c1-l015 note] Em ſe-gredo specifies secret instruction. A further sense is a marvel, with extra printed at the edge without a clear dash.
 [c1-l016 >] *ordinaria q̃ hũ faz ſàrando algũa doença incu-*
 [c1-l016 note] The wonder consists in curing a supposedly incurable illness. The raised stroke above the a of ſarando is irregular.
@@ -140,11 +140,11 @@ status: context_reviewed
 [c2-l010 note] Fimemiya narrows the reference to a great lord's daughter, with princi- continued below.
 [c2-l011 >] *palmente del Rey.*
 [c2-l011 note] Palmente del Rey singles out the king as the most prominent instance.
-[c2-l012] Fimemuſu. *Todo dia. Vt,* Sono tçugui
+[c2-l012] Fimemuſu. *Todo dia. Vt,* Son*o* tçugui
 [c2-l012 note] Fimemuſu expresses duration throughout the day. Sono tçugui begins a quotation, not another headword.
 [c2-l013 >] no fi fimemuſu yomoſugara taiv furi, *&c.*
 [c2-l013 note] No fi completes “the following day.” The rain lasts all day and night; taiv fits the heavy rain specified below.
-[c2-l014 >] *Tai. li. 28. Todo dia, & toda noue cho-*
+[c2-l014 >] *Tai. li. 28.* T*odo dia, & toda neite cho-*
 [c2-l014 note] Tai. li. 28. supplies a source reference before the translation. I can make out noue, but the contrast with dia and yomoſugara require the sense of noute; the t may not have printed.
 [c2-l015 >] *uendo hũa grande chuua, &c.*
 [c2-l015 note] Uendo completes chouendo. Grande chuua confirms the object of furi in the example.
@@ -172,7 +172,7 @@ status: context_reviewed
 [c2-l026 note] The second fall of the tide is decisive: fique still requires a subject.
 [c2-l027 >] *o peixe em ſeco, & não ſe poſſa acolher.*
 [c2-l027 note] O peixe is left high and dry and cannot escape, completing the account of the trap.
-[c2-l028] Fimit. Cacuxi, cacuſu. *Segredo. ¶* Fimit
+[c2-l028] Fimit. *C*acuxi, cacuſu. *Segredo. ¶* Fimit
 [c2-l028 note] Fimit is a secret, connected here with concealing. Final t is consistent with the repeated object form.
 [c2-l029 >] uo arauaſu. *Deſcubrir o ſegredo. ¶* Fi-
 [c2-l029 note] Uo arauaſu means disclosing a secret; Fi- begins a second use with the opposite effect.
@@ -204,7 +204,7 @@ status: context_reviewed
 [c2-l042 note] Rela completes varela. The daily temple visit is devotional; the example adds object marker uo and ſuru.
 [c2-l043 >] *Idem.*
 [c2-l043 note] Idem applies the same devotional meaning to the verbal expression.
-[c2-l044] Fimodori. *O tornar no meſmo dia: ordinaria-*
+[c2-l044] *F*imodori. *O tornar no meſmo dia: ordinaria-*
 [c2-l044 note] Fimodori denotes returning the same day; ordinaria- introduces the usual context.
 [c2-l045 >] *mente ſe vſa em viagem por mar por que tem*
 [c2-l045 note] Travel by sea motivates the choice of this term, for the reason given below.

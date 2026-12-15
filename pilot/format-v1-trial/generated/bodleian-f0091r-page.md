@@ -16,12 +16,12 @@ Scope: `full_dictionary_text_and_furniture`
 | --- | --- | --- |
 | `c1-l002` | &emsp;*eſculpido em pedra que algum defunto deixa pe* |  |
 | `c1-l003` | &emsp;*ra memoria.* |  |
-| `c1-l004` | Fimonoya. *Caſa onde ſe fazem caixas redõ* |  |
+| `c1-l004` | Fimon*o*ya. *Caſa onde ſe fazem caixas redõ* |  |
 | `c1-l005` | &emsp;*das, bocetas, &c. ¶ Item, O meſmo of-* |  |
 | `c1-l006` | &emsp;*ficial, ou caixeiro.* |  |
 | `c1-l007` | Fimoto. Iômǒno dedocoro. *Principio dõ-* |  |
 | `c1-l008` | &emsp;*de ſe começou atear o fogo.* |  |
-| `c1-l009` | Fimotoqi. *Feſta que ſe faz quando trocão aos* |  |
+| `c1-l009` | Fimotoqi. *F*e*ſta que ſe faz quando trocão aos* |  |
 | `c1-l010` | &emsp;*meninos o cingidouro. Meliùs,* Vobi- |  |
 | `c1-l011` | &emsp;nauoxi. |  |
 | `c1-l012` | Fimuro. *Hũa certa aruore.* |  |
@@ -31,17 +31,17 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l016` | &emsp;finano ſumaiuo ſuru. *Moraralguem na al-* |  |
 | `c1-l017` | &emsp;*dea, oufora dacorte onde não cuſtumou morar.* |  |
 | `c1-l018` | Fina. *Boneca. ¶* Fina aſobi ſuru. *Brin-* |  |
-| `c1-l019` | &emsp;*car com bonecas. ¶* Finauo tçucuru. *Fa-* |  |
+| `c1-l019` | &emsp;*car com bonecas. ¶* Finauo tçucuru. F*a-* |  |
 | `c1-l020` | &emsp;*zer bonecas.* |  |
 | `c1-l021` | Fina. *Pintaõ, ou filho dalgum outro paßaro grãde,* |  |
-| `c1-l022` | &emsp;*mas particularmẽte ſe toma por perdigoto, ou fi* |  |
+| `c1-l022` | &emsp;*mas particular mẽte ſe toma por perdigoto, ou fi* |  |
 | `c1-l023` | &emsp;*lho de gallinha do mato. ¶* Finagariuo ſu- |  |
 | `c1-l024` | &emsp;ru. *Fazer caça de perdigotos.* |  |
 | `c1-l025` | Finabitaru. *P. Vt,* Finabitaru mono. |  |
 | `c1-l026` | &emsp;*Peßoa delicada, & tenra.* |  |
 | `c1-l027` | Finabito. *Homem aldeão, ou de fora da corte.* |  |
 | `c1-l028` | Finami. *Continuaçaõ de dias. ¶* Finamino |  |
-| `c1-l029` | &emsp;renga. *Verſos que ſe fazem continuada men-* |  |
+| `c1-l029` | &emsp;ren*g*a. *Verſos que ſe fazem continuada men-* |  |
 | `c1-l030` | &emsp;*te cada dia. ¶* Finamiga yoi, l, varui. |  |
 | `c1-l031` | &emsp;*Eſtes dias vaõ ſe continuando bons. i, de bom* |  |
 | `c1-l032` | &emsp;*tempo, l, ruins. i, de ruim tempo.* |  |
