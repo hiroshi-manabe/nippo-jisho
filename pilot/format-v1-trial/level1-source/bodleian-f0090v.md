@@ -145,7 +145,7 @@ status: context_reviewed
 [c2-l013 >] no fi fimemuſu yomoſugara taiv furi, *&c.*
 [c2-l013 note] No fi completes “the following day.” The rain lasts all day and night; taiv fits the heavy rain specified below.
 [c2-l014 >] *Tai. li. 28.* T*odo dia, & toda neite cho-*
-[c2-l014 note] Tai. li. 28. supplies a source reference before the translation. I can make out noue, but the contrast with dia and yomoſugara require the sense of noute; the t may not have printed.
+[c2-l014 note] Tai. li. 28. cites the source. The first e in neite appears to be an upside-down italic e. The contrast with dia and the Japanese yomoſugara (“all night”) point to the intended noite.
 [c2-l015 >] *uendo hũa grande chuua, &c.*
 [c2-l015 note] Uendo completes chouendo. Grande chuua confirms the object of furi in the example.
 [c2-l016] Fimetçubaqi. *Hũa certa aruore que da hũ-*
