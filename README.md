@@ -1,5 +1,7 @@
 # Nippo Jisho Project
 
+> **Relay retirement (2026-12-13).** Use Astra directly in interactive Codex sessions for new work. Do not queue ZIPs or wait for relay pickup. Keep blind reviews in separate sessions with only the permitted review materials. Preserve the existing validation and approval steps. Relay instructions below are historical.
+
 The current [external AI review experiment](docs/external-ai-review-experiment.md)
 uses the [shared review procedure](docs/shared-ai-review-procedure.md), with a
 blind historical evaluation before any live imports.

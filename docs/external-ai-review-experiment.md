@@ -1,5 +1,7 @@
 # External AI review experiment, 2026-09
 
+> **Relay retirement (2026-12-13).** Use Astra directly in interactive Codex sessions for new work. Do not queue ZIPs or wait for relay pickup. Keep blind reviews in separate sessions with only the permitted review materials. Preserve the existing validation and approval steps. Relay instructions below are historical.
+
 ## f248–f250 trial-page exception (2026-09-13)
 
 The user authorized normal external review of these three current drafts.

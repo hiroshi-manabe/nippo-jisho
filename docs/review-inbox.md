@@ -1,5 +1,7 @@
 # Automated review inbox
 
+> **Relay retirement (2026-12-13).** Use Astra directly in interactive Codex sessions for new work. Do not queue ZIPs or wait for relay pickup. Keep blind reviews in separate sessions with only the permitted review materials. Preserve the existing validation and approval steps. Relay instructions below are historical.
+
 Returned external-review ZIPs go in `exports/external-review/incoming/`.
 Their original input package is located by its exact manifest SHA-256, first
 under this project's external-review folders and then under the sibling

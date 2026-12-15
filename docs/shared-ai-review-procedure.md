@@ -1,5 +1,7 @@
 # Shared scan-grounded AI review procedure
 
+> **Relay retirement (2026-12-13).** Use Astra directly in interactive Codex sessions for new work. Do not queue ZIPs or wait for relay pickup. Keep blind reviews in separate sessions with only the permitted review materials. Preserve the existing validation and approval steps. Relay instructions below are historical.
+
 This procedure applies equally to the local assistant and an external reviewer.
 It supplements the detailed [human review workflow](human-review-workflow.md#general-ai-commented-page-review).
 
