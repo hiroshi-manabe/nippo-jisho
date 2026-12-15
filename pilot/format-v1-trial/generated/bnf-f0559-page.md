@@ -33,8 +33,8 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l017` | Voſaye, yuru, yeta. *Reprimir, ou ter mão.* |  |
 | `c1-l018` | &emsp;*¶* Namidauo voſayuru. *Reprimir as* |  |
 | `c1-l019` | &emsp;*lagrimas.* |  |
-| `c1-l020` | Voſaye. *O ter mão, ou impedir. ¶* Tauo |  |
-| `c1-l021` | &emsp;voſayeniyaru. *Mandar a ter mão que ſe* |  |
+| `c1-l020` | Voſaye. *O ter mão, ou impedir. ¶ T*auo |  |
+| `c1-l021` | &emsp;voſayeni *y*aru. *Mandar a ter mão que ſe* |  |
 | `c1-l022` | &emsp;*não ſeguem as varzeas.* |  |
 | `c1-l023` | Voſadaqe. *Potiùs* Voſoino taqe. *Bambus* |  |
 | `c1-l024` | &emsp;*que tem as telhas do telhado de taboas pera que* |  |
@@ -55,7 +55,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l039` | Voſoi. *Couſa tardia, ou vagaroſa.* |  |
 | `c1-l040` | &emsp;Voſô. |  |
 | `c1-l041` | &emsp;Voſoſa. |  |
-| `c1-l042` | Voſoiba. *Dente enfreſtado, ou que nace por ci-* |  |
+| `c1-l042` | Voſoiba. *Dente enfrèſtado, ou que nace por ci-* |  |
 | `c1-l043` | &emsp;*ma de outro.* |  |
 | `c1-l044` | Voſoidaqe. *Vide* Voſoi. |  |
 | `c1-l045` | Voſoidono. *Molher de algum homem baixo,* |  |

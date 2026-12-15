@@ -55,7 +55,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l040` | Votori, ru, otta. *Empeyorar, ou ficar inferior.* |  |
 | `c1-l041` | Votori maſari. *O ſer inferior, & leuar a-* |  |
 | `c1-l042` | &emsp;*uentaiem.* |  |
-| `c1-l043` | Votoroye, uru, eta. *Ir empeyorando como* |  |
+| `c1-l043` | Votoroye, uru, eta. I*r empeyorando como* |  |
 | `c1-l044` | &emsp;*na ſaude, ou no eſtado, fazenda, &c.* |  |
 | `c1-l045` | Vototo. *Irmão mais moço.* |  |
 | `c1-l046` | Vototoi. *Antontem.* |  *(moço.* |
@@ -118,7 +118,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l043` | Votozzuuari. *Doẽça dos mininos de mama, q̃* |  |
 | `c2-l044` | &emsp;*ſe cauſa da mãy estar prenhe doutro. ¶* Votoz- |  |
 | `c2-l045` | &emsp;zuuariuo ſuru varambeno chiuo nomica- |  |
-| `c2-l047` | &emsp;nuru. *Os mininos, q̃ tem eſta doença, não* |  |
+| `c2-l047` | &emsp;nuru. O*s mininos, q̃ tem eſta doença, não* |  |
 | `c2-l048` | &emsp;*podem mamar.* |  |
 
 ## Printed catchword
