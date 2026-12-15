@@ -23,7 +23,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1a-l007` | Azzucarite. *Oq̃ toma em depoſito algũa couſa.* |  |
 | `c1a-l008` | Azzucariǔdo. *Idem.* |  |
 | `c1a-l009` | Azzuchi. *Barreira pera tirar ao aluo.* |  |
-| `c1a-l010` | Azzuma. *Reinos do leſte. Em Iapão ¶* |  |
+| `c1a-l010` | Azzuma. *Reinos do leſte. Em* I*apão ¶* |  |
 | `c1a-l011` | &emsp;Azzuma carague. *Arregaçar as abas de* |  |
 | `c1a-l012` | &emsp;*todas as quatro partes, & metelas na cinta.* |  |
 | `c1a-l013` | &emsp;*¶ Item, Molher cazada que omarido chama* |  |
