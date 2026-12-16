@@ -15,7 +15,7 @@ Scope: `full_dictionary_text_and_furniture`
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c1-l001` |  | *tem outra no coração.* |
-| `c1-l002` | Fiǒran, l, feǒran. *Perturbação de guerra.* |  |
+| `c1-l002` | Fiǒran, *l*, feǒran. *Perturbação de guerra.* |  |
 | `c1-l003` | &emsp;*¶* Fiǒranga vocoru. *Auer, ou ale-* |  |
 | `c1-l004` | &emsp;*uantarſe perturbação de guerra.* |  |
 | `c1-l005` | Fiǒrǒ, l, feǒrǒ. Tçuuamonono cate. *Mãti-* |  |

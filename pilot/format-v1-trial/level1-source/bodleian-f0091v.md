@@ -45,7 +45,7 @@ status: context_reviewed
 [c1-l013 note] Finoye has the same calendrical use, not necessarily the same day value.
 [c1-l014] Finozǒ. *Estamago.*
 [c1-l014 note] Finozǒ has a fine caron. The Portuguese identifies the organ as the stomach.
-[c1-l015] Finpot. Ienxǔni aru mondǒ. *Certa diſpu-*
+[c1-l015] Finpot. Ienxùni aru mondǒ. *Certa diſpu-*
 [c1-l015 note] Finpot is an exchange of questions and answers in the Zen school; aru is faint but fits mondǒ.
 [c1-l016 >] *ta entre os Ienxùs em que argumentão, & exa-*
 [c1-l016 note] The members of the school argue and examine people. The end of argumentão is heavily uneven.
@@ -87,7 +87,7 @@ status: context_reviewed
 [c1-l035 note] Religioſo confirms that the poverty here concerns a cleric.
 [c1-l036] Finsǒ. Vqicuſa. *Erua que eſtà ſobre agoa.*
 [c1-l036 note] Finsǒ has a different final mark; Vqicuſa identifies a plant floating on water.
-[c1-l037] Finten. Aqino ſora. *Ceo, ou ar do Outono.*
+[c1-l037] Finten. Aqino ſora. *Ceo, ou àr do Outono.*
 [c1-l037 note] Aqino ſora is the autumn sky, glossed by both Ceo and ar.
 [c1-l038] Finxen. Madoxiqu iyaxij. *Pobreza, &*
 [c1-l038 note] Finxen combines lack of wealth with low status. Madoxiqu is adverbial here.
@@ -140,11 +140,11 @@ status: context_reviewed
 [c2-l010 note] It can frame a paper image or a painting; both depend on Guarnição.
 [c2-l011] Fiǒgacu. *Vide,* Feǒgacu.
 [c2-l011 note] Fiǒgacu is referred to the parallel spelling Feǒgacu without another gloss.
-[c2-l012] Fiǒguemono, l, fiǒgueta mono. *Peßoa*
+[c2-l012] Fiǒguemono, *l*, fiǒgueta mono. *Peßoa*
 [c2-l012 note] Fiǒguemono is expanded as a person modified by fiǒgueta. Compare the adjacent Portuguese Peßoa.
 [c2-l013 >] *ſingular, & extrauagante em ſeus coſtumes,*
 [c2-l013 note] Singularity is attributed to someone's unusual habits, with dress specified below.
-[c2-l014 >] *traio, &c.*
+[c2-l014 >] *trajo, &c.*
 [c2-l014 note] Trajo adds dress to the description of eccentric behaviour.
 [c2-l015] Fiǒgiǒ, l, feǒgiǒ. Facari ſadamuru. i, Dã-
 [c2-l015 note] Facari ſadamuru explains deliberation. The faded vowel of Dã- appears to carry a nasal stroke.
@@ -196,9 +196,9 @@ status: context_reviewed
 [c2-l038 note] Fionna describes a strikingly eccentric person; compare Fiǒguemono above.
 [c2-l039 >] *trajo, em ſeu modo, &c. ¶* Fionna co-
 [c2-l039 note] Dress and behaviour are singled out before the example beginning Fionna co-.
-[c2-l040 >] touoyǔ, l, ſuru. *Dizer ou fazer couſas*
+[c2-l040 >] touoyǔ, *l*, ſuru. *Dizer ou fazer couſas*
 [c2-l040 note] The two verbs in cotouoyǔ and ſuru correspond respectively to saying and doing.
-[c2-l041 >] *extrauagantes, & que caõ nos olhos dos*
+[c2-l041 >] *extrauagantes, & que daõ nos olhos dos*
 [c2-l041 note] The actions are extraordinary and catch people's attention. The middle of caõ is worn.
 [c2-l042 >] *homens.*
 [c2-l042 note] Homens is the complement of olhos dos, closing the image of attracting attention.
@@ -208,7 +208,7 @@ status: context_reviewed
 [c2-l044 note] The first statement of a liar sets up a marked contrast in the next line.
 [c2-l045 >] *boca, & logo o contrario.*
 [c2-l045 note] Logo makes the reversal immediate: he says the opposite directly afterwards.
-[c2-l046] Fiôrijin. l, fiôrimono, l, fiôrixa. i, Fiô-
+[c2-l046] Fiôrijin. *l*, fiôrimono, l, fiôrixa. i, Fiô-
 [c2-l046 note] The three designations ending jin, mono and xa apply Fiôri to a person.
 [c2-l047 >] riuo yǔ fito. *Homem malicioſo, ou men-*
 [c2-l047 note] Fiô-riuo yǔ fito paraphrases one who speaks deceitfully. The centre of malicioſo is pale.

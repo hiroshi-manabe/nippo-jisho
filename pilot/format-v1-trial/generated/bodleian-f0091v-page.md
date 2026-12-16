@@ -27,7 +27,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l012` | &emsp;*dias ſegũdo o reportorio de Iapão.* |  |
 | `c1-l013` | Finoye. *Idem.* |  |
 | `c1-l014` | Finozǒ. *Estamago.* |  |
-| `c1-l015` | Finpot. Ienxǔni aru mondǒ. *Certa diſpu-* |  |
+| `c1-l015` | Finpot. Ienxùni aru mondǒ. *Certa diſpu-* |  |
 | `c1-l016` | &emsp;*ta entre os Ienxùs em que argumentão, & exa-* |  |
 | `c1-l017` | &emsp;*minão a algũs.* |  |
 | `c1-l018` | Finpotdǒ. *Lugar onde ſe faz eſta diſputa,* |  |
@@ -48,7 +48,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l034` | Finſô. Madoxij fijiri. i, Binbôna bôzu, |  |
 | `c1-l035` | &emsp;*Religioſo pobre.* |  |
 | `c1-l036` | Finsǒ. Vqicuſa. *Erua que eſtà ſobre agoa.* |  |
-| `c1-l037` | Finten. Aqino ſora. *Ceo, ou ar do Outono.* |  |
+| `c1-l037` | Finten. Aqino ſora. *Ceo, ou àr do Outono.* |  |
 | `c1-l038` | Finxen. Madoxiqu iyaxij. *Pobreza, &* |  |
 | `c1-l039` | &emsp;*baixeza.* |  |
 | `c1-l040` | Finxenna. *Couſa de pobreza, & baixeza, ou* |  |
@@ -82,9 +82,9 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l009` | Fiôfoye, l, feôfoye. *Guarnição de imagem* |  |
 | `c2-l010` | &emsp;*de papel, ou pintura.* |  |
 | `c2-l011` | Fiǒgacu. *Vide,* Feǒgacu. |  |
-| `c2-l012` | Fiǒguemono, l, fiǒgueta mono. *Peßoa* |  |
+| `c2-l012` | Fiǒguemono, *l*, fiǒgueta mono. *Peßoa* |  |
 | `c2-l013` | &emsp;*ſingular, & extrauagante em ſeus coſtumes,* |  |
-| `c2-l014` | &emsp;*traio, &c.* |  |
+| `c2-l014` | &emsp;*trajo, &c.* |  |
 | `c2-l015` | Fiǒgiǒ, l, feǒgiǒ. Facari ſadamuru. i, Dã- |  |
 | `c2-l016` | &emsp;cǒ. *Conſulta. ¶* Fiǒgiǒſuru. *Fazer* |  |
 | `c2-l017` | &emsp;*conſulta* |  |
@@ -110,13 +110,13 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l037` | &emsp;*meſma fruita.* |  |
 | `c2-l038` | Fionna. *Peſſoa ſingular, & extrauagante no* |  |
 | `c2-l039` | &emsp;*trajo, em ſeu modo, &c. ¶* Fionna co- |  |
-| `c2-l040` | &emsp;touoyǔ, l, ſuru. *Dizer ou fazer couſas* |  |
-| `c2-l041` | &emsp;*extrauagantes, & que caõ nos olhos dos* |  |
+| `c2-l040` | &emsp;touoyǔ, *l*, ſuru. *Dizer ou fazer couſas* |  |
+| `c2-l041` | &emsp;*extrauagantes, & que daõ nos olhos dos* |  |
 | `c2-l042` | &emsp;*homens.* |  |
 | `c2-l043` | Fiôri. Vra, vomote. *Malicia de homem* |  |
 | `c2-l044` | &emsp;*mentiroſo, & que agora diz hũa couſa pella* |  |
 | `c2-l045` | &emsp;*boca, & logo o contrario.* |  |
-| `c2-l046` | Fiôrijin. l, fiôrimono, l, fiôrixa. i, Fiô- |  |
+| `c2-l046` | Fiôrijin. *l*, fiôrimono, l, fiôrixa. i, Fiô- |  |
 | `c2-l047` | &emsp;riuo yǔ fito. *Homem malicioſo, ou men-* |  |
 | `c2-l048` | &emsp;*tiroſo, & que diz hũa couſa com a boca, &* |  |
 
