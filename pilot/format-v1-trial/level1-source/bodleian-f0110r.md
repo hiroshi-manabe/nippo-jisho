@@ -109,7 +109,7 @@ status: context_reviewed
 [c1-l045 note] Ixxinfuran makes the lack of distraction specific to the heart or mind.
 [c1-l046 >] *ir o coração.*
 [c1-l046 note] Ir closes diſtrair and coração completes its object.
-[c1-l047] Furaxi, ſu, aita. *Fazer chouer, ou cair do*
+[c1-l047] Furaxi, ſu, aita. *Fazer chouer, ou cair* d*o*
 [c1-l047 note] Furaxi is causative: to make something rain or fall from above.
 [c1-l048 >] *ceo algũa couſa. ¶ Item, Permet.* Iy fu-
 [c1-l048 note] Ceo gives the source of the fall. The crossed initial before y reads as Iy in the metaphor Iy furaſu, spanning the two columns.
@@ -194,7 +194,7 @@ status: context_reviewed
 [c2-l037 note] Yuqiga substitutes snow for rain. The damaged u follows the capital Y.
 [c2-l038 >] *¶* Tçuyuga furu. *Orualhar. ¶* Ximo-
 [c2-l038 note] Tçuyuga names dew; Ximo- introduces frost, not the region Ximo.
-[c2-l039 >] ga furu. *Gear. ¶* Qiriga furu. *Fa-*
+[c2-l039 >] ga furu. *Gear. ¶* Qiriga fu*r*u. *Fa-*
 [c2-l039 note] Ga furu completes the frost example. Qiriga then introduces mist.
 [c2-l040 >] *zer neuoa. ¶* Qiriamega furu. *Moli-*
 [c2-l040 note] Zer completes Fazer neuoa. Qiriamega contrasts fine rain with simple mist.
@@ -212,7 +212,7 @@ status: context_reviewed
 [c2-l047 note] Caxirauo identifies the head as the body part moved.
 [c2-l048 >] *near a cabeça. ¶* Vomoteuo furu. *Vi-*
 [c2-l048 note] Menear completes the first example. Vomoteuo changes the object to the face.
-[c2-l049 >] *rar o roſto. ¶* Vomotemo furazu qire
+[c2-l049 >] *rar o roſto. ¶* Vomotemo furazu qitte
 [c2-l049 note] Virar o roſto glosses turning one's face. Qire continues into cacaru on the verso.
 
 ## catchword [catchword] Catchword

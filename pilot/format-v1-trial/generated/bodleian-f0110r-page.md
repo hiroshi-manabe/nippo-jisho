@@ -59,7 +59,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l044` | Furan. Midarezu. *Não ſe perturbar. Vt,* |  |
 | `c1-l045` | &emsp;Ixxinfuran. *Sem ſe perturbar, nem diſtra-* |  |
 | `c1-l046` | &emsp;*ir o coração.* |  |
-| `c1-l047` | Furaxi, ſu, aita. *Fazer chouer, ou cair do* |  |
+| `c1-l047` | Furaxi, ſu, aita. *Fazer chouer, ou cair* d*o* |  |
 | `c1-l048` | &emsp;*ceo algũa couſa. ¶ Item, Permet.* Iy fu- |  |
 
 ## Column 2 running header
@@ -109,7 +109,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l036` | Furi, u, utta. *Chouer. Vt,* Amega furu. |  |
 | `c2-l037` | &emsp;*Idem. ¶* Yuqiga furu. *Neuar.* |  |
 | `c2-l038` | &emsp;*¶* Tçuyuga furu. *Orualhar. ¶* Ximo- |  |
-| `c2-l039` | &emsp;ga furu. *Gear. ¶* Qiriga furu. *Fa-* |  |
+| `c2-l039` | &emsp;ga furu. *Gear. ¶* Qiriga fu*r*u. *Fa-* |  |
 | `c2-l040` | &emsp;*zer neuoa. ¶* Qiriamega furu. *Moli-* |  |
 | `c2-l041` | &emsp;*nhar, ou chouiſcar.* |  |
 | `c2-l042` | Furi, u, utta. *Mouer, ou menear, &c.* |  |
@@ -118,7 +118,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l046` | &emsp;*¶* Tçuyeuo furu. *Iugar de bordão.* |  |
 | `c2-l047` | &emsp;*¶* Caxirauo furu. *Dar à cabeça, ou me-* |  |
 | `c2-l048` | &emsp;*near a cabeça. ¶* Vomoteuo furu. *Vi-* |  |
-| `c2-l049` | &emsp;*rar o roſto. ¶* Vomotemo furazu qire |  |
+| `c2-l049` | &emsp;*rar o roſto. ¶* Vomotemo furazu qitte |  |
 
 ## Catchword
 
