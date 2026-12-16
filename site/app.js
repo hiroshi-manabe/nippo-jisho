@@ -344,12 +344,20 @@ function revealOverviewPage(page) {
   restoreOverviewPosition(page.leaf);
 }
 
+function showsSubmitted(page, hasWork = hasPendingSubmission(page)) {
+  const submission = state.submissions[page.page_id] || storageJSON(submissionStorageKey(page));
+  return submission?.status === 'submitted' && (hasWork ||
+    (Number.isInteger(submission.no_change_issue_count)
+      && (page.corrections.issues_applied || 0) <= submission.no_change_issue_count));
+}
+
 function jumpToFirstUnreviewedPage() {
   const page = [...state.corpus.pages].sort((a, b) => a.reading_order - b.reading_order)
     .find(page => page.processed && (page.ai_checked || page.commentary_review)
       && !page.corrections.issues_applied && !page.review_blocked
-      && !page.structural_review_required && !page.pending_questions?.length);
-  if (!page) return toast('No AI-reviewed pages without applied Issues are available.');
+      && !page.structural_review_required && !page.pending_questions?.length
+      && !showsSubmitted(page));
+  if (!page) return toast('No available AI-reviewed pages without submitted or applied Issues.');
   $('#sort').value = 'page';
   renderGrid();
   revealOverviewPage(page);
@@ -484,13 +492,11 @@ function decorateSelectionCards() {
       card.setAttribute('aria-pressed', String(selectedLeaves.has(page.leaf)));
       card.classList.toggle('selected', selectedLeaves.has(page.leaf));
     }
-    const submission = state.submissions[page.page_id] || storageJSON(submissionStorageKey(page));
-    const status = submission?.status;
+    const submitted = showsSubmitted(page, count > 0 || reviewed);
     if (count || reviewed) {
       const label = count ? `${count} local change${count === 1 ? '' : 's'}` : 'Reviewed · no changes';
-      card.querySelector('.card-copy').insertAdjacentHTML('beforeend', `<span class="card-state local-changes-label">● ${label}${status === 'submitted' ? ' · Submitted' : ''}</span>`);
-    } else if (status === 'submitted' && Number.isInteger(submission.no_change_issue_count)
-        && (page.corrections.issues_applied || 0) <= submission.no_change_issue_count) {
+      card.querySelector('.card-copy').insertAdjacentHTML('beforeend', `<span class="card-state local-changes-label">● ${label}${submitted ? ' · Submitted' : ''}</span>`);
+    } else if (submitted) {
       card.querySelector('.card-copy').insertAdjacentHTML('beforeend', '<span class="card-state">Submitted · no changes</span>');
     }
   }
