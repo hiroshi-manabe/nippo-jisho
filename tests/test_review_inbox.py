@@ -8,6 +8,29 @@ from unittest.mock import patch
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import review_inbox as inbox
 import external_ai_review as review
+import alignment_queue as queue
+
+
+class AlignmentQueueTests(unittest.TestCase):
+    def test_comments_do_not_change_baseline_but_typeface_does(self):
+        line = {'id': 'x', 'runs': [{'text': 'A', 'typeface': 'roman'}]}
+        page = {'zones': [{'kind': 'column', 'lines': [line]}]}
+        baseline = queue.body(page)
+        asset = {'rows': [dict(line, scan_mapping={'x': 1})]}
+        line['note'] = 'New commentary'
+        page['zones'][0]['note'] = 'New credit'
+        self.assertEqual(queue.body(page), baseline)
+        self.assertTrue(queue.usable(asset, baseline))
+        line['runs'] = [{'text': 'A', 'typeface': 'italic'}]
+        self.assertNotEqual(queue.body(page), baseline)
+        self.assertFalse(queue.usable(asset, queue.body(page)))
+        self.assertFalse(queue.usable({'rows': [line]}, queue.body(page)))
+
+    def test_missing_or_stale_precedes_displayable(self):
+        jobs = [(name, dict(page=name, usable=visible, human_reviewed=human))
+                for name, visible, human in [('a', True, False), ('b', False, True),
+                                             ('c', False, False), ('d', True, True)]]
+        self.assertEqual([k for k, _ in sorted(jobs, key=queue.priority)], list('cbad'))
 
 
 class InboxTests(unittest.TestCase):

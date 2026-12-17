@@ -122,9 +122,15 @@ not an automatic semantic adjudication or a new merge UI.
 # Optional alignment generation
 
 After Issue and external-result applications, the runner attempts at most one
-alignment page per cycle under the same lock. AI-commentary-reviewed pages with
-no applied human Issues take priority over human-reviewed pages. Baseline,
-geometry, model metadata and generator code fingerprint each attempt; unchanged
+alignment page per cycle under the same lock. Missing overlays and those the
+site cannot display come before refreshes of usable overlays. Within each
+group, pages without applied human Issues come first, then page ID order.
+Only ordered body line IDs and their text/typeface runs enter the page portion
+of the fingerprint. Comments alone never require regeneration. The fixed
+legacy-alignment-fingerprints.json table maps verified whole-page hashes to
+their equivalent new keys (including pre-commentary records before 5b75273e).
+Geometry, prepared OCR records, model metadata and generator code still
+fingerprint each attempt; unchanged
 generation failures are not retried. Successful assets are built and committed
 locally. If publication fails, the runner records `publication_pending` and
 retries the alignment-only commits on later cycles without regenerating them.
