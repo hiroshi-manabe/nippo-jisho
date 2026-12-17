@@ -74,7 +74,7 @@ Scope: `full_dictionary_text_and_furniture`
 | --- | --- | --- |
 | `c2-l002` | &emsp;*como funda, &c. q̃ hum meneacõ as mãos.* |  |
 | `c2-l003` | Furiſode. X. *Mangas abertas como cuſtu-* |  |
-| `c2-l004` | &emsp;*mão trazer os meninos nos Qimoens. Meli-* |  |
+| `c2-l004` | &emsp;*mão trazer os meninos nos* Q*imoens. Meli-* |  |
 | `c2-l005` | &emsp;*ùs,* Vaqi aqeno ſode. |  |
 | `c2-l006` | Furiſute, tçuru, eta. *Botar fora algũa cou-* |  |
 | `c2-l007` | &emsp;*ſa. ¶* Acuuo furiſutçuru. *Botar, ou* |  |
@@ -85,11 +85,11 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l012` | &emsp;*Chouendo muita neue de repente não ſe diſtin-* |  |
 | `c2-l013` | &emsp;*guião os vales dos outeiros.* |  |
 | `c2-l014` | Furitçumori, ru, otta. *Idem.* |  |
-| `c2-l015` | Furitçuzzuqi, u, uita. *Chouer ſem ceßar,* |  |
+| `c2-l015` | Furitçuzzuq*i*, u, uita. *Chouer ſem ceßar,* |  |
 | `c2-l016` | &emsp;*ou continuadamente.* |  |
 | `c2-l017` | Furitçuzzumi. *Certo Tabaquinho de que v-* |  |
 | `c2-l018` | &emsp;*ſão os meninos.* |  |
-| `c2-l019` | Fǔriǔ. *Couſa apraziuel, & gracioſa à vista* |  |
+| `c2-l019` | Fǔriǔ. *Couſa apraziuel, & gracioſa à viſta* |  |
 | `c2-l020` | &emsp;*como veſtido galante, &c. ¶* Fǔriǔna |  |
 | `c2-l021` | &emsp;coto. *Idem. ¶* Fǔriǔno yo fito. *Ho-* |  |
 | `c2-l022` | &emsp;*men que em algũa couſa como no trajo, &c.* |  |
@@ -118,7 +118,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l045` | &emsp;*¶* Furoagari. *O ſair dos banhos. ¶* Furoaga |  |
 | `c2-l046` | &emsp;rino furumai. *Conuite que ſe faz de pois de* |  |
 | `c2-l047` | &emsp;*ſair dos banhos.* |  |
-| `c2-l048` | Fùro. *Fogão zinho, ou fogareiro do chanoyu.* |  |
+| `c2-l048` | Fùro. *Fogão zinho, ou fogareiro do Chanoyu.* |  |
 
 ## Catchword
 

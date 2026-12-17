@@ -51,7 +51,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l036` | &emsp;*moda a voz dos que gargãteão.* |  |
 | `c1-l037` | Furuiqe. *Doença de frios, & febres.* X*.* |  |
 | `c1-l038` | Furui tauoſare, ruru, eta. *Cair com tre-* |  |
-| `c1-l039` | &emsp;*mor como caſas, &c. Vt,* Cono daigi- |  |
+| `c1-l039` | &emsp;*mor como caſas, &c. Vt,* Cono *d*aigi- |  |
 | `c1-l040` | &emsp;xin deqite iyedomo furui tauoſare, fito vo |  |
 | `c1-l041` | &emsp;uô vchicoroſare, &c. Feiq*. Lib. 4.* |  |
 | `c1-l042` | &emsp;*Auendo grande tremor da terra as caſas cai-* |  |
@@ -78,7 +78,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l005` | Furumai. *Moſtra, feição, &c. Vt,* Ta- |  |
 | `c2-l006` | &emsp;chij furumaiga yoi, l, varui. *Ser apos-* |  |
 | `c2-l007` | &emsp;*tura, geito, feição da peßoa boa, ou maa.* |  |
-| `c2-l008` | Furumai, ǒ, ǒta. *Dar conuite, ou banque-* |  |
+| `c2-l008` | Furumai, ǒ, ǒta. D*ar conuite, ou banque-* |  |
 | `c2-l009` | &emsp;*tear. ¶* Fitouo furumǒ. *Conuidar a* |  |
 | `c2-l010` | &emsp;*alguem.* |  |
 | `c2-l011` | Furumai, ǒ, ǒta. *Dar mostras, ou geito,* |  |
@@ -93,7 +93,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l020` | &emsp;vocotta. *Renououſe a ferida velha.* |  |
 | `c2-l021` | &emsp;*¶ Item, Permet. Tornar a cair em algũ* |  |
 | `c2-l022` | &emsp;*peccado, ou cuſtume ruim antiguo.* |  |
-| `c2-l023` | Furuſato. i, coqiǒ. *Patria.* |  |
+| `c2-l023` | Furuſato. *i*, coqiǒ. *Patria.* |  |
 | `c2-l024` | Furuſu. *Ninho velho.* |  |
 | `c2-l025` | Furuxi, ſu, uita. *Enuelhecer. Vſaſe ſem-* |  |
 | `c2-l026` | &emsp;*pre com outros verbos. Vt,* Iyeuoſumifuruſu. |  |
@@ -104,9 +104,9 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l031` | &emsp;*vſando os muitas vezes. ¶* Cotouariuo |  |
 | `c2-l032` | &emsp;ijfuruita. *Ter praticado muitas vezes* |  |
 | `c2-l033` | &emsp;*e miudamente a meſma couſa, ou materia.* |  |
-| `c2-l034` | Fuſa. *Borla. ¶ Item. Cacho de vuas, &c.* |  |
+| `c2-l034` | Fuſa. B*orla. ¶ Item. Cacho de vuas, &c.* |  |
 | `c2-l035` | Fuſacu. *Ruim nouidade darroz, trigo, &c.* |  |
-| `c2-l036` | &emsp;*¶* Connenua fuſacude gozaru. *Este* |  |
+| `c2-l036` | &emsp;*¶* Connenna fuſacude gozaru. *Este* |  |
 | `c2-l037` | &emsp;*anno ha ruim nouidade.* |  |
 | `c2-l038` | Fuſacuna. *Auer ruim nouidade, ou ſer o* |  |
 | `c2-l039` | &emsp;*anno eſteril, &c.* |  |

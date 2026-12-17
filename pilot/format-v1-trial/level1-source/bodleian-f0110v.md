@@ -124,7 +124,7 @@ status: context_reviewed
 [c2-l002 note] The second object is a sling. The compressed meneacõ can be read menea cõ, moving it with the hands.
 [c2-l003] Furiſode. X. *Mangas abertas como cuſtu-*
 [c2-l003 note] Furiſode concerns open sleeves. The X. label stands between head and definition.
-[c2-l004 >] *mão trazer os meninos nos Qimoens. Meli-*
+[c2-l004 >] *mão trazer os meninos nos* Q*imoens. Meli-*
 [c2-l004 note] Children wear them on Qimoens; the capital Q has a prominent tail.
 [c2-l005 >] *ùs,* Vaqi aqeno ſode.
 [c2-l005 note] Meli-ùs recommends Vaqi aqeno ſode, sleeves open at the side.
@@ -146,7 +146,7 @@ status: context_reviewed
 [c2-l013 note] The continuation guião finishes diſtinguião: valleys cannot be distinguished from hills.
 [c2-l014] Furitçumori, ru, otta. *Idem.*
 [c2-l014 note] Furitçumori has the same meaning, with the inflection ru, otta.
-[c2-l015] Furitçuzzuqi, u, uita. *Chouer ſem ceßar,*
+[c2-l015] Furitçuzzuq*i*, u, uita. *Chouer ſem ceßar,*
 [c2-l015 note] Furitçuzzuqi is continuous rainfall, with the double z distinct after tçu.
 [c2-l016 >] *ou continuadamente.*
 [c2-l016 note] Continuadamente paraphrases ſem ceßar.
@@ -154,7 +154,7 @@ status: context_reviewed
 [c2-l017 note] Furitçuzzumi is a small drum. The b in Tabaquinho is abraded.
 [c2-l018 >] *ſão os meninos.*
 [c2-l018 note] The verb v-ſão attaches to meninos: children use the drum.
-[c2-l019] Fǔriǔ. *Couſa apraziuel, & gracioſa à vista*
+[c2-l019] Fǔriǔ. *Couſa apraziuel, & gracioſa à viſta*
 [c2-l019 note] Fǔriǔ here is visual elegance. Both carons can be made out.
 [c2-l020 >] *como veſtido galante, &c. ¶* Fǔriǔna
 [c2-l020 note] Veſtido galante illustrates the pleasing appearance, followed by Fǔriǔna.
@@ -212,7 +212,7 @@ status: context_reviewed
 [c2-l046 note] Rino ties the preceding word to furumai, an invitation after bathing.
 [c2-l047 >] *ſair dos banhos.*
 [c2-l047 note] Banhos is damaged in the middle, but confirmed by the same expression on line 45.
-[c2-l048] Fùro. *Fogão zinho, ou fogareiro do chanoyu.*
+[c2-l048] Fùro. *Fogão zinho, ou fogareiro do Chanoyu.*
 [c2-l048 note] Fùro now names a small brazier for chanoyu. The mark on the u is a short descending stroke, unlike the caron in Fǔrin.
 
 ## catchword [catchword] Catchword

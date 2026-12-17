@@ -93,7 +93,7 @@ status: context_reviewed
 [c1-l037 note] Furuiqe refers to an illness with chills and fevers. The first stroke in febres resembles a long s.
 [c1-l038] Furui tauoſare, ruru, eta. *Cair com tre-*
 [c1-l038 note] Furui tauoſare describes being shaken down. The example below repeats the uncertain medial uo.
-[c1-l039 >] *mor como caſas, &c. Vt,* Cono daigi-
+[c1-l039 >] *mor como caſas, &c. Vt,* Cono *d*aigi-
 [c1-l039 note] Caſas is anticipated by houses in the quotation. Daigi- starts the word for earthquake.
 [c1-l040 >] xin deqite iyedomo furui tauoſare, fito vo
 [c1-l040 note] Daigixin is the earthquake; iyedomo means the houses here, not a concessive ending.
@@ -132,7 +132,7 @@ status: context_reviewed
 [c2-l006 note] Tachij furumaiga refers to deportment, described as either yoi or varui.
 [c2-l007 >] *tura, geito, feição da peßoa boa, ou maa.*
 [c2-l007 note] The contrasts boa and maa reproduce the Japanese contrast in the description of a person's bearing.
-[c2-l008] Furumai, ǒ, ǒta. *Dar conuite, ou banque-*
+[c2-l008] Furumai, ǒ, ǒta. D*ar conuite, ou banque-*
 [c2-l008 note] Furumai now has the verb endings ǒ, ǒta and the meaning of giving a feast.
 [c2-l009 >] *tear. ¶* Fitouo furumǒ. *Conuidar a*
 [c2-l009 note] The verb ends in tear. Fitouo furumǒ is entertaining a person.
@@ -162,7 +162,7 @@ status: context_reviewed
 [c2-l021 note] Permet. signals a figurative relapse after the literal wound.
 [c2-l022 >] *peccado, ou cuſtume ruim antiguo.*
 [c2-l022 note] The things one can fall back into are an old sin or a bad habit.
-[c2-l023] Furuſato. i, coqiǒ. *Patria.*
+[c2-l023] Furuſato. *i*, coqiǒ. *Patria.*
 [c2-l023 note] Furuſato is glossed by coqiǒ, homeland. There is a weak stroke above the final o.
 [c2-l024] Furuſu. *Ninho velho.*
 [c2-l024 note] Furuſu means an old nest, with little of the first u left.
@@ -184,11 +184,11 @@ status: context_reviewed
 [c2-l032 note] Ijfuruita is repeated telling, hence the Portuguese expression muitas vezes.
 [c2-l033 >] *e miudamente a meſma couſa, ou materia.*
 [c2-l033 note] The topic discussed in detail remains the same, expressed by two near synonyms.
-[c2-l034] Fuſa. *Borla. ¶ Item. Cacho de vuas, &c.*
+[c2-l034] Fuſa. B*orla. ¶ Item. Cacho de vuas, &c.*
 [c2-l034 note] Fuſa is a tassel, then a bunch of grapes, both clusters.
 [c2-l035] Fuſacu. *Ruim nouidade darroz, trigo, &c.*
 [c2-l035 note] Fuſacu is a poor harvest, the crops here being rice and wheat.
-[c2-l036 >] *¶* Connenua fuſacude gozaru. *Este*
+[c2-l036 >] *¶* Connenna fuſacude gozaru. *Este*
 [c2-l036 note] Connenua (this year) is expected before fuſacude gozaru. The worn u also looks like n, which would give Connenna.
 [c2-l037 >] *anno ha ruim nouidade.*
 [c2-l037 note] The reference to the present year in Este anno supports the reading of the preceding example.
