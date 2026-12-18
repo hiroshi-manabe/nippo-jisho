@@ -25,7 +25,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l010` | Fuſa xirigai. *Borla da retranca do caua-* |  |
 | `c1-l011` | &emsp;*lo. Poſto que não ſe vſão bem estas duas pa-* |  |
 | `c1-l012` | &emsp;*lauras juntas, ſe não cada hũa porſi.* |  |
-| `c1-l013` | Fuſǒ, l, fusǒcocu. *Iapão.* |  |
+| `c1-l013` | Fuſǒ, *l*, fusǒcocu. I*apão.* |  |
 | `c1-l014` | Fuſocu. Tarazu. *Falta. Vt,* Fuſocu xen- |  |
 | `c1-l015` | &emsp;ban nari. *Eſtar em ſumma pobreza, &* |  |
 | `c1-l016` | &emsp;*mingua.* |  |
@@ -33,7 +33,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l018` | Fuſocuni. *Aduer.* |  |
 | `c1-l019` | Fuſǒuô, l, fuſǒuôna. *Couſa não licita, ou* |  |
 | `c1-l020` | &emsp;*não conueniente.* |  |
-| `c1-l021` | Fûſu. *Certo officio entre os Bõzos Ienxue.* |  |
+| `c1-l021` | Fûſu. *Certo officio entre os Bõzos Ienxus.* |  |
 | `c1-l022` | Fuſube, uru, eta. *Defumar. Vt,* Qi- |  |
 | `c1-l023` | &emsp;tçuneno fanauo fuſuburu. *Meter o fu-* |  |
 | `c1-l024` | &emsp;*mo pellos narizes da rapoſa. ¶ Permet.* |  |
@@ -43,7 +43,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l029` | &emsp;*com fumo.* |  |
 | `c1-l030` | Fuſubecaua. *Pelle defumada com fumo.* |  |
 | `c1-l031` | Fuſubedaxi, ſu, aita. *Botar fora com fumo* |  |
-| `c1-l032` | &emsp;*como moſquitos, &c. ¶* Qitçune, l, |  |
+| `c1-l032` | &emsp;*como moſquitos, &c. ¶* Qitçune, *l*, |  |
 | `c1-l033` | &emsp;tanuqiuo fuſubedaſu. *Fazer ſair da coua* |  |
 | `c1-l034` | &emsp;*a rapoſa, ou adibe com fumo que lhe poem à* |  |
 | `c1-l035` | &emsp;*boca. ¶ Permet.* Fitouo fuſubedaſu. |  |
@@ -51,7 +51,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l037` | &emsp;*ſembrante, ou não praticando com elle, &c.* |  |
 | `c1-l038` | Fuſubori, u, otta. *Defumarſe. ¶* Ano |  |
 | `c1-l039` | &emsp;fitono cauoga fuſubotta. *O rosto da quel-* |  |
-| `c1-l040` | &emsp;*le homẽ eſta deſfeito, ou auelhentado. ¶ Itẽ.* |  |
+| `c1-l040` | &emsp;*le homẽ esta deſfeito, ou auelhentado. ¶ Itẽ.* |  |
 | `c1-l041` | &emsp;*Aliquando, Eſtar de ruim ſembrante, ou ma-* |  |
 | `c1-l042` | &emsp;*lenconizado.* |  |
 | `c1-l043` | Fuſuboricayette, l, fuſuboricayetta. *Verbo* |  |
@@ -60,7 +60,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l046` | &emsp;*trar no roſto estar muito auelhentado, debili-* |  |
 | `c1-l047` | &emsp;*tado, ou malenconizado.* |  |
 | `c1-l048` | Fuſuboricuſai. *Ter cheiro de fumo.* |  |
-| `c1-l049` | Fuſuboriqe. *Vt,* Fuſuboriqega ſuru. *Ter* |  |
+| `c1-l049` | Fuſuboriqe. *Vt,* Fuſuboriqega ſuru. T*er* |  |
 
 ## Column 2 running header
 
@@ -84,12 +84,12 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l011` | Futago. *Filhos gemeos.* |  |
 | `c2-l012` | Futagocoro. *Dous coraçoẽs, ou traição, ou* |  |
 | `c2-l013` | &emsp;*deslealdade entre caſados. ¶* Futagoco- |  |
-| `c2-l014` | &emsp;ronǒ mǒſu. *Falar ſem refolho, & ſim-* |  |
+| `c2-l014` | &emsp;ronǒ mǒſu. F*alar ſem refolho, & ſim-* |  |
 | `c2-l015` | &emsp;*pleſmente. ¶* Futagocoro aru, l, mo- |  |
 | `c2-l016` | &emsp;tçu. *Ter coração de trèdo, ou de adultero.* |  |
 | `c2-l017` | Fǔtai. *Duas fitas dependuradas na cabeceira* |  |
 | `c2-l018` | &emsp;*da guarnição das imagens.* |  |
-| `c2-l019` | Futai. Xirizocazu. i, Itçumo. *Couſa pe-* |  |
+| `c2-l019` | Futai. Xirizocazu. i, *I*tçumo. *Couſa pe-* |  |
 | `c2-l020` | &emsp;*ra ſempre. Vt,* Futaino inochi. *Vida* |  |
 | `c2-l021` | &emsp;*eterna.* |  |
 | `c2-l022` | Futaitoco. *Primos ſegundos. Meliùs,* Iya |  |
@@ -99,7 +99,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l026` | &emsp;motçu fito. *Homem que tem duas molhe-* |  |
 | `c2-l027` | &emsp;*res. ¶* Futameguruiuo ſuru. *Idem.* |  |
 | `c2-l028` | Futame. *Duas viſtas. Vt,* Vonguxino |  |
-| `c2-l029` | &emsp;fitofuſa fumino vocuni attano futameto. |  |
+| `c2-l029` | &emsp;fitofuſa fumino vocuni attauo futameto- |  |
 | `c2-l030` | &emsp;mo mimo xerarezu. *Fei. Lib. i. Não tor-* |  |
 | `c2-l031` | &emsp;*nou auer a ſegunda vez hũa gadelha de cabe-* |  |
 | `c2-l032` | &emsp;*los que estauão dentro da carta.* |  |

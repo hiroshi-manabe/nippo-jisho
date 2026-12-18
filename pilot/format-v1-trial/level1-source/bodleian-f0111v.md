@@ -41,7 +41,7 @@ status: context_reviewed
 [c1-l011 note] Caualo identifies the animal; Poſto que qualifies the expression.
 [c1-l012 >] *lauras juntas, ſe não cada hũa porſi.*
 [c1-l012 note] Juntas contrasts with cada hũa porſi: the words are better used separately.
-[c1-l013] Fuſǒ, l, fusǒcocu. *Iapão.*
+[c1-l013] Fuſǒ, *l*, fusǒcocu. I*apão.*
 [c1-l013 note] Fuſǒ and fusǒcocu are names of Japan. The s in the second appears shorter.
 [c1-l014] Fuſocu. Tarazu. *Falta. Vt,* Fuſocu xen-
 [c1-l014 note] Fuſocu means lack; Tarazu is the corresponding negative. Xen- begins the intensifier.
@@ -57,7 +57,7 @@ status: context_reviewed
 [c1-l019 note] Fuſǒuô and fuſǒuôna share an ending. The first caron is faint to absent in the shorter form; Fuſouô is visually possible.
 [c1-l020 >] *não conueniente.*
 [c1-l020 note] Não conueniente introduces unsuitability in addition to illegitimacy.
-[c1-l021] Fûſu. *Certo officio entre os Bõzos Ienxue.*
+[c1-l021] Fûſu. *Certo officio entre os Bõzos Ienxus.*
 [c1-l021 note] Fûſu names an office among Zen monks. The circumflex is visible; the narrow ſ is broken at mid-height.
 [c1-l022] Fuſube, uru, eta. *Defumar. Vt,* Qi-
 [c1-l022 note] Fuſube means exposing something to smoke. Qi- leads into the fox example.
@@ -77,7 +77,7 @@ status: context_reviewed
 [c1-l030 note] Fuſubecaua is the resulting smoked leather.
 [c1-l031] Fuſubedaxi, ſu, aita. *Botar fora com fumo*
 [c1-l031 note] Fuſubedaxi adds the idea of driving something out with smoke.
-[c1-l032 >] *como moſquitos, &c. ¶* Qitçune, l,
+[c1-l032 >] *como moſquitos, &c. ¶* Qitçune, *l*,
 [c1-l032 note] Moſquitos is the first example. Qitçune introduces another animal with an alternative.
 [c1-l033 >] tanuqiuo fuſubedaſu. *Fazer ſair da coua*
 [c1-l033 note] Tanuqiuo is parallel to Qitçune; the initial of fuſubedaſu matches the lemma.
@@ -93,7 +93,7 @@ status: context_reviewed
 [c1-l038 note] Fuſubori now has a reflexive Portuguese gloss. Ano begins a human example.
 [c1-l039 >] fitono cauoga fuſubotta. *O rosto da quel-*
 [c1-l039 note] Fitono cauoga has face as its subject and fuſubotta the past form.
-[c1-l040 >] *le homẽ eſta deſfeito, ou auelhentado. ¶ Itẽ.*
+[c1-l040 >] *le homẽ esta deſfeito, ou auelhentado. ¶ Itẽ.*
 [c1-l040 note] The face looks drawn or prematurely aged; the ſ of eſta blends with the next letter.
 [c1-l041 >] *Aliquando, Eſtar de ruim ſembrante, ou ma-*
 [c1-l041 note] Aliquando introduces the occasional sense of having an unhappy countenance.
@@ -111,7 +111,7 @@ status: context_reviewed
 [c1-l047 note] Tado finishes the word for weakness; the last term echoes line 42.
 [c1-l048] Fuſuboricuſai. *Ter cheiro de fumo.*
 [c1-l048 note] Fuſuboricuſai expressly denotes smelling of smoke.
-[c1-l049] Fuſuboriqe. *Vt,* Fuſuboriqega ſuru. *Ter*
+[c1-l049] Fuſuboriqe. *Vt,* Fuſuboriqega ſuru. T*er*
 [c1-l049 note] Fuſuboriqe is repeated before ga ſuru. The meaning continues after Ter in column two.
 
 ## header-column-2 [running_header] Column 2 running header
@@ -144,7 +144,7 @@ status: context_reviewed
 [c2-l012 note] Futagocoro is literally two hearts. The nasal stroke in coraçoẽs sits over e.
 [c2-l013 >] *deslealdade entre caſados. ¶* Futagoco-
 [c2-l013 note] The reference to married people explains the figurative disloyalty. A new example begins at the rule.
-[c2-l014 >] ronǒ mǒſu. *Falar ſem refolho, & ſim-*
+[c2-l014 >] ronǒ mǒſu. F*alar ſem refolho, & ſim-*
 [c2-l014 note] Futagocoronǒ mǒſu is speaking without duplicity, hence ſem refolho.
 [c2-l015 >] *pleſmente. ¶* Futagocoro aru, l, mo-
 [c2-l015 note] Plesmente completes ſim-. Aru and mo-tçu are alternatives in the contrasting expression.
@@ -154,7 +154,7 @@ status: context_reviewed
 [c2-l017 note] Fǔtai denotes two suspended ribbons, fitas, with a faint cross stroke.
 [c2-l018 >] *da guarnição das imagens.*
 [c2-l018 note] Guarnição das imagens identifies the mounting from which they hang.
-[c2-l019] Futai. Xirizocazu. i, Itçumo. *Couſa pe-*
+[c2-l019] Futai. Xirizocazu. i, *I*tçumo. *Couſa pe-*
 [c2-l019 note] Futai with a plain u is explained by Xirizocazu and Itçumo, enduring without retreat.
 [c2-l020 >] *ra ſempre. Vt,* Futaino inochi. *Vida*
 [c2-l020 note] Futaino inochi combines that sense with life. The caron is absent here too.
@@ -174,7 +174,7 @@ status: context_reviewed
 [c2-l027 note] Futameguruiuo ſuru is given the same gloss, ending before the next Futame.
 [c2-l028] Futame. *Duas viſtas. Vt,* Vonguxino
 [c2-l028 note] This Futame is a second look. Vonguxino introduces a lock of hair in the quotation.
-[c2-l029 >] fitofuſa fumino vocuni attano futameto.
+[c2-l029 >] fitofuſa fumino vocuni attauo futameto-
 [c2-l029 note] Fitofuſa is one lock, fumino vocuni places it inside the letter. The mark after futameto is shorter than a dash.
 [c2-l030 >] mo mimo xerarezu. *Fei. Lib. i. Não tor-*
 [c2-l030 note] Mo mimo xerarezu describes not looking a second time. The citation appears as Fei. rather than the more usual Feiq.
