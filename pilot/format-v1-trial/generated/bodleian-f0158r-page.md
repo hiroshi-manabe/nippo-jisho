@@ -28,7 +28,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l013` | Miai, ǒ, yǒta. *Achar, ou dar com algũa* |  |
 | `c1-l014` | &emsp;*couſa. Vt,* Fitono nuſumi ſuruuo miyǒ- |  |
 | `c1-l015` | &emsp;ta. *Achei hum homẽ com o furto nas mãos.* |  |
-| `c1-l016` | Miaqi, u, aita. *Enfadarſe, ou enfastiarſe* |  |
+| `c1-l016` | Miaqi, u, aita. *Enfadarſe, ou enfastiar ſe* |  |
 | `c1-l017` | &emsp;*de ver. Vt,* Nôuo miaita. *Enfadarſe* |  |
 | `c1-l018` | &emsp;*de ver o auto.* |  |
 | `c1-l019` | Miariqi, u, ijta. *Andar vendo algũa couſa.* |  |
@@ -59,8 +59,8 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l045` | Micado. *Rey.* |  |
 | `c1-l046` | Micaguiri, u, itta. *Eſcandalizarſe. i, Eſ-* |  |
 | `c1-l047` | &emsp;*pantarſe, ou estranhar algũa couſa mal feita ẽ* |  |
-| `c1-l048` | &emsp;*alguem de quem ſe tinha outro coneicto.* |  |
-| `c1-l049` | Micane, uru, eta. *Não poder ver, ou nãolhe* |  |
+| `c1-l048` | &emsp;*alguem de quem ſe tinha outro cone*i*cto.* |  |
+| `c1-l049` | Micane, uru, eta. *Não poder ver, ou não lhe* |  |
 
 ## Column 2 running header
 
@@ -117,7 +117,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l044` | &emsp;*fora do caminho, ou diſcrepar da razão.* |  |
 | `c2-l045` | Michi, tçuru, ita. *Encher. ¶* Xiuoga |  |
 | `c2-l046` | &emsp;mitçuru. *Encher a marè. ¶* Curani ta- |  |
-| `c2-l047` | &emsp;carauo mitçuru. *Encher o gudão, ou logea* |  |
+| `c2-l047` | &emsp;carauo mitçuru. *Encher o g*u*dão, ou logea* |  |
 | `c2-l048` | &emsp;*de riquezas. ¶* Xemino coyega mimini |  |
 
 ## Quire signature

@@ -47,7 +47,7 @@ status: context_reviewed
 [c1-l014 note] Nuſumi ſuruuo catches somebody in the act of theft.
 [c1-l015 >] ta. *Achei hum homẽ com o furto nas mãos.*
 [c1-l015 note] Ta completes miyǒta; the stolen goods are still in his hands.
-[c1-l016] Miaqi, u, aita. *Enfadarſe, ou enfastiarſe*
+[c1-l016] Miaqi, u, aita. *Enfadarſe, ou enfastiar ſe*
 [c1-l016 note] Miaqi is 見飽き, becoming tired of looking.
 [c1-l017 >] *de ver. Vt,* Nôuo miaita. *Enfadarſe*
 [c1-l017 note] Nôuo miaita makes a performance the object of the weariness.
@@ -109,9 +109,9 @@ status: context_reviewed
 [c1-l046 note] Micaguiri here concerns a shock to one's expectations.
 [c1-l047 >] *pantarſe, ou estranhar algũa couſa mal feita ẽ*
 [c1-l047 note] Mal feita points to the objectionable act.
-[c1-l048 >] *alguem de quem ſe tinha outro coneicto.*
+[c1-l048 >] *alguem de quem ſe tinha outro cone*i*cto.*
 [c1-l048 note] The person's earlier reputation explains the surprise.
-[c1-l049] Micane, uru, eta. *Não poder ver, ou nãolhe*
+[c1-l049] Micane, uru, eta. *Não poder ver, ou não lhe*
 [c1-l049 note] Micane is 見兼ね, being unable to bear the sight; the definition continues across.
 
 ## header-column-2 [running_header] Column 2 running header
@@ -210,7 +210,7 @@ status: context_reviewed
 [c2-l045 note] A new verb means to fill, with the tide as subject.
 [c2-l046 >] mitçuru. *Encher a marè. ¶* Curani ta-
 [c2-l046 note] Marè answers xiuo; Curani introduces a storehouse.
-[c2-l047 >] carauo mitçuru. *Encher o gudão, ou logea*
+[c2-l047 >] carauo mitçuru. *Encher o g*u*dão, ou logea*
 [c2-l047 note] Tacara fills the store; retain printed gudão beside logea.
 [c2-l048 >] *de riquezas. ¶* Xemino coyega mimini
 [c2-l048 note] The cicadas' voices fill the ears; the verb opens the verso.
