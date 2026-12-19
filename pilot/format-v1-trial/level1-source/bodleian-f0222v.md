@@ -63,7 +63,7 @@ status: context_reviewed
 [c1-l021 note] Isogu shifts the example to haste.
 [c1-l022 >] *ſe muito, ou abreuiando apreſſarſe.*
 [c1-l022 note] Abreuiando suggests a shortened procedure.
-[c1-l023] Saxizzu. *Traça de caſa, &c. ¶ Item,*
+[c1-l023] Saxizzu. T*raça de caſa, &c. ¶ Item,*
 [c1-l023 note] Sashizu is a house plan.
 [c1-l024 >] *per met. Traça, & inuenção propria.*
 [c1-l024 note] Metaphorically it is a design of one’s own.
@@ -107,7 +107,7 @@ status: context_reviewed
 [c1-l043 note] Sayaqeſa gives the related abstract noun; see also the last entry.
 [c1-l044] Sayaguchi. *Boca da bainha.*
 [c1-l044 note] Sayaguchi is the opening of the sheath.
-[c1-l045] Sayamaqi. *Bainha que tem hũs vincos abertos*
+[c1-l045] Sayamaqi. *Bainha que tem hũs vineos abertos*
 [c1-l045 note] Sayamaki is described by its incised grooves.
 [c1-l046 >] *em circulo.*
 [c1-l046 note] The grooves run in circles.
@@ -138,7 +138,7 @@ status: context_reviewed
 [c2-l009 note] Another saye is a rain cape, identified with minogoromo.
 [c2-l010 >] *lha. S.*
 [c2-l010 note] Palha supplies the straw material.
-[c2-l011] Saye, uru, eta. *Tomar o golpe, ou pancada*
+[c2-l011] *S*aye, uru, eta. *Tomar o golpe, ou pancada*
 [c2-l011 note] The first verb takes or parries a blow.
 [c2-l012 >] *de maneira q̃ não faça nojo. ¶ Item, Impedir,*
 [c2-l012 note] Nojo concerns harm; another sense is hindering.
@@ -148,15 +148,15 @@ status: context_reviewed
 [c2-l014 note] This identically inflected saye means being clear.
 [c2-l015 >] Tçuqiga ſayuru. *A lũa eſtà mui clara. Itẽ,*
 [c2-l015 note] Tsuki ga sayuru returns to the moon example.
-[c2-l016 >] *Apud Poëtas eſtar o tempo, dia, ou noite fria,*
+[c2-l016 >] *Apud Poëtas estar o tempo, dia, ou noite fria,*
 [c2-l016 note] The Latin qualification introduces poetic use for cold weather.
 [c2-l018 >] *ou fazer frio.*
 [c2-l018 note] Fazer frio reinforces the cold sense.
-[c2-l019] Sayecayeri, ru, etta. *Tornar a vir frio, cõ-*
+[c2-l019] *S*ayecayeri, ru, etta. *Tornar a vir frio, cõ-*
 [c2-l019 note] Sayekaeri describes a return of cold.
 [c2-l020 >] *mummente ſe diz na primeira lũa, & ſegũda.*
 [c2-l020 note] The first two lunar months locate this return.
-[c2-l021] Sayeda. Qino chijſai yeda. *P. Ramo*
+[c2-l021] Sayeda. *Q*ino chijſai yeda. *P. Ramo*
 [c2-l021 note] Sayeda is paraphrased as a tree’s small branch; Ramo has a worn a.
 [c2-l022 >] *pequeno daruore.*
 [c2-l022 note] Pequeno modifies the branch.
@@ -170,7 +170,7 @@ status: context_reviewed
 [c2-l026 note] Sayezzuri is the act of birds singing.
 [c2-l027] Sayezzuri. *Canto de paßarinhos.*
 [c2-l027 note] The noun is the song itself.
-[c2-l028] Sayo. *Noite. ¶* Sayo fuqeyuqeba. *In-*
+[c2-l028] Sayo. *Noite. ¶ S*ayo fuqeyuqeba. *In-*
 [c2-l028 note] Sayo denotes night; fukeyukeba introduces deepening night.
 [c2-l029 >] *doſe fazendo alta a noite.*
 [c2-l029 note] Alta a noite conveys the late hour.
@@ -178,41 +178,41 @@ status: context_reviewed
 [c2-l030 note] Sayokagura involves dance and music.
 [c2-l031 >] *noite certas molheres que ſeruem ao Cami.*
 [c2-l031 note] Women serving the Cami perform at night.
-[c2-l032] Sayogoromo. *Veſtido que ſe veste de noite.*
+[c2-l032] *S*ayogoromo. *Veſtido que ſe veste de noite.*
 [c2-l032 note] Sayogoromo is night clothing.
 [c2-l033] Sayonaca. *Mea noite.*
 [c2-l033 note] Sayonaca denotes midnight.
-[c2-l034] Sayǒna. l, ſayǒno. *Adiect. Couſa tal, ou*
+[c2-l034] *S*ayǒna. l, ſayǒno. *Adiect. Couſa tal, ou*
 [c2-l034 note] Sayǒna and ſayǒno are attributive alternatives.
 [c2-l035 >] *ſemelhante.*
 [c2-l035 note] Semelhante completes the resemblance gloss.
-[c2-l036] Sayǒni. *Adu. Aßi, ou deßa maneira.*
+[c2-l036] Sayǒni. *Adu. Aßi, ou deſſa maneira.*
 [c2-l036 note] Sayǒni gives the corresponding adverb.
-[c2-l037] Sayǔ. i, Sǒ. Fidari, migui. *Parte eſquer-*
+[c2-l037] *S*ayǔ. i, Sǒ. Fidari, migui. *Parte eſquer-*
 [c2-l037 note] Sayǔ pairs hidari and migi.
 [c2-l038 >] *da, & direita.*
 [c2-l038 note] The gloss pairs left and right in the same order.
-[c2-l039] Sayuri. *Flor, ou roſa de hũa erua aßi chama-*
+[c2-l039] *S*ayuri. *Flor, ou roſa de hũa erua aßi chama-*
 [c2-l039 note] Sayuri denotes the flower.
 [c2-l040 >] *da. ¶ Item, Ameſma erua.*
 [c2-l040 note] The second sense extends to the plant.
-[c2-l041] Sayuru yo. *Noite fria.*
+[c2-l041] *S*ayuru yo. *Noite fria.*
 [c2-l041 note] Sayuru yo applies the poetic weather sense to a night.
-[c2-l042] Sazai. *Certo genero de mariſco.*
+[c2-l042] *S*azai. *Certo genero de mariſco.*
 [c2-l042 note] Sazai is a variety of shellfish.
-[c2-l043] Sazanami. *P.* i, Chijſai nami. *Ondas pe-*
+[c2-l043] *S*azanami. *P. i*, Chijſai nami. *Ondas pe-*
 [c2-l043 note] Sazanami is glossed by chijſai nami.
 [c2-l044 >] *quenas.*
 [c2-l044 note] Pequenas completes the small waves.
-[c2-l045] Sazare. *P. Couſa pequena, ou pouca. Vt,*
+[c2-l045] *S*azare. *P. Couſa pequena, ou pouca. Vt,*
 [c2-l045 note] Sazare denotes small size or quantity.
 [c2-l046 >] Sazareixi. *Pedrinhas.*
 [c2-l046 note] Sazareishi illustrates the first with pebbles.
-[c2-l047] Sazaremizzu. *P.* i, Sucunai mizzu. *Pou-*
+[c2-l047] Sazaremizzu. *P.* i, *S*ucunai mizzu. *Pou-*
 [c2-l047 note] Sazaremizzu illustrates the second with little water.
 [c2-l048 >] *ca agoa.*
 [c2-l048 note] Agoa corresponds to mizzu.
-[c2-l049] Sazo. *Adu.* i, Sacoſo. *O quanto, ou òco-*
+[c2-l049] *S*azo. *Adu.* i, *S*acoſo. *O quanto, ou òco-*
 [c2-l049 note] Sazo is explained by sakoso; the last exclamation continues on 223r.
 
 ## catchword [catchword] Catchword

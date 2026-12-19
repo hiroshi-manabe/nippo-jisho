@@ -31,7 +31,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l016` | Saxinaua. *Corda de linho.* |  |
 | `c1-l017` | Saxinobe, uru, eta. *Estender, ou dilatar.* |  |
 | `c1-l018` | &emsp;*Vt,* Sonoyoua ſaxinobeſaxeratei. *Dila-* |  |
-| `c1-l019` | &emsp;*tai, ou differi eßa noite.* |  |
+| `c1-l019` | &emsp;*tai, ou differì eßa noite.* |  |
 | `c1-l020` | Saxinoboxe, ſuru, eta. *Fazer ſubir, ou mã-* |  |
 | `c1-l021` | &emsp;*dar algũa couſa ao Miyaco, &c.* |  |
 | `c1-l022` | Saxinoqe, uru, eta. *Apartar, ou afaſtar.* |  |
@@ -51,8 +51,8 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l036` | &emsp;chiuo ſaxi qiru. *Impedir, & tomar o ca-* |  |
 | `c1-l037` | &emsp;*minho com gente pera que não paße ninguem.* |  |
 | `c1-l038` | Saxiqitte. *Adu. Depreßa, & vrgẽtemẽ-* |  |
-| `c1-l039` | &emsp;*te. Vt,* Saxiqitte vohmano irucoto go- |  |
-| `c1-l040` | &emsp;zarazuua, fanaſaxerateicaxi. *Se não tẽ-* |  |
+| `c1-l039` | &emsp;*te. Vt,* Saxiqitte vofimano irucoto go- |  |
+| `c1-l040` | &emsp;zarazuua, fanaſaxerareicaxi. *Se não tẽ-* |  |
 | `c1-l041` | &emsp;*des neceßidade, & ocupação vrgente, deſe-* |  |
 | `c1-l042` | &emsp;*jo que pratiqueis.* |  |
 | `c1-l043` | Saxiſoye, uru, eta. *Ajuntar, ou acrecentar.* |  |
@@ -60,7 +60,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l045` | &emsp;*juntando gente mandala como de ſocorro, &c.* |  |
 | `c1-l046` | Saxiſucumi, u, ǔda. *Estar algum membro* |  |
 | `c1-l047` | &emsp;*tolheito, ou encolhido, &c. Vt,* Te, axiga |  |
-| `c1-l048` | &emsp;ſaxiſucumu. *Tolherenſe as mãos, & pes.* |  |
+| `c1-l048` | &emsp;ſaxiſucumu. *Tolherenſe as mãos, & pès.* |  |
 
 ## Column 2 running header
 
@@ -79,7 +79,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l006` | Saxitabi. *Certo calçado de canga muito alinha-* |  |
 | `c2-l007` | &emsp;*uado, & coſido.* |  |
 | `c2-l008` | Saxitaru. *Couſa importante, com negatiuo. Vt,* |  |
-| `c2-l009` | &emsp;Saxitaru yôniua arazu. *Nãohe neceßida-* |  |
+| `c2-l009` | &emsp;Saxitaru yôniua arazu. *Não he neceßida-* |  |
 | `c2-l010` | &emsp;*de, nem negocio de importancia.* |  |
 | `c2-l011` | Saxitate, tçuru, eta. *Fazer bem, ou aca-* |  |
 | `c2-l012` | &emsp;*bar algũa obra de mãos como caixa, Tatamis,* |  |

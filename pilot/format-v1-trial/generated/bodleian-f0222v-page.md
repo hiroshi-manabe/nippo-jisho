@@ -36,7 +36,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l020a` | Saxiyoxe, uru, eta. *Fazer chegar perto algũa* |  |
 | `c1-l021` | &emsp;*couſa. ¶* Saxiyoxete iſogu. *Apreßar-* |  |
 | `c1-l022` | &emsp;*ſe muito, ou abreuiando apreſſarſe.* |  |
-| `c1-l023` | Saxizzu. *Traça de caſa, &c. ¶ Item,* |  |
+| `c1-l023` | Saxizzu. T*raça de caſa, &c. ¶ Item,* |  |
 | `c1-l024` | &emsp;*per met. Traça, & inuenção propria.* |  |
 | `c1-l025` | Saxizzuchi. *Martello, ou maço de pao.* |  |
 | `c1-l026` | Saxizzume. *O eſtar aßinalado, ou a pontado* |  |
@@ -58,7 +58,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l042` | &emsp;Sayacani. *Adu. Claramente.* |  |
 | `c1-l043` | &emsp;Sayaqeſa. *P.* |  |
 | `c1-l044` | Sayaguchi. *Boca da bainha.* |  |
-| `c1-l045` | Sayamaqi. *Bainha que tem hũs vincos abertos* |  |
+| `c1-l045` | Sayamaqi. *Bainha que tem hũs vineos abertos* |  |
 | `c1-l046` | &emsp;*em circulo.* |  |
 | `c1-l047` | Sayaqeſa. P. *Vide,* Sayacani. |  |
 
@@ -81,44 +81,44 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l008` | &emsp;ye naranu. *Se he ainda iſto não pode ſer.* |  |
 | `c2-l009` | Saye. Minogoromo. *Capa dagoa de pa-* |  |
 | `c2-l010` | &emsp;*lha. S.* |  |
-| `c2-l011` | Saye, uru, eta. *Tomar o golpe, ou pancada* |  |
+| `c2-l011` | *S*aye, uru, eta. *Tomar o golpe, ou pancada* |  |
 | `c2-l012` | &emsp;*de maneira q̃ não faça nojo. ¶ Item, Impedir,* |  |
 | `c2-l013` | &emsp;*ou ter mão.* |  |
 | `c2-l014` | Saye, uru, eta. *Ser claro, & lucido. Vt,* |  |
 | `c2-l015` | &emsp;Tçuqiga ſayuru. *A lũa eſtà mui clara. Itẽ,* |  |
-| `c2-l016` | &emsp;*Apud Poëtas eſtar o tempo, dia, ou noite fria,* |  |
+| `c2-l016` | &emsp;*Apud Poëtas estar o tempo, dia, ou noite fria,* |  |
 | `c2-l018` | &emsp;*ou fazer frio.* |  |
-| `c2-l019` | Sayecayeri, ru, etta. *Tornar a vir frio, cõ-* |  |
+| `c2-l019` | *S*ayecayeri, ru, etta. *Tornar a vir frio, cõ-* |  |
 | `c2-l020` | &emsp;*mummente ſe diz na primeira lũa, & ſegũda.* |  |
-| `c2-l021` | Sayeda. Qino chijſai yeda. *P. Ramo* |  |
+| `c2-l021` | Sayeda. *Q*ino chijſai yeda. *P. Ramo* |  |
 | `c2-l022` | &emsp;*pequeno daruore.* |  |
 | `c2-l023` | Sayeguiri, ru, itta *Adiantarſe, ou anticiparſe* |  |
 | `c2-l024` | &emsp;*contra algũa couſa que vem. ¶* Canuo ſa- |  |
 | `c2-l025` | &emsp;yeguiru. *Reſistir ao frio.* |  |
 | `c2-l026` | Sayezzuri, u, utta. *Cantarem os paßarinhos.* |  |
 | `c2-l027` | Sayezzuri. *Canto de paßarinhos.* |  |
-| `c2-l028` | Sayo. *Noite. ¶* Sayo fuqeyuqeba. *In-* |  |
+| `c2-l028` | Sayo. *Noite. ¶ S*ayo fuqeyuqeba. *In-* |  |
 | `c2-l029` | &emsp;*doſe fazendo alta a noite.* |  |
 | `c2-l030` | Sayocagura. *Bailos, & tangeres que fazẽ de* |  |
 | `c2-l031` | &emsp;*noite certas molheres que ſeruem ao Cami.* |  |
-| `c2-l032` | Sayogoromo. *Veſtido que ſe veste de noite.* |  |
+| `c2-l032` | *S*ayogoromo. *Veſtido que ſe veste de noite.* |  |
 | `c2-l033` | Sayonaca. *Mea noite.* |  |
-| `c2-l034` | Sayǒna. l, ſayǒno. *Adiect. Couſa tal, ou* |  |
+| `c2-l034` | *S*ayǒna. l, ſayǒno. *Adiect. Couſa tal, ou* |  |
 | `c2-l035` | &emsp;*ſemelhante.* |  |
-| `c2-l036` | Sayǒni. *Adu. Aßi, ou deßa maneira.* |  |
-| `c2-l037` | Sayǔ. i, Sǒ. Fidari, migui. *Parte eſquer-* |  |
+| `c2-l036` | Sayǒni. *Adu. Aßi, ou deſſa maneira.* |  |
+| `c2-l037` | *S*ayǔ. i, Sǒ. Fidari, migui. *Parte eſquer-* |  |
 | `c2-l038` | &emsp;*da, & direita.* |  |
-| `c2-l039` | Sayuri. *Flor, ou roſa de hũa erua aßi chama-* |  |
+| `c2-l039` | *S*ayuri. *Flor, ou roſa de hũa erua aßi chama-* |  |
 | `c2-l040` | &emsp;*da. ¶ Item, Ameſma erua.* |  |
-| `c2-l041` | Sayuru yo. *Noite fria.* |  |
-| `c2-l042` | Sazai. *Certo genero de mariſco.* |  |
-| `c2-l043` | Sazanami. *P.* i, Chijſai nami. *Ondas pe-* |  |
+| `c2-l041` | *S*ayuru yo. *Noite fria.* |  |
+| `c2-l042` | *S*azai. *Certo genero de mariſco.* |  |
+| `c2-l043` | *S*azanami. *P. i*, Chijſai nami. *Ondas pe-* |  |
 | `c2-l044` | &emsp;*quenas.* |  |
-| `c2-l045` | Sazare. *P. Couſa pequena, ou pouca. Vt,* |  |
+| `c2-l045` | *S*azare. *P. Couſa pequena, ou pouca. Vt,* |  |
 | `c2-l046` | &emsp;Sazareixi. *Pedrinhas.* |  |
-| `c2-l047` | Sazaremizzu. *P.* i, Sucunai mizzu. *Pou-* |  |
+| `c2-l047` | Sazaremizzu. *P.* i, *S*ucunai mizzu. *Pou-* |  |
 | `c2-l048` | &emsp;*ca agoa.* |  |
-| `c2-l049` | Sazo. *Adu.* i, Sacoſo. *O quanto, ou òco-* |  |
+| `c2-l049` | *S*azo. *Adu.* i, *S*acoſo. *O quanto, ou òco-* |  |
 
 ## Catchword
 

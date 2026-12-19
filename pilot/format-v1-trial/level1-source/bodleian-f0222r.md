@@ -53,7 +53,7 @@ status: context_reviewed
 [c1-l017 note] Sashinobe can mean extending time.
 [c1-l018 >] *Vt,* Sonoyoua ſaxinobeſaxeratei. *Dila-*
 [c1-l018 note] Sono yo singles out that night for postponement.
-[c1-l019 >] *tai, ou differi eßa noite.*
+[c1-l019 >] *tai, ou differì eßa noite.*
 [c1-l019 note] Differi restates the imperative begun at Dila-.
 [c1-l020] Saxinoboxe, ſuru, eta. *Fazer ſubir, ou mã-*
 [c1-l020 note] Sashinobose is sending something up.
@@ -93,9 +93,9 @@ status: context_reviewed
 [c1-l037 note] People hold it so nobody passes.
 [c1-l038] Saxiqitte. *Adu. Depreßa, & vrgẽtemẽ-*
 [c1-l038 note] Adverbial sashikitte indicates haste or urgency.
-[c1-l039 >] *te. Vt,* Saxiqitte vohmano irucoto go-
+[c1-l039 >] *te. Vt,* Saxiqitte vofimano irucoto go-
 [c1-l039 note] The worn word resembles vohmano; vonmano is possible, with the gloss suggesting someone’s pressing need.
-[c1-l040 >] zarazuua, fanaſaxerateicaxi. *Se não tẽ-*
+[c1-l040 >] zarazuua, fanaſaxerareicaxi. *Se não tẽ-*
 [c1-l040 note] Gozarazuua supplies the condition for a request to converse.
 [c1-l041 >] *des neceßidade, & ocupação vrgente, deſe-*
 [c1-l041 note] Negated urgent business continues the condition.
@@ -111,7 +111,7 @@ status: context_reviewed
 [c1-l046 note] Sashisukumi concerns a limb becoming contracted.
 [c1-l047 >] *tolheito, ou encolhido, &c. Vt,* Te, axiga
 [c1-l047 note] Te and ashi specify hands and feet.
-[c1-l048 >] ſaxiſucumu. *Tolherenſe as mãos, & pes.*
+[c1-l048 >] ſaxiſucumu. *Tolherenſe as mãos, & pès.*
 [c1-l048 note] The final verb repeats the contraction; faint type in Tolherenſe.
 
 ## header-column-2 [running_header] Column 2 running header
@@ -134,7 +134,7 @@ status: context_reviewed
 [c2-l007 note] The stitching is described by alinhauado and coſido.
 [c2-l008] Saxitaru. *Couſa importante, com negatiuo. Vt,*
 [c2-l008 note] Sashitaru takes a negative construction.
-[c2-l009 >] Saxitaru yôniua arazu. *Nãohe neceßida-*
+[c2-l009 >] Saxitaru yôniua arazu. *Não he neceßida-*
 [c2-l009 note] Araz(u) negates the importance of the yō.
 [c2-l010 >] *de, nem negocio de importancia.*
 [c2-l010 note] Neither necessity nor important business is involved.
