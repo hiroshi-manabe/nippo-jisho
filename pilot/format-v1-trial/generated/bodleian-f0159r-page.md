@@ -22,7 +22,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l007` | &emsp;midaſu. *Lançar ſortes cõ muitos paoſinhos.* |  |
 | `c1-l008` | &emsp;*Vt,* Deiniua ſanuo midaita gotoquni xi- |  |
 | `c1-l009` | &emsp;nindomoga fuxite ita. Toſ. *Eſtauão na ca-* |  |
-| `c1-l010` | &emsp;*mara os mortos alaſtrados, como aquelles paoſi-* |  |
+| `c1-l010` | &emsp;*mara os mortos alastrados, como aquelles paoſi-* |  |
 | `c1-l011` | &emsp;*nhos das ſortes baralhados. ¶* Cocorouo |  |
 | `c1-l012` | &emsp;midaſu. *Perturbar, ou alterar o coração,* |  |
 | `c1-l013` | &emsp;*ou interior.* |  |
@@ -35,7 +35,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l020` | &emsp;*tes, & campos ſe vestem de verdura ou reuer* |  |
 | `c1-l021` | &emsp;*decem. ¶* Midoriga tatçu. *Nacerem* |  |
 | `c1-l022` | &emsp;*eſtes gomos, ou raminhos nouos.* |  |
-| `c1-l023` | Midorico. *Menino te 4. ou 5. annos.* |  |
+| `c1-l023` | Midorico. *Menino tè 4. ou 5. annos.* |  |
 | `c1-l024` | Mifaca. *Sepultura ou lugar das ſepulturas, fa-* |  |
 | `c1-l025` | &emsp;*lando com reſpeito.* |  |
 | `c1-l026` | Mifacarai, ǒ, ǒta. *Ver, & notar tempo,* |  |
@@ -48,7 +48,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l033` | Mifanachi, u, atta. *Deſemparar. Vt,* |  |
 | `c1-l034` | &emsp;Micatano mifanatte. *Deſemparando aos* |  |
 | `c1-l035` | &emsp;*companheiros.* |  |
-| `c1-l036` | Mifanaxi, ſu, aita. *Idem.* |  |
+| `c1-l036` | Mifanaxi, ſu, aita. I*dem.* |  |
 | `c1-l037` | Mifaracaxi, ſu, aita. Yenqen ſuru. *Ver* |  |
 | `c1-l038` | &emsp;*algũa couſa ao longe.* |  |
 | `c1-l039` | Mifaraxi, ſu, aita. *Ver algũa couſa deſcuber* |  |
@@ -81,8 +81,8 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l008` | &emsp;*o ſentido, & ſuſtancia do ſancto liuro.* |  |
 | `c2-l009` | Mifore, ruru, eta. *Vendo algũa couſa apra-* |  |
 | `c2-l010` | &emsp;*ziuel, & de que hum goſta, estar como fo-* |  |
-| `c2-l011` | &emsp;*radeſi.* |  |
-| `c2-l012` | Miga. *Eu. ¶ Item,* Miga. *Meu. Vt,* |  |
+| `c2-l011` | &emsp;*ra de ſi.* |  |
+| `c2-l012` | Miga. *Eu. ¶* I*tem,* Miga. *Meu. Vt,* |  |
 | `c2-l013` | &emsp;Miga monogia. *He couſa minha.* |  |
 | `c2-l014` | Migacare, ruru, eta. *Ser limpo, & purifi-* |  |
 | `c2-l016` | &emsp;*cado, ou aſacalado. Vt.* |  (yori |

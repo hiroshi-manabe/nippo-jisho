@@ -35,7 +35,7 @@ status: context_reviewed
 [c1-l008 note] Deiniua locates the scene; midaita is the past of midaſu.
 [c1-l009 >] nindomoga fuxite ita. Toſ. *Eſtauão na ca-*
 [c1-l009 note] The dead lie scattered; the faint gap in fuxite is read with 伏して.
-[c1-l010 >] *mara os mortos alaſtrados, como aquelles paoſi-*
+[c1-l010 >] *mara os mortos alastrados, como aquelles paoſi-*
 [c1-l010 note] Alaſtrados compares the bodies spread across the room.
 [c1-l011 >] *nhos das ſortes baralhados. ¶* Cocorouo
 [c1-l011 note] Baralhados applies to the shuffled sticks.
@@ -61,7 +61,7 @@ status: context_reviewed
 [c1-l021 note] Midoriga tatçu concerns new growth springing up.
 [c1-l022 >] *eſtes gomos, ou raminhos nouos.*
 [c1-l022 note] Gomos and raminhos echo the first definition.
-[c1-l023] Midorico. *Menino te 4. ou 5. annos.*
+[c1-l023] Midorico. *Menino tè 4. ou 5. annos.*
 [c1-l023 note] Midorico denotes a child up to four or five.
 [c1-l024] Mifaca. *Sepultura ou lugar das ſepulturas, fa-*
 [c1-l024 note] Mifaca is a grave or burial ground.
@@ -87,7 +87,7 @@ status: context_reviewed
 [c1-l034 note] Micatano points to one's own side.
 [c1-l035 >] *companheiros.*
 [c1-l035 note] Companheiros supplies the companions abandoned.
-[c1-l036] Mifanaxi, ſu, aita. *Idem.*
+[c1-l036] Mifanaxi, ſu, aita. I*dem.*
 [c1-l036 note] Mifanaxi is the parallel verb with ſu, hence Idem.
 [c1-l037] Mifaracaxi, ſu, aita. Yenqen ſuru. *Ver*
 [c1-l037 note] Yenqen means seeing from afar.
@@ -138,9 +138,9 @@ status: context_reviewed
 [c2-l009 note] Mifore is being captivated at the sight.
 [c2-l010 >] *ziuel, & de que hum goſta, estar como fo-*
 [c2-l010 note] The thing seen gives pleasure to the observer.
-[c2-l011 >] *radeſi.*
+[c2-l011 >] *ra de ſi.*
 [c2-l011 note] Fora de ſi expresses being transported.
-[c2-l012] Miga. *Eu. ¶ Item,* Miga. *Meu. Vt,*
+[c2-l012] Miga. *Eu. ¶* I*tem,* Miga. *Meu. Vt,*
 [c2-l012 note] Miga serves both personal and possessive functions.
 [c2-l013 >] Miga monogia. *He couſa minha.*
 [c2-l013 note] Monogia makes the possessive sense explicit.

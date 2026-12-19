@@ -81,7 +81,7 @@ status: context_reviewed
 [c1-l031 note] Ruim is the alternative; Putifar begins a positive example.
 [c1-l032 >] te yorozzuno buguiǒuo ate voconǒ. *2.*
 [c1-l032 note] Yorozzuno buguiǒ is the full range of duties entrusted.
-[c1-l033 >] *part.* Goſag. *Putifar conhecendo bem a Io-*
+[c1-l033 >] *part.* Goſag. *Putifar conhecendo bem a* I*o-*
 [c1-l033 note] Goſag. marks the source; Io- begins Joseph's name.
 [c1-l034 >] *ſeph deulhe cargo de tudo.*
 [c1-l034 note] Cargo de tudo confirms the breadth of the trust.

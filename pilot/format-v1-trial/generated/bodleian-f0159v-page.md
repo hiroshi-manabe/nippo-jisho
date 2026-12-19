@@ -21,7 +21,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l006` | &emsp;*eſcuteiro.* |  , |
 | `c1-l007` | Migauari. *Em lugar de outro, ou por outro. Vt,* |  |
 | `c1-l008` | &emsp;Migauarini tatçu. *Ficar, ou ſair por outro em* |  |
-| `c1-l009` | &emsp;*ſeulugar na morte, perigo, catiueiro, &c.* |  |
+| `c1-l009` | &emsp;*ſeu lugar na morte, perigo, catiueiro, &c.* |  |
 | `c1-l010` | Migin. *Argueiro, ou pò. ¶* Miginni v- |  |
 | `c1-l011` | &emsp;chi cudaqu. *Eſmiuçar algũa couſa. Vt,* |  |
 | `c1-l012` | &emsp;Caxirauo miginni vchicudaite, mizzuno |  |
@@ -47,16 +47,16 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l032` | &emsp;Migotoſa. |  |
 | `c1-l033` | Migui. *Mão direita. ¶ Item, Acima,* |  |
 | `c1-l034` | &emsp;*l, atras no que fica dito, ou eſcrito. Vt,* Mi- |  |
-| `c1-l035` | &emsp;guini mǒxita gotocu. *Como diſse aci-* |  |
+| `c1-l035` | &emsp;guini mǒxita gotocu. *Como diße aci-* |  |
 | `c1-l036` | &emsp;*ma, &c.* |  |
 | `c1-l037` | Miguiôxo. *Carta, ou patente do Cubǒſama.* |  |
 | `c1-l038` | &emsp;*¶* Miguiôxouo taiſuru. *Receber carta,* |  |
 | `c1-l039` | &emsp;*ou patente do Cubǒſama.* |  |
 | `c1-l040` | &emsp;*¶ Item, Hũa laya de papel fino em que eſ-* |  |
 | `c1-l041` | &emsp;*creue o Cubǒſama.* |  |
-| `c1-l042` | Miguiri. l, miguirini. *Neſſe comenos l,* |  |
+| `c1-l042` | Miguiri. l, miguirini. *Neſſe comenos.* l*,* |  |
 | `c1-l043` | &emsp;*tempo.* |  |
-| `c1-l044` | Miguite. *Meliùs, mete. Parte direita.* B*.* |  |
+| `c1-l044` | Miguite. *Meliùs, mete. Parte direita. B.* |  |
 | `c1-l045` | Miguiua. *Borda dapraya.* |  |
 | `c1-l046` | Miguruxij. *Couſa fea, ou ſuja. ¶* Mi- |  |
 | `c1-l047` | &emsp;guruxij ſugata. *Figura, ou ſembrante ſu-* |  |
@@ -74,7 +74,7 @@ Scope: `full_dictionary_text_and_furniture`
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c2-l002` | Mijdaxi, ſu, aita. *Achar algũa couſa com* |  |
-| `c2-l003` | &emsp;*aviſta, Vt,* Qiyomori miſuno vchicara |  |
+| `c2-l003` | &emsp;*a viſta, Vt,* Qiyomori miſuno vchicara |  |
 | `c2-l004` | &emsp;mijdaite, &c. *Qiyomori deſcobrindo com* |  |
 | `c2-l005` | &emsp;*os olhos de dentro da eſteira. ¶* Meuo |  |
 | `c2-l006` | &emsp;mijdaſu. *Olhar com os olhos bem abertos,* |  |
@@ -105,7 +105,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l031` | &emsp;*dos Camis.* |  |
 | `c2-l032` | Mimai, ǒ, ǒta. *Viſitar per ſi, ou por outro.* |  |
 | `c2-l033` | Mimai. *Viſitação.* |  |
-| `c2-l034` | Mimairaxe, ſuru, eta. *Ver peßoa honrada.* |  |
+| `c2-l034` | Mimairaxe, ſuru, eta. *Ver peſſoa honrada.* |  |
 | `c2-l035` | &emsp;*Vſaſe na eſcritura, cartas, &c. & na praci-* |  |
 | `c2-l036` | &emsp;*ca entre as molheres.* |  |
 | `c2-l037` | Miman. Iyoiyo mitçuru. *O estar muito* |  |

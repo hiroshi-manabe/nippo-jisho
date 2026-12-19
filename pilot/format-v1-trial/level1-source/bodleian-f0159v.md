@@ -33,7 +33,7 @@ status: context_reviewed
 [c1-l007 note] Migauari means standing in another's place.
 [c1-l008 >] Migauarini tatçu. *Ficar, ou ſair por outro em*
 [c1-l008 note] Tatçu puts the substitution into action.
-[c1-l009 >] *ſeulugar na morte, perigo, catiueiro, &c.*
+[c1-l009 >] *ſeu lugar na morte, perigo, catiueiro, &c.*
 [c1-l009 note] Death, danger and captivity are the circumstances named.
 [c1-l010] Migin. *Argueiro, ou pò. ¶* Miginni v-
 [c1-l010 note] Migin denotes a speck or dust.
@@ -85,7 +85,7 @@ status: context_reviewed
 [c1-l033 note] Migui is the right hand and also refers back in discourse.
 [c1-l034 >] *l, atras no que fica dito, ou eſcrito. Vt,* Mi-
 [c1-l034 note] The prior material may be spoken or written.
-[c1-l035 >] guini mǒxita gotocu. *Como diſse aci-*
+[c1-l035 >] guini mǒxita gotocu. *Como diße aci-*
 [c1-l035 note] Miguini mǒxita gotocu means as I said above.
 [c1-l036 >] *ma, &c.*
 [c1-l036 note] Ma completes acima, not a Japanese syllable.
@@ -99,11 +99,11 @@ status: context_reviewed
 [c1-l040 note] The word also names a grade of fine paper.
 [c1-l041 >] *creue o Cubǒſama.*
 [c1-l041 note] Creue completes eſcreue and identifies who writes on it.
-[c1-l042] Miguiri. l, miguirini. *Neſſe comenos l,*
+[c1-l042] Miguiri. l, miguirini. *Neſſe comenos.* l*,*
 [c1-l042 note] Miguiri and its form in ni point to a particular occasion.
 [c1-l043 >] *tempo.*
 [c1-l043 note] Tempo makes the temporal meaning explicit.
-[c1-l044] Miguite. *Meliùs, mete. Parte direita.* B*.*
+[c1-l044] Miguite. *Meliùs, mete. Parte direita. B.*
 [c1-l044 note] The gloss refers to the right side; mete stands beside Meliùs.
 [c1-l045] Miguiua. *Borda dapraya.*
 [c1-l045 note] Miguiua is the water's edge.
@@ -124,7 +124,7 @@ status: context_reviewed
 
 [c2-l002] Mijdaxi, ſu, aita. *Achar algũa couſa com*
 [c2-l002 note] Mijdaxi is finding something by sight.
-[c2-l003 >] *aviſta, Vt,* Qiyomori miſuno vchicara
+[c2-l003 >] *a viſta, Vt,* Qiyomori miſuno vchicara
 [c2-l003 note] Qiyomori looks from behind a blind, miſu.
 [c2-l004 >] mijdaite, &c. *Qiyomori deſcobrindo com*
 [c2-l004 note] Mijdaite carries the verb into the example.
@@ -186,7 +186,7 @@ status: context_reviewed
 [c2-l032 note] Mimai is visiting personally or through another.
 [c2-l033] Mimai. *Viſitação.*
 [c2-l033 note] Viſitação gives the noun for the visit.
-[c2-l034] Mimairaxe, ſuru, eta. *Ver peßoa honrada.*
+[c2-l034] Mimairaxe, ſuru, eta. *Ver peſſoa honrada.*
 [c2-l034 note] Mimairaxe concerns seeing an honoured person.
 [c2-l035 >] *Vſaſe na eſcritura, cartas, &c. & na praci-*
 [c2-l035 note] Writing and letters are cited as contexts of use.

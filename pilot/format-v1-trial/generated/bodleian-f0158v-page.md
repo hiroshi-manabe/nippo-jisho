@@ -45,7 +45,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l030` | &emsp;*damente alguem tendo bom conceito delle, ou* |  |
 | `c1-l031` | &emsp;*ruim. ¶* Putifar coreuo micome tamai- |  |
 | `c1-l032` | &emsp;te yorozzuno buguiǒuo ate voconǒ. *2.* |  |
-| `c1-l033` | &emsp;*part.* Goſag. *Putifar conhecendo bem a Io-* |  |
+| `c1-l033` | &emsp;*part.* Goſag. *Putifar conhecendo bem a* I*o-* |  |
 | `c1-l034` | &emsp;*ſeph deulhe cargo de tudo.* |  |
 | `c1-l035` | Micoxi, ſu, oita. *Ver algũa couſa por cima* |  |
 | `c1-l036` | &emsp;*de outra. Vt,* Cabeuo micoite. *Vendo* |  |
