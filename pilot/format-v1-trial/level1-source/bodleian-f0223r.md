@@ -62,21 +62,21 @@ status: context_reviewed
 [c1-l020 note] Cubaru implies dividing among everyone.
 [c1-l021] Sǒai. *Certas alparcas de palha.* i, Varagi.
 [c1-l021 note] Sǒai is identified with straw sandals, Varagi.
-[c1-l022] Sǒan. Xitagaqi. *Minuta, ou borrão dalgũa*
+[c1-l022] *S*ǒan. Xitagaqi. *Minuta, ou borrão dalgũa*
 [c1-l022 note] Sǒan as shitagaki is a rough draft.
 [c1-l023 >] *carta, ou liuro que depois ſe ha de tresladar.*
 [c1-l023 note] The letter or book awaits copying.
-[c1-l024 >] *Vt,* Sǒanuo ſuru. *Fazer esta minuta, ou*
+[c1-l024 >] *Vt, S*ǒanuo ſuru. *Fazer esta minuta, ou*
 [c1-l024 note] Sǒan wo suru denotes making the draft.
 [c1-l025 >] *borrão.*
 [c1-l025 note] Borrão repeats the rough-copy sense.
-[c1-l026] Sǒan. Cuſano iuori. *Choupana feita de palha.*
+[c1-l026] *S*ǒan. Cuſano iuori. *Choupana feita de palha.*
 [c1-l026 note] The second Sǒan is a grass hermitage, kusa no iori.
-[c1-l027] Sôauaxete. *Aßomando tudo, ou reſumindo to-*
+[c1-l027] *S*ôauaxete. *Aßomando tudo, ou reſumindo to-*
 [c1-l027 note] Sôauaxete totals up the whole.
 [c1-l028 >] *das as contas.*
 [c1-l028 note] The objects added are accounts.
-[c1-l029] Sǒba. *Lugar, ou campo onde ſe enterra al-*
+[c1-l029] *S*ǒba. *Lugar, ou campo onde ſe enterra al-*
 [c1-l029 note] Sǒba first denotes a burial ground.
 [c1-l030 >] *guem. ¶ Item, Caualo que fazem leuar no*
 [c1-l030 note] A second use concerns a horse brought along.
@@ -84,19 +84,19 @@ status: context_reviewed
 [c1-l031 note] The horse is for the monk officiating.
 [c1-l032 >] *enterramento.*
 [c1-l032 note] Enterramento repeats the funeral context.
-[c1-l033] Sǒba. *Preço corrente dalgũa couſa. Vt,* Co-
+[c1-l033] *S*ǒba. *Preço corrente dalgũa couſa. Vt,* Co-
 [c1-l033 note] The next Sǒba is the current market price.
 [c1-l034 >] meno ſǒbaua icafodozo? *O preço que cor-*
 [c1-l034 note] Kome no sōba asks how much rice fetches.
-[c1-l035 >] *re do arroz comohe?*
+[c1-l035 >] *re do arroz como he?*
 [c1-l035 note] Arroz identifies the commodity.
-[c1-l036] Soba. *A ilharga, a par, ou junto. ¶* Fi-
+[c1-l036] *S*oba. *A ilharga, a par, ou junto. ¶* Fi-
 [c1-l036 note] Short-o soba here is someone’s side.
 [c1-l037 >] tono ſobauo fanaruru. *Afaſtarſe de jũto*
 [c1-l037 note] Hito no soba wo hanaruru means leaving their side.
 [c1-l038 >] *dalguem.*
 [c1-l038 note] Dalguem supplies the person.
-[c1-l039] Soba. *Hum certo legume.*
+[c1-l039] *S*oba. *Hum certo legume.*
 [c1-l039 note] The second short-o soba denotes a crop.
 [c1-l040] Sobabara. *Vt,* Sobabarano co. *Filho ille-*
 [c1-l040 note] Sobabara no ko introduces the family relationship.
@@ -125,7 +125,7 @@ status: context_reviewed
 
 [c2-l002 >] *clinando os ouuidos, & chegandoſe ouuir.*
 [c2-l002 note] Inclinando completes the act of listening closely.
-[c2-l003 >] *¶* Caſauo ſobadatete cajeuo fuxegu. *In-*
+[c2-l003 >] *¶* Caſauo ſobadatete cajeuo fuxegu. I*n-*
 [c2-l003 note] Kasa and kaze give the second example, against wind.
 [c2-l004 >] *clinando o chapeo pera hũa parte defenderſe do*
 [c2-l004 note] The hat is tilted to one side for protection.
@@ -143,7 +143,7 @@ status: context_reviewed
 [c2-l010 note] Sǒbai is hayai ume, early plum.
 [c2-l011 >] *que florece depreßa.*
 [c2-l011 note] Depreßa refers to early flowering.
-[c2-l012] Sobajiraqi. *Arco que tem as canas vruxadas*
+[c2-l012] *S*obajiraqi. *Arco que tem as canas vruxadas*
 [c2-l012 note] Sobajiraqi describes lacquered bamboo on a bow.
 [c2-l013 >] *aßi a de baixo como a de cima, & as duas par*
 [c2-l013 note] Both upper and lower pieces are mentioned.

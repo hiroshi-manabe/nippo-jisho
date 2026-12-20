@@ -43,24 +43,24 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l019` | Sô. *Em commum. Vt,* Sôni cubaru. *Di-* |  |
 | `c1-l020` | &emsp;*uidir por todos em commum.* |  |
 | `c1-l021` | Sǒai. *Certas alparcas de palha.* i, Varagi. |  |
-| `c1-l022` | Sǒan. Xitagaqi. *Minuta, ou borrão dalgũa* |  |
+| `c1-l022` | *S*ǒan. Xitagaqi. *Minuta, ou borrão dalgũa* |  |
 | `c1-l023` | &emsp;*carta, ou liuro que depois ſe ha de tresladar.* |  |
-| `c1-l024` | &emsp;*Vt,* Sǒanuo ſuru. *Fazer esta minuta, ou* |  |
+| `c1-l024` | &emsp;*Vt, S*ǒanuo ſuru. *Fazer esta minuta, ou* |  |
 | `c1-l025` | &emsp;*borrão.* |  |
-| `c1-l026` | Sǒan. Cuſano iuori. *Choupana feita de palha.* |  |
-| `c1-l027` | Sôauaxete. *Aßomando tudo, ou reſumindo to-* |  |
+| `c1-l026` | *S*ǒan. Cuſano iuori. *Choupana feita de palha.* |  |
+| `c1-l027` | *S*ôauaxete. *Aßomando tudo, ou reſumindo to-* |  |
 | `c1-l028` | &emsp;*das as contas.* |  |
-| `c1-l029` | Sǒba. *Lugar, ou campo onde ſe enterra al-* |  |
+| `c1-l029` | *S*ǒba. *Lugar, ou campo onde ſe enterra al-* |  |
 | `c1-l030` | &emsp;*guem. ¶ Item, Caualo que fazem leuar no* |  |
 | `c1-l031` | &emsp;*enterramento dalguem pera o Bonzo que faz o* |  |
 | `c1-l032` | &emsp;*enterramento.* |  |
-| `c1-l033` | Sǒba. *Preço corrente dalgũa couſa. Vt,* Co- |  |
+| `c1-l033` | *S*ǒba. *Preço corrente dalgũa couſa. Vt,* Co- |  |
 | `c1-l034` | &emsp;meno ſǒbaua icafodozo? *O preço que cor-* |  |
-| `c1-l035` | &emsp;*re do arroz comohe?* |  |
-| `c1-l036` | Soba. *A ilharga, a par, ou junto. ¶* Fi- |  |
+| `c1-l035` | &emsp;*re do arroz como he?* |  |
+| `c1-l036` | *S*oba. *A ilharga, a par, ou junto. ¶* Fi- |  |
 | `c1-l037` | &emsp;tono ſobauo fanaruru. *Afaſtarſe de jũto* |  |
 | `c1-l038` | &emsp;*dalguem.* |  |
-| `c1-l039` | Soba. *Hum certo legume.* |  |
+| `c1-l039` | *S*oba. *Hum certo legume.* |  |
 | `c1-l040` | Sobabara. *Vt,* Sobabarano co. *Filho ille-* |  |
 | `c1-l041` | &emsp;*gitimo de outra molher.* |  |
 | `c1-l042` | Sobacauo. *Roſto que ſe vè de hũa parte, &* |  |
@@ -82,7 +82,7 @@ Scope: `full_dictionary_text_and_furniture`
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c2-l002` | &emsp;*clinando os ouuidos, & chegandoſe ouuir.* |  |
-| `c2-l003` | &emsp;*¶* Caſauo ſobadatete cajeuo fuxegu. *In-* |  |
+| `c2-l003` | &emsp;*¶* Caſauo ſobadatete cajeuo fuxegu. I*n-* |  |
 | `c2-l004` | &emsp;*clinando o chapeo pera hũa parte defenderſe do* |  |
 | `c2-l005` | &emsp;*vento.* |  |
 | `c2-l006` | Sobafara. *Vazio da barriga, ou ilharga.* |  |
@@ -91,7 +91,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l009` | &emsp;*mo pera correrem portas, &c.* |  |
 | `c2-l010` | Sǒbai. Fayai vme. *Aruore como ameixieira* |  |
 | `c2-l011` | &emsp;*que florece depreßa.* |  |
-| `c2-l012` | Sobajiraqi. *Arco que tem as canas vruxadas* |  |
+| `c2-l012` | *S*obajiraqi. *Arco que tem as canas vruxadas* |  |
 | `c2-l013` | &emsp;*aßi a de baixo como a de cima, & as duas par* |  |
 | `c2-l014` | &emsp;*tes das ilhargas brancas, & ſem Vruxi.* |  |
 | `c2-l015` | Sobame, uru, eta. *Virar pera hũa parte.* |  |
