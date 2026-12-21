@@ -47,7 +47,7 @@ status: context_reviewed
 [c1-l014 note] The phrase includes both upper arms and wrists.
 [c1-l015 >] *¶* Vochǔtouo vchitauoxi tacate coteni
 [c1-l015 note] Vochǔto corresponds to fleeing men; vchitauoxi describes knocking them down.
-[c1-l016 >] imaximete, &c. Taif. *Lib. 28. Der-*
+[c1-l016 >] imaximete, &c. Taif. *L*i*b. 28. Der-*
 [c1-l016 note] Imaximete completes the example cited from Taif., book 28.
 [c1-l017 >] *rubando aos que fugirão amarrarão nos pellos*
 [c1-l017 note] The translation resumes with the fugitives being bound.
@@ -69,7 +69,7 @@ status: context_reviewed
 [c1-l025 note] Takazao directs the reader to takezao.
 [c1-l026] Tachi. *Hum peixe.*
 [c1-l026 note] The first tachi denotes a fish.
-[c1-l027] Tachi. *Hũa maneira de catana que ſe cinge*
+[c1-l027] Tachi. *Hũa maneira de Catana que ſe cinge*
 [c1-l027 note] The second is a kind of catana, described by how it is worn.
 [c1-l028 >] *à maneira de eſpada de Europa. ¶* Ta-
 [c1-l028 note] European usage supplies the comparison.
@@ -79,7 +79,7 @@ status: context_reviewed
 [c1-l030 note] Furu describes swinging it.
 [c1-l031 >] *ta Catana. ¶* Tachiuo voſamuru. *Meter*
 [c1-l031 note] Osamuru introduces the opposite movement.
-[c1-l032 >] *eſta Catana na bainha. ¶* Tachimochi. *Pa-*
+[c1-l032 >] *esta Catana na bainha. ¶* Tachimochi. *Pa-*
 [c1-l032 note] Bainha completes the example; tachimochi is the bearer.
 [c1-l033 >] *gem, ou criado que leua eſta Catana. ¶* No-
 [c1-l033 note] The bearer is described as a page or servant.
@@ -109,7 +109,7 @@ status: context_reviewed
 [c1-l045 note] Yaku ni tatsu means to be useful.
 [c1-l046 >] *¶* Goyôni tatçu. *Morrer, ou por a vida*
 [c1-l046 note] Goyō ni tatsu is explained in terms of service.
-[c1-l047 >] *pollo ſenhor.* X*. No Cami he fazer ſeruiço*
+[c1-l047 >] *pollo ſenhor. X. No Cami he fazer ſeruiço*
 [c1-l047 note] The X. label contrasts this sense with usage in Kami.
 [c1-l048 >] *ao ſenhor, ou ſer lhe proueitoſo. ¶* Xôco-
 [c1-l048 note] Helping a lord completes the gloss. Xôco continues across the column as witness.

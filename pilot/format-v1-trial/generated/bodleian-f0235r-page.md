@@ -89,10 +89,10 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l016` | Tachiqi, uru, ita. *Vir aleuantandoſe como* |  |
 | `c2-l017` | &emsp;*ondas, &c.* |  |
 | `c2-l018` | Tachiſari, u, atta. *Irſe, ou apartarſe do lu-* |  |
-| `c2-l019` | &emsp;*gar onde eſtaua. Vt,* Sono zauo tachiſa- |  |
-| `c2-l020` | &emsp;ri tamǒ nari. *Apartouſe deße lugar ondo* |  |
+| `c2-l019` | &emsp;*gar onde estaua. Vt,* Sono zauo tachiſa- |  |
+| `c2-l020` | &emsp;ri tamǒ nari. *Apartouſe deße lugar onde* |  |
 | `c2-l021` | &emsp;*eſtaua.* |  |
-| `c2-l022` | Tachiſugari, u, atta. *Eſtar encoſtado como* |  |
+| `c2-l022` | Tachiſugari, u, atta. *Estar encoſtado como* |  |
 | `c2-l023` | &emsp;*em columna, bordão, &c. ¶* Faxirani |  |
 | `c2-l024` | &emsp;tachiſugaru. *Eſtar arrimado à Faxira.* |  |
 | `c2-l025` | &emsp;*¶* Ichiga tachiſugaru. *Acabarſe a feira.* |  |
@@ -101,21 +101,21 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l028` | Tachitçuranari, ru, atta. *Eſtarem algũas* |  |
 | `c2-l029` | &emsp;*couſas aleuantadas por ordem. Vt,* Funeno |  |
 | `c2-l030` | &emsp;mauarini tachi tçuranatta iroirono fata. |  |
-| `c2-l031` | &emsp;*Muitas bãdeiras q̃ eſtauão poſtas por ordem ao* |  |
+| `c2-l031` | &emsp;*Muitas bãdeiras q̃ eſtauão postas por ordem ao* |  |
 | `c2-l032` | &emsp;*derredor da Fune.* |  |
 | `c2-l033` | Tachitodomari, ru, atta. *Deterſe em pè.* |  |
 | `c2-l034` | Tachivacare, ruru, eta. *Irſe, & apartarſe.* |  |
 | `c2-l035` | Tachivaqi. l, natamame. *Hũas certas fa-* |  |
 | `c2-l036` | &emsp;*uas, ou feijões grandes.* |  |
 | `c2-l037` | Tachivatari, ru, atta. *Eſtar muita gente em* |  |
-| `c2-l038` | &emsp;*pè por ordem, on em fieira. ¶ Item, Eſta-* |  |
+| `c2-l038` | &emsp;*pè por ordem, on em fieira. ¶ Item, Esta-* |  |
 | `c2-l039` | &emsp;*rem as nuuẽs postas no ar, & eſtendidas.* |  |
-| `c2-l040` | Tachivazzurai, ǒ, ǒta. *Ter difficuldade deſe* |  |
+| `c2-l040` | Tachivazzurai, ǒ, ǒta. T*er difficuldade deſe* |  |
 | `c2-l041` | &emsp;*aleuantar do lugar, &c.* |  |
 | `c2-l042` | Tachivcabi, u, ǒda. *Estar à lerta, ou preſ-* |  |
 | `c2-l043` | &emsp;*tes pera caminhar, ou ſair como ſoldados com* |  |
 | `c2-l044` | &emsp;*as armas, &c. Vt,* Tachivcǒde iru. *Eſ-* |  |
-| `c2-l045` | &emsp;*tar aßi preſtes deſta maneira.* |  |
+| `c2-l045` | &emsp;*tar aßi preſtes desta maneira.* |  |
 | `c2-l046` | Tachivuo. l, tachiiuo. *Hum peixe que ſe chama,* |  |
 | `c2-l047` | &emsp;Tachi. |  |
 | `c2-l048` | Tachivouoi, ô, ôta. *Aleuantandoſe cobrir,* |  |

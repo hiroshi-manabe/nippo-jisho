@@ -51,9 +51,9 @@ status: context_reviewed
 [c1-l016 note] Wine makes the same sound.
 [c1-l017 >] *vaſilha quando he pouco.*
 [c1-l017 note] A small amount remains in the vessel.
-[c1-l018] Taca. *Gauião, ou falcão. ¶* Tacano vô-
+[c1-l018] Taca. *Gauião, ou falcão. ¶ T*acano vô-
 [c1-l018 note] Taka denotes a hawk or falcon.
-[c1-l019 >] uo. l, axicaua. *Piòzes de falcão.*
+[c1-l019 >] uo. *l*, axicaua. *Piòzes de falcão.*
 [c1-l019 note] Ashikawa identifies the falcon’s jesses.
 [c1-l020] Tacaaxida. *Tamancos altos.*
 [c1-l020 note] Takaashida are raised clogs; only one printed line.
@@ -134,7 +134,7 @@ status: context_reviewed
 [c2-l007 note] Muyaku nari disapproves of loud talk on a night walk.
 [c2-l008 >] *denoite não faleis alto.*
 [c2-l008 note] The Portuguese explicitly says not to speak loudly.
-[c2-l009] Tacai. *Couſa alta. ¶ Item, Couſa muito*
+[c2-l009] Tacai. *Couſa alta. ¶* I*tem, Couſa muito*
 [c2-l009 note] Takai shifts from height to cost.
 [c2-l010 >] *cara, ou de preço alto. ¶* Atai tacai mo-
 [c2-l010 note] Atai signals price in the example.
@@ -164,7 +164,7 @@ status: context_reviewed
 [c2-l023 note] Powdered gold is used to paint.
 [c2-l024 >] *a pintura mais ſobreleuada, ou aleuantada.*
 [c2-l024 note] The design stands in relief.
-[c2-l025] Tacami. i, Tacai tocoro. *Lugar alto. O cõ-*
+[c2-l025] Tacami. i, Tacai tocoro. *L*u*gar alto. O cõ-*
 [c2-l025 note] Takami is a high place.
 [c2-l026 >] *trario he* Fiqimi.
 [c2-l026 note] Fiqimi gives the opposite, a low place.
@@ -192,7 +192,7 @@ status: context_reviewed
 [c2-l037 note] Dasu refers to singing out loudly.
 [c2-l038] Tacane. *Cume alto do monte.*
 [c2-l038 note] The second takane is a high summit.
-[c2-l039] Tacanna. i, Taqenoco. *Bambus que de no-*
+[c2-l039] Tacanna. *i*, Taqenoco. *Bambus que de no-*
 [c2-l039 note] Takanna is glossed by takenoko.
 [c2-l040 >] *uo nacem. Vt,* Xetchǔno tacanna. *Bã-*
 [c2-l040 note] Setchū no takanna places the shoots under snow.
@@ -212,7 +212,7 @@ status: context_reviewed
 [c2-l047 note] Takara is property or wealth.
 [c2-l048 >] rauo tçuyaſu. *Eſperdiçar a fazenda.*
 [c2-l048 note] Tsuiyasu means to squander it.
-[c2-l049 >] *¶ Item, Couſa de preço, & eſtima.*
+[c2-l049 >] *¶* I*tem, Couſa de preço, & eſtima.*
 [c2-l049 note] A second sense covers a valuable object.
 
 ## signature [signature] Quire signature

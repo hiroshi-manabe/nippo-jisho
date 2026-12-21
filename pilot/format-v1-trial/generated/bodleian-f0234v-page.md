@@ -28,7 +28,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l013` | &emsp;cate coteni xibaru; l, imaximuru. *Amar-* |  |
 | `c1-l014` | &emsp;*rar pellos braços em cima, & colos das mãos.* |  |
 | `c1-l015` | &emsp;*¶* Vochǔtouo vchitauoxi tacate coteni |  |
-| `c1-l016` | &emsp;imaximete, &c. Taif. *Lib. 28. Der-* |  |
+| `c1-l016` | &emsp;imaximete, &c. Taif. *L*i*b. 28. Der-* |  |
 | `c1-l017` | &emsp;*rubando aos que fugirão amarrarão nos pellos* |  |
 | `c1-l018` | &emsp;*buchos dos braços, & colos das mãos.* |  |
 | `c1-l019` | Tacaxiuo. *Agoas viuas das marès que às ve-* |  |
@@ -39,12 +39,12 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l024` | &emsp;*falcoẽs.* |  |
 | `c1-l025` | Tacazauo. *Vide,* Taqezauo. |  |
 | `c1-l026` | Tachi. *Hum peixe.* |  |
-| `c1-l027` | Tachi. *Hũa maneira de catana que ſe cinge* |  |
+| `c1-l027` | Tachi. *Hũa maneira de Catana que ſe cinge* |  |
 | `c1-l028` | &emsp;*à maneira de eſpada de Europa. ¶* Ta- |  |
 | `c1-l029` | &emsp;chiuo faqu. *Cingir eſta maneira de Catana.* |  |
 | `c1-l030` | &emsp;*¶* Tachiuo furu. *Brandir, ou menear es-* |  |
 | `c1-l031` | &emsp;*ta Catana. ¶* Tachiuo voſamuru. *Meter* |  |
-| `c1-l032` | &emsp;*eſta Catana na bainha. ¶* Tachimochi. *Pa-* |  |
+| `c1-l032` | &emsp;*esta Catana na bainha. ¶* Tachimochi. *Pa-* |  |
 | `c1-l033` | &emsp;*gem, ou criado que leua eſta Catana. ¶* No- |  |
 | `c1-l034` | &emsp;dachi, *he propriamente montante.* |  |
 | `c1-l035` | Tachi. *Paços, ou caſa de peßoa nobre.* |  |
@@ -59,7 +59,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l044` | Tachi, tçu, atta. *Aleuantarſe, mouerſe preſ-* |  |
 | `c1-l045` | &emsp;*tar. ¶* Yacuni tatçu. *Ser proueitoſo.* |  |
 | `c1-l046` | &emsp;*¶* Goyôni tatçu. *Morrer, ou por a vida* |  |
-| `c1-l047` | &emsp;*pollo ſenhor.* X*. No Cami he fazer ſeruiço* |  |
+| `c1-l047` | &emsp;*pollo ſenhor. X. No Cami he fazer ſeruiço* |  |
 | `c1-l048` | &emsp;*ao ſenhor, ou ſer lhe proueitoſo. ¶* Xôco- |  |
 
 ## Column 2 running header

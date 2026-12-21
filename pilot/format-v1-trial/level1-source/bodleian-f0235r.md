@@ -154,13 +154,13 @@ status: context_reviewed
 [c2-l017 note] Waves exemplify this rising motion.
 [c2-l018] Tachiſari, u, atta. *Irſe, ou apartarſe do lu-*
 [c2-l018 note] Tachisaru is going away.
-[c2-l019 >] *gar onde eſtaua. Vt,* Sono zauo tachiſa-
+[c2-l019 >] *gar onde estaua. Vt,* Sono zauo tachiſa-
 [c2-l019 note] Sono za wo introduces the place being left.
-[c2-l020 >] ri tamǒ nari. *Apartouſe deße lugar ondo*
+[c2-l020 >] ri tamǒ nari. *Apartouſe deße lugar onde*
 [c2-l020 note] Tamǒ adds respect to the expression of leaving.
 [c2-l021 >] *eſtaua.*
 [c2-l021 note] Estaua completes the reference to the former position.
-[c2-l022] Tachiſugari, u, atta. *Eſtar encoſtado como*
+[c2-l022] Tachiſugari, u, atta. *Estar encoſtado como*
 [c2-l022 note] Tachisugari has a worn r, restored from tachiſugaru below.
 [c2-l023 >] *em columna, bordão, &c. ¶* Faxirani
 [c2-l023 note] The gloss supplies a pillar or staff; hashira appears in the example.
@@ -178,7 +178,7 @@ status: context_reviewed
 [c2-l029 note] The example starts with fune, a ship.
 [c2-l030 >] mauarini tachi tçuranatta iroirono fata.
 [c2-l030 note] The flags are of various kinds around it.
-[c2-l031 >] *Muitas bãdeiras q̃ eſtauão poſtas por ordem ao*
+[c2-l031 >] *Muitas bãdeiras q̃ eſtauão postas por ordem ao*
 [c2-l031 note] Bãdeiras translates hata and por ordem describes their arrangement.
 [c2-l032 >] *derredor da Fune.*
 [c2-l032 note] Fune repeats the Japanese name within the gloss.
@@ -192,11 +192,11 @@ status: context_reviewed
 [c2-l036 note] These are large beans.
 [c2-l037] Tachivatari, ru, atta. *Eſtar muita gente em*
 [c2-l037 note] Tachiwataru applies to a crowd.
-[c2-l038 >] *pè por ordem, on em fieira. ¶ Item, Eſta-*
+[c2-l038 >] *pè por ordem, on em fieira. ¶ Item, Esta-*
 [c2-l038 note] They stand in an ordered line. The print resembles on, though ou introducing an equivalent phrase is expected.
 [c2-l039 >] *rem as nuuẽs postas no ar, & eſtendidas.*
 [c2-l039 note] The second sense concerns clouds stretching across the sky.
-[c2-l040] Tachivazzurai, ǒ, ǒta. *Ter difficuldade deſe*
+[c2-l040] Tachivazzurai, ǒ, ǒta. T*er difficuldade deſe*
 [c2-l040 note] Tachiwazurau expresses difficulty.
 [c2-l041 >] *aleuantar do lugar, &c.*
 [c2-l041 note] The difficulty is getting up from one's place.
@@ -206,7 +206,7 @@ status: context_reviewed
 [c2-l043 note] The gloss uses the example of people about to set out.
 [c2-l044 >] *as armas, &c. Vt,* Tachivcǒde iru. *Eſ-*
 [c2-l044 note] Tachivcǒde iru is the inflected example.
-[c2-l045 >] *tar aßi preſtes deſta maneira.*
+[c2-l045 >] *tar aßi preſtes desta maneira.*
 [c2-l045 note] Preſtes confirms being ready.
 [c2-l046] Tachivuo. l, tachiiuo. *Hum peixe que ſe chama,*
 [c2-l046 note] Tachiuo is given with two spellings, including tachiiuo.

@@ -30,8 +30,8 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l015` | &emsp;*ar a agoa, ou vaſcolejarſe no vaſo, ou no rio.* |  |
 | `c1-l016` | &emsp;*¶ Item, Soar, ou vaſcolejarſe o vinho na* |  |
 | `c1-l017` | &emsp;*vaſilha quando he pouco.* |  |
-| `c1-l018` | Taca. *Gauião, ou falcão. ¶* Tacano vô- |  |
-| `c1-l019` | &emsp;uo. l, axicaua. *Piòzes de falcão.* |  |
+| `c1-l018` | Taca. *Gauião, ou falcão. ¶ T*acano vô- |  |
+| `c1-l019` | &emsp;uo. *l*, axicaua. *Piòzes de falcão.* |  |
 | `c1-l020` | Tacaaxida. *Tamancos altos.* |  |
 | `c1-l022` | Tacabe. *Hum paßaro dagoa aßi chamado.* |  |
 | `c1-l023` | Tacabei. *Paredes altas pera guarda, & de-* |  |
@@ -79,7 +79,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l006` | &emsp;ru. *Falar com voz alta. ¶* Yacǒno ta- |  |
 | `c2-l007` | &emsp;cagoyeua muyacu nari. *Quando andardes* |  |
 | `c2-l008` | &emsp;*denoite não faleis alto.* |  |
-| `c2-l009` | Tacai. *Couſa alta. ¶ Item, Couſa muito* |  |
+| `c2-l009` | Tacai. *Couſa alta. ¶* I*tem, Couſa muito* |  |
 | `c2-l010` | &emsp;*cara, ou de preço alto. ¶* Atai tacai mo- |  |
 | `c2-l011` | &emsp;no. *Couſa de grande preço.* |  |
 | `c2-l012` | &emsp;Tacaſa. |  |
@@ -94,7 +94,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l022` | Tacamaqiye. *O ſupremo modo de dourar, &* |  |
 | `c2-l023` | &emsp;*pintar com ouro em poo de maneira que fique* |  |
 | `c2-l024` | &emsp;*a pintura mais ſobreleuada, ou aleuantada.* |  |
-| `c2-l025` | Tacami. i, Tacai tocoro. *Lugar alto. O cõ-* |  |
+| `c2-l025` | Tacami. i, Tacai tocoro. *L*u*gar alto. O cõ-* |  |
 | `c2-l026` | &emsp;*trario he* Fiqimi. |  |
 | `c2-l027` | Tacamuxi. Vôqina inago. *Certos gafanho-* |  |
 | `c2-l028` | &emsp;*tos grandes.* |  |
@@ -108,7 +108,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l036` | &emsp;*ou de frauta, &c. ¶* Tacaneuo daſu. |  |
 | `c2-l037` | &emsp;*Cantarem os paſſaros alto.* |  |
 | `c2-l038` | Tacane. *Cume alto do monte.* |  |
-| `c2-l039` | Tacanna. i, Taqenoco. *Bambus que de no-* |  |
+| `c2-l039` | Tacanna. *i*, Taqenoco. *Bambus que de no-* |  |
 | `c2-l040` | &emsp;*uo nacem. Vt,* Xetchǔno tacanna. *Bã-* |  |
 | `c2-l041` | &emsp;*bus tenros que ſe tirão dantre a neue.* |  |
 | `c2-l042` | Tacano. i, Tacagari. *Caça de falcão.* |  |
@@ -118,7 +118,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l046` | &emsp;*cões tomão.* |  |
 | `c2-l047` | Tacara. *Riqueza, ou fazenda. ¶* Taca- |  |
 | `c2-l048` | &emsp;rauo tçuyaſu. *Eſperdiçar a fazenda.* |  |
-| `c2-l049` | &emsp;*¶ Item, Couſa de preço, & eſtima.* |  |
+| `c2-l049` | &emsp;*¶* I*tem, Couſa de preço, & eſtima.* |  |
 
 ## Quire signature
 
