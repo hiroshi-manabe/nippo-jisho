@@ -29,11 +29,11 @@ status: context_reviewed
 [c1-l006 note] Tachiyaburi introduces abruptly getting up from one’s place.
 [c1-l007 >] *gũa ira, & alteração do lugar desfazendo a*
 [c1-l007 note] Anger or agitation leads to breaking up the company.
-[c1-l008 >] *companhia como quando eſtão comendo, ou ou-*
+[c1-l008 >] *companhia como quando estão comendo, ou ou-*
 [c1-l008 note] The gathering might be eating. The second ou begins the verb ouuindo.
 [c1-l009 >] *uindo a prègação, &c. Vt,* Zauo tachiya-
 [c1-l009 note] Listening to a sermon supplies the other setting. The example begins Zauo tachiya-.
-[c1-l010 >] buru. *Aleuantarſe com deſordem deſta ma-*
+[c1-l010 >] buru. *Aleuantarſe com deſordem desta ma-*
 [c1-l010 note] Buru completes tachiyaburu. The gloss stresses rising in disorder.
 [c1-l011 >] *neira do Zaxiqui.*
 [c1-l011 note] Neira completes maneira. Zaxiqui is the place left.
@@ -45,11 +45,11 @@ status: context_reviewed
 [c1-l014 note] The two carons in Tachiyaſurai’s inflections are distinct. Em pee specifies waiting on foot.
 [c1-l015 >] *deterſe eſperando.*
 [c1-l015 note] Deterſe supplies the alternative of pausing to wait.
-[c1-l016] Tachiye. *Ramo de aruore. Vt,* Suguino
+[c1-l016] Tachiye. *Ramo de aruore. Vt,* Su*g*uino
 [c1-l016 note] Tachiye is a branch. Ramo is clearer in the example below.
 [c1-l017 >] tachiye. *Ramo de Sugui, hũa aruore*
 [c1-l017 note] The Suguino tachiye example concerns a branch of the Sugui tree.
-[c1-l018 >] *como acipreſte.*
+[c1-l018 >] *como acipreste.*
 [c1-l018 note] Acipreſte provides a comparison for that tree.
 [c1-l019] Tachiyori, ru, otta. *Chegarſe perto.*
 [c1-l019 note] Tachiyori means drawing near, with ru and otta after the stem.
@@ -61,7 +61,7 @@ status: context_reviewed
 [c1-l022 note] The gloss describes dying while remaining rigidly upright.
 [c1-l023 >] *¶ Item, per met. Se chamão em algũas par*
 [c1-l023 note] Per met. signals an extended regional application of the name.
-[c1-l024 >] *tes de Iapão, como no reino de Ixe, os Fotoques*
+[c1-l024 >] *tes de* I*apão, como no reino de Ixe, os Fotoques*
 [c1-l024 note] Tes completes partes. Ixe is the example of a region where this name is used for Fotoques.
 [c1-l025 >] Tachizucumi, *porſe não bulirem, nem mo-*
 [c1-l025 note] Tachizucumi is repeated as a name prompted by immobility.
@@ -79,7 +79,7 @@ status: context_reviewed
 [c1-l034 note] The alternative explanation is becoming habituated to a vice.
 [c1-l035] Tacocu. Betno cuni. *Outro reino.*
 [c1-l035 note] Betno cuni paraphrases Tacocu as another realm.
-[c1-l036] Tacogi. i, Teco. *Lauanca. ¶* Tacogi
+[c1-l036] Tacogi. i, Teco. L*auanca. ¶* Tacogi
 [c1-l036 note] Teco gives another term for the lever. Tacogi is repeated before the object marker.
 [c1-l037 >] uo tçucǒ. *Vſar de lauanca. ¶* Taco-
 [c1-l037 note] Tçucǒ carries a caron in the example about using a lever.
@@ -95,13 +95,13 @@ status: context_reviewed
 [c1-l042 note] Migaqi and migaqu supply the verb of polishing. The i after M is weak.
 [c1-l043 >] *feiçoar: commummente ſe vſa;* Xetſa tacuma.
 [c1-l043 note] Feiçoar completes perfeiçoar. Xetſa tacuma is given as the customary combination.
-[c1-l044] Tacumaxij. *Couſa grande, forte, & robuſta.*
+[c1-l044] Tacumaxij. *Couſa grande, forte, & robusta.*
 [c1-l044 note] Tacumaxij describes something big and robust. The descending j is distinct.
 [c1-l045 >] *Vt,* Tacumaxij fito, l, vma. *Homem,*
 [c1-l045 note] Fito and vma are alternatives illustrating the adjective.
 [c1-l046 >] *ou caualo forte, & robuſto.*
 [c1-l046 note] The Portuguese second alternative, caualo, confirms the reading vma.
-[c1-l047 >] Tacumaxiſa,
+[c1-l047 >] Tacumaxiſa.
 [c1-l047 note] Tacumaxiſa is indented as the corresponding abstract noun.
 [c1-l048 >] Tacumaxǔ. *Adu.*
 [c1-l048 note] The adverbial form has a distinct caron above the u.
@@ -146,7 +146,7 @@ status: context_reviewed
 [c2-l013 note] Lando completes enrolando. The second sense is taking something from a hand.
 [c2-l015 >] *por força.*
 [c2-l015 note] Por força qualifies the second taking as forcible.
-[c2-l016] Tacure, uru, eta. *Eſfolarſe, ou tirarſe*
+[c2-l016] Tacure, uru, eta. *Esfolarſe, ou tirarſe*
 [c2-l016 note] Tacure begins with Eſfolarſe. The long s and following f are separate.
 [c2-l017 >] *a pelle do corpo, ou encolherſe, & en-*
 [c2-l017 note] The gloss moves from skin coming off to contracting.
@@ -162,7 +162,7 @@ status: context_reviewed
 [c2-l022 note] Tripas identifies the object. Taif. is followed by the book number 10.
 [c2-l023] Tacuſai. *Limite, ou termo. Vt,* Tacuſai-
 [c2-l023 note] Tacuſai is a limit or boundary. The first example repeats it before the break.
-[c2-l024 >] mo nǒ vazzurǒ. *Eſtar muito doente ſem*
+[c2-l024 >] mo nǒ vazzurǒ. *Estar muito doente ſem*
 [c2-l024 note] Mo completes Tacuſaimo. Two carons occur in the phrase describing severe illness.
 [c2-l025 >] *ſaber parte de ſi. ¶* Tacuſaimo nai. i,
 [c2-l025 note] The clause describes loss of awareness. A pilcrow introduces the second use with nai.
@@ -174,7 +174,7 @@ status: context_reviewed
 [c2-l028 note] Tacuſanna has a double n. Its explanation concerns abundance.
 [c2-l030 >] *te, ou copioſa.*
 [c2-l030 note] Te completes abundante, with copioſa as a synonym.
-[c2-l031 >] Tacuſanni. *Adu.*
+[c2-l031 >] Tacuſ*a*nni. *Adu.*
 [c2-l031 note] The indented Tacuſanni is the adverbial form.
 [c2-l033 >] Tacuſanſa.
 [c2-l033 note] Tacuſanſa is the corresponding abstract noun with a second long s.
@@ -188,7 +188,7 @@ status: context_reviewed
 [c2-l037 note] The compilers extend the usage to Christ.
 [c2-l038 >] *Vt,* Ieſu Chriſto Sancta Mariano gotai-
 [c2-l038 note] The example embeds the name of Mary before the Japanese particle no and the divided gotai-.
-[c2-l039 >] naini gotacutai naſareta. *Chriſto encar-*
+[c2-l039 >] naini gotacutai naſareta. *Christo encar-*
 [c2-l039 note] Naini completes the location. The honorific verbal expression precedes the Portuguese translation.
 [c2-l040 >] *nou no ventre da virgem Maria.*
 [c2-l040 note] Nou completes encarnou, locating the incarnation in the womb of the Virgin Mary.
