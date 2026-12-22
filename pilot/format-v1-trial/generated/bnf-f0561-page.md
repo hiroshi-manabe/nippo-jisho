@@ -90,7 +90,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l017` | &emsp;*ſua çapadoura.* |  |
 | `c2-l018` | Vouoicacari, ru, atta. *Vir como nuuem, &c.* |  |
 | `c2-l019` | &emsp;*fazendo ſombra, & caindo ſobre algũa couſa.* |  |
-| `c2-l020` | Vouomi. *P.* i, Vouoi. *Muito ẽ quãtidade.* |  |
+| `c2-l020` | Vouomi. *P. i*, Vouoi. *Muito ẽ quãtidade.* |  |
 | `c2-l021` | Vouori, ru, otta. *Nacer, ou brotar como er-* |  |
 | `c2-l022` | &emsp;*uas, ou raminhos, ou cornos de animaes, &c.* |  |
 | `c2-l023` | Voxana. *l, potius Anaje. Vẽto Sueſte.* |  |
