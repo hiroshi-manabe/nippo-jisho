@@ -40,12 +40,12 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l025` | &emsp;uo voxifiramuru. *Eſpalmar com a mão os* |  |
 | `c1-l026` | &emsp;*Mochis, ou bolinhos de arroz.* |  |
 | `c1-l027` | Voxifiraqi, qu, aita. *Abrir por força.* |  |
-| `c1-l028` | Voxifirogue, uru, eta. *Eſtender, ou abrir* |  |
+| `c1-l028` | Voxifirogue, uru, eta. *Estender, ou abrir* |  |
 | `c1-l029` | &emsp;*como liuros, &c.* |  |
 | `c1-l030` | Voxigai. *O cõprar algũa couſa por força, &* |  |
 | `c1-l031` | &emsp;*contra vontade do que vẽde. ¶* Voxigai, |  |
 | `c1-l032` | &emsp;l, voxivriuo ſuru. *Fazer compra, ou venda* |  |
-| `c1-l033` | &emsp;*dalgũa couſa por força, & conſtrangendo.* |  |
+| `c1-l033` | &emsp;*dalgũa couſa por força, & constrangendo.* |  |
 | `c1-l034` | Voxij. *Couſa de que ſe tem dò. ¶* Voxij |  |
 | `c1-l035` | &emsp;coto. *Couſa perdida, ou mal empregada.* |  |
 | `c1-l036` | &emsp;*¶ Item, Quãdo morre algũa peßoa proueito-* |  |
@@ -57,10 +57,10 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l042` | Voxiidaxi, ſu, aita. *Vide,* Voxidaxi, ſu. |  |
 | `c1-l043` | Voxiire. *Vão que fica dentro das paredes da ca-* |  |
 | `c1-l044` | &emsp;*ſa mais ſaido pera fora. ¶* Voxiiredana. |  |
-| `c1-l045` | &emsp;*Cãtareira, ou parteleiro feito deſta maneira.* |  |
+| `c1-l045` | &emsp;*Cãtareira, ou parteleiro feito desta maneira.* |  |
 | `c1-l046` | Voxiire, ruru, eta. *Meter por força, ou cõ* |  |
 | `c1-l047` | &emsp;*as mãos apertando, &c.* |  |
-| `c1-l048` | Voxiiri, iru, itta. *Entrar por força.* |  |
+| `c1-l048` | Voxiiri, *i*ru, itta. *Entrar por força.* |  |
 
 ## Column 2 running header
 
@@ -75,13 +75,13 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l002` | Voxiita. *Taboa do degrao, ou baileo da cabe-* |  |
 | `c2-l003` | &emsp;*ceira do Zaxiqui.* |  |
 | `c2-l004` | Voximaqi, u, aita. *Enrolar, ou emburulhar,* |  |
-| `c2-l005` | &emsp;*comoeſteira, &c.* |  |
+| `c2-l005` | &emsp;*comoesteira, &c.* |  |
 | `c2-l006` | Voximi, u, ǔda. *Ter peſar, ou dò de gaſtar,* |  |
 | `c2-l007` | &emsp;*ou perder algũa couſa. ¶* Coyeuo voxi- |  |
 | `c2-l008` | &emsp;mazu naqi ſaqebu. *Bradar largando toda* |  |
-| `c2-l009` | &emsp;*a voz. ¶* Tacarauo voximu. *Ter do de* |  |
-| `c2-l010` | &emsp;*gaſtar a fazenda. ¶* Inochi, l, nauo vo- |  |
-| `c2-l011` | &emsp;ximu. *Ter do da vida, & do nome, ou fa-* |  |
+| `c2-l009` | &emsp;*a voz. ¶* Tacarauo voximu. *Ter dò de* |  |
+| `c2-l010` | &emsp;*gastar a fazenda. ¶* Inochi, l, nauo vo- |  |
+| `c2-l011` | &emsp;ximu. *Ter dò da vida, & do nome, ou fa-* |  |
 | `c2-l012` | &emsp;*ma procurando de a conſeruar. ¶* Nagori- |  |
 | `c2-l013` | &emsp;uo voximu. *Ter grandes ſaudades dalguem* |  |
 | `c2-l014` | &emsp;*que ſe aparta.* |  |

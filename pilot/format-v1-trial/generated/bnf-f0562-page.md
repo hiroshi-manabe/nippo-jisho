@@ -30,11 +30,11 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l014` | Vôxenadamerare, ruru, eta. *Aplacar com* |  |
 | `c1-l015` | &emsp;*palauras.* |  |
 | `c1-l016` | Vôxenaſare, ruru, eta. *Dizer poßoa hõrada.* |  |
-| `c1-l017` | Vôxenoberare, ruru; eta. *Dizer difuſamẽ-* |  |
+| `c1-l017` | Vôxenoberare, ruru, eta. *Dizer difuſamẽ-* |  |
 | `c1-l018` | &emsp;*te. Item, Dilatar algũa couſa como diuida,* |  |
 | `c1-l019` | &emsp;*&c. pello que diz algũa peßoa honrada. Vt,* |  |
 | `c1-l020` | &emsp;Xacuxenuo vôxenoberareta. *Fez eſperar* |  |
-| `c1-l021` | &emsp;*cõſua interceſſão cõ a diuida, ou paga de di-* |  |
+| `c1-l021` | &emsp;*cõ ſua interceſſão cõ a diuida, ou paga de di-* |  |
 | `c1-l022` | &emsp;*nheiro.* |  |
 | `c1-l023` | Vôxerare, ruru, eta. *Falar peßoa honrada.* |  |
 | `c1-l024` | Vôxetçucauaxi, ſu, aita. *Mandar dizer* |  |
@@ -47,7 +47,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l031` | &emsp;*lauras.* |  |
 | `c1-l032` | Voxi. l, vomoxi. *Peſo. ¶* Voxiuo ca- |  |
 | `c1-l033` | &emsp;quru. *Por peſo ſobre algũa couſa.* |  |
-| `c1-l034` | Voxi. *Hũa aue como adem de varias cores.* |  |
+| `c1-l034` | Voxi. H*ũa aue como adem de varias cores.* |  |
 | `c1-l035` | Voxi. *Mudo.* |  |
 | `c1-l036` | Vǒxi. Yoconi xinuru. *Morrer por algum* |  |
 | `c1-l037` | &emsp;*deſaſtre, ou caſo fortuito. Vt,* Vǒxinivǒ. |  |
@@ -97,10 +97,10 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l023` | &emsp;*algũa fortaleza, &c.* |  |
 | `c2-l024` | Voxicayexi, ſu, eita. *Tornar, ou repetir al-* |  |
 | `c2-l025` | &emsp;*gũa couſa. Vt,* Voxicayexi voxicayexi |  |
-| `c2-l026` | &emsp;vonaji vtauo vtǒ. *Tornar a cantar, ou* |  |
+| `c2-l026` | &emsp;von*a*ji vtauo vtǒ. *Tornar a cantar, ou* |  |
 | `c2-l027` | &emsp;*repetir por vezes a meſma cantiga.* |  |
-| `c2-l028` | Voxicome, ru, eta. *Meter dentro por força* |  |
-| `c2-l029` | &emsp;*Vt,* Mexǔtouo voxicomuru. *Meter o pre-* |  |
+| `c2-l028` | Voxicome, ru, eta. *Meter dentro por força.* |  |
+| `c2-l029` | &emsp;*Vt, M*exǔtouo voxicomuru. *Meter o pre-* |  |
 | `c2-l030` | &emsp;*ſo, ou catiuo no carcere, ou noutra caſa ſe-* |  |
 | `c2-l031` | &emsp;*melhante.* |  |
 | `c2-l032` | Voxicomi, u, ǒda. *Meter dentro calcando* |  |

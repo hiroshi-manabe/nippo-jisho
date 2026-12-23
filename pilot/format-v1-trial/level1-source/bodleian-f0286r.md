@@ -71,7 +71,7 @@ status: context_reviewed
 [c1-l026 note] The Portuguese gloss identifies Mochis as small rice cakes.
 [c1-l027] Voxifiraqi, qu, aita. *Abrir por força.*
 [c1-l027 note] Voxifiraqi denotes opening by force and has the ending aita.
-[c1-l028] Voxifirogue, uru, eta. *Eſtender, ou abrir*
+[c1-l028] Voxifirogue, uru, eta. *Estender, ou abrir*
 [c1-l028 note] Voxifirogue denotes opening out or extending something.
 [c1-l029 >] *como liuros, &c.*
 [c1-l029 note] Books supply the example, followed by the abbreviation &c.
@@ -81,7 +81,7 @@ status: context_reviewed
 [c1-l031 note] The seller is unwilling. After the pilcrow the repeated noun introduces an example.
 [c1-l032 >] l, voxivriuo ſuru. *Fazer compra, ou venda*
 [c1-l032 note] Voxivriuo contrasts selling with buying. The Portuguese likewise pairs compra and venda.
-[c1-l033 >] *dalgũa couſa por força, & conſtrangendo.*
+[c1-l033 >] *dalgũa couſa por força, & constrangendo.*
 [c1-l033 note] The qualification is compulsion, with a long s before t in conſtrangendo.
 [c1-l034] Voxij. *Couſa de que ſe tem dò. ¶* Voxij
 [c1-l034 note] Voxij expresses regret. The gloss has a small stroke over the o of dò.
@@ -105,13 +105,13 @@ status: context_reviewed
 [c1-l043 note] Voxiire denotes a space within house walls. A nasal sign survives in Vão.
 [c1-l044 >] *ſa mais ſaido pera fora. ¶* Voxiiredana.
 [c1-l044 note] Sa completes caſa. The example Voxiiredana shares the headword’s two i sorts.
-[c1-l045 >] *Cãtareira, ou parteleiro feito deſta maneira.*
+[c1-l045 >] *Cãtareira, ou parteleiro feito desta maneira.*
 [c1-l045 note] The shelf gloss explains the arrangement. The middle of Cãtareira is lightly printed.
 [c1-l046] Voxiire, ruru, eta. *Meter por força, ou cõ*
 [c1-l046 note] This Voxiire is a verb followed by ruru and eta. It describes pressing something in.
 [c1-l047 >] *as mãos apertando, &c.*
 [c1-l047 note] The hands supply the pressure in the closing clause.
-[c1-l048] Voxiiri, iru, itta. *Entrar por força.*
+[c1-l048] Voxiiri, *i*ru, itta. *Entrar por força.*
 [c1-l048 note] Two i sorts follow x in Voxiiri. The gloss concerns entering by force.
 
 ## header-column-2 [running_header] Column 2 running header
@@ -126,7 +126,7 @@ status: context_reviewed
 [c2-l003 note] Ceira completes cabeceira and locates the board in the Zaxiqui.
 [c2-l004] Voximaqi, u, aita. *Enrolar, ou emburulhar,*
 [c2-l004 note] Voximaqi refers to rolling up or wrapping.
-[c2-l005 >] *comoeſteira, &c.*
+[c2-l005 >] *comoesteira, &c.*
 [c2-l005 note] The close-set words como and eſteira give a mat as an example of something rolled up.
 [c2-l006] Voximi, u, ǔda. *Ter peſar, ou dò de gaſtar,*
 [c2-l006 note] Voximi is regretting an expense. The past ending begins with caron-marked u.
@@ -134,11 +134,11 @@ status: context_reviewed
 [c2-l007 note] Losing something is included. The first example has the voice as object.
 [c2-l008 >] mazu naqi ſaqebu. *Bradar largando toda*
 [c2-l008 note] Mazu completes the negative form. The phrase describes crying out without restraint.
-[c2-l009 >] *a voz. ¶* Tacarauo voximu. *Ter do de*
+[c2-l009 >] *a voz. ¶* Tacarauo voximu. *Ter dò de*
 [c2-l009 note] The voice is used to its full extent. Tacarauo moves to an example about possessions.
-[c2-l010 >] *gaſtar a fazenda. ¶* Inochi, l, nauo vo-
+[c2-l010 >] *gastar a fazenda. ¶* Inochi, l, nauo vo-
 [c2-l010 note] Reluctance to spend is followed by alternatives involving life or name.
-[c2-l011 >] ximu. *Ter do da vida, & do nome, ou fa-*
+[c2-l011 >] ximu. *Ter dò da vida, & do nome, ou fa-*
 [c2-l011 note] Ximu completes the verb, with nome and the divided fama clarifying na.
 [c2-l012 >] *ma procurando de a conſeruar. ¶* Nagori-
 [c2-l012 note] Ma completes fama. The concern is preserving it. Next comes Nagori-.
