@@ -73,7 +73,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l038` | Zabuzabu. *Adu. Modo de ſoar agoa quando* |  |
 | `c1-l039` | &emsp;*paßão por ella, ou quando ſe laua algũa couſa.* |  |
 | `c1-l040` | &emsp;*Vt,* Mizzuga zabuzabuto naru. *A agoa* |  |
-| `c1-l041` | &emsp;*ſoa deſta ſorte.* |  |
+| `c1-l041` | &emsp;*ſoa desta ſorte.* |  |
 
 ## Column 2 running header
 
@@ -88,34 +88,34 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l001` | Zaccuto. *Adu. Que declara o modo de ve-* |  |
 | `c2-l002` | &emsp;*ſtir as armas accommodãdoas a ſeus lugares.* |  |
 | `c2-l003` | Zachǔ. Zano vchi. *Dentro na ſala. ¶ Itẽ,* |  |
-| `c2-l004` | &emsp;*No meyo dos que eſtão no Zaxiqui. ¶* Zachǔ- |  |
+| `c2-l004` | &emsp;*No meyo dos que estão no Zaxiqui. ¶* Zachǔ- |  |
 | `c2-l005` | &emsp;no monodomo. *Os q̃ eſtão jũtos no Zaxiqui.* |  |
 | `c2-l006` | Zaco. *Muitos peixinhos miudos que ſe ven-* |  |
 | `c2-l007` | &emsp;*dem juntos.* |  |
 | `c2-l008` | Zacocu. *Todos os legumes tirando o arroz, &* |  |
 | `c2-l009` | &emsp;*tambem entra ceuada, milho, &c.* |  |
-| `c2-l010` | Zacco. l, zacqio. Majiuari iru. *O eſtarẽ* |  |
+| `c2-l010` | Zacco. l, zacqio. Majiuari iru. *O estarẽ* |  |
 | `c2-l011` | &emsp;*juntos muitos.* |  |
 | `c2-l012` | Zacuro. *Romãa, ou romeira.* |  |
 | `c2-l013` | Zafai. i, Zano xidai. *Ordem no aſſentarſe* |  |
 | `c2-l014` | &emsp;*cada hum em ſeu lugar competente. ¶* Za- |  |
-| `c2-l015` | &emsp;faiga chigǒta. *Eſtar algum fora de ſeu lu-* |  |
+| `c2-l015` | &emsp;faiga chigǒta. *Estar algum fora de ſeu lu-* |  |
 | `c2-l016` | &emsp;*gar, ou eſtar a ordem dos lugares diſcrepante.* |  |
 | `c2-l017` | Zafit. *Hum liuro aßi chamado.* |  |
-| `c2-l018` | Zagaxira. *O que eſtà no primeiro lugar.* |  |
+| `c2-l018` | Zagaxira. *O que està no primeiro lugar.* |  |
 | `c2-l019` | Zagu. *Hũa peça que leuão os Bonzos Ienxùs* |  |
 | `c2-l020` | &emsp;*na mão quando ſaem ao altar, & antes de ado-* |  |
-| `c2-l021` | &emsp;*rar a imagem a eſtendem diante de ſi.* |  |
+| `c2-l021` | &emsp;*rar a imagem a estendem diante de ſi.* |  |
 | `c2-l022` | Zagua. *O eſtar aßentado, & deitado. Vt,* |  |
 | `c2-l023` | &emsp;Guiǒgiǔ zagua tenvõuo vaſurezare. *An-* |  |
-| `c2-l024` | &emsp;*dando, & eſtando quieto, aßentado, & dei-* |  |
+| `c2-l024` | &emsp;*dando, & estando quieto, aßentado, & dei-* |  |
 | `c2-l025` | &emsp;*tado não te eſqueças dos beneficios celeſtiaes.* |  |
 | `c2-l026` | Zaibiǒ. i, Tçumino yamai. *Doẽça do peccado.* |  |
 | `c2-l027` | Zaibon. Tçumiuo vocaſu. *O cometer peccado.* |  |
 | `c2-l028` | Zaichǒnin. *Senhor, ou fidalgo, ou que eſtà* |  |
 | `c2-l029` | &emsp;*no lugar de ſua renda deſcanſado, ou apouſen-* |  |
 | `c2-l030` | &emsp;*tado ſem ſeruir.* |  |
-| `c2-l031` | Zaicocu. Cunini aru. *Eſtar no reino.* |  |
+| `c2-l031` | Zaicocu. Cunini aru. *Estar no reino.* |  |
 | `c2-l032` | Zaiy. Tacara curai. *Riquezas, & digni-* |  |
 | `c2-l033` | &emsp;*dades. ¶* Zaiyuo muſaboru. *Apete-* |  |
 | `c2-l034` | &emsp;*cer riquezas, & dignidades. ¶ Itẽ, Rei-* |  |

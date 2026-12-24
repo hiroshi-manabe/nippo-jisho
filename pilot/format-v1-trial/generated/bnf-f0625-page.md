@@ -57,7 +57,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l041` | &emsp;*ſamento.* |  |
 | `c1-l042` | Yensǒ. Matocana catachi. *Figura redonda.* |  |
 | `c1-l043` | Yenſo. *Sal, & Miſo.* |  |
-| `c1-l044` | Yenſon. Touoqi mura. *Pouoação que eſtà* |  |
+| `c1-l044` | Yenſon. Touoqi mura. *Pouoação que està* |  |
 | `c1-l045` | &emsp;*longe. S.* |  |
 | `c1-l046` | Yentei. Fuchino ſoco. *Fundo do pego.* |  |
 | `c1-l047` | &emsp;*¶ Item, Profundo, ou ſecreto dalgua couſa.* |  |
@@ -76,7 +76,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l002` | &emsp;*Penetrar o intimo da Philoſophia. ¶ Item,* |  |
 | `c2-l003` | &emsp;Yentei. *Aduerb. De raiz, ou deſde prin-* |  |
 | `c2-l004` | &emsp;*cipio.* Coreua yentei gozonjino gotoqu, |  |
-| `c2-l005` | &emsp;&c. *Iſto como vos ſabeis deſdo principio.* |  |
+| `c2-l005` | &emsp;&c. *Isto como vos ſabeis deſdo principio.* |  |
 | `c2-l006` | Yenten. Atçuqi ſora. *Tempo quente, & cal-* |  |
 | `c2-l007` | &emsp;*moſo. ¶* Yentenuo xinogu. *Paßar grã-* |  |
 | `c2-l008` | &emsp;*des calmas.* |  |
@@ -103,12 +103,12 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l029` | Yeqi. *Hum liuro, ou arte que enſina a nature-* |  |
 | `c2-l030` | &emsp;*za, & qualidades, & acontecimentos de hum* |  |
 | `c2-l031` | &emsp;*homem conforme ao nacimento. ¶* Yeqiuo |  |
-| `c2-l032` | &emsp;toru. *O conjeiturar, ou adeuinhar por eſte* |  |
+| `c2-l032` | &emsp;toru. *O conjeiturar, ou adeuinhar por este* |  |
 | `c2-l033` | &emsp;*liuro o que ha de acontecer alguem, &c.* |  |
 | `c2-l034` | Yeqi. Tocu. *Proueito. ¶* Yeqimo nai co- |  |
 | `c2-l035` | &emsp;to. *Couſa ſem proueito.* |  |
 | `c2-l036` | Yeqiba. Vmayagini aru vma. *Caualos de* |  |
-| `c2-l037` | &emsp;*poſta que eſtão poſtos, & aparelhados na eſtre-* |  |
+| `c2-l037` | &emsp;*posta que eſtão postos, & aparelhados na eſtre-* |  |
 | `c2-l038` | &emsp;*baria em cada jornada.* |  |
 | `c2-l039` | Yeqifacuji. *Feiticeiro, ou adeuinho, ou aſtro-* |  |
 | `c2-l040` | &emsp;*logo que conhece das conjunções das eſtrelas em* |  |

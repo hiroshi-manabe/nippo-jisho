@@ -49,19 +49,19 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l022` | Ye. *Comer de paſſaros, & bichos, & peixes.* |  |
 | `c1-l023` | &emsp;*Vt,* Yeuo cǒ. *Dar de comer aos paßaros, ou* |  |
 | `c1-l024` | &emsp;*aos peixes que eſtão em viueiro. ¶ Per met.* |  |
-| `c1-l025` | &emsp;Yeuo toraruru. *Ficar fruſtrado o que deo* |  |
+| `c1-l025` | &emsp;Yeuo toraruru. *Ficar frustrado o que deo* |  |
 | `c1-l026` | &emsp;*algum preſente, ou peita não lhe reſpondendo a* |  |
 | `c1-l027` | &emsp;*ſeus intentos o que a tomou, como peixe que trin* |  |
 | `c1-l028` | &emsp;*ca a ſedela, & leua a iſca.* |  |
 | `c1-l029` | Ye. *Aſtea do ſombreiro de ſol, lança, &c.* |  |
 | `c1-l030` | &emsp;*ou cabo de enxada, &c.* |  |
 | `c1-l031` | Ye. *Fruita de hũa erua de que ſe faz azeite.* |  |
-| `c1-l032` | &emsp;*¶* Yeno abura. *Azeite deſta erua. No* |  |
+| `c1-l032` | &emsp;*¶* Yeno abura. *Azeite desta erua. No* |  |
 | `c1-l033` | &emsp;*Ximo ſe diz,* Yeco. *Vt,* Yecono abura. |  |
 | `c1-l034` | Ye. *Pintura. ¶* Yeni cumauo toru. *Fa-* |  |
 | `c1-l035` | &emsp;*zer ſombras na pintura, pera que fique mais* |  |
 | `c1-l036` | &emsp;*realçada.* |  |
-| `c1-l037` | Ye. *Eſteiro, ou braço de mar.* |  |
+| `c1-l037` | Ye. *Esteiro, ou braço de mar.* |  |
 | `c1-l038` | e, yuru, yeta. *Receber, ou alcançar. A* |  |
 | `c1-l039` | &emsp;*raiz deſte verbo junto a outros verbos na voz* |  |
 | `c1-l040` | &emsp;*negatiua faz ſentido de não poder. Vt,* Ye |  |
@@ -81,15 +81,15 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `c2-l001` | Yebi. *Camarão, ou lagoſta.* |  |
-| `c2-l002` | Yebigani. *Lagoſta, ou lagoſtim. X.* |  |
+| `c2-l001` | Yebi. *Camarão, ou lagosta.* |  |
+| `c2-l002` | Yebigani. *Lagosta, ou lagoſtim. X.* |  |
 | `c2-l003` | Yebijǒ. *Cadeado como camarão, ou cadeado* |  |
 | `c2-l004` | &emsp;*com reixas.* |  |
 | `c2-l005` | Yebimuxi. *Huns bichos que voão de feição* |  |
 | `c2-l006` | &emsp;*de camarões.* |  |
 | `c2-l007` | Yebira. *Certa laya de coldre que vſão os Iapões,* |  |
 | `c2-l008` | &emsp;*no qual ſe metem ſomente os ferros das frechas* |  |
-| `c2-l009` | &emsp;*ficando toda a aſtea de fora.* |  |
+| `c2-l009` | &emsp;*ficando toda a astea de fora.* |  |
 | `c2-l010` | Yebiſu. *Gente barbara.* |  |
 | `c2-l011` | Yebiſu. *Pagode dos peſcadores. ¶ Item,* |  |
 | `c2-l012` | &emsp;*Bonifrate. ¶* Yebiſuuo mauaſu. *Fazer* |  |
@@ -102,7 +102,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l019` | Yeboxi. *Certo barretinho que antiguamente ſe* |  |
 | `c2-l020` | &emsp;*trazia, & agora ſe vſa nos autos.* |  |
 | `c2-l021` | Yeboxi camiximo. *i, Barretinho ſobredito, &* |  |
-| `c2-l022` | &emsp;*hum veſtido de mangas largas, & compri-* |  |
+| `c2-l022` | &emsp;*hum vestido de mangas largas, & compri-* |  |
 | `c2-l023` | &emsp;*das que ſe trazia antiguamente, que por outro* |  |
 | `c2-l024` | &emsp;*nome propriamente ſe chama,* Suuǒ*: em cujo* |  |
 | `c2-l025` | &emsp;*lugar vſão agora de Cataguinu, & Facama.* |  |
@@ -113,16 +113,16 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l030` | &emsp;*mininos o nome, & trazerem a primeira vez* |  |
 | `c2-l031` | &emsp;*o* Yeboxi. |  |
 | `c2-l032` | Yeboxina. *Nome que ſe poem aos mininos quã* |  |
-| `c2-l033` | &emsp;*do lhes poẽ eſte barrete, & lhes tirão o primei* |  |
+| `c2-l033` | &emsp;*do lhes poẽ este barrete, & lhes tirão o primei* |  |
 | `c2-l034` | &emsp;*ro nome, & cingem a primeira vez Catana.* |  |
 | `c2-l035` | Yeboxivoya. *O padrinho que dà o nome, &* |  |
 | `c2-l036` | &emsp;*poem o barrete aos ditos mininos, &c.* |  |
-| `c2-l037` | Yebucure ſuru. *Eſtar com a barriga chea, &* |  |
+| `c2-l037` | Yebucure ſuru. *Estar com a barriga chea, &* |  |
 | `c2-l038` | &emsp;*farta: propriamente ſe diz dos paßaros.* |  |
 | `c2-l039` | Yebucuro. *Muela dos paſſaros.* |  |
 | `c2-l040` | Yembudagon. *Ouro muito fino: & diz a fa:* |  |
 | `c2-l041` | &emsp;*bula que no Tengicu ha hũa aruore que ſe cha-* |  |
-| `c2-l042` | &emsp;*ma,* Yembuyu, *aqual eſtilla hum certo liquor* |  |
+| `c2-l042` | &emsp;*ma,* Yembuyu, *aqual estilla hum certo liquor* |  |
 | `c2-l043` | &emsp;*que caindo em terra, fit aurum purißimum, &* |  |
 | `c2-l044` | &emsp;*hoc dicitur* Yembudagon. |  |
 | `c2-l045` | Yecagami. *Eſpelho com pè por onde ſe toma* |  |

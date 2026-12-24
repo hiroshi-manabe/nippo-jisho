@@ -95,7 +95,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c2-l009` | Vtçubuqi, qu, buita. *Estar de bruços.* |  |
 | `c2-l010` | Vtçubuxi. *O eſtar de bruços. Vt,* Vtçubu- |  |
 | `c2-l011` | &emsp;xini tauoruru. l, marobu. *Cair de bru-* |  |
-| `c2-l012` | &emsp;*ços. ¶* Vtçubuxini naru. *Estar incli-* |  |
+| `c2-l012` | &emsp;*ços. ¶* Vtçubuxini naru. *Eſtar incli-* |  |
 | `c2-l013` | &emsp;*nado com a cabeça pera baixo, ou de bruços.* |  |
 | `c2-l014` | Vtçucuxij. *Couſa fermoſa.* |  |
 | `c2-l015` | &emsp;*V*tçucuxiſa. |  |

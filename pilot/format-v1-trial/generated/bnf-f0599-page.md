@@ -73,7 +73,7 @@ Scope: `full_dictionary_text_and_furniture`
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c2-l001` | Xiriǔto. i, Xiru fito. *Amigo conhecido.* |  |
-| `c2-l002` | Xiriye. i, Ato. *De tras, ou coſtas. ¶* Xi- |  |
+| `c2-l002` | Xiriye. i, Ato. *De tras, ou costas. ¶* Xi- |  |
 | `c2-l003` | &emsp;riyeni ſoxiru. *Murmurar por de tras.* |  |
 | `c2-l004` | Xiriyeda. *Quartos traſeiros de algũ animal.* |  |
 | `c2-l005` | Xirizoqe, uru, qeta. *Afaſtar, ou botar de-* |  |

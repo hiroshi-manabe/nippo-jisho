@@ -14,10 +14,10 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `c1-l001` | Zzubôxi. *Pintura que moſtra distintamente as* |  |
+| `c1-l001` | Zzubôxi. *Pintura que moſtra diſtintamente as* |  |
 | `c1-l002` | &emsp;*partes do corpo pera aprender a curar.* |  |
 | `c1-l003` | Zzubuto. i, Futçuto. *Adu. Totalmente.* |  |
-| `c1-l004` | &emsp;*Vt,* Zzubuto vomoiqiru. *Estar reſoluto* |  |
+| `c1-l004` | &emsp;*Vt,* Zzubuto vomoiqiru. *Eſtar reſoluto* |  |
 | `c1-l005` | &emsp;*em algum parecer. X.* |  |
 | `c1-l006` | Zzuchǒ. *Cucuruta da cabeça. ¶ Item, Al-* |  |
 | `c1-l007` | &emsp;*to do monte. Vt,* Yamano zzuchǒ. |  |
@@ -43,7 +43,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l027` | Zzujǒ. Itadaquino uye. *Em cima da cucuruta* |  |
 | `c1-l028` | &emsp;*da cabeça.* |  |
 | `c1-l029` | Zzumen. Caxira, vomote. *Cabeça, &* |  |
-| `c1-l030` | &emsp;*rosto.* |  |
+| `c1-l030` | &emsp;*roſto.* |  |
 
 ## Later ownership stamp
 
@@ -84,7 +84,7 @@ A later red library stamp overlaps the last entry in column 1. The dictionary te
 | `c2-l023` | &emsp;*como enxaqueca.* |  |
 | `c2-l024` | Zzuxi. *Caixinha em que ſe mete o Idolo* |  |
 | `c2-l025` | &emsp;*com ſuas portas que ſe abrem, & fechão.* |  |
-| `c2-l026` | Zzuxi. *Certas traueſſas eſtreitas que vão ſa-* |  |
+| `c2-l026` | Zzuxi. *Certas traueſſas estreitas que vão ſa-* |  |
 | `c2-l027` | &emsp;*ir à rua larga em algũas cidades.* |  |
 | `c2-l028` | Zzuxo. *Certa dignidade, ou officio em caſa* |  |
 | `c2-l029` | &emsp;*do Dairi.* |  |

@@ -14,7 +14,7 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `c1-l001` | &emsp;*daixùs. ¶ Item, Eſtas meditações.* |  |
+| `c1-l001` | &emsp;*daixùs. ¶ Item, Estas meditações.* |  |
 | `c1-l002` | Xiquat. Xixi yomigayeru. *Morrẽdo reſuſcitar.* |  |
 | `c1-l003` | Xira aua. *Eſcuma branca. ¶* Xira auauo |  |
 | `c1-l004` | &emsp;camu. *Eſcumar o caualo pella boca.* |  |
@@ -26,7 +26,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l010` | &emsp;*fiquem de cor branca.* |  |
 | `c1-l011` | xirabe, uru, eta. l, xirame, uru. *Tempe* |  |
 | `c1-l012` | &emsp;*rar inſtrumentos de cordas, ou outro qualquer* |  |
-| `c1-l013` | &emsp;*inſtrumento, como tabaquinho, &c. Vt,* |  |
+| `c1-l013` | &emsp;*instrumento, como tabaquinho, &c. Vt,* |  |
 | `c1-l014` | &emsp;Biua, l, tçuzzumiuo xiraburu. *Tempe-* |  |
 | `c1-l015` | &emsp;*rar a viola, ou tabaquinho.* |  |
 | `c1-l016` | Xirabiǒxi. *Bailadeira que com bailar, & dã-* |  |
@@ -36,15 +36,15 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l020` | Xiracami. *Papel branco.* |  *(da.* |
 | `c1-l021` | Xiracaua. *Pelle de veado cortida ſem ſer afuma-* |  |
 | `c1-l022` | Xiracubo. l, xiracumo. *Tinha que nace na ca-* |  |
-| `c1-l023` | &emsp;*beça, ou buſtellas brancas.* |  |
+| `c1-l023` | &emsp;*beça, ou bustellas brancas.* |  |
 | `c1-l024` | Xiracumo. *Nuuem branca.* |  |
 | `c1-l025` | Xirafa. *Còrte, ou gume da Catana. ¶* Xira- |  |
 | `c1-l026` | &emsp;fade mairi auǒ. *Palaura que ſe vſa na eſ-* |  |
-| `c1-l027` | &emsp;*grima com que hum moſtra querer encontrarſe* |  |
+| `c1-l027` | &emsp;*grima com que hum mostra querer encontrarſe* |  |
 | `c1-l028` | &emsp;*com o competidor com verdadeiras eſpadas* |  |
 | `c1-l029` | &emsp;*nuas.* |  |
 | `c1-l030` | Xirafari. *Vt,* Xirafari xǒzocu. *Hũ veſtido* |  |
-| `c1-l031` | &emsp;*brãco fino, q̃ veſtẽ os q̃ ſeruẽ ao Cami, ou ao Dairi* |  |
+| `c1-l031` | &emsp;*brãco fino, q̃ vestẽ os q̃ ſeruẽ ao Cami, ou ao Dairi* |  |
 | `c1-l032` | &emsp;*ou Cungues.* |  |
 | `c1-l033` | Xirafata. *Bandeiras brancas.* |  |
 | `c1-l034` | Xirafuno taca. *Falcão que tem algũas penas* |  |
@@ -78,7 +78,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l004` | Xirame, uru, meta. l, xiraburu. *Vide ſuprà.* |  |
 | `c2-l005` | Xirame. *Corda com que apertão o tabaquinho.* |  |
 | `c2-l006` | Xirami, mu, ǒda. *Danarſe o fio da Catana.* |  |
-| `c2-l007` | &emsp;*¶* Catanano faga xirǒda. *Eſtar o fio, ou* |  |
+| `c2-l007` | &emsp;*¶* Catanano faga xirǒda. *Estar o fio, ou* |  |
 | `c2-l008` | &emsp;*o corte da Catana boto.* |  |
 | `c2-l009` | Xirami, mu, ǒda. *Fazerſe anoite clara quã-* |  |
 | `c2-l010` | &emsp;*do rompe amenhãa. Vt,* Yoga, l, tenga |  |

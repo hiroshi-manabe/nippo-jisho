@@ -46,7 +46,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l030` | &emsp;*Modo de estar algũa couſa baixa, & de pen-* |  |
 | `c1-l031` | &emsp;*durada como cingidouro de molheres com as pon* |  |
 | `c1-l032` | &emsp;*tas muito em baixo, &c. ¶ Item, Modo de* |  |
-| `c1-l033` | &emsp;*ſoar, ou fazer estrondo com alparcas nos pees,* |  |
+| `c1-l033` | &emsp;*ſoar, ou fazer eſtrondo com alparcas nos pees,* |  |
 | `c1-l034` | &emsp;*ou outro calçado pollas ruas, &c.* |  |
 | `c1-l035` | Xari. *Oßada de corpos mortos: pollamor parte* |  |
 | `c1-l036` | &emsp;*ſetoma por oßo de Xaca que os gentios tẽ por* |  |

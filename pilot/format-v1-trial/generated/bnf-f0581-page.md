@@ -28,7 +28,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l012` | &emsp;*¶* Xeqibune. *Embarcações de piratas.* |  |
 | `c1-l013` | xeqi. *Eſteira. ¶ Item, Se toma por cama-* |  |
 | `c1-l014` | &emsp;*ra, ou ſala. ¶* Xeqiuo tadaxǔ xite iru. |  |
-| `c1-l015` | &emsp;*Eſtar bem concertado no Zaxiqui. i, por or-* |  |
+| `c1-l015` | &emsp;*Estar bem concertado no Zaxiqui. i, por or-* |  |
 | `c1-l016` | &emsp;*dem, ou em lugar conueniente.* |  |
 | `c1-l017` | xeqi, u, eita. *Prohibir, ou impedir. Vt,* |  |
 | `c1-l018` | &emsp;Michiuo xequ. *Tapar os caminhos.* |  |
@@ -36,7 +36,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l020` | &emsp;*vão, & vem. ¶* Touo xequ. *Fechar a* |  |
 | `c1-l021` | &emsp;*porta.* X*. ¶* Fitoni xecaruru. *Eſtar* |  |
 | `c1-l022` | &emsp;*apertado da gente, quando be muita. ¶* Mu- |  |
-| `c1-l023` | &emsp;nega xequ. X*. Eſtar com algũa dor in-* |  |
+| `c1-l023` | &emsp;nega xequ. X*. Estar com algũa dor in-* |  |
 | `c1-l024` | &emsp;*tenſa dos peitos, ou do eſtamago.* |  |
 | `c1-l025` | Xeqiague, ru, eta. *Vt,* Mune xeqiaguru. |  |
 | `c1-l026` | &emsp;*Apertarſe, ou aluoroçarſe o eſtamago, ou* |  |

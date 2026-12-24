@@ -79,7 +79,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c2-l002` | &emsp;*lugar determinado.* |  |
 | `c2-l003` | Xôtô. *Candea aceſa.* |  |
 | `c2-l004` | Xǒtǒ. Maſaxǔ vataru. *Couſa que quadra, &* |  |
-| `c2-l005` | &emsp;*he correſpondẽte como hũa boa repoſta a algũa* |  |
+| `c2-l005` | &emsp;*he correſpondẽte como hũa boa reposta a algũa* |  |
 | `c2-l006` | &emsp;*duuida, ou pregunta. ¶* Xǒtǒ xitaru fen- |  |
 | `c2-l007` | &emsp;ji. *Repoſta que quadra muito, &c.* |  |
 | `c2-l008` | Xôtǒ. Chijſaqi catana. *Catana pequena,* |  |

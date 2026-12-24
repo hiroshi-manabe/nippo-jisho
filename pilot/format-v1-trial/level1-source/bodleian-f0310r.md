@@ -144,7 +144,7 @@ status: context_reviewed
 [c2-l012 note] The wearers include people with a deceased person in their household.
 [c2-l013 >] *que vão a caſa do defunto.*
 [c2-l013 note] Those visiting the house of the deceased are included as well.
-[c2-l014] Xocuyeno fito. *Homem immundo por eſta*
+[c2-l014] Xocuyeno fito. *Homem immundo por esta*
 [c2-l014 note] The noun with no and fito names a person in that state of impurity.
 [c2-l015 >] *cauſa.*
 [c2-l015 note] Cauſa refers to the circumstances of the preceding definition.

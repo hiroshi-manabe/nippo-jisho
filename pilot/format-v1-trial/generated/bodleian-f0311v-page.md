@@ -32,7 +32,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c1-l015` | Xǒjǒ xexe. *Todas as vidas, & naſcimentos,* |  |
 | `c1-l016` | &emsp;*ſegundo a opinião do Buppô da tranſmigração* |  |
 | `c1-l017` | &emsp;*das almas. ¶* Xǒjǒ xexe catajiqenai. |  |
-| `c1-l018` | &emsp;*Agradeço vos iſto não ſomente agora, mas pe-* |  |
+| `c1-l018` | &emsp;*Agradeço vos isto não ſomente agora, mas pe-* |  |
 | `c1-l019` | &emsp;*ra todos naſcimentos, & vidas que tiuer daqui* |  |
 | `c1-l020` | &emsp;*adiante. i, Perpetuamente.* |  |
 | `c1-l021` | Xoju. Vquru tocoro. *Receber algũa couſa* |  |

@@ -30,19 +30,19 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l014` | &emsp;*nò, & outro.* |  |
 | `c1-l015` | Yo. *Noite. Vt,* Yoga fuquru. *Fazerſe* |  |
 | `c1-l016` | &emsp;*alta noite. ¶* Yoni iru. *Anoitecer.* |  |
-| `c1-l017` | &emsp;*¶* Youo acaſu. *Eſtar toda a noite ſem dor-* |  |
+| `c1-l017` | &emsp;*¶* Youo acaſu. *Estar toda a noite ſem dor-* |  |
 | `c1-l018` | &emsp;*mir atè outro dia. ¶* Youo comete mono |  |
 | `c1-l019` | &emsp;uo ſuru. *Fazer algũa couſa começando dan-* |  |
 | `c1-l020` | &emsp;*te menhãa. ¶* Youo fini tçugu. *Ajun-* |  |
 | `c1-l021` | &emsp;*tar as noites aos dias. i, Fazer com preßa al-* |  |
 | `c1-l022` | &emsp;*gũa couſa. ¶* Yoga aquru. *Amanhe-* |  |
-| `c1-l023` | &emsp;*cer. ¶ Item, per met. Eſtar deſembaraça-* |  |
+| `c1-l023` | &emsp;*cer. ¶ Item, per met. Estar deſembaraça-* |  |
 | `c1-l024` | &emsp;*do de algũa perplexidade, & duuida. ¶* Yo- |  |
 | `c1-l025` | &emsp;vchiſuru. *Dar denoite ſobre inimigos, ou* |  |
 | `c1-l026` | &emsp;*caſas pera matar, roubar, &c. ¶* Yo aroqi |  |
 | `c1-l027` | &emsp;ſuru. *Andar denoite paſſeando ora ſeja pera* |  |
-| `c1-l028` | &emsp;*deshoneſtidades, ora não.* |  |
-| `c1-l029` | Yô. *Entraz, ou inchaço que nace nas coſtas.* |  |
+| `c1-l028` | &emsp;*deshonestidades, ora não.* |  |
+| `c1-l029` | Yô. *Entraz, ou inchaço que nace nas costas.* |  |
 | `c1-l030` | &emsp;*Vt,* Yôga deqita. |  |
 | `c1-l031` | Yô. *Neceßidade, ou negocio. ¶ Itẽ,* Fi- |  |
 | `c1-l032` | &emsp;toni yôuo yǔ. *Pedir algũa couſa a alguem.* |  |
@@ -59,7 +59,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l043` | &emsp;*legitima dentro da meſma caſa ſecretamente.* |  |
 | `c1-l044` | Yobai, ǒ, ǒta. *Chamar bradando.* |  |
 | `c1-l045` | Yobaiboxi. *Exalação que ſe acende na região* |  |
-| `c1-l046` | &emsp;*do ar que parece eſtrella ao modo de foguete.* |  |
+| `c1-l046` | &emsp;*do ar que parece estrella ao modo de foguete.* |  |
 | `c1-l047` | Yǒbai tǒri. Yamagui, vme, momo, naxi. |  |
 
 ## Column 2 running header

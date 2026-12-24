@@ -30,7 +30,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c1-l012` | Xunme. Fayaqi vma. *Caualo ligeiro.* S. *Vt,* |  |
 | `c1-l013` | &emsp;Xunmeni muchiuo vtçu. *Darſe ſumma* |  |
 | `c1-l014` | &emsp;*preſſa. ¶ Item, Incitar ainda mais ao que* |  |
-| `c1-l015` | &emsp;*de ſi ja eſtaua mouido, como quem incitaſſe a* |  |
+| `c1-l015` | &emsp;*de ſi ja estaua mouido, como quem incitaſſe a* |  |
 | `c1-l016` | &emsp;*correr mais ao que ja vai correndo.* |  |
 | `c1-l017` | Xunmocu. *Peſtanejar.* |  |
 | `c1-l018` | Xunmu. Faruno yume. *Sonho da prima-* |  |
@@ -38,7 +38,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c1-l020` | Xunǒ. Tori voſamuru. *O recolher a nouida-* |  |
 | `c1-l021` | &emsp;*de do arroz, &c.* |  |
 | `c1-l022` | Xunpǔ. Faruno caje. *Vento da primavera.* S |  |
-| `c1-l023` | Xunqei. Faruno qei. *Viſta da primavera.* S. |  |
+| `c1-l023` | Xunqei. Faruno qei. *Vista da primavera.* S. |  |
 | `c1-l024` | Xunqet. *Homem inſigne.* S. |  |
 | `c1-l025` | Xunqicu. *Boninas, ou crauos da primavera.* S. |  |
 | `c1-l026` | Xunqua. Faruno fana. *Flores, ou roſas da* |  |
@@ -51,7 +51,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c1-l033` | Xunv. Faruſame. *Chuua da primavera.* S. |  |
 | `c1-l034` | Xunvn. Faruno cumo. *Nuuens da prima-* |  |
 | `c1-l035` | &emsp;*vera.* S. |  |
-| `c1-l036` | Xunvǒ. *Poſto que ſe pronuncie,* Xunnǒ. Faru |  |
+| `c1-l036` | Xunvǒ. *Posto que ſe pronuncie,* Xunnǒ. Faru |  |
 | `c1-l037` | &emsp;no vguyſu. *Roxinol da primavera.* S. |  |
 | `c1-l038` | Xunxet. Faruno yuqi. *Neue da primavera.* S. |  |
 | `c1-l039` | Xunxô. i, Faruno yǔbe. *Crepuſculos noctur-* |  |
@@ -109,7 +109,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c2-l033` | Xǔrai. Voſoi qitaru. *Vir como encapellado.* S. |  |
 | `c2-l034` | Xuran. Acai vobaxima. *Balauſtes verme-* |  |
 | `c2-l035` | &emsp;*lhos, ou pintados.* S. |  |
-| `c2-l036` | Xuren. Tamaſudare. *Eſteiras vermelhas, ou* |  |
+| `c2-l036` | Xuren. Tamaſudare. *Esteiras vermelhas, ou* |  |
 | `c2-l037` | &emsp;*pintadas que dependurão pera ver de dentro.* |  |
 | `c2-l038` | Xuri. Tanavra. *Palma da mão.* |  |
 | `c2-l039` | Xuri. *O refazer, ou remendar caſas, edificios* |  |

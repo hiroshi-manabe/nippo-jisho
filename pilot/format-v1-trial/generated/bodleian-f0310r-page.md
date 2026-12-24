@@ -84,7 +84,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l011` | &emsp;*Cami. ¶ Item, Veſtido particular de que* |  |
 | `c2-l012` | &emsp;*vſão os que tem algum defunto em caſa, & os* |  |
 | `c2-l013` | &emsp;*que vão a caſa do defunto.* |  |
-| `c2-l014` | Xocuyeno fito. *Homem immundo por eſta* |  |
+| `c2-l014` | Xocuyeno fito. *Homem immundo por esta* |  |
 | `c2-l015` | &emsp;*cauſa.* |  |
 | `c2-l016` | Xǒdai. i, Fitouo yobite furumǒ coto. *O* |  |
 | `c2-l017` | &emsp;*chamar alguem a ſua caſa pera o cõuidar, &c.* |  |

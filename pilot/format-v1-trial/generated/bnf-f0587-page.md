@@ -105,21 +105,21 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c2-l028` | Xidaiteitô. *Ordem, & concerto como de hum* |  |
 | `c2-l029` | &emsp;*Zaxiqui, ou conuite bem ordenado, & con-* |  |
 | `c2-l030` | &emsp;*certado: ou ordem, & gouerno com que ſe ad-* |  |
-| `c2-l031` | &emsp;*miniſtra algũa caſa, Republica, &c.* |  |
+| `c2-l031` | &emsp;*ministra algũa caſa, Republica, &c.* |  |
 | `c2-l032` | Xidaixidaini. *Pouco & pouco, ou deuagar.* |  |
-| `c2-l033` | Xidan. i, Xixǒto danna. *Meſtre, & fre-* |  |
+| `c2-l033` | Xidan. i, Xixǒto danna. *Mestre, & fre-* |  |
 | `c2-l034` | &emsp;*gueſes.* |  |
 | `c2-l035` | Xidaqe. *Feitores que ſe mandão com o fato,* |  |
 | `c2-l036` | &emsp;*ou fazenda.* |  |
-| `c2-l037` | Xidare, ruru, eta. *Eſtarem dependurados os* |  |
-| `c2-l038` | &emsp;*ramos como eſtão os dos ſalgueiros, &c.* |  |
+| `c2-l037` | Xidare, ruru, eta. *Estarem dependurados os* |  |
+| `c2-l038` | &emsp;*ramos como estão os dos ſalgueiros, &c.* |  |
 | `c2-l039` | Xidariyanagui. *Salgueiro de ramos derruba-* |  |
 | `c2-l040` | &emsp;*dos, & pendurados te baixo.* |  |
 | `c2-l041` | Xidaxi. *O dar de comer a gẽte que lhe encar-* |  |
 | `c2-l042` | &emsp;*regão, ou poẽ em caſa por algũa pena, ou ne-* |  |
 | `c2-l043` | &emsp;*ceßidade. ¶* Xidaxiuo ſuru. *Idem.* |  |
-| `c2-l044` | &emsp;*¶* Xidaxiuo ſaſuru. *Fazer miniſtrar o* |  |
-| `c2-l045` | &emsp;*neceßario a eſta gente.* |  |
+| `c2-l044` | &emsp;*¶* Xidaxiuo ſaſuru. *Fazer ministrar o* |  |
+| `c2-l045` | &emsp;*neceßario a esta gente.* |  |
 | `c2-l046` | Xidaxi, ſu, aita. l, xi idaxi, ſu. *Fazer,* |  |
 | `c2-l047` | &emsp;*ou aleuantar como briga, reuoltas, &c.* |  |
 

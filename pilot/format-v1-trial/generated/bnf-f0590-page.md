@@ -110,7 +110,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l036` | &emsp;Aburauo xiboru. |  |
 | `c2-l037` | Xime. *Frecha que faz grande zunido, ou eſtrõ-* |  |
 | `c2-l038` | &emsp;*do quando ſe atira com ella.* |  |
-| `c2-l039` | Xime. l, ximenaua. *Corda que eſtà diante* |  |
+| `c2-l039` | Xime. l, ximenaua. *Corda que està diante* |  |
 | `c2-l040` | &emsp;*do Idolo em que dependurão alguns papeis, &* |  |
 | `c2-l041` | &emsp;*outras couſas. ¶* Ximeuo faru, l, fiqu. |  |
 | `c2-l042` | &emsp;*Eſtender eſta corda.* |  |

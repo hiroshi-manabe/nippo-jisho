@@ -44,7 +44,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c1-l026` | Yocone. *Certo inchaço que nace nas verilhas,* |  |
 | `c1-l027` | &emsp;*ou mula.* |  |
 | `c1-l028` | Yocone. *O dormir de ilharga.* |  |
-| `c1-l029` | Yocotauari, ru, atta. *Por ſe, ou eſtar atraue-* |  |
+| `c1-l029` | Yocotauari, ru, atta. *Por ſe, ou estar atraue-* |  |
 | `c1-l030` | &emsp;*ſado como aruore no caminho, &c.* |  |
 | `c1-l031` | Yocotaye, uru, eta. *Leuar a couſa atraue-* |  |
 | `c1-l032` | &emsp;*ſada como arco na mão, &c.* |  |
@@ -93,7 +93,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c2-l017` | &emsp;raſu, yodareuo curu, yodareuo taruru, l, |  |
 | `c2-l018` | &emsp;nagaſu. *Babarſe. ¶* Yodarecuri, l, yo- |  |
 | `c2-l019` | &emsp;daretarega. *He hum baboſo. i, Paruo, tollo* |  |
-| `c2-l020` | Yodarui. *O eſtar canſado, & com o corpo que-* |  |
+| `c2-l020` | Yodarui. *O estar canſado, & com o corpo que-* |  |
 | `c2-l021` | &emsp;*brantado.* |  |
 | `c2-l022` | Yodat. *Dar por herança, ou entregar o pay* |  |
 | `c2-l023` | &emsp;*ao filho caſa, & fazenda, &c.* |  |
@@ -106,10 +106,10 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c2-l030` | &emsp;*repreſarſe. Vt,* Nagare yodomitaru na- |  |
 | `c2-l031` | &emsp;mini icadano mayoiuo voxiqirarete, &c. |  |
 | `c2-l032` | &emsp;Taif. *Lib. 14. Cortandoſe as ataduras* |  |
-| `c2-l033` | &emsp;*com que eſtauão as jangadas trauadas hũas com* |  |
+| `c2-l033` | &emsp;*com que estauão as jangadas trauadas hũas com* |  |
 | `c2-l034` | &emsp;*as outras no remanſo da corrente, cõ as ondas.* |  |
 | `c2-l035` | Yodori, ru, otta. *Não deixar dormir aos q̃* |  |
-| `c2-l036` | &emsp;*eſtão de cerco na fortaleza com traquinada, al-* |  |
+| `c2-l036` | &emsp;*estão de cerco na fortaleza com traquinada, al-* |  |
 | `c2-l037` | &emsp;*gazaras, & medos, ou eſpantos que fazem co-* |  |
 | `c2-l038` | &emsp;*mo quem arremete aos inimigos. ¶ Dizſe* |  |
 | `c2-l039` | &emsp;*tambẽ dos que fazem traquinada, & não dei-* |  |

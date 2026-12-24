@@ -27,7 +27,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l011` | &emsp;*no chão como pao, ou lança que fica aleuanta-* |  |
 | `c1-l012` | &emsp;*da mouendoa de modo, que com o ſeu proprio* |  |
 | `c1-l013` | &emsp;*peſo ſe và metendo pera baixo. ¶ Item,* |  |
-| `c1-l014` | &emsp;*Bulindo a agoa fazer que o lodo que eſtaua no* |  |
+| `c1-l014` | &emsp;*Bulindo a agoa fazer que o lodo que estaua no* |  |
 | `c1-l015` | &emsp;*fundo ſe venha pera riba, & ſic de cæteris.* |  |
 | `c1-l016` | Yuritauoſare, ruru, eta. *Abalandoſe cair co-* |  |
 | `c1-l017` | &emsp;*mo com tremor da terra.* |  |

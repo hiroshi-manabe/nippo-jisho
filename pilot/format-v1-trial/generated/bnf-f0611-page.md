@@ -75,7 +75,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `c2-l001` | Xuin. i, Xude voſu fan. *Sello poſto cõ tin-* |  |
+| `c2-l001` | Xuin. i, Xude voſu fan. *Sello posto cõ tin-* |  |
 | `c2-l002` | &emsp;*ta vermelha. ¶ Item, Agora neſte tempo* |  |
 | `c2-l003` | &emsp;*prouiſão, ou patente do ſenhor da Tenca, mas* |  |
 | `c2-l004` | &emsp;*não ſe entendera ſem Go. Vt,* Goxuin. |  |

@@ -77,7 +77,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l003` | xeri. *Rabaças.* |  |
 | `c2-l004` | Xeriyaqi. *Hũa iguaria de rabaças.* |  |
 | `c2-l005` | Xeſſan. Yuqino yama. *Monte com neue.* |  |
-| `c2-l006` | &emsp;*¶ Item, Monte onde eſteue Xaca.* |  |
+| `c2-l006` | &emsp;*¶ Item, Monte onde esteue Xaca.* |  |
 | `c2-l007` | Xeſsǒ. Yuqi, ximo. *Neue, & geada. S.* |  |
 | `c2-l008` | Xeſſô. Tçutanaqi fijiri. E*u religioſo, humilhã* |  |
 | `c2-l009` | &emsp;*doſe. Palaura de que vſão os Bonzos.* |  |
@@ -105,7 +105,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l031` | Xetçuqi, u, uita. *Importunar, ou apertar* |  |
 | `c2-l032` | &emsp;*com alguem, que faça, ou dè algũa couſa.* |  |
 | `c2-l033` | Xetdan. Qiritayaſu. i, Qiritatçu. *Cor-* |  |
-| `c2-l034` | &emsp;*tar, ceſſar, & deſiſtir de todo. Vt,* Toga- |  |
+| `c2-l034` | &emsp;*tar, ceſſar, & deſistir de todo. Vt,* Toga- |  |
 | `c2-l035` | &emsp;uo xetdan ſuru. *Cortar, & desfazer os* |  |
 | `c2-l036` | &emsp;*peccados, & occaſiões delles. ¶* Iſſocu |  |
 | `c2-l037` | &emsp;xetdan. *Hora da morte, quando ſe corta,* |  |

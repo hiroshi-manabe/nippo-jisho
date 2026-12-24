@@ -112,7 +112,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c2-l035` | Yotçubari. *O ourinar por ſi de noite. ¶* Yo- |  |
 | `c2-l036` | &emsp;tçubariuo ſuru. l, taruru. l, cocu. *O meſ-* |  |
 | `c2-l037` | &emsp;*mo: palaura baixa, & pouco limpa.* |  |
-| `c2-l038` | Yotçugauari. *Veſtido de quatro cores quarta-* |  |
+| `c2-l038` | Yotçugauari. *Vestido de quatro cores quarta-* |  |
 | `c2-l039` | &emsp;*do, duas cores, ou pinturas nas partes de dian-* |  |
 | `c2-l040` | &emsp;*te, & duas nas de detras.* |  |
 | `c2-l041` | Yotçujiro. *Caualo que tem todos os pees brãcos* |  |

@@ -31,7 +31,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l015` | Yerabidaxi, ſu, aita. *Eſcolher algũa couſa ẽ-* |  |
 | `c1-l016` | &emsp;*tre outras.* |  |
 | `c1-l017` | Yeracaxi, ſu, aita. *Zombar de alguem fazẽ-* |  |
-| `c1-l018` | &emsp;*dolhe algum mal, & moleſtandoo: mas a pro-* |  |
+| `c1-l018` | &emsp;*dolhe algum mal, & molestandoo: mas a pro-* |  |
 | `c1-l019` | &emsp;*pria palaura he* Xebiracaſu. |  |
 | `c1-l020` | Yerami, u, ǒda. *Eſcolher.* |  |
 | `c1-l021` | Yeramidaxi, ſu, aita. *Vide* Yerabidaxi, ſu. |  |
@@ -90,7 +90,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l015` | Yetyo. Yorocobi, u. *Alegria, ou contenta-* |  |
 | `c2-l016` | &emsp;*mento. S.* Yetyouo idaqu. *Alegrarſe.* |  |
 | `c2-l017` | Yexagiǒri. i, Vǒ monoua canarazu fanaru- |  |
-| `c2-l018` | &emsp;ru. *Os que ſe encontrão, ou que eſtão juntos* |  |
+| `c2-l018` | &emsp;ru. *Os que ſe encontrão, ou que estão juntos* |  |
 | `c2-l019` | &emsp;*neceſſariamente ſe apartão. He hum dito com-* |  |
 | `c2-l020` | &emsp;*mum que ſe vſa, quando ſe apartão os amigos.* |  |
 | `c2-l021` | Yexacu. *Comprimentos, corteſia, & agaſa-* |  |
@@ -106,7 +106,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l031` | Yexǒ. i, Yefǒ xǒbô. *Vide ſuprà,* Iafó. |  |
 | `c2-l032` | Yezǒ. Caita catachi. *Figura pintada, enten-* |  |
 | `c2-l033` | &emsp;*deſe por pintura.* |  |
-| `c2-l034` | Yezǒ mocuzǒ. *Pinturas, & eſtatuas.* |  |
+| `c2-l034` | Yezǒ mocuzǒ. *Pinturas, & estatuas.* |  |
 | `c2-l035` | Yezui. *Couſa medonha, & temeroſa.* |  |
 | `c2-l036` | Yezzuqi, u, ita. *Vomitar.* |  |
 | `c2-l037` | Yfi. *Ouriço cacheiro.* |  |
@@ -126,7 +126,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l040` | Yo. *Mundo. ¶* Youo vataru. *Paſ-* |  |
 | `c2-l041` | &emsp;*ſar a vida. ¶* Youo ſutçuru, l, itô. *De-* |  |
 | `c2-l042` | &emsp;*ſprezar o mundo. ¶* Yoni aru fito. *Ho-* |  |
-| `c2-l043` | &emsp;*mem que eſtà no ſeu eſtado conueniente a ſua* |  |
+| `c2-l043` | &emsp;*mem que eſtà no ſeu estado conueniente a ſua* |  |
 | `c2-l044` | &emsp;*peßoa. ¶* Yoni izzuru, l, zzuru. *Tor-* |  |
 | `c2-l045` | &emsp;*nar ao ſeruiço dalgum ſenhor co que eſtaua deſ-* |  |
 | `c2-l046` | &emsp;*terrado.* |  |

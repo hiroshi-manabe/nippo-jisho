@@ -188,7 +188,7 @@ status: context_reviewed
 [c2-l033 note] Na doença places the improvement in the course of an illness.
 [c2-l034] Xoguet. i, Natçuno atçui jibun. *Os meſes*
 [c2-l034 note] Natçuno atçui jibun identifies the hot part of summer.
-[c2-l035 >] *mais calmoſos do Eſtio.*
+[c2-l035 >] *mais calmoſos do Estio.*
 [c2-l035 note] The gloss singles out the hottest months.
 [c2-l036] Xǒgui. Tadaxij gui. *Primor, & policia, ou*
 [c2-l036 note] The first Xǒgui concerns excellence and refinement in an art.

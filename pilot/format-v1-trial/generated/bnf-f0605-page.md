@@ -29,7 +29,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c1-l011` | &emsp;*tido roxo de dignidade.* |  |
 | `c1-l012` | Xiyô. Yeda, fa. *Ramos, & folhas. ¶* Xi- |  |
 | `c1-l013` | &emsp;yôno cotouo yǔ. *Dizer couſas leues, &* |  |
-| `c1-l014` | &emsp;*de pouca ſuſtancia.* |  |
+| `c1-l014` | &emsp;*de pouca ſustancia.* |  |
 | `c1-l015` | Xiyori. *Feixes de bãbus, ou outra couſa ſemelhã-* |  |
 | `c1-l016` | &emsp;*te que leuão por repairo os que acometem, ou* |  |
 | `c1-l017` | &emsp;*combatem algũa fortaleza.* |  |
@@ -42,7 +42,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c1-l025` | &emsp;*za. ¶* Xizai zǒgu. *Riquezas, & fa-* |  |
 | `c1-l026` | &emsp;*to de caſa.* |  |
 | `c1-l027` | Xizari. l, *potiùs,* Xiſari, ru. *Recuar, ou a-* |  |
-| `c1-l028` | &emsp;*faſtarſe pera tras.* |  |
+| `c1-l028` | &emsp;*fastarſe pera tras.* |  |
 | `c1-l029` | Xizocu. Tçugui, u. *O entregar, ou dar por* |  |
 | `c1-l030` | &emsp;*herança. ¶* Iyeuo xizocu ſuru. *Entre-* |  |
 | `c1-l031` | &emsp;*gar, ou dar por herança a caſa ao filho, &c.* |  |
@@ -83,7 +83,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c2-l006` | Xizzumevori. *Abano bem dobrado, ou que* |  |
 | `c2-l007` | &emsp;*fica bem fechado.* |  |
 | `c2-l008` | Xizzumi, mu. *Irſe ao fundo. ¶* Vomoi |  |
-| `c2-l009` | &emsp;ni xizzumu. *Eſtar muito afligido.* |  |
+| `c2-l009` | &emsp;ni xizzumu. *Estar muito afligido.* |  |
 | `c2-l010` | Xizzunome, Xizzunouo. *Vide* Xizzu. |  |
 | `c2-l011` | Xizzuxizzuto. *Adu. De vagar.* |  |
 | `c2-l012` | Xizzuyamagatçu. *Homens baixos como Fia-* |  |
@@ -110,12 +110,12 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c2-l022` | &emsp;*de 29. dias. ¶* Cono tçuqiua daica, |  |
 | `c2-l023` | &emsp;xôca. *Eſte mes he de 30. ou de 29. dias?* |  |
 | `c2-l024` | Xǒ. *Hũa das partes em que ſe diuide o reino.* |  |
-| `c2-l025` | Xǒ. *Hũ certo inſtrumento de muitos canos que* |  |
+| `c2-l025` | Xǒ. *Hũ certo instrumento de muitos canos que* |  |
 | `c2-l026` | &emsp;*ſe tangẽ aſoprando.* |  |
 | `c2-l027` | Xǒ. Naricuxe. *Natureza das couſas.* |  |
 | `c2-l028` | &emsp;*¶ Itẽ, Suſtancia, ſer, virtude. Vt,* Xǒ- |  |
 | `c2-l029` | &emsp;no nuqeta mono. *Couſa que tem ja pouca* |  |
-| `c2-l030` | &emsp;*ſuſtancia como vinho, ou nipa fraca, &c.* |  |
+| `c2-l030` | &emsp;*ſustancia como vinho, ou nipa fraca, &c.* |  |
 | `c2-l031` | &emsp;*¶ Item, Peßoa como deſmemoreada, & eſ-* |  |
 | `c2-l032` | &emsp;*quecidiça, ou deſcuidada, & de pouco ſaber.* |  |
 | `c2-l033` | &emsp;*¶* Xǒganaimono. *O meſmo. ¶ Item, Sig-* |  |

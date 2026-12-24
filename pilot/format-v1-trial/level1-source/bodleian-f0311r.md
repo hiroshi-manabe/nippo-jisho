@@ -23,13 +23,13 @@ status: context_reviewed
 
 [c1-l002 >] xoguiǒua mujǒ nari. *Todas as obras hu-*
 [c1-l002 note] Ninguẽno at the foot of 310v supplies the modifier. Mujǒ nari expresses impermanence.
-[c1-l003 >] *manas ſão inſtaueis.*
+[c1-l003 >] *manas ſão instaueis.*
 [c1-l003 note] Hu-manas qualifies the works said to be unstable.
 [c1-l004] Xoguiǒ. Voconǒ tocoro. i, Vaza. *Qual-*
 [c1-l004 note] Voconǒ tocoro and Vaza introduce the separate sense of an individual action.
 [c1-l005 >] *quer obra moral. Vt,* Cono vazauaino de-
 [c1-l005 note] Qual-quer gives any moral act; the example begins with a misfortune.
-[c1-l006 >] qita cotoua cano fitono xoguiǒ gia. *Eſte*
+[c1-l006 >] qita cotoua cano fitono xoguiǒ gia. *Este*
 [c1-l006 note] De-qita cotoua links the event to the actions of the person mentioned.
 [c1-l007 >] *mal naceo por obra daquelle homem.*
 [c1-l007 note] The translation attributes the misfortune to that man’s deed.
@@ -87,7 +87,7 @@ status: context_reviewed
 [c1-l033 note] The time expression Vmarenu maye introduces merit acquired before birth.
 [c1-l034 >] *inda antes q̃ naceſſe cõforme a opinião do Buppô.*
 [c1-l034 note] A-inda emphasizes the priority of that merit, which the compiler attributes to Buppô.
-[c1-l035 >] *Vt,* Core xǒjenno menbocu nari. *Eſta*
+[c1-l035 >] *Vt,* Core xǒjenno menbocu nari. *Esta*
 [c1-l035 note] Menbocu is the honor mentioned in the Portuguese rendering.
 [c1-l036 >] *he honra merecida ainda antes que naceſſe.*
 [c1-l036 note] The example repeats the idea of deserving the honor even before birth.
@@ -170,7 +170,7 @@ status: context_reviewed
 [c2-l027 note] The example beginning Yumiǒ intensifies the description of zeal.
 [c2-l028 >] coro. *Feruor, & aluoroço.*
 [c2-l028 note] Co-coro completes the phrase rendered as fervor and excitement.
-[c2-l029] Xǒjin. *Corpo, ou ſubſtancia propria, & ver-*
+[c2-l029] Xǒjin. *Corpo, ou ſubstancia propria, & ver-*
 [c2-l029 note] This homograph concerns a body or true substance.
 [c2-l030 >] *dadeira. Vt,* Xǒjinno Mida raicǒ ſu.
 [c2-l030 note] Ver-dadeira leads to the example of Mida appearing in person.

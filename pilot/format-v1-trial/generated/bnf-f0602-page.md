@@ -77,8 +77,8 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l003` | Xitmeǒ. *Idem. ¶* Sǒxin xitmeǒ. i, Miuo |  |
 | `c2-l004` | &emsp;foroboxi, inochiuo vxinǒ. *Deſtruirſe, &* |  |
 | `c2-l005` | &emsp;*perder a vida.* |  |
-| `c2-l006` | Xitmet. Vxe foroburu. *Perda, ou deſtrui-* |  |
-| `c2-l007` | &emsp;*ção de tudo. ¶* Xitmet ſuru. *Deſtruir* |  |
+| `c2-l006` | Xitmet. Vxe foroburu. *Perda, ou destrui-* |  |
+| `c2-l007` | &emsp;*ção de tudo. ¶* Xitmet ſuru. *Destruir* |  |
 | `c2-l008` | &emsp;*de todo.* |  |
 | `c2-l009` | Xitnai. Iyeno vchi. *Dentro da caſa.* |  |
 | `c2-l010` | Xitnan. *Sete perigos, ou trabalhos.* |  |

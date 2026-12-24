@@ -36,7 +36,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l020` | &emsp;*ou caldo dalgũa couſa.* |  |
 | `c1-l021` | Xitafibo. l, xitafimo. Fadauobi. *Encacho.* |  |
 | `c1-l022` | Xitagai. *Parte dianteira do veſtido de baixo.* |  |
-| `c1-l023` | &emsp;*¶* Vuagai. *He a parte do veſtido que fi-* |  |
+| `c1-l023` | &emsp;*¶* Vuagai. *He a parte do vestido que fi-* |  |
 | `c1-l024` | &emsp;*ca de cima que em Iapão he a eſquerda.* |  |
 | `c1-l025` | Xitagai. *Obediencia.* |  |
 | `c1-l026` | Xitagai, ǒ, ǒta. *Obedecer. ¶* Mexini |  |
@@ -46,7 +46,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l030` | Xitagari. *O ir aleuantando a caça diãte quando* |  |
 | `c1-l031` | &emsp;*ſe vai a caça de falcão. ¶* Xitagarino xu. |  |
 | `c1-l032` | &emsp;*Os que vão diante aleuantãdo a caça.* |  |
-| `c1-l033` | Xitagaſane. *Veſtido que ſe veſte de baixo jũto* |  |
+| `c1-l033` | Xitagaſane. *Veſtido que ſe veste de baixo jũto* |  |
 | `c1-l034` | &emsp;*da carne como camiſa, &c.* |  |
 | `c1-l035` | Xitagaye, uru, eta. *Sojugar, ou dominar.* |  |
 | `c1-l036` | Xitagueta. *Paos que poem atraueſſados de bai-* |  |

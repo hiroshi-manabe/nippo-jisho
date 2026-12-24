@@ -53,7 +53,7 @@ status: context_reviewed
 [c1-l016 note] The compiler attributes this account of transmigration to Buppô.
 [c1-l017 >] *das almas. ¶* Xǒjǒ xexe catajiqenai.
 [c1-l017 note] Das almas specifies souls before the example expressing gratitude.
-[c1-l018 >] *Agradeço vos iſto não ſomente agora, mas pe-*
+[c1-l018 >] *Agradeço vos isto não ſomente agora, mas pe-*
 [c1-l018 note] The gratitude is explicitly not limited to the present moment.
 [c1-l019 >] *ra todos naſcimentos, & vidas que tiuer daqui*
 [c1-l019 note] Pe-ra extends the thanks to all the speaker’s future births and lives.

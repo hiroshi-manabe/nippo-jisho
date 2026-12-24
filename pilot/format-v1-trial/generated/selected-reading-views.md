@@ -36,7 +36,7 @@ Gudonſa.
 
 ## f643 circumflex, grave, and caron examples
 
-Zzubôxi. Pintura que moſtra distintamente as partes do corpo pera aprender a curar.
+Zzubôxi. Pintura que moſtra diſtintamente as partes do corpo pera aprender a curar.
 Zzudat. l, yodare caqe. Babeira que poem aos mininos dependurada do peſcoço, ou de que vſão as molheres como corpinho, & tambem os Bonzos Ienxùs pera quando fazem officios baixos.
 Zzufǔ. Certa doença da cabeça couſada de frio. ¶ Zzufǔga vocotta. Veo me eſta doença.
 Zzujǒ. Itadaquino uye. Em cima da cucuruta da cabeça.

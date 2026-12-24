@@ -46,7 +46,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l030` | &emsp;da furumaide gozatta, l, mini xǔda, l, |  |
 | `c1-l031` | &emsp;qini itta. *A pregação doje, ou o banquete* |  |
 | `c1-l032` | &emsp;*contentou a todos, &c.* |  |
-| `c1-l033` | Ximiacu. *Pulſo de quem eſtà pera morrer, ou* |  |
+| `c1-l033` | Ximiacu. *Pulſo de quem està pera morrer, ou* |  |
 | `c1-l034` | &emsp;*vizinho à morte.* |  |
 | `c1-l035` | ximin. Yo çuno tami. i, Xi, no, cô, xǒ. |  |
 | `c1-l036` | &emsp;i, Saburai, nônin, tacumi, aqiǔdo. *Ho-* |  |

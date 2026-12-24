@@ -47,8 +47,8 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l031` | &emsp;*candeas. S.* |  |
 | `c1-l032` | xentǒ. *Banhos feitos em caſa, õde ſe lauão pagã-* |  |
 | `c1-l033` | &emsp;*do algũa couſa, como caixas, &c. ¶* Xentǒu o |  |
-| `c1-l034` | &emsp;taqu. *Aparelhar eſtes banhos aquẽtãdo agoa.* |  |
-| `c1-l035` | &emsp;*&c. ¶* Xentǒni iru. *Entrar neſtes banhos.* |  |
+| `c1-l034` | &emsp;taqu. *Aparelhar estes banhos aquẽtãdo agoa.* |  |
+| `c1-l035` | &emsp;*&c. ¶* Xentǒni iru. *Entrar nestes banhos.* |  |
 | `c1-l036` | Xento. Miyaco vtçuxi. *O mudar o Miyaco* |  |
 | `c1-l037` | &emsp;*pera outro lugar. S.* |  |
 | `c1-l038` | Xenvǒ. Mayeno teivǒ: *Rey paßado: mas* |  |
@@ -92,7 +92,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l018` | &emsp;*da China.* |  |
 | `c2-l019` | Xenyacu. i, Xenjiguſuri. *Mezinhas que ſe* |  |
 | `c2-l020` | &emsp;*bebem cozidas.* |  |
-| `c2-l021` | xenye. Azayacanaru coromo. *Veſtidos bõs,* |  |
+| `c2-l021` | xenye. Azayacanaru coromo. *Vestidos bõs,* |  |
 | `c2-l022` | &emsp;*& luſtroſos.* |  |
 | `c2-l023` | xenyô. *Couſa neceſſaria, ou que releua.* |  |
 | `c2-l024` | Xenyǒ. Xenno fitçuji. *Mil ouelhas, ou mui-* |  |
@@ -118,7 +118,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l044` | Xeppu. Tçutanaqi votoco. *Eu baixo falãdo* |  |
 | `c2-l045` | &emsp;*com humildade.* |  |
 | `c2-l046` | Xeqen. Yono naca. i, Xecai. *Mundo.* |  |
-| `c2-l047` | Xeqengui. *Couſas mundanas, ou cuſtume* |  |
+| `c2-l047` | Xeqengui. *Couſas mundanas, ou custume* |  |
 | `c2-l048` | &emsp;*do mundo.* |  |
 
 ## Printed catchword

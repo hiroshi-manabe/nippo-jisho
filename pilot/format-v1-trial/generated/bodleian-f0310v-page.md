@@ -107,7 +107,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c2-l032` | &emsp;guenuo yeru, l, vru. *Ter algũa melhoria* |  |
 | `c2-l033` | &emsp;*na doença.* |  |
 | `c2-l034` | Xoguet. i, Natçuno atçui jibun. *Os meſes* |  |
-| `c2-l035` | &emsp;*mais calmoſos do Eſtio.* |  |
+| `c2-l035` | &emsp;*mais calmoſos do Estio.* |  |
 | `c2-l036` | Xǒgui. Tadaxij gui. *Primor, & policia, ou* |  |
 | `c2-l037` | &emsp;*o proprio, & intimo de cada arte. Vt,* Xǒgui- |  |
 | `c2-l038` | &emsp;ni chigǒ. *Faltar em algũa couſa deſtas.* |  |

@@ -21,7 +21,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c1-l003` | &emsp;*Daqui dizemos nas cartas q̃ ſe mãdão por coſtu* |  |
 | `c1-l004` | &emsp;*me nos derradeiros dias do anno.* Nẽnai yojit |  |
 | `c1-l005` | &emsp;naqu ſoro aida, raixũ ſanuo motte guioi |  |
-| `c1-l006` | &emsp;uo vbequ ſoro. i, *Como ja eſte anno não tem* |  |
+| `c1-l006` | &emsp;uo vbequ ſoro. i, *Como ja este anno não tem* |  |
 | `c1-l007` | &emsp;*muitos dias, pera o principio doutro que vem* |  |
 | `c1-l008` | &emsp;*irei là ter com voſco.* |  |
 | `c1-l009` | Yojito. *O ourinar por ſi de noite. ¶* Yojito |  |
@@ -32,10 +32,10 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c1-l014` | &emsp;*dade dalgũa couſa auiſaime.* |  |
 | `c1-l015` | Yǒjǒ. *Conta que ſe tem com o doente, ou com* |  |
 | `c1-l016` | &emsp;*a ſaude ainda que não ſeja doente: & não ſe* |  |
-| `c1-l017` | &emsp;*entende eſta palaura por mezinhas que ſe apli-* |  |
+| `c1-l017` | &emsp;*entende esta palaura por mezinhas que ſe apli-* |  |
 | `c1-l018` | &emsp;*cão a doença, ſe não ſòmente ao cuidado que ſe* |  |
 | `c1-l019` | &emsp;*tem em curar, &c.* |  |
-| `c1-l020` | Yǒjǒqe. *O eſtar mal deſpoſto.* X. |  |
+| `c1-l020` | Yǒjǒqe. *O estar mal deſpoſto.* X. |  |
 | `c1-l021` | Yoma. *Cordel, ou fio pera amarrar cartas, &c.* |  |
 | `c1-l022` | &emsp;X. *No Cami ſe diz,* Yoriito, l, yorinaua. |  |
 | `c1-l023` | Yomachi. *O eſperar de noite os inimigos como* |  |
@@ -43,7 +43,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c1-l025` | Yomaguire. *De noite às eſcondidas. ¶* Yo- |  |
 | `c1-l026` | &emsp;maguireni mairu. *Ir de noite pera não ſer* |  |
 | `c1-l027` | &emsp;*conhecido.* |  |
-| `c1-l028` | Yomai. *Arroz que fica, ou ſobeja do gaſto, ou* |  |
+| `c1-l028` | Yomai. *Arroz que fica, ou ſobeja do gasto, ou* |  |
 | `c1-l029` | &emsp;*do que o ſenhor mandou dar, & gaſtar.* |  |
 | `c1-l030` | Yomato. *Aluo a que tirão com arco, & fre-* |  |
 | `c1-l031` | &emsp;*cha de noite ao lume de frechas aceſas.* |  |
@@ -76,7 +76,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c2-l001` | Yomei. Amaru inochi. *Vida que fica, ou eſ-* |  |
-| `c2-l002` | &emsp;*paço reſtante da vida. ¶* Yomei araba, |  |
+| `c2-l002` | &emsp;*paço restante da vida. ¶* Yomei araba, |  |
 | `c2-l003` | &emsp;mata vonmeni cacarǒ. i, *Se viuo, tornar* |  |
 | `c2-l004` | &emsp;*vos ei a ver.* |  |
 | `c2-l005` | Yome iri. *O ir a molher pera caſa do marido.* |  |
@@ -98,7 +98,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c2-l021` | Yomigi. *Caminho por onde hum vai depois* |  |
 | `c2-l022` | &emsp;*de morto.* |  |
 | `c2-l023` | Yominaxi, ſu, aita. *Ler hũa couſa não da* |  |
-| `c2-l024` | &emsp;*maneira que eſtà eſcrita, mas pondo de ſua caſa* |  |
+| `c2-l024` | &emsp;*maneira que està eſcrita, mas pondo de ſua caſa* |  |
 | `c2-l025` | &emsp;*o que hum quer.* |  |
 | `c2-l026` | Yominji, zuru, ita. *Amar, ou querer bẽ.* S. |  |
 | `c2-l027` | &emsp;*Vt,* Fito yori. l, ni yominjeraruru. *Ser* |  |

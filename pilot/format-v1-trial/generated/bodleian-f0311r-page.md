@@ -17,10 +17,10 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c1-l002` | &emsp;xoguiǒua mujǒ nari. *Todas as obras hu-* |  |
-| `c1-l003` | &emsp;*manas ſão inſtaueis.* |  |
+| `c1-l003` | &emsp;*manas ſão instaueis.* |  |
 | `c1-l004` | Xoguiǒ. Voconǒ tocoro. i, Vaza. *Qual-* |  |
 | `c1-l005` | &emsp;*quer obra moral. Vt,* Cono vazauaino de- |  |
-| `c1-l006` | &emsp;qita cotoua cano fitono xoguiǒ gia. *Eſte* |  |
+| `c1-l006` | &emsp;qita cotoua cano fitono xoguiǒ gia. *Este* |  |
 | `c1-l007` | &emsp;*mal naceo por obra daquelle homem.* |  |
 | `c1-l008` | Xôguio. Chijſaqi vuo. *Peixe pequeno.* |  |
 | `c1-l009` | Xǒgun. i, Cubǒſama. |  |
@@ -49,7 +49,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c1-l032` | Xojacu. *Liuros.* |  |
 | `c1-l033` | Xǒjen. Vmarenu maye. *Couſa merecida a-* |  |
 | `c1-l034` | &emsp;*inda antes q̃ naceſſe cõforme a opinião do Buppô.* |  |
-| `c1-l035` | &emsp;*Vt,* Core xǒjenno menbocu nari. *Eſta* |  |
+| `c1-l035` | &emsp;*Vt,* Core xǒjenno menbocu nari. *Esta* |  |
 | `c1-l036` | &emsp;*he honra merecida ainda antes que naceſſe.* |  |
 | `c1-l037` | Xojen. Moromorono jen. *Todas as virtu-* |  |
 | `c1-l038` | &emsp;*des, & bens. ¶* Xojen xotocu. *To-* |  |
@@ -98,7 +98,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c2-l026` | Xǒjin. Cunaxǔ ſuſumu. *Feruor com que hũ* |  |
 | `c2-l027` | &emsp;*faz algũa couſa. Vt,* Yumiǒ xǒjinno co- |  |
 | `c2-l028` | &emsp;coro. *Feruor, & aluoroço.* |  |
-| `c2-l029` | Xǒjin. *Corpo, ou ſubſtancia propria, & ver-* |  |
+| `c2-l029` | Xǒjin. *Corpo, ou ſubstancia propria, & ver-* |  |
 | `c2-l030` | &emsp;*dadeira. Vt,* Xǒjinno Mida raicǒ ſu. |  |
 | `c2-l031` | &emsp;*Apareceo Amida verdadeiro, & não apparẽ-* |  |
 | `c2-l032` | &emsp;*te. ¶ Item, per met. Couſa verdadeira, &* |  |

@@ -38,7 +38,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c1-l020` | Xoxinni. *Adu.* |  |
 | `c1-l021` | Xôxô. Sucoxi ſucoxi. *Hum poucochinho.* |  |
 | `c1-l022` | &emsp;*Vt,* Xôxô coreuo mǒsǒzu. *Dir vos hei* |  |
-| `c1-l023` | &emsp;*hum pouco diſto. ¶* Xôxôna cotode go- |  |
+| `c1-l023` | &emsp;*hum pouco disto. ¶* Xôxôna cotode go- |  |
 | `c1-l024` | &emsp;zaranu. *Não he qualquer couſa nẽ pequena.* |  |
 | `c1-l025` | Xoxo. Tocorodocoro. *Lugares, ou todos* |  |
 | `c1-l026` | &emsp;*os lugares.* |  |
@@ -50,7 +50,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c1-l032` | Xoxocunin. *Todos os officiaes mecanicos.* |  |
 | `c1-l033` | Xoxǔ. Moromorono xǔ. *Todas as ſeitas.* |  |
 | `c1-l034` | Xoxû. Aqino fajime. *Principio do Outono.* |  |
-| `c1-l035` | Xǒxucu. Foxifoxi. *Eſtrelas.* |  |
+| `c1-l035` | Xǒxucu. Foxifoxi. *Estrelas.* |  |
 | `c1-l036` | Xôxun. Cofaru. *Veranico que he às vezes no* |  |
 | `c1-l037` | &emsp;*Iǔguachi.* |  |
 | `c1-l038` | Xoxun. Fatçu faru. *Primauera.* |  |

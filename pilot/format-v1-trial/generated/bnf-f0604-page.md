@@ -36,12 +36,12 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l020` | &emsp;*o veado de Caſuga, &c.* |  |
 | `c1-l021` | Xixei. Xiſuru, iquru. *Morte, & vida.* |  |
 | `c1-l022` | &emsp;*Vt,* Xixei mei ari, fǔqi tẽni ari. *A morte,* |  |
-| `c1-l023` | &emsp;*& vida, & a riqueza eſtà no ceo. i, Vem* |  |
+| `c1-l023` | &emsp;*& vida, & a riqueza està no ceo. i, Vem* |  |
 | `c1-l024` | &emsp;*do ceo.* |  |
 | `c1-l025` | Xixeqi. Chicai tocoro. *Lugar perto. ¶* Xi- |  |
 | `c1-l026` | &emsp;xeqi xenri. *Por mais perto que hum eſteja* |  |
 | `c1-l027` | &emsp;*de outro, ſe nas vontades, & communicação* |  |
-| `c1-l028` | &emsp;*não eſtão vezinhos, he como eſtaram diſtantes* |  |
+| `c1-l028` | &emsp;*não eſtão vezinhos, he como estaram diſtantes* |  |
 | `c1-l029` | &emsp;*mil legoas.* |  |
 | `c1-l030` | Xixet. Yotçuno toqi. i, Faru, Natçu, Aqi, |  |
 | `c1-l031` | &emsp;Fuyu. *Quatro tempos do anno.* |  |
@@ -88,7 +88,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l014` | Xixinden. *Hũa certa caſa nos paços do* Dairi. |  |
 | `c2-l015` | Xixini botan. *Hũa pintura ou lauor de damaſ-* |  |
 | `c2-l016` | &emsp;*cos com certas roſas, & leõis como pintão os* |  |
-| `c2-l017` | &emsp;*Chinas, ou fazem de baſtidor.* |  |
+| `c2-l017` | &emsp;*Chinas, ou fazem de bastidor.* |  |
 | `c2-l018` | Xixiſari, ru, atta. *Morrer.* |  |
 | `c2-l019` | Xixiuǒ. *Leão rey dos animaes.* |  |
 | `c2-l020` | Xixitçuqi. *Carnadura de homem. ¶* Xi- |  |
@@ -117,7 +117,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l043` | Xixu. *Vide* Xijxu. |  |
 | `c2-l044` | Xixu. Xi, ſaqe. *Verſos da China, & vinho.* |  |
 | `c2-l045` | Xixxacu. i, Caxi vxinǒ. l, Cari vxinǒ. |  |
-| `c2-l046` | &emsp;*Perder algũa couſa empreſtandoa, ou tomandoa* |  |
+| `c2-l046` | &emsp;*Perder algũa couſa emprestandoa, ou tomandoa* |  |
 | `c2-l047` | &emsp;*empreſtada.* |  |
 
 ## Printed page number

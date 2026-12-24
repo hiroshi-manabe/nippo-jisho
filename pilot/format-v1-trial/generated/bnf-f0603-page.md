@@ -22,9 +22,9 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l006` | Xiuafayui. *Couſa ſalobre como agoa, &c.* |  |
 | `c1-l007` | Xiuai. *Peßoa eſcaſa, ou miſquinha.* |  |
 | `c1-l008` | Xiuami, mu. i, xiuabi, buru. *Engelharſe* |  |
-| `c1-l009` | &emsp;*a fruita, &c. ¶ Item, per met. Eſtar hũ* |  |
+| `c1-l009` | &emsp;*a fruita, &c. ¶ Item, per met. Estar hũ* |  |
 | `c1-l010` | &emsp;*magro, engelhado, &c.* |  |
-| `c1-l011` | Xiuaracuſai. *O cheirar mal como dum veſtido* |  |
+| `c1-l011` | Xiuaracuſai. *O cheirar mal como dum vestido* |  |
 | `c1-l012` | &emsp;*muito vſado, & que ſe não lauou muito tẽpo.* |  |
 | `c1-l013` | Xiuaſu. *Duodecima lũa, ou mes.* |  |
 | `c1-l014` | Xiuaxiuato. *Adu. Modo de eſtar auelhẽ-* |  |
@@ -47,7 +47,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l031` | &emsp;*preſumptuoſo.* |  |
 | `c1-l032` | Xiuo. *Mar, ou agoa do mar. Vt,* Xiuoga |  |
 | `c1-l033` | &emsp;tatayeta. *Eſta prea mar. ¶* Xiuoga |  |
-| `c1-l034` | &emsp;vatta. *Eſtar a marè vazia. ¶* Xiuo mi- |  |
+| `c1-l034` | &emsp;vatta. *Estar a marè vazia. ¶* Xiuo mi- |  |
 | `c1-l035` | &emsp;naguiri qitaru. *Encher a marè com furia.* |  |
 | `c1-l036` | &emsp;*¶* Xiuo mucǒ. *Ser a marè contraria.* |  |
 | `c1-l037` | &emsp;*¶* Xiuoga voquru. *Começarem as agoas* |  |
@@ -58,7 +58,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l042` | Xiuobiqi. *Peixe ſeco. ¶ Item, no Cami, Hũ* |  |
 | `c1-l043` | &emsp;*certo peixe que chamão Saque, ja ſeco.* |  |
 | `c1-l044` | Xiuocaje. *Vento do mar. ¶* Xiuocajeni |  |
-| `c1-l045` | &emsp;yaxe curomu. *Eſtar preto do ar, ou vento* |  |
+| `c1-l045` | &emsp;yaxe curomu. *Estar preto do ar, ou vento* |  |
 | `c1-l046` | &emsp;*do mar.* |  |
 | `c1-l047` | Xiuocara. *Tripas, ouas, &c. ſalgadas de peixe.* |  |
 
@@ -72,7 +72,7 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `c2-l001` | Xiuocubi. *Lugar da haſtea da lança junto do* |  |
+| `c2-l001` | Xiuocubi. *Lugar da hastea da lança junto do* |  |
 | `c2-l002` | &emsp;*ferro: no Cami ſe vſa entre gente baixa.* |  |
 | `c2-l003` | Xiuode. *Huns ferros como argolas que tem a* |  |
 | `c2-l004` | &emsp;*ſella dambas as partes pera dependurarem hũas* |  |
@@ -96,7 +96,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l022` | Xiuogaxira. X*. Tinha de mininos.* |  |
 | `c2-l023` | Xiuoguchi, xiuoguchita, xiuoguchite. *Ver-* |  |
 | `c2-l024` | &emsp;*bo que não tem mais que eſtes tempos, quer di-* |  |
-| `c2-l025` | &emsp;*zer eſtar a couſa muito ſalgada de maneira que* |  |
+| `c2-l025` | &emsp;*zer estar a couſa muito ſalgada de maneira que* |  |
 | `c2-l026` | &emsp;*ſe não pode comer.* |  |
 | `c2-l027` | Xiuoiuo. *Peixe ſalgado.* |  |
 | `c2-l028` | Xiuomizzu. *Salmoura, ou agoa que ſe faz ẽ* |  |
@@ -113,7 +113,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l039` | &emsp;*boroſa. ¶ Item, per met. Peßoa gracioſa* |  |
 | `c2-l040` | &emsp;*nos meneos, palauras, &c.* |  |
 | `c2-l041` | Xiuore, uru, eta. *Murcharſe, ou ſecarſe.* |  |
-| `c2-l042` | &emsp;*¶ Item, per met. Eſtar murcho, & enco-* |  |
+| `c2-l042` | &emsp;*¶ Item, per met. Estar murcho, & enco-* |  |
 | `c2-l043` | &emsp;*lhido como com medo, treſteza, &c.* |  |
 | `c2-l044` | Xiuotçuqe. *Couſa ſalgada como peixe, carne,* |  |
 | `c2-l045` | &emsp;*& outras couſas feitas de conſerua como Vmes,* |  |

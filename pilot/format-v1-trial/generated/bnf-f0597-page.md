@@ -14,7 +14,7 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `c1-l001` | Xiqei. i, Medori. *Galinha domeſtica, ou* |  |
+| `c1-l001` | Xiqei. i, Medori. *Galinha domestica, ou* |  |
 | `c1-l002` | &emsp;*do mato.* |  |
 | `c1-l003` | xiqei. Xiuo tçucuru tameno yoi qeiqi. *Boa* |  |
 | `c1-l004` | &emsp;*viſta pera compor hũs certos verſos.* |  |
@@ -49,7 +49,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l033` | Xiqimi. *Aruore aßi chamada como loureiro.* |  |
 | `c1-l034` | xiqimocu. *Liuro das leys, & ordenações de* |  |
 | `c1-l035` | &emsp;*Iapão.* |  |
-| `c1-l036` | Xiqimono. *Eſtera, pano, &c. que ſe eſten-* |  |
+| `c1-l036` | Xiqimono. *Estera, pano, &c. que ſe eſten-* |  |
 | `c1-l037` | &emsp;*de no chão.* |  |
 | `c1-l038` | Xiqina. l, *potiùs,* Xiqino. *Vide* Xiqixiqi. |  |
 | `c1-l039` | Xiqinamini. i, Xiqirini. *Importunamente.* |  |

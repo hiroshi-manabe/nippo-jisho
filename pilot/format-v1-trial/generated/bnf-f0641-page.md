@@ -107,7 +107,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l033` | Zǒqin. *Pano pera alimpar Tatamis, Faxiras,* |  |
 | `c2-l034` | &emsp;*& outras couſas ſemelhantes quando eſtão ſujas,* |  |
 | `c2-l035` | &emsp;*ou molhadas.* |  |
-| `c2-l036` | Zǒqio. *potiùs,* Zauo. Majiuari iru. *O eſtar* |  |
+| `c2-l036` | Zǒqio. *potiùs,* Zauo. Majiuari iru. *O estar* |  |
 | `c2-l037` | &emsp;*de miſtura.* |  |
 | `c2-l038` | Zǒri. *Commummente ſe diz,* Iǒri. *Calçado* |  |
 | `c2-l039` | &emsp;*feito de palha, junco, ou qualquer outra erua.* |  |
@@ -116,7 +116,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l042` | Zoro. i, Sǒmen. *Aletria: palaura de mo-* |  |
 | `c2-l043` | &emsp;*lheres.* |  |
 | `c2-l044` | Zǒſa. Tçucuri tçucuru. *Obra, ou fabrica.* |  |
-| `c2-l045` | &emsp;*¶ Item, Trabalho, cuſto, gaſto, &c.* |  |
+| `c2-l045` | &emsp;*¶ Item, Trabalho, cuſto, gasto, &c.* |  |
 | `c2-l046` | &emsp;*¶* Zǒſano iru coto gia. *He couſa de mui-* |  |
 | `c2-l047` | &emsp;*to negocio, gaſto, &c.* |  |
 

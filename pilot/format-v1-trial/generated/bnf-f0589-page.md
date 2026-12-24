@@ -92,12 +92,12 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c2-l015` | &emsp;*ueitoſa, & ſentencioſa* |  |
 | `c2-l016` | Xiijen. Itatta jen. *Virtude aßinalada, ou p-* |  |
 | `c2-l017` | &emsp;*feição da virtude.* |  |
-| `c2-l018` | Xijmi. Itatta agiuai. *Grande goſto, ou ſabor.* |  |
+| `c2-l018` | Xijmi. Itatta agiuai. *Grande gosto, ou ſabor.* |  |
 | `c2-l019` | Xijno qi. *Azinheira de Iapão.* |  |
 | `c2-l020` | Xijra. i, Xijda. *Bate, ou nele q̃ não tẽ grão dẽtro.* |  |
 | `c2-l021` | Xijra. *Hum peixe.* |  |
 | `c2-l022` | Xijre, ruru, reta. *Acuſtumar, ou enſinar a ca-* |  |
-| `c2-l023` | &emsp;*çar, & domeſticar aos falcões. ¶ Item,* |  |
+| `c2-l023` | &emsp;*çar, & domesticar aos falcões. ¶ Item,* |  |
 | `c2-l024` | &emsp;*per met.* Fitouo xi iruru. *Encaminhar a* |  |
 | `c2-l025` | &emsp;*alguem, & acuſtumalo bem, &c.* |  |
 | `c2-l026` | Xiire, uru. *Meter na panella do Xiru os petre-* |  |

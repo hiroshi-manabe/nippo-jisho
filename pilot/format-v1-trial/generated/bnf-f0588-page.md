@@ -45,19 +45,19 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c1-l027` | Xidǒxen. l, xidǒ. *Caixas, ou dinheiro que ſe* |  |
 | `c1-l028` | &emsp;*da aos Bonzos com algum ganho pera a Tera,* |  |
 | `c1-l029` | &emsp;*com que lhe reſpondem em certos tempos os de-* |  |
-| `c1-l030` | &emsp;*poſitarios, & tratantes com eſte dinheiro.* |  |
+| `c1-l030` | &emsp;*poſitarios, & tratantes com este dinheiro.* |  |
 | `c1-l031` | Xifai. *O diſtribuir algũa couſa, ou repartir por* |  |
 | `c1-l032` | &emsp;*varias peßoas, como mantimentos, &c.* |  |
 | `c1-l033` | Xifame, uru, eta. *Meter, ou encaixar cortan-* |  |
 | `c1-l034` | &emsp;*do, ou ajuntar hũa taboa com outra bem, ou al-* |  |
 | `c1-l035` | &emsp;*gum pedaço, &c.* |  |
-| `c1-l036` | Xifan. i, Xixǒ. *Meſtre, ou cabeça em algũ* |  |
+| `c1-l036` | Xifan. i, Xixǒ. *Mestre, ou cabeça em algũ* |  |
 | `c1-l037` | &emsp;*officio, & dignidade.* |  |
 | `c1-l038` | Xifan. *Papel dobrado, ou cortado em quadro.* |  |
 | `c1-l039` | &emsp;*¶* Xifanno tenogoi. *Lenço, ou toalha* |  |
 | `c1-l040` | &emsp;*quadrada, ou de quatro pontas iguais. ¶* Xi- |  |
 | `c1-l041` | &emsp;fan, l, xifanno ſaximono. *Diuiſa que le-* |  |
-| `c1-l042` | &emsp;*uão às coſtas os ſoldados dalgũa peça, ou pano* |  |
+| `c1-l042` | &emsp;*uão às costas os ſoldados dalgũa peça, ou pano* |  |
 | `c1-l043` | &emsp;*de quatro pontas metida em hum bambu.* |  |
 | `c1-l044` | Xifeqi. *Cerca, ou circuito de algum chão. Itẽ,* |  |
 | `c1-l045` | &emsp;*Paredes, ou cerca feita em quadro.* |  |
@@ -75,7 +75,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c2-l001` | &emsp;*lo no primeiro dia da ſexta lũa, no qual dia lhe* |  |
-| `c2-l002` | &emsp;*trazem por feſta eſte caramelo.* |  |
+| `c2-l002` | &emsp;*trazem por feſta este caramelo.* |  |
 | `c2-l003` | Xifit. Cami, fude. *Papel, & pena.* S. |  |
 | `c2-l004` | Xifo. *Triquitraz. Vt,* Xifǒ teppô fana- |  |
 | `c2-l005` | &emsp;xi caqe. *Fazendo arrebentar triquitrazes,* |  |
@@ -86,7 +86,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c2-l010` | &emsp;*do, ou de outra couſa.* |  |
 | `c2-l011` | Xifo fappǒ. *Quatro, & oito partes, ou todas* |  |
 | `c2-l012` | &emsp;*as partes.* |  |
-| `c2-l013` | Xifongacari. *Iogo da pela onde ſe cuſtumão* |  |
+| `c2-l013` | Xifongacari. *Iogo da pela onde ſe custumão* |  |
 | `c2-l014` | &emsp;*por quatro aruores, ſ,* Sacura, Yanagui, Ma- |  |
 | `c2-l015` | &emsp;tçu, Caide. |  |
 | `c2-l016` | Xifôtan. *Certa mezinha que ſe faz com mel.* |  |

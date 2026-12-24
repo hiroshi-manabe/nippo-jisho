@@ -21,15 +21,15 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c1-l003` | Yǒfu. Yaxinai chichi. *Pay que cria, & ſo-* |  |
 | `c1-l004` | &emsp;*ſtenta a outro perfilhandoo.* |  |
 | `c1-l005` | Yoga. Amaru yorocobi. *Sobeja alegria.* S. |  |
-| `c1-l006` | Yôgacu. Itoqenaqu manabu. *O eſtudar deſ-* |  |
+| `c1-l006` | Yôgacu. Itoqenaqu manabu. *O estudar deſ-* |  |
 | `c1-l007` | &emsp;*de minino.* S. |  |
 | `c1-l008` | Yogai. *O dar de comer de noite aos caualos pe-* |  |
 | `c1-l009` | &emsp;*ra que poſſão ao outro dia caminhar, ou correr.* |  |
 | `c1-l010` | &emsp;*¶* Yogai ſuru. *Idem.* |  |
-| `c1-l011` | Yôgai. *Fortaleza, caſtello, &c. ¶* Yogai |  |
+| `c1-l011` | Yôgai. *Fortaleza, castello, &c. ¶* Yogai |  |
 | `c1-l012` | &emsp;uo ſuru, l, camayuru. *Fazer fortaleza.* |  |
-| `c1-l013` | Yôgan. Cauo catachi. *Roſto, & figura.* |  |
-| `c1-l014` | &emsp;*¶* Yôgã birei. *Roſto fermoſo, ou gentileza.* |  |
+| `c1-l013` | Yôgan. Cauo catachi. *Rosto, & figura.* |  |
+| `c1-l014` | &emsp;*¶* Yôgã birei. *Rosto fermoſo, ou gentileza.* |  |
 | `c1-l015` | Yogaqe. *O dar de noite nos imigos.* |  |
 | `c1-l016` | Yogatari. *Praticar das couſas que correm no* |  |
 | `c1-l017` | &emsp;*mundo.* |  |
@@ -95,10 +95,10 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c2-l018` | Yǒicu. Yaxinai, ǒ. *O ſoſtentar, & criar.* |  |
 | `c2-l019` | Yo icuſa. *Batalha de noite.* |  |
 | `c2-l020` | Yoifitari, u, atta. *Eſtar enſopado em vinho.* |  |
-| `c2-l021` | Yoifuxi, ſu, uita. *Eſtar deitado bebado.* |  |
+| `c2-l021` | Yoifuxi, ſu, uita. *Estar deitado bebado.* |  |
 | `c2-l022` | Yoiſome, uru. *Acabar de cozer o vinho. i,* |  |
 | `c2-l023` | &emsp;*Eſpertar depois da bebedice.* |  |
-| `c2-l024` | Yoixizzumi, mu, unda. *Eſtar muito bebado* |  |
+| `c2-l024` | Yoixizzumi, mu, unda. *Estar muito bebado* |  |
 | `c2-l025` | &emsp;*como dizemos eſtà feito ſopa.* |  |
 | `c2-l026` | Yoiyǒni. *Adu. De boa maneira.* |  |
 | `c2-l027` | Yoizame. *O acabarſe de cozer o vinho.* |  |
