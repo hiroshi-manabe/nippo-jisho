@@ -29,7 +29,7 @@ status: context_reviewed
 [c1-l005 note] Sa completes couſa. The example makes Biǒbu the object.
 [c1-l006 >] *Biǒbus aleuantados. ¶* Monuo voxita-
 [c1-l006 note] The plural Biǒbus preserves the caron. Monuo supplies a new object.
-[c1-l007 >] tçuru. *Fechar a portada rua.*
+[c1-l007 >] tçuru. *Fechar a porta da rua.*
 [c1-l007 note] Tçuru completes voxitatçuru. The gloss concerns closing the street door; porta and da are set close together.
 [c1-l008] Voxitate. *Proporção dos membros, & figura*
 [c1-l008 note] This Voxitate is a noun for proportion and physical form.
@@ -105,7 +105,7 @@ status: context_reviewed
 [c1-l044 note] Em baixo supplies the downward direction, por força the manner.
 [c1-l045] Voxivcabe, uru, eta. l, voxivcame, uru.
 [c1-l045 note] Voxivcabe and voxivcame differ in the consonant immediately before e.
-[c1-l046 >] *Fazer eſtar, ou nadar ſobre a agoa a embarca-*
+[c1-l046 >] *Fazer estar, ou nadar ſobre a agoa a embarca-*
 [c1-l046 note] The subject is keeping a vessel afloat on the water.
 [c1-l047 >] *ção, &c.*
 [c1-l047 note] Ção completes embarcação before the abbreviation.
@@ -130,9 +130,9 @@ status: context_reviewed
 [c2-l004 note] Xigai completes the reference to the purchase term on 286r.
 [c2-l005] Voxixizzume, uru, eta. *Aplacar, ou apa-*
 [c2-l005 note] Voxixizzume refers to calming or appeasing. The middle z is doubled.
-[c2-l006 >] *ziguar. ¶* Iqidouoriuo voxixizzumuru.
+[c2-l006 >] *ziguar. ¶ I*qidouoriuo voxixizzumuru.
 [c2-l006 note] Ziguar completes apaziguar. Iqidouoriuo is the anger to be quelled.
-[c2-l007 >] *Aplacar aira, ou impeto. ¶ Item, Meter*
+[c2-l007 >] *Aplacar a ira, ou impeto. ¶ Item, Meter*
 [c2-l007 note] The close-set a ira and the noun impeto explain the object. Item introduces a different physical sense.
 [c2-l008 >] *por força de baixo da agoa a outro.*
 [c2-l008 note] The second application is to forcing another under water.
@@ -152,15 +152,15 @@ status: context_reviewed
 [c2-l015 note] Voxiyoxe is rendered with arremeter. A second infinitive is divided after fa-.
 [c2-l016 >] *zer arremeter, ou chegar com gente. Vt,*
 [c2-l016 note] Zer completes fazer. Chegar com gente introduces the first example.
-[c2-l017 >] Ninjuuo voxiyoſuru. *¶* Funeuo voxi-
+[c2-l017 >] Ninjuuo voxiyoſuru. *¶ F*uneuo voxi-
 [c2-l017 note] The two objects are Ninjuuo and Funeuo, separated by a pilcrow.
 [c2-l018 >] yoſuru. *Fazendo remar chegar com embar-*
 [c2-l018 note] Yoſuru completes the second verb. The translation concerns arriving by rowing.
-[c2-l019 >] *cações.*
+[c2-l019 >] *eações.*
 [c2-l019 note] Cações completes the plural embarcações.
 [c2-l020] Voxizui. Voſayete ſuiriǒ ſuru. *Iuizo teme-*
 [c2-l020 note] Voſayete ſuiriǒ ſuru explains the judgment described under Voxizui.
-[c2-l021 >] *rario, ou ſoſpeita ſem cauſa, & ſem rezão.*
+[c2-l021 >] *rario, ou ſoſpeita ſem cauſa, & fem rezão.*
 [c2-l021 note] Rario completes temerario. The suspicion lacks both cause and reason.
 [c2-l022] Voxǒ. *Certa dignidade de Bonzos.*
 [c2-l022 note] Voxǒ is a rank among Bonzos. Only the second vowel bears a mark.

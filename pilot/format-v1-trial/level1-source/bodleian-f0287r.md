@@ -25,7 +25,7 @@ status: context_reviewed
 [c1-l003 note] The contrast starts with small, particular matters.
 [c1-l004 >] *couſas grandes, & mais vniuerſaes.*
 [c1-l004 note] Large, more general matters complete the contrast and close the carried entry.
-[c1-l005] Voyobi, bu, ôda. *Chegar como eſteyo, tra-*
+[c1-l005] Voyobi, bu, ôda. *Chegar como esteyo, tra-*
 [c1-l005 note] The verb is illustrated by the reach of a supporting post or beam.
 [c1-l006 >] *ue a algũa parte, ou com a mão, &c. Vt,*
 [c1-l006 note] Ue completes traue. A hand supplies the second illustration of reach.
@@ -49,9 +49,9 @@ status: context_reviewed
 [c1-l015 note] The difficulties include dangers. Saigoni introduces the end of one’s life.
 [c1-l016 >] yobu. *Chegar à hora da morte.*
 [c1-l016 note] Yobu completes voyobu in the expression for reaching the hour of death.
-[c1-l017] Voyobigoxi. *O eſtirarſe pera chegar a algũa*
+[c1-l017] Voyobigoxi. *O estirarſe pera chegar a algũa*
 [c1-l017 note] The action here is stretching oneself to reach something.
-[c1-l018 >] *couſa que eſtà alem, ou por cima de outra.*
+[c1-l018 >] *couſa que està alem, ou por cima de outra.*
 [c1-l018 note] The object is farther away or over another object.
 [c1-l019] Voyogui, gu, yoida. *Nadar.*
 [c1-l019 note] The three verb forms are glossed simply as swimming.
@@ -83,7 +83,7 @@ status: context_reviewed
 [c1-l032 note] The gloss switches from a description with Grande to a personal designation with forte.
 [c1-l033] Voyuminoxu. *Frecheiros do Cubǒſama,*
 [c1-l033 note] The Portuguese plural describes people attached to the household named by the title Cubǒſama.
-[c1-l034 >] *Yacata, &c.*
+[c1-l034 >] Y*acata, &c.*
 [c1-l034 note] Yacata continues the series of titles in the italic gloss.
 [c1-l035] Vôzaca. *Ladeira comprida, ou grande.*
 [c1-l035 note] The slope is distinguished by its length or great size.
@@ -101,7 +101,7 @@ status: context_reviewed
 [c1-l041 note] The Portuguese notes that animals readily eat it.
 [c1-l042] Vozaſauara. *Campo, ou relua onde ha muita*
 [c1-l042 note] The compound describes a field or grassy area thick with the preceding plant.
-[c1-l043 >] *erua deſta.*
+[c1-l043 >] *erua desta.*
 [c1-l043 note] Deſta points back to the kind of plant called Vozaſa.
 [c1-l044] Vǒzǒ. Vocuni cacuſu. *Couſa muito ſecreta,*
 [c1-l044 note] Both vowel marks point down. Hiding something deep inside explains its secrecy.
@@ -130,7 +130,7 @@ status: context_reviewed
 [c2-l005 note] The italic Cami locates the sense of being startled or alarmed.
 [c2-l006] Vǒzon. Teivǒno xiſon. *Gèração, ou decẽ-*
 [c2-l006 note] The paraphrase names an emperor’s descendants. The second Portuguese equivalent breaks after decẽ-.
-[c2-l007 >] *dentes de caſta real.*
+[c2-l007 >] *dentes de casta real.*
 [c2-l007 note] Dentes completes the word for descendants, qualified as of royal lineage.
 [c2-l008] Vǒzui. l, vôdan. *Colera, ou humor colerico.*
 [c2-l008 note] Vôdan is given as another name for the choleric humour.
@@ -176,11 +176,11 @@ status: context_reviewed
 [c2-l028 note] The Portuguese pairs tomar with the preceding Aparar. Catana appears in the same italic type as its surroundings.
 [c2-l029] Vqeauaxe, ſuru, eta. *Vnir, ou ajuntar a ſi*
 [c2-l029 note] Joining or uniting something to oneself is the starting sense.
-[c2-l030 >] *algũa couſa: vſaſe particularmente no miſterio*
+[c2-l030 >] *algũa couſa: vſaſe particularmente no misterio*
 [c2-l030 note] The usage note singles out a particular theological context.
 [c2-l031 >] *da encarnação. Vt,* Ieſu Chriſto ningaiuo
 [c2-l031 note] The Incarnation is illustrated by a sentence naming Jesus Christ; the upright Latin name is not a kana reading. Ningai carries the object marker uo.
-[c2-l032 >] vqeauaxe tamǒ. *Ieſu Chriſto vnio aſi a na-*
+[c2-l032 >] vqeauaxe tamǒ. *Ieſu Christo vnio aſi a na-*
 [c2-l032 note] The upright text ends with tamǒ. The name is repeated in italic in the Portuguese translation.
 [c2-l033 >] *tureza humana. ¶ Item,* Vqe auaſuru.
 [c2-l033 note] Tureza completes natureza humana; Item introduces the spaced form Vqe auaſuru.

@@ -19,7 +19,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l004` | Voxitate, tçuru, teta. *Aleuãtar algũa cou-* |  |
 | `c1-l005` | &emsp;*ſa. Vt,* Biǒbuuo voxitatçuru. *Por os* |  |
 | `c1-l006` | &emsp;*Biǒbus aleuantados. ¶* Monuo voxita- |  |
-| `c1-l007` | &emsp;tçuru. *Fechar a portada rua.* |  |
+| `c1-l007` | &emsp;tçuru. *Fechar a porta da rua.* |  |
 | `c1-l008` | Voxitate. *Proporção dos membros, & figura* |  |
 | `c1-l009` | &emsp;*do corpo. ¶* Voxitateno yoi fito. *Ho-* |  |
 | `c1-l010` | &emsp;*mem bem apeßoado, & gentil homem.* |  |
@@ -57,7 +57,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l043` | Voxivoroxi, ſu, ita. *Fazer decer, ou botar* |  |
 | `c1-l044` | &emsp;*em baixo por força.* |  |
 | `c1-l045` | Voxivcabe, uru, eta. l, voxivcame, uru. |  |
-| `c1-l046` | &emsp;*Fazer eſtar, ou nadar ſobre a agoa a embarca-* |  |
+| `c1-l046` | &emsp;*Fazer estar, ou nadar ſobre a agoa a embarca-* |  |
 | `c1-l047` | &emsp;*ção, &c.* |  |
 | `c1-l048` | Voxivcabi, bu, ǒda. *Eſtar ſobre a agoa. Vt,* |  |
 | `c1-l049` | &emsp;Funeua caixǒni voxivcabu. *Eſtar a em-* |  |
@@ -77,8 +77,8 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l003` | Voxivri. *O vender fazendo força. Vide* Vo- |  |
 | `c2-l004` | &emsp;xigai. |  |
 | `c2-l005` | Voxixizzume, uru, eta. *Aplacar, ou apa-* |  |
-| `c2-l006` | &emsp;*ziguar. ¶* Iqidouoriuo voxixizzumuru. |  |
-| `c2-l007` | &emsp;*Aplacar aira, ou impeto. ¶ Item, Meter* |  |
+| `c2-l006` | &emsp;*ziguar. ¶ I*qidouoriuo voxixizzumuru. |  |
+| `c2-l007` | &emsp;*Aplacar a ira, ou impeto. ¶ Item, Meter* |  |
 | `c2-l008` | &emsp;*por força de baixo da agoa a outro.* |  |
 | `c2-l009` | Voxiyaburi, ru, utta. *Quebrar por força,* |  |
 | `c2-l010` | &emsp;*ou arrõbar.* |  |
@@ -88,11 +88,11 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l014` | Voxiye. *Doutrina, ou ley.* |  |
 | `c2-l015` | Voxiyoxe, ſuru, eta. *Arremeter, ou fa-* |  |
 | `c2-l016` | &emsp;*zer arremeter, ou chegar com gente. Vt,* |  |
-| `c2-l017` | &emsp;Ninjuuo voxiyoſuru. *¶* Funeuo voxi- |  |
+| `c2-l017` | &emsp;Ninjuuo voxiyoſuru. *¶ F*uneuo voxi- |  |
 | `c2-l018` | &emsp;yoſuru. *Fazendo remar chegar com embar-* |  |
-| `c2-l019` | &emsp;*cações.* |  |
+| `c2-l019` | &emsp;*eações.* |  |
 | `c2-l020` | Voxizui. Voſayete ſuiriǒ ſuru. *Iuizo teme-* |  |
-| `c2-l021` | &emsp;*rario, ou ſoſpeita ſem cauſa, & ſem rezão.* |  |
+| `c2-l021` | &emsp;*rario, ou ſoſpeita ſem cauſa, & fem rezão.* |  |
 | `c2-l022` | Voxǒ. *Certa dignidade de Bonzos.* |  |
 | `c2-l023` | Vôxô. i, Iǔni guat. *Duodecima lũa, ou mes* |  |
 | `c2-l024` | &emsp;*de Iapão.* |  |

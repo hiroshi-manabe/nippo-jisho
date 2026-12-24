@@ -17,7 +17,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l002` | &emsp;*ligencia nas couſas, ou peßoa que não entende* |  |
 | `c1-l003` | &emsp;*em couſas miudas, & particulares, mas em* |  |
 | `c1-l004` | &emsp;*couſas grandes, & mais vniuerſaes.* |  |
-| `c1-l005` | Voyobi, bu, ôda. *Chegar como eſteyo, tra-* |  |
+| `c1-l005` | Voyobi, bu, ôda. *Chegar como esteyo, tra-* |  |
 | `c1-l006` | &emsp;*ue a algũa parte, ou com a mão, &c. Vt,* |  |
 | `c1-l007` | &emsp;Faxira, l, tega tenjǒ made voyobanu. |  |
 | `c1-l008` | &emsp;*A colũna, ou mão não chega ao forro da caſa.* |  |
@@ -29,8 +29,8 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l014` | &emsp;*¶* Nanguini voyobu. *Encontrar com* |  |
 | `c1-l015` | &emsp;*trabalhos, & perigos. ¶* Saigoni vo- |  |
 | `c1-l016` | &emsp;yobu. *Chegar à hora da morte.* |  |
-| `c1-l017` | Voyobigoxi. *O eſtirarſe pera chegar a algũa* |  |
-| `c1-l018` | &emsp;*couſa que eſtà alem, ou por cima de outra.* |  |
+| `c1-l017` | Voyobigoxi. *O estirarſe pera chegar a algũa* |  |
+| `c1-l018` | &emsp;*couſa que està alem, ou por cima de outra.* |  |
 | `c1-l019` | Voyogui, gu, yoida. *Nadar.* |  |
 | `c1-l020` | Voyoguiagari, ru, atta. *Sair nadando* |  |
 | `c1-l021` | &emsp;*a terra.* |  |
@@ -46,7 +46,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l031` | &emsp;*ſolhado, ou caniçada aleuantada.* |  |
 | `c1-l032` | Vôyumi. *Grande arco, ou forte frecheiro.* |  |
 | `c1-l033` | Voyuminoxu. *Frecheiros do Cubǒſama,* |  |
-| `c1-l034` | &emsp;*Yacata, &c.* |  |
+| `c1-l034` | &emsp;Y*acata, &c.* |  |
 | `c1-l035` | Vôzaca. *Ladeira comprida, ou grande.* |  |
 | `c1-l036` | Vôzaqe. *O beber muito vinho. Vt,* Vôza- |  |
 | `c1-l037` | &emsp;qeuo nomu. |  |
@@ -55,7 +55,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l040` | Vozaſa. i, Saſa. *Certa erua como caninhas de* |  |
 | `c1-l041` | &emsp;*que comem bem as beſtas.* |  |
 | `c1-l042` | Vozaſauara. *Campo, ou relua onde ha muita* |  |
-| `c1-l043` | &emsp;*erua deſta.* |  |
+| `c1-l043` | &emsp;*erua desta.* |  |
 | `c1-l044` | Vǒzǒ. Vocuni cacuſu. *Couſa muito ſecreta,* |  |
 | `c1-l045` | &emsp;*& eſcondida. ¶* Vǒzǒuo qiuamuru. *Sa-* |  |
 | `c1-l046` | &emsp;*ber o interior, & ſubſtancia dalgũa couſa.* |  |
@@ -77,7 +77,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l004` | Vozomi, u, ôda. *Eſpertar do ſono. ¶ Itẽ,* |  |
 | `c2-l005` | &emsp;*No Cami, Ficar eſpantado, ou ſobre ſalteado.* |  |
 | `c2-l006` | Vǒzon. Teivǒno xiſon. *Gèração, ou decẽ-* |  |
-| `c2-l007` | &emsp;*dentes de caſta real.* |  |
+| `c2-l007` | &emsp;*dentes de casta real.* |  |
 | `c2-l008` | Vǒzui. l, vôdan. *Colera, ou humor colerico.* |  |
 | `c2-l009` | Vôzzuna. *Amarras, ou cordas großas.* |  |
 | `c2-l010` | Vozzuvozzu. *Adu. Timidamente, oucom* |  |
@@ -100,9 +100,9 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l027` | &emsp;vquru. *Reſgatarſe. ¶ Item, Aparar,* |  |
 | `c2-l028` | &emsp;*ou tomar os golpes da Catana, bordão, &c.* |  |
 | `c2-l029` | Vqeauaxe, ſuru, eta. *Vnir, ou ajuntar a ſi* |  |
-| `c2-l030` | &emsp;*algũa couſa: vſaſe particularmente no miſterio* |  |
+| `c2-l030` | &emsp;*algũa couſa: vſaſe particularmente no misterio* |  |
 | `c2-l031` | &emsp;*da encarnação. Vt,* Ieſu Chriſto ningaiuo |  |
-| `c2-l032` | &emsp;vqeauaxe tamǒ. *Ieſu Chriſto vnio aſi a na-* |  |
+| `c2-l032` | &emsp;vqeauaxe tamǒ. *Ieſu Christo vnio aſi a na-* |  |
 | `c2-l033` | &emsp;*tureza humana. ¶ Item,* Vqe auaſuru. |  |
 | `c2-l034` | &emsp;*Tomar os golpes dãbas as partes ajuntando as* |  |
 | `c2-l035` | &emsp;*eſpadas, ou outras armas como ſe faz na eſ-* |  |
