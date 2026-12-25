@@ -47,7 +47,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l032` | Vqenin. *Fiador. Vt,* Vqeninni naru. l, |  |
 | `c1-l033` | &emsp;tatçu. *Ficar por fiador.* |  |
 | `c1-l034` | Vqeqi. *Preço, ou reſgate que ſe dà por alguẽ pe-* |  |
-| `c1-l035` | &emsp;*ra o libertar.* X*.* |  |
+| `c1-l035` | &emsp;*ra o libertar. X.* |  |
 | `c1-l036` | Vqetamauari, ru, atta. *Ouuir honrando a* |  |
 | `c1-l037` | &emsp;*peßoa com quem ſe fala.* |  |
 | `c1-l038` | Vqetamauaritçuqe, uru, eta. *Ouuir, ou* |  |
@@ -116,7 +116,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l043` | &emsp;*ma. ¶* Vqinauo nagaſu. *Cobrar ruim* |  |
 | `c2-l044` | &emsp;*nome, ou fama. ¶* Vqinaga tatçu. *Idẽ,* |  |
 | `c2-l045` | &emsp;*ou perder a honra, & nome.* |  |
-| `c2-l046` | Vqimuxa. *Soldados ligeiros, & preſtes pera* |  |
+| `c2-l046` | Vqimuxa. *Soldadosligeiros, & preſtes pera* |  |
 | `c2-l047` | &emsp;*acudir a qualquer preßa, ou aperto.* |  |
 | `c2-l048` | Vqitachi, tçu, atta. *Eſtar aluoroçado, ou* |  |
 

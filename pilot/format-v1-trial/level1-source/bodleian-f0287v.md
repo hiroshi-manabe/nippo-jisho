@@ -85,7 +85,7 @@ status: context_reviewed
 [c1-l033 note] Tatçu is the alternative verb for standing surety.
 [c1-l034] Vqeqi. *Preço, ou reſgate que ſe dà por alguẽ pe-*
 [c1-l034 note] The price paid on someone’s behalf is a ransom.
-[c1-l035 >] *ra o libertar.* X*.*
+[c1-l035 >] *ra o libertar. X.*
 [c1-l035 note] The payment obtains the person’s freedom. The isolated X is in upright type.
 [c1-l036] Vqetamauari, ru, atta. *Ouuir honrando a*
 [c1-l036 note] The verb for hearing accords honour to someone.
@@ -208,7 +208,7 @@ status: context_reviewed
 [c2-l044 note] The equivalent with tatçu changes the particle from uo to ga.
 [c2-l045 >] *ou perder a honra, & nome.*
 [c2-l045 note] Loss of honour and good name is the alternative gloss.
-[c2-l046] Vqimuxa. *Soldados ligeiros, & preſtes pera*
+[c2-l046] Vqimuxa. *Soldadosligeiros, & preſtes pera*
 [c2-l046 note] The central m of muxa is very pale. Two adjectives qualify the plural Soldados.
 [c2-l047 >] *acudir a qualquer preßa, ou aperto.*
 [c2-l047 note] The complements preßa and aperto refer to an urgent need.

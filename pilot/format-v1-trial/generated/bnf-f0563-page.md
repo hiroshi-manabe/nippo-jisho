@@ -105,7 +105,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l022` | &emsp;vramuru. *Queixarſe do mundo. ¶* Fi- |  |
 | `c2-l023` | &emsp;touo fitocatana vramuru. *Dar a alguem* |  |
 | `c2-l024` | &emsp;*cutilada, ou matalo por vingança.* |  |
-| `c2-l025` | Vramicacochi, tçu, otta. *Queixarſe, &* |  |
+| `c2-l025` | *V*ramicacochi, tçu, otta. *Queixarſe, &* |  |
 | `c2-l026` | &emsp;*dizer lastimas.* |  |
 | `c2-l027` | Vramigauo. *Rosto de peßoa queixoſa, ou mo-* |  |
 | `c2-l028` | &emsp;*do, & aparencia de quem ſe queixa.* |  |
