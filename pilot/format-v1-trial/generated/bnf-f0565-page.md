@@ -102,7 +102,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c2-l017` | Vſucaua. *Hũa eſpecie de laranjas azedas que* |  |
 | `c2-l018` | &emsp;*tem a caſca delgada.* |  |
 | `c2-l019` | Vſucaua. *Hũs certos mangiùs como pão, que* |  |
-| `c2-l020` | &emsp;*tem a codea muito delgada, & muito açu* |  |
+| `c2-l020` | &emsp;*tem a codea muito delgada, & muito açucar* |  |
 | `c2-l021` | Vſucauana fito. *Peßoa delicada que tem os* |  |
 | `c2-l022` | &emsp;*membros, & ſuperficie da carne muito brãda.* |  |
 | `c2-l023` | Vſucôbai. *Cor encarnada.* |  |
