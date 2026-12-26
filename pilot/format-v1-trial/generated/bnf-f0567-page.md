@@ -54,7 +54,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l038` | Vtçuxiye. *Imagem, ou pintura tirada por outra.* |  |
 | `c1-l039` | Vtena. *Lugar alto, ou trono, &c.* |  |
 | `c1-l040` | Vto. i, Fi, tçuqi. *Dias, & lũa: não ſe vſa* |  |
-| `c1-l041` | &emsp;*ſo por ſi. Vt,* Vto voxivtçuri mǒxi ſoro. |  |
+| `c1-l041` | &emsp;*ſò por ſi. Vt,* Vto voxivtçuri mǒxi ſoro. |  |
 | `c1-l042` | &emsp;i, Fiſaxǔ fedatatta, *&c. A muito q̃ não ou-* |  |
 | `c1-l043` | &emsp;*ui nouas de vos, ou que não nos cõmunicamos.* |  |
 | `c1-l044` | Vtocaranu dochi. *Amigos, & companhei-* |  |
@@ -74,7 +74,7 @@ Scope: `full_dictionary_text_and_furniture`
 | --- | --- | --- |
 | `c2-l001` | Vtoi. *Couſa afaſtada, ou alongada, maximè na* |  |
 | `c2-l002` | &emsp;*amizade, & trato familiar, &c. ¶ Item,* |  |
-| `c2-l003` | &emsp;*Oſer pouco habil em letras, eſtudo, &c.* |  |
+| `c2-l003` | &emsp;*O ſer pouco habil em letras, eſtudo, &c.* |  |
 | `c2-l004` | &emsp;Vtô. |  |
 | `c2-l005` | &emsp;Vtoſa. |  |
 | `c2-l006` | Vtomaxij. l, vramexij. *Couſa, ou peßoa* |  |
@@ -83,7 +83,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l009` | &emsp;Vtomaxǔ. *Com eſquiuança. ¶ Itẽ,* |  |
 | `c2-l010` | &emsp;*Triſte, ou penoſamente.* |  |
 | `c2-l011` | Vtomi, u, ǒda. *Alongarſe na amizade, ou* |  |
-| `c2-l012` | &emsp;*ter aſco, &c. ¶* Xecaiuo vtomifatete. |  |
+| `c2-l012` | &emsp;*ter aſco, &c. ¶* Xecaiuo vtomi fatete. |  |
 | `c2-l013` | &emsp;*Afastandoſe, & aborrecendo de todo o mũdo.* |  |
 | `c2-l014` | Vtovtoxij. *Couſa afaſtada, ou alongada na* |  |
 | `c2-l015` | &emsp;*amizade, communicação, & trato.* |  |
@@ -101,7 +101,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l027` | Vttoto. l, vttorito. *Adu. Modo de eſtar* |  |
 | `c2-l028` | &emsp;*paſmado, ou como alienado. Vt,* Vttori- |  |
 | `c2-l029` | &emsp;to naru. l, vttoto naru, l, vttorito xite |  |
-| `c2-l030` | &emsp;iru. *Eſtar paſmado, ou alienado.* |  |
+| `c2-l030` | &emsp;iru. *Estar paſmado, ou alienado.* |  |
 | `c2-l031` | Vtut. *Adu. Eſtar enfadado, ou com o co-* |  |
 | `c2-l032` | &emsp;*ração muito apertado. S.* |  |
 

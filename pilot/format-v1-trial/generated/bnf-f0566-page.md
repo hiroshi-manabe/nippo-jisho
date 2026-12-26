@@ -19,7 +19,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c1-l001` | &emsp;*¶ Item, Cor de hũa fula que chamão,* Tçu- |  |
 | `c1-l002` | &emsp;baqino fana, *que não he totalmente ver-* |  |
 | `c1-l003` | &emsp;*melha.* |  |
-| `c1-l004` | Vſu ita. *Certas peças delgadas de Iapão.* |  |
+| `c1-l004` | Vſu ita. *Certas peças delgadas de* I*apão.* |  |
 | `c1-l005` | Vſumi. *Ventrecha do peixe.* |  |
 | `c1-l006` | Vſumono. *Hũa maneira de tachinho, ou pa-* |  |
 | `c1-l007` | &emsp;*nella de cobre em que aquentão vinho, ou ou-* |  |
@@ -46,7 +46,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c1-l017` | Vtaca. *Coruo marinho, & falcão. ¶* V- |  |
 | `c1-l018` | &emsp;taca xôyô. *Folguedo que ſe faz com coruo* |  |
 | `c1-l019` | &emsp;*marinho, & falcão peſcando, & caçando.* |  |
-| `c1-l020` | Vtacata. *P. Hũas eſcumas grandes, ou em-* |  |
+| `c1-l020` | Vtacata. *P.* H*ũas eſcumas grandes, ou em-* |  |
 | `c1-l021` | &emsp;*polas dagoa como quando choue que ſe aleuan-* |  |
 | `c1-l022` | &emsp;*tão, & logo ſe apagão.* |  |
 | `c1-l023` | Vtagai, ǒ, ǒta. *Duuidar.* |  |
@@ -123,7 +123,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c2-l037` | Vtçuri. *Vaſilha, ou outra couſa ſemelhãte de-* |  |
 | `c2-l038` | &emsp;*pois de deſpejada.* |  |
 | `c2-l039` | Vtçurica. l, vtçuriga. *Cheiro que fica nalgũ* |  |
-| `c2-l040` | &emsp;*vaſo, ou vestido dalgũa couſa com que esteve* |  |
+| `c2-l040` | &emsp;*vaſo, ou vestido dalgũa couſa com que esteue* |  |
 | `c2-l041` | &emsp;*junto, &c.* |  |
 | `c2-l042` | Vtçuricauari. *Mudança, & variedade.* |  |
 | `c2-l043` | &emsp;*¶* Yono vtçuri cauari. *Mudança, & vol-* |  |
