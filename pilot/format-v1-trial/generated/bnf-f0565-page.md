@@ -69,9 +69,9 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c1-l041` | &emsp;*como lõtra, ou gato.* |  |
 | `c1-l042` | Vſo. *Paßarinho aßi chamado.* |  |
 | `c1-l043` | Vſo. *Mentira. ¶* Vſouo tçuqu. l, vſo- |  |
-| `c1-l044` | &emsp;uo yǔ. *Falar mentira.* |  |
+| `c1-l044` | &emsp;uo yǔ. *Fa*l*ar mentira.* |  |
 | `c1-l045` | Vſǒ. Catachiaru. *Couſa corporal, & ſenſi-* |  |
-| `c1-l046` | &emsp;*uel. ¶* Vſomuſǒ. *Couſa corporal, &* |  |
+| `c1-l046` | &emsp;*uel. ¶* Vſǒmuſǒ. *Couſa corporal, &* |  |
 | `c1-l047` | &emsp;*que não tem corpo. S.* |  |
 
 ## Column 2 running header
@@ -120,7 +120,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c2-l035` | &emsp;*ra pera vermelha.* |  |
 | `c2-l036` | Vſugami. *Papel delgado.* |  |
 | `c2-l037` | Vſugaqi. *Hũa certa cor de veſtidos, ou outras* |  |
-| `c2-l038` | &emsp;*couſas que tira pera rũiuo claro.* |  |
+| `c2-l038` | &emsp;*couſas que tira pera ruiuo claro.* |  |
 | `c2-l039` | Vſugouori. *Caramelo delgado.* |  |
 | `c2-l040` | Vſuguexǒ. *Posturas do rosto ſutijs que não ſe* |  |
 | `c2-l041` | &emsp;*enxergão muito.* |  |

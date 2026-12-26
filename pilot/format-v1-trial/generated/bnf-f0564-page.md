@@ -27,7 +27,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c1-l009` | &emsp;*que antigamente ſe trazia aßi como trazem a-* |  |
 | `c1-l010` | &emsp;*gora Cataguinu.* |  |
 | `c1-l011` | Vravra. *Portos, ou lugares maritimos.* |  |
-| `c1-l012` | Vrayamaxij. *Couſa que viſta em outroſe deſe-* |  |
+| `c1-l012` | Vrayamaxij. *Couſa que viſta em outro ſe deſe-* |  |
 | `c1-l013` | &emsp;*ja, ou apetece, ou o ter como enueja, & deſe-* |  |
 | `c1-l014` | &emsp;*jo deter algũa couſa.* |  |
 | `c1-l015` | &emsp;Vrayamaxiſa. |  |
@@ -35,7 +35,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c1-l017` | Vrayami, u, ǒda. *Ter algũa maneira de en-* |  |
 | `c1-l018` | &emsp;*ueja apetecendo as couſas dos outros.* |  |
 | `c1-l019` | Vraxi, ſu, aita. *Fazer amadurecer como* |  |
-| `c1-l020` | &emsp;*frúita, &c.* X. |  |
+| `c1-l020` | &emsp;*frúita, &c. X.* |  |
 | `c1-l021` | Vre. *Meliùs,* Vra. *Pontas altas das aruores,* |  |
 | `c1-l022` | &emsp;*ou dos ramos.* |  |
 | `c1-l023` | Vre, uru, eta. *Eſtar a fruita madura, ou a ſe-* |  |
@@ -85,7 +85,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c2-l009` | Vrizanenari. *Figura, ou feição de piuide do* |  |
 | `c2-l010` | &emsp;*melão.* |  |
 | `c2-l011` | Vro. Ame, tçuyu. *Chuua, orualho. ¶* Vro- |  |
-| `c2-l012` | &emsp;no megumiuo vquru. *Receberinfluencias* |  |
+| `c2-l012` | &emsp;no megumiuo vquru. *Receber influencias* |  |
 | `c2-l013` | &emsp;*do ceo, ou beneficio da chuua, & orualho.* |  |
 | `c2-l014` | Vroco. *Eſcama de peixe. ¶* Vrocouo to- |  |
 | `c2-l015` | &emsp;ru, l, coſogu. *Eſcamar o peixe. No Ca-* |  |
@@ -101,7 +101,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c2-l025` | &emsp;*mem de trapaças, & que cõ inuenções, & pa-* |  |
 | `c2-l026` | &emsp;*leadamente toma o alheo.* |  |
 | `c2-l027` | Vronni. *Adu.* |  |
-| `c2-l028` | Vroſóxet. Ame, tçuyu, ximo, yuqi. *Chu-* |  |
+| `c2-l028` | Vroſǒxet. Ame, tçuyu, ximo, yuqi. *Chu-* |  |
 | `c2-l029` | &emsp;*ua, orualho, geada, & neue.* |  |
 | `c2-l030` | Vrovro. *Aduer. Vt,* Vrouroto ſuru. *Vi-* |  |
 | `c2-l031` | &emsp;*de* Vromeqi, qu. |  |
@@ -114,7 +114,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c2-l038` | &emsp;gavruca. *Tripas de truitas ſalgadas.* |  |
 | `c2-l039` | Vruruco. *Peixinhos miudos.* |  |
 | `c2-l040` | Vruſai. *Couſa vil, ruim, mal compoſta, &c.* |  |
-| `c2-l041` | &emsp;*¶ Item,* Vruſaifito. *Homem de ruim co-* |  |
+| `c2-l041` | &emsp;*¶* I*tem,* Vruſaifito. *Homem de ruim co-* |  |
 | `c2-l042` | &emsp;*ração, deſamorauel, ou que não faz bem, &c.* |  |
 | `c2-l043` | Vruuaxij. *Couſa freſca, & apraziuel.* |  |
 | `c2-l044` | Vruuaxij cauo. *Rosto alegre, & apraziuel, ou* |  |
