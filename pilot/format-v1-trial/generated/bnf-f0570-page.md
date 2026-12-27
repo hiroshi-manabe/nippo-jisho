@@ -108,7 +108,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l013` | Xabet. Vacachi, tçu. *Differença.* |  |
 | `c2-l014` | Xaccu. *Vt,* Xaccu ruitocu. *Ter habito, &* |  |
 | `c2-l015` | &emsp;*exercicio dalgũa virtude, &c. S.* |  |
-| `c2-l016` | Xachifoco. *Peixe eſpada, ou eſpadarte.* |  |
+| `c2-l016` | *X*achifoco. *Peixe eſpada, ou eſpadarte.* |  |
 | `c2-l017` | Xachǔ. *Dentro, ou no meo da area da praya. S.* |  |
 | `c2-l018` | Xaco. *Coral.* |  |
 | `c2-l019` | Xaco. *Paßaro aßi chamado que ha na China.* |  |
