@@ -16,7 +16,7 @@ Scope: `full_dictionary_text_and_furniture`
 | --- | --- | --- |
 | `c1-l001` | &emsp;*tido. ¶* Ri, l, teuo vxinǒ. *Ser ven-* |  |
 | `c1-l002` | &emsp;*cido naguerra, ou em diſputa, & contenda.* |  |
-| `c1-l003` | &emsp;*¶* Tanomoxiqiuo vxinǒ. *Deſeſperàr,* |  |
+| `c1-l003` | &emsp;*¶* Tanomoxiqiuo vxinǒ. *Deſeſperar,* |  |
 | `c1-l004` | &emsp;*ou perder a confiança. ¶* Fitouo vxinǒ. |  |
 | `c1-l005` | &emsp;*Matar alguem, ou perder a alguem morrendo* |  |
 | `c1-l006` | &emsp;*lhe. ¶* Inochiuo vxinǒ. *Morrer.* |  |
@@ -92,7 +92,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l018` | &emsp;*Aleuantouſe derepente à maneira de boy.* |  |
 | `c2-l019` | Vxxi. *Vt,* Vottateno vxxi. *Recado, ou* |  |
 | `c2-l020` | &emsp;*gente que faz deſterrar a alguem, ou acolher ſe* |  |
-| `c2-l021` | &emsp;*pera algua parte.* |  |
+| `c2-l021` | &emsp;*pera algũa parte.* |  |
 
 ## Column 2 internal heading
 
@@ -111,7 +111,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l026` | &emsp;*os outros com amor, & reuerencia.* |  |
 | `c2-l027` | &emsp;Vyavyaxiſa. |  |
 | `c2-l028` | &emsp;Vyavyaxǔ. |  |
-| `c2-l029` | Vye. i, vyeſama. *Senhor ſupremo, como* |  |
+| `c2-l029` | Vye. l, vyeſama. *Senhor ſupremo, como* |  |
 | `c2-l030` | &emsp;*Rey, Cubǒ, &c.* |  |
 | `c2-l031` | Vye. *Encima, ou parte de cima.* |  |
 | `c2-l032` | Vye, yuru, eta. *Plantar, ou deſpor. ¶* Ta- |  |
