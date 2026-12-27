@@ -41,7 +41,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l025` | &emsp;*tro. Item, Aliquando ſuperficie dalgũa couſa.* |  |
 | `c1-l026` | Vuanori. *Soldados que vão por vigia da Fune.* |  |
 | `c1-l027` | Vuari, ru, atta. *Paßiuo de* Vye, uru. *Serẽ* |  |
-| `c1-l028` | &emsp;*deſpostas, ou plantadas arueres. Vt,* Michi |  |
+| `c1-l028` | &emsp;*deſpostas, ou plantadas aruores. Vt,* Michi |  |
 | `c1-l029` | &emsp;no fotorini qiga vuatta. *Plantarão ſe aruo.* |  |
 | `c1-l030` | &emsp;*res ao longo do caminho.* |  |
 | `c1-l031` | Vuaſa. *Pratica em que ſe trata dalguem. Vt,* |  |
@@ -60,7 +60,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l044` | &emsp;*apraziuel como pera manter pratica em algum* |  |
 | `c1-l045` | &emsp;*Zaxiqui, ou acerca dalgũa arte, &c.* |  |
 | `c1-l046` | Vuaxiqi. *Vide,* Vuamuxiro. |  |
-| `c1-l047` | Vuaxiru. *Caldo ſomente, ſem peixe, ou carne* |  |
+| `c1-l047` | Vuaxiru. *Caldo ſòmente, ſem peixe, ou carne* |  |
 | `c1-l048` | &emsp;*dentro.* |  |
 
 ## Column 2 running header
@@ -123,7 +123,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l037` | &emsp;*hora tè duas de pois de mea noite.* |  |
 | `c2-l038` | Vxibai. *Moſca de boy.* |  |
 | `c2-l039` | Vximitçuno toqi. *Na fim da hora de Vxi q̃* |  |
-| `c2-l040` | &emsp;*he depois da mea noite as duas, ou tres ho-* |  |
+| `c2-l040` | &emsp;*he depois da mea noite às duas, ou tres ho-* |  |
 | `c2-l041` | &emsp;*ras. S.* |  |
 | `c2-l042` | Vxin. Cocoro aru. *Vt,* Vxin muxinno |  |
 | `c2-l043` | &emsp;mono. *Couſa ſenſiuel, & inſenſiuel.* |  |
