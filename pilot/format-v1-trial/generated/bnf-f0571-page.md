@@ -28,7 +28,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l012` | Xacuchǔ. *Hũa parte do pulſo que reſponde ao* |  |
 | `c1-l013` | &emsp;*dedo medicinal, que he o que està junto do mei-* |  |
 | `c1-l014` | &emsp;*minho, quando ſe toma com tres dedos, como* |  |
-| `c1-l015` | &emsp;*cuſtumão os Chinas, & Iapões.* |  |
+| `c1-l015` | &emsp;*cuſtumão os Chinas, &* I*apões.* |  |
 | `c1-l016` | Xacudô. *Cobre preto que ſe faz artificioſamẽ-* |  |
 | `c1-l017` | &emsp;*te com mistura de ouro, ou prata.* |  |
 | `c1-l018` | Xacudori, u, otta. *Vide* Xacu. |  |
@@ -92,7 +92,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l012` | Xacuxi. *Gèração, ou doutrina que deſcende de* |  |
 | `c2-l013` | &emsp;*Xaca.* |  |
 | `c2-l014` | Xacuxi, ſuru. *Groſar, ou cõmentar. Vt,* |  |
-| `c2-l015` | &emsp;Qiǒuo xacuſuru. |  |
+| `c2-l015` | &emsp;*Q*iǒuo xacuſuru. |  |
 | `c2-l016` | Xacuxeqi. *Cor vermelha.* |  |
 | `c2-l017` | Xacuya. i, Caxiya. *Caſas alugadas. ¶* Xa- |  |
 | `c2-l018` | &emsp;cuyauo ſuru. *Tomar, ou ter caſa empreſtada.* |  |

@@ -20,7 +20,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l004` | &emsp;*ſeruem nos officios da caſa.* |  |
 | `c1-l005` | Xamixen. *Certa viola de tres cordas.* |  |
 | `c1-l006` | Xamon. *Bõzos, ou religioſos.* |  |
-| `c1-l007` | Xamon zzuqin. *Barrete, ou carapuça de que* |  |
+| `c1-l007` | Xamon zzuqin. B*arrete, ou carapuça de que* |  |
 | `c1-l008` | &emsp;*vſão nos autos.* |  |
 | `c1-l009` | Xamu. *Superior, ou cabeça de homẽs caſados* |  |
 | `c1-l010` | &emsp;*que ſeruem aos Camis.* |  |
@@ -84,12 +84,12 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l009` | Xatei. i, Votouoto, l, vototo. *Irmão ma-* |  |
 | `c2-l010` | &emsp;*is moço.* |  |
 | `c2-l011` | Xatô. l, ſatô. Iſagonofotori. *Praya, ou* |  |
-| `c2-l012` | &emsp;*perto das prayas.* |  |
+| `c2-l012` | &emsp;*perto da praya.* |  |
 | `c2-l013` | Xatô. Yaxirono caxira. i, Miya *principal* |  |
 | `c2-l014` | &emsp;*ou caſa dos Camis que he como cabeça das ou-* |  |
 | `c2-l015` | &emsp;*tras que eſtão à roda.* |  |
 | `c2-l016` | Xaxacu. *Colher com que tomão o Cha moido.* |  |
-| `c2-l017` | &emsp;*Mas a propria, & milhor palaura he* Saxacu. |  |
+| `c2-l017` | &emsp;*Mas a propria, & milhor palaura he S*axacu. |  |
 | `c2-l018` | Xaxei. i, Youoſutçuru. *O deixar, ou deſ-* |  |
 | `c2-l019` | &emsp;*prezar o mundo. S.* |  |
 | `c2-l020` | Xaxeqi. Iſago ixi. *Pedrinhas, ou area da* |  |
@@ -97,7 +97,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l022` | Xaxi. Vogori vogoru. *Enſoberbecerſe, ou* |  |
 | `c2-l023` | &emsp;*ter arrogancia. S.* |  |
 | `c2-l024` | Xaxi, ſuru, ita. *Ter camaras ſoltas. Vt,* |  |
-| `c2-l025` | &emsp;Faraga xaſuru. *Idem.* |  |
+| `c2-l025` | &emsp;*F*araga xaſuru. *Idem.* |  |
 | `c2-l026` | Xaxin. Miuo ſutçuru. *Deſpreço deſi meſmo.* |  |
 | `c2-l027` | &emsp;*¶* Xaxinno guiǒuo ſuru. *Mortificarſe,* |  |
 | `c2-l028` | &emsp;*ou fazer penitencia. S.* |  |
