@@ -46,7 +46,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l030` | Xeixiqi. Auoi iro. *Cor verde. S.* |  |
 | `c1-l031` | Xeixinyen. *Vt,* Gouǒ xeixinyen. *Me-* |  |
 | `c1-l032` | &emsp;*zinha como Gouǒyen.* |  |
-| `c1-l033` | Xeixin. Qiyoi cocoro. *Coração limpo.* |  |
+| `c1-l033` | Xeixin. *Q*iyoi cocoro. *Coração limpo.* |  |
 | `c1-l034` | Xeixô. Auoi matçu. *Pinheiro verde. S.* |  |
 | `c1-l035` | Xeixô. Qiyoi yo. *Noite clara, & ſerena.* |  |
 | `c1-l036` | Xeixǒgun. l, *potiùs,* Xei-i xǒgun. Cubǒno |  |
@@ -59,7 +59,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l043` | Xeixuno go. *Tempo em que ſe recolhe a noui-* |  |
 | `c1-l044` | &emsp;*dade do arroz, ou ſe mete em caſa, que he no* |  |
 | `c1-l045` | &emsp;*Outono.* |  |
-| `c1-l046` | Xeiya. Qiyoi yo. *Noite clara, & ſerena.* |  |
+| `c1-l046` | Xeiya. *Q*iyoi yo. *Noite clara, & ſerena.* |  |
 | `c1-l047` | Xeiyacu. Chicaino yacuſocu. *Promeßa com* |  |
 
 ## Column 2 running header
