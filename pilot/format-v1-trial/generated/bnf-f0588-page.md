@@ -95,7 +95,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c2-l019` | Xifu. *Peßoa que morre, ou dà a vida pello* |  |
 | `c2-l020` | &emsp;*ſenhor, ou por outro de quem recebeo grandes* |  |
 | `c2-l021` | &emsp;*beneficios.* S. |  |
-| `c2-l022` | Xifun. Xôben, *daiben. Ourina, & excre-* |  |
+| `c2-l022` | *X*ifun. *X*ôben, *daiben. Ourina, & excre-* |  |
 | `c2-l023` | &emsp;*mentos do ventre.* S. |  |
 | `c2-l024` | Xifun. *Hum certo peixe.* |  |
 | `c2-l025` | Xigai. Xicabane. l, cabane. *Corpo morto.* |  |

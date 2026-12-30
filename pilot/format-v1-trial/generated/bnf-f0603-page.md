@@ -14,7 +14,7 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `c1-l001` | Xiuabi, buru, bita. *Murcharſe a fruita, ro-* |  |
+| `c1-l001` | *X*iuabi, buru, bita. *Murcharſe a fruita, ro-* |  |
 | `c1-l002` | &emsp;*ſas, &c. ¶ Item, per met. Eſtar magre* |  |
 | `c1-l003` | &emsp;*& enuerrugado no roſto.* |  |
 | `c1-l004` | xiuabuqi. *Toſe.* |  |

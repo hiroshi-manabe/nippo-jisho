@@ -89,7 +89,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c2-l012` | &emsp;*como hum pao em outro.* |  |
 | `c2-l013` | Xicuxicu. *Adu. Vt,* Xicuxicuto naqu. |  |
 | `c2-l014` | &emsp;*Chorar com a voz ſumida, & brandamente.* |  |
-| `c2-l015` | Xida. *Hũa erua. No Ximo ſe diz,* Suda, |  |
+| `c2-l015` | Xida. *Hũa erua. No* X*imo ſe diz,* Suda, |  |
 | `c2-l016` | &emsp;l, moronuqi. |  |
 | `c2-l017` | Xidai. i, Gi, ſui, qua, fǔ. *Quatro elementos.* |  |
 | `c2-l018` | *X*idai. *Ordem, & concerto, ou gouerno.* |  |
@@ -107,7 +107,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c2-l030` | &emsp;*certado: ou ordem, & gouerno com que ſe ad-* |  |
 | `c2-l031` | &emsp;*ministra algũa caſa, Republica, &c.* |  |
 | `c2-l032` | *X*idaixidaini. *Pouco & pouco, ou deuagar.* |  |
-| `c2-l033` | Xidan. i, *X*ixǒto danna. *Mestre, & fre-* |  |
+| `c2-l033` | *X*idan. i, *X*ixǒto danna. *Mestre, & fre-* |  |
 | `c2-l034` | &emsp;*gueſes.* |  |
 | `c2-l035` | *X*idaqe. *Feitores que ſe mandão com o fato,* |  |
 | `c2-l036` | &emsp;*ou fazenda.* |  |

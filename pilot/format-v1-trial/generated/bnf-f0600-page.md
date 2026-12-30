@@ -56,7 +56,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l040` | *X*irui. *Couſa liquida, & muito molle como la-* |  |
 | `c1-l041` | &emsp;*ma, papas, &c.* |  |
 | `c1-l042` | Xiruno mi. *Substancia como carne, peixe, ou* |  |
-| `c1-l043` | &emsp;*eruas que cozem no* X*iru.* |  |
+| `c1-l043` | &emsp;*eruas que cozem no Xiru.* |  |
 | `c1-l044` | Xiruvan. *Eſcudela de pao vruxado em que ſe* |  |
 | `c1-l045` | &emsp;*bota caldo.* |  |
 | `c1-l046` | *X*iruxi. *Sinal, ou mostra dalgũa couſa. ¶* Xi- |  |
@@ -113,7 +113,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l039` | &emsp;*Collocar em algũa dignidade.* |  |
 | `c2-l040` | *X*ita. *Lingua. ¶ X*itauo taruru. *Bo-* |  |
 | `c2-l041` | &emsp;*tar o animal a lingua fora. ¶* Xitauo no- |  |
-| `c2-l042` | &emsp;buru. *Eſtender a lingua pera fora. ¶* Xi- |  |
+| `c2-l042` | &emsp;buru. *Eſtender a lingua pera fora. ¶ X*i- |  |
 | `c2-l043` | &emsp;tauo nuqu. *Arrancar a lingua. ¶ X*i- |  |
 | `c2-l044` | &emsp;tauo biromecaſu. *Mouer, ou brandir a lin-* |  |
 | `c2-l045` | &emsp;*gua como fazem as cobras. ¶* Xitauo maqu, |  |

@@ -74,7 +74,7 @@ Scope: `full_dictionary_text_and_furniture`
 | --- | --- | --- |
 | `c2-l001` | Xeqicoroxi, ſu, oita. *Matar apertando,* |  |
 | `c2-l002` | &emsp;*& opprimindo com muita gente. ¶ Item,* |  |
-| `c2-l003` | &emsp;*no* X*imo, Matarem as dores muito intenſas de* |  |
+| `c2-l003` | &emsp;*no Ximo, Matarem as dores muito intenſas de* |  |
 | `c2-l004` | &emsp;*barriga, ou de outra parte do corpo a alguem.* |  |
 | `c2-l005` | Xeqida. *Alparcas de caſca de bambus.* |  |
 | `c2-l006` | Xeqidan. *Degrao de pedra.* |  |

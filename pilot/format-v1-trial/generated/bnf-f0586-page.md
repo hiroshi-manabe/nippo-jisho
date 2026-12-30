@@ -96,7 +96,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c2-l020` | &emsp;*reino, ou lugar em troco dalgum deuedor, ho-* |  |
 | `c2-l021` | &emsp;*micida, &c. daquelle reino, ou lugar.* |  |
 | `c2-l022` | Xichibut. *Vt,* Quacono xichibut. *Hũs* |  |
-| `c2-l023` | &emsp;*ſete Fotoques, que forão ante do* X*aca.* |  |
+| `c2-l023` | &emsp;*ſete Fotoques, que forão ante do Xaca.* |  |
 | `c2-l024` | *X*ichicu. l, xichicudaqe. *Bambus pretos.* |  |
 | `c2-l025` | *X*ichicu. Itotaqe. *Armonia, ou deſcante de* |  |
 | `c2-l026` | &emsp;*instrumentos muſicos como viola, crauo, & frau* |  |

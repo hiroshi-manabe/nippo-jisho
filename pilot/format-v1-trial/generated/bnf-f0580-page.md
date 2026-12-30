@@ -20,7 +20,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l004` | *X*enſacu. *Exame, & peſquiſa, ou inquirição* |  |
 | `c1-l005` | &emsp;*que ſe faz ſobre algũa couſa. Vt, X*enſacu |  |
 | `c1-l006` | &emsp;ſuru. *Fazer este exame, &c. Vide,* |  |
-| `c1-l007` | &emsp;xenzacu. |  |
+| `c1-l007` | &emsp;*X*enzacu. |  |
 | `c1-l008` | *X*ensǒ. *X*enno cuſa. *Muitas eruas. ¶* Xen- |  |
 | `c1-l009` | &emsp;sǒ banbocu. *Muitas eruas, & aruores.* |  |
 | `c1-l010` | *X*enſo. l, xenzo. *Ante paßados.* |  |
@@ -53,7 +53,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l037` | &emsp;*pera outro lugar. S.* |  |
 | `c1-l038` | *X*envǒ. Mayeno teivǒ: *Rey paßado: mas* |  |
 | `c1-l039` | &emsp;*pronunciaſe, X*ennǒ. |  |
-| `c1-l040` | Xenvôqe. *Flor aßi chamada: mas quando ſe* |  |
+| `c1-l040` | *X*envôqe. *Flor aßi chamada: mas quando ſe* |  |
 | `c1-l041` | &emsp;*pronuncia ſe diz, X*ennôqe. |  |
 | `c1-l042` | *X*enxa. Tatacaino curuma. *Carro donde ſe* |  |
 | `c1-l043` | &emsp;*peleja. S.* |  |
@@ -81,7 +81,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l007` | *X*enxǒ. *X*enno ſauari. *Muitos impedimen-* |  |
 | `c2-l008` | &emsp;*tos. Vt, X*enxǒ bangue. *O meſmo.* |  |
 | `c2-l009` | *X*enxǔ. *Palaura com que ſe ſaudão os Iapões* |  |
-| `c2-l010` | &emsp;*no* X*ǒguachi, & noutras feſtas como quẽ diz,* |  |
+| `c2-l010` | &emsp;*no Xǒguachi, & noutras feſtas como quẽ diz,* |  |
 | `c2-l011` | &emsp;*viuais milhares de annos. ¶ X*enxǔ ban- |  |
 | `c2-l012` | &emsp;jei. *Idem.* |  |
 | `c2-l013` | *X*enya. l, yajen. *Noite dantes, ou paſſada.* |  |

@@ -26,7 +26,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l010` | &emsp;*ra, ou pera qualquer outra couſa.* |  |
 | `c1-l011` | Xitacu. *Caſas proprias.* |  |
 | `c1-l012` | Xitacuchibiru. *Beiços de baixo.* |  |
-| `c1-l013` | Xitadai. *Official, ou preſidente ſubordenado a* |  |
+| `c1-l013` | *X*itadai. *Official, ou preſidente ſubordenado a* |  |
 | `c1-l014` | &emsp;*outro principal.* |  |
 | `c1-l015` | *X*itadami. *A primeira tinta que ſe dà na taboa,* |  |
 | `c1-l016` | &emsp;*pano, ou papel pera ſe pintar ſobre ella.* |  |
@@ -60,7 +60,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l044` | Xitajita. *Subordenados, ou inferiores. ¶ Itẽ,* |  |
 | `c1-l045` | &emsp;*De baixo. Vt,* Xitajitani naru. *Ficar de* |  |
 | `c1-l046` | &emsp;*baixo, ou inferior.* |  |
-| `c1-l047` | Xitamabuta. *Capella de baixo do olho.* |  |
+| `c1-l047` | *X*itamabuta. *Capella de baixo do olho.* |  |
 
 ## Column 2 running header
 

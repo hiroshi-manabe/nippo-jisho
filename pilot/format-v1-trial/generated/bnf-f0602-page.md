@@ -14,7 +14,7 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `c1-l001` | Xitaxitogui. *Hũa como buſtella branca que* |  |
+| `c1-l001` | *X*itaxitogui. *Hũa como buſtella branca que* |  |
 | `c1-l002` | &emsp;*nãce na lingua.* |  |
 | `c1-l003` | Xitaxǔ. *Familiarmente, ou amigauelmente.* |  |
 | `c1-l004` | *X*itayeda. *Ramos de baixo.* |  |
@@ -94,7 +94,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l020` | &emsp;*ao inimigo que hia fugindo, &c.* |  |
 | `c2-l021` | Xitomi, u. *Cubrir, ou tapar pera que não en-* |  |
 | `c2-l022` | &emsp;*tre a chuua, ou vento.* |  |
-| `c2-l023` | Xitomi. l, xitomido. *Ianella, ou porta que* |  |
+| `c2-l023` | *X*itomi. l, xitomido. *Ianella, ou porta que* |  |
 | `c2-l024` | &emsp;*ſe aleuanta pera cima, & abaixa.* |  |
 | `c2-l025` | Xitone. *Cama de dormir, colchão, ou colcha.* |  |
 | `c2-l026` | *X*itoto. *Hum paßarinho.* |  *(os Bonzos.* |

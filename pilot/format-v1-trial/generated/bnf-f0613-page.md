@@ -86,14 +86,14 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l011` | &emsp;*do celeiro, ou logea arroz, & mantimentos.* |  |
 | `c2-l012` | &emsp;*¶ Item, Deſpenſeiro entre os Ienxùs.* |  |
 | `c2-l013` | Xuto. *Cabeças, ou principaes dos Tendaixùs,* |  |
-| `c2-l014` | &emsp;*&* X*ingonjus.* |  |
+| `c2-l014` | &emsp;*& Xingonjus.* |  |
 | `c2-l015` | *X*ǔto. *Sogro.* |  |
 | `c2-l016` | Xutocu. Saqeno tocu. *Proueitos, & virtu-* |  |
 | `c2-l017` | &emsp;*des do vinho.* |  |
 | `c2-l018` | *X*ûtome. *Sogra.* |  |
 | `c2-l019` | Xutrai. Ide qitaru. *O vir, ou acontecer, ou* |  |
 | `c2-l020` | &emsp;*fazerſe algua couſa.* |  |
-| `c2-l021` | Xutri. Ide fanaruru. *Apartarſe ſaindo.* |  |
+| `c2-l021` | *X*utri. Ide fanaruru. *Apartarſe ſaindo.* |  |
 | `c2-l022` | &emsp;*¶* Xutri guedat. i, *Ficar liure como de er-* |  |
 | `c2-l023` | &emsp;*ros, peccados, &c.* |  |
 | `c2-l024` | Xuttai. Farauo izzuru. i, Vmaruru. *Nacer.* |  |

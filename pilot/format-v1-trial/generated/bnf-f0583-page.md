@@ -96,7 +96,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c2-l019` | &emsp;*Cauango em lugar de o concertar, &c.* |  |
 | `c2-l020` | Xexime. l, ſaxime. *He hũa palaura que ſe* |  |
 | `c2-l021` | &emsp;*vſa nas cartas com* Soro, *& tem ſignificação* |  |
-| `c2-l022` | &emsp;*de* Xi, ſuru. *Fazer. Vt,* Xexime ſo- |  |
+| `c2-l022` | &emsp;*de X*i, ſuru. *Fazer. Vt,* Xexime ſo- |  |
 | `c2-l023` | &emsp;ro, &c. |  |
 | `c2-l024` | Xexu. Fodocoſu nuxi. *O que dà algũa eſmo-* |  |
 | `c2-l025` | &emsp;*la, ou manda repartir algũas couſas por Bonzos* |  |

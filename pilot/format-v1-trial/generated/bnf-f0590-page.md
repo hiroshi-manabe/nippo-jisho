@@ -118,7 +118,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l044` | &emsp;*que ſe eſpreme o azeite.* |  |
 | `c2-l045` | Ximen. Yotçuno vomote. *Quatro ſuperfici-* |  |
 | `c2-l046` | &emsp;*es, ou partes.* |  |
-| `c2-l047` | Ximenaua. *Vide* Xime. |  |
+| `c2-l047` | *X*imenaua. *Vide X*ime. |  |
 
 ## Printed catchword
 

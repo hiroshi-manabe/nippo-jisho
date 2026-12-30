@@ -29,7 +29,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l013` | Xeqitocu. Firoi tocu. *Grãdes partes, do-* |  |
 | `c1-l014` | &emsp;*tes, ou virtudes. ¶ X*eqitocuno fito. |  |
 | `c1-l015` | &emsp;*Homem de grandes partes, virtudes, &c.* |  |
-| `c1-l016` | Xeqitodome, ru, eta. *Empedir, ou tapar.* |  |
+| `c1-l016` | *X*eqitodome, ru, eta. *Empedir, ou tapar.* |  |
 | `c1-l017` | &emsp;*Vt,* Michiuo xeqitodomuru. *Tapar, ou* |  |
 | `c1-l018` | &emsp;*tomar os caminhos. ¶* Cauauo xeqi to- |  |
 | `c1-l019` | &emsp;domuru. *Repreſar o rio, ou ribeira.* |  |
@@ -58,7 +58,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l042` | &emsp;*gens, &c.* |  |
 | `c1-l043` | Xeqiyacu. l, cuſurino ixi. *Pedra medicinal* |  |
 | `c1-l044` | &emsp;*como pedra de bazar, &c.* |  |
-| `c1-l045` | Xeqiyǒ. i, Yǔfi. *Sol que ſe vai pondo, ou* |  |
+| `c1-l045` | *X*eqiyǒ. i, Yǔfi. *Sol que ſe vai pondo, ou* |  |
 | `c1-l046` | &emsp;*ſol da tarde.* |  |
 | `c1-l047` | *X*eqizzuru. *Corda de alguns arcos bem forni-* |  |
 

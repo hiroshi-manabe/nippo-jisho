@@ -58,9 +58,9 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l042` | *X*ennǒ. *Rendimento das terras que ja ſe pagou* |  |
 | `c1-l043` | &emsp;*a outro ſenhor paßado. ou ao preſente nos ãnos* |  |
 | `c1-l044` | &emsp;*a tras, ou tempo paßado.* |  |
-| `c1-l045` | xenpacu. i, Chimata. *Encruzilhada. ¶ Itẽ,* |  |
+| `c1-l045` | Xenpacu. i, Chimata. *Encruzilhada. ¶ Itẽ,* |  |
 | `c1-l046` | &emsp;*Limite de cãpos, ou chão.* |  |
-| `c1-l047` | xenpen. *O mudarſe muitas vezes, ou de va-* |  |
+| `c1-l047` | Xenpen. *O mudarſe muitas vezes, ou de va-* |  |
 
 ## Column 2 running header
 
@@ -87,7 +87,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l013` | &emsp;*tro remedio: ajuntaſe lhe eſte verbo,* Tçuqi, |  |
 | `c2-l014` | &emsp;uru. *Vt, X*enpǒ tçuqita. *Não ha re-* |  |
 | `c2-l015` | &emsp;*medio, nem que poder mais fazer.* |  |
-| `c2-l016` | xenqen. Cauoyoxicauoyoxi. i, Itçucuxij- |  |
+| `c2-l016` | Xenqen. Cauoyoxicauoyoxi. i, Itçucuxij- |  |
 | `c2-l017` | &emsp;coto. *Couſa fermoſa.* |  |
 | `c2-l018` | *X*enqen tanjǒ. *Idem.* |  |
 | `c2-l019` | *X*enqi. Mayeno fatto. *Ley antigua, ou cuſ-* |  |
@@ -113,9 +113,9 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l039` | *X*enqua banqua. *Muitas pedras precioſas ri-* |  |
 | `c2-l040` | &emsp;*cas. ¶ X*enqua banquano tamamono. |  |
 | `c2-l041` | &emsp;*Idem.* |  |
-| `c2-l042` | *X*enquan. Xenno yorocobi. *Muitos con-* |  |
+| `c2-l042` | *X*enquan. *X*enno yorocobi. *Muitos con-* |  |
 | `c2-l043` | &emsp;*tentamentos. S.* |  |
-| `c2-l044` | xenrei. Mayeno tamexi. i, Mayeno cata- |  |
+| `c2-l044` | *X*enrei. Mayeno tamexi. i, Mayeno cata- |  |
 | `c2-l045` | &emsp;gui. *Cuſtume, ou vſo antiguo.* |  |
 | `c2-l046` | *X*enri. Chiſato. *Mil lugares diuididos a ca-* |  |
 | `c2-l047` | &emsp;*da legoa.* |  |

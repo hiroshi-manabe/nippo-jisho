@@ -22,7 +22,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l006` | &emsp;*uilhas dos Camis. ¶* Xintocuuo cacaya- |  |
 | `c1-l007` | &emsp;caſu. *Mostrar o Cami, ou fazer algũa* |  |
 | `c1-l008` | &emsp;*marauilha, ou ſinal.* |  |
-| `c1-l009` | Xinvǒ. *Poſto que ſe pronuncia,* xinnǒ. *Prin* |  |
+| `c1-l009` | Xinvǒ. *Poſto que ſe pronuncia, X*innǒ. *Prin* |  |
 | `c1-l010` | &emsp;*cipe filho erdeiro do reino, ¶ Item, Iunta* |  |
 | `c1-l011` | &emsp;*eſta palaura com outras antecedẽtes quer dizer* |  |
 | `c1-l012` | &emsp;*parentes, ou filhos do Rey. Vt,* Xennen |  |
@@ -87,7 +87,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l013` | *X*inyeqi. Mino xiru. *Humor, ou humida-* |  |
 | `c2-l014` | &emsp;*de do corpo.* |  |
 | `c2-l015` | Xinyô. Xinji mochiiru. *Eſtimar com reue-* |  |
-| `c2-l016` | &emsp;*rencia. Vt,* Deusuo Xinyô xitatema- |  |
+| `c2-l016` | &emsp;*rencia. Vt,* Deusuo *X*inyô xitatema- |  |
 | `c2-l017` | &emsp;tçuru. |  |
 | `c2-l018` | Xinza. l, xinzamono. l, xinzaxu. *Homem* |  |
 | `c2-l019` | &emsp;*que he nouo no ſeruiço.* |  |

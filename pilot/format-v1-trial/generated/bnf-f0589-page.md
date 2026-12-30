@@ -30,7 +30,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c1-l012` | &emsp;*ſa, &c.* |  |
 | `c1-l013` | Xigui. *Aue aßi chamada que tem os pes, &* |  |
 | `c1-l014` | &emsp;*o bico comprido.* |  |
-| `c1-l015` | Xigui. *Meliùs,* Iigui. *Succeſso, ou opportu-* |  |
+| `c1-l015` | *X*igui. *Meliùs,* Iigui. *Succeſso, ou opportu-* |  |
 | `c1-l016` | &emsp;*nidade. ¶ X*iguini yotte mairǒ. *Con-* |  |
 | `c1-l017` | &emsp;*forme ao ſucceßo, ou occaſião irei.* |  |
 | `c1-l018` | *X*iguino fagayexi. *Certo bailo, ou mudança.* |  |
@@ -49,7 +49,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c1-l031` | &emsp;*muito ſatisfaz, enche, ou quadra.* |  |
 | `c1-l032` | *X*igocuna. *Idem.* |  |
 | `c1-l033` | *X*igocuni. *Adu.* |  |
-| `c1-l034` | Xigoqi, u, oita. *Tirar os grãos da eſpiga cor-* |  |
+| `c1-l034` | *X*igoqi, u, oita. *Tirar os grãos da eſpiga cor-* |  |
 | `c1-l035` | &emsp;*rendoa com os dedos. Item, Tirar a caſca* |  |
 | `c1-l036` | &emsp;*groſsa do linho canemo na agoa deſta maneira.* |  |
 | `c1-l037` | &emsp;*¶* Fauo xigoqu. *Depenar, ou deſfolhar* |  |
@@ -100,7 +100,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c2-l023` | &emsp;*çar, & domesticar aos falcões. ¶ Item,* |  |
 | `c2-l024` | &emsp;*per met.* Fitouo xi iruru. *Encaminhar a* |  |
 | `c2-l025` | &emsp;*alguem, & acuſtumalo bem, &c.* |  |
-| `c2-l026` | Xiire, uru. *Meter na panella do Xiru os petre-* |  |
+| `c2-l026` | Xiire, uru. *Meter na panella do* X*iru os petre-* |  |
 | `c2-l027` | &emsp;*chos, & adubos neceßarios.* |  |
 | `c2-l028` | Xiiri. Itatta cotouari. *Grande, ou boa, &* |  |
 | `c2-l029` | &emsp;*profunda razão, ou arrezoamento.* |  |

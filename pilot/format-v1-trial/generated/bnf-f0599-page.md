@@ -20,7 +20,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l004` | &emsp;*ſume de ſua valentia, que aſoberba, & trata* |  |
 | `c1-l005` | &emsp;*mal aos outros com pouca corteſia, &c.* |  |
 | `c1-l006` | Xirengu. *Certa laya de verſos que faz hum ſò* |  |
-| `c1-l007` | &emsp;*por ſi como ſão os* X*is, & outros como ſão os* |  |
+| `c1-l007` | &emsp;*por ſi como ſão os Xis, & outros como ſão os* |  |
 | `c1-l008` | &emsp;*Rengus, que fazem muitos ſaindo cada hũ cõ* |  |
 | `c1-l009` | &emsp;*certos pès.* |  |
 | `c1-l010` | Xiri. *Nadegas, ou traſeira.* |  |

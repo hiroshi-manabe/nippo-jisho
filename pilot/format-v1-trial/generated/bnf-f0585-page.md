@@ -18,7 +18,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | --- | --- | --- |
 | `c1-l001` | Xibire, uru. *Fazerſe opè, ou mão dormente.* |  |
 | `c1-l002` | &emsp;*Vt,* Te. l, axiga xibireta. |  |
-| `c1-l003` | Xibirega qiruru. *Eſtar opè dormente, & como* |  |
+| `c1-l003` | *X*ibirega qiruru. *Eſtar opè dormente, & como* |  |
 | `c1-l004` | &emsp;*tolheito.* |  |
 | `c1-l005` | *X*ibirinaye, yuru, eta. *Idem.* |  |
 | `c1-l006` | Xibito. *Homem morto.* |  |
@@ -82,7 +82,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c2-l006` | Xibuzome. *O tingir com çumo de figos verdes,* |  |
 | `c2-l007` | &emsp;*& que trauão.* |  |
 | `c2-l008` | Xica. l, rocu. *Veado.* |  |
-| `c2-l009` | Xica. *Hũa erua que ſe come que por outro no-* |  |
+| `c2-l009` | *X*ica. *Hũa erua que ſe come que por outro no-* |  |
 | `c2-l010` | &emsp;*me ſe chama* Vdo, l, dojen. *Dizem que* |  |
 | `c2-l011` | &emsp;*comendo o veado eſta erua lhe caem os cornos.* |  |
 | `c2-l012` | Xicaba. *He hũa particula de eſcritura dos ver-* |  |

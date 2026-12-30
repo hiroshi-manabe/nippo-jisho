@@ -16,7 +16,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `c1-l001` | Xunchô. S. Faruno tori. *Paſſaro da pri-* |  |
+| `c1-l001` | *X*unchô. S. Faruno tori. *Paſſaro da pri-* |  |
 | `c1-l002` | &emsp;*mavera.* X. |  |
 | `c1-l003` | Xundan. Faru atatacanari. *Quentura da pri-* |  |
 | `c1-l004` | &emsp;*mavera.* S. |  |
