@@ -26,7 +26,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l010` | &emsp;*cõmum.* |  |
 | `c1-l011` | Xeijin. Fitoto naru. *O crecer. ¶* Xeijin |  |
 | `c1-l012` | &emsp;ſuru. *Crecer, ou ir crecendo o homem.* |  |
-| `c1-l013` | Xeijo. i, Qiyogaqi. *Materia que ſe eſcreue,* |  |
+| `c1-l013` | Xeijo. i, *Q*iyogaqi. *Materia que ſe eſcreue,* |  |
 | `c1-l014` | &emsp;*& moſtra ao meſtre. ¶* Xeijouo mixete |  |
 | `c1-l015` | &emsp;nauoſu. *Moſtrando a materia, emendala.* |  |
 | `c1-l016` | Xeijǒ. *Secretas da parte do Poente.* |  |
@@ -55,7 +55,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l039` | &emsp;*¶* Xeiqiga tçuquru. *Eſgotarenſe as for-* |  |
 | `c1-l040` | &emsp;*ças, & eſpiritos.* |  |
 | `c1-l041` | Xeiqin. Imaxime todomuru. i, Imaxime. |  |
-| `c1-l042` | &emsp;*Prohibição, ou interdito. Vt,* Xeiqin ſuru. |  |
+| `c1-l042` | &emsp;*Prohibição, ou interdicto. Vt,* Xeiqin ſuru. |  |
 | `c1-l043` | &emsp;*Prohibir.* |  |
 | `c1-l044` | Xeiqin. Yoi cogane. *Ouro fino.* |  |
 | `c1-l045` | Xeiqio. Yuqi ſaru. *Morrer. He palaura boa,* |  |
@@ -73,7 +73,7 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `c2-l001` | Xeiqiǒ. Qivoi cagami. *Eſpelho puro, & claro.* |  |
+| `c2-l001` | Xeiqiǒ. Qiyoi cagami. *Eſpelho puro, & claro.* |  |
 | `c2-l002` | Xeiquǒ. Qiyoqi ficari. i, Ficari. *Clari-* |  |
 | `c2-l003` | &emsp;*dade. S.* |  |
 | `c2-l004` | Xeiquǒxeiqiǔ. i, Macotoni fabacari, macotoni |  |

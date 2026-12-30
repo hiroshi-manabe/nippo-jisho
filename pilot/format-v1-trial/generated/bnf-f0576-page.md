@@ -39,7 +39,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l023` | &emsp;*mezinha, &c.* |  |
 | `c1-l024` | Xeivǒ. *Rey ſabio, & prudente, & de gran-* |  |
 | `c1-l025` | &emsp;*des dotes, & virtudes pera gouernar, &c.* |  |
-| `c1-l026` | Xeixen. Qiyoi izzumi. *Fonte limpa, &clara.* |  |
+| `c1-l026` | Xeixen. *Q*iyoi izzumi. *Fonte limpa, &clara.* |  |
 | `c1-l027` | Xeixi. Imaxime todomuru. *Prohibição.* |  |
 | `c1-l028` | &emsp;*¶* Xeixi ſuru. *Prohibir.* |  |
 | `c1-l029` | Xeixi. *Iuramento por eſcrito. Vt,* Xeixiuo ſuru. |  |
