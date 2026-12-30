@@ -49,7 +49,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l033` | Xinra manzǒ. *Todo o criado.* Vonaruji |  |
 | `c1-l034` | &emsp;Deus xinra manzǒuo tçucuri tamǒ. *Deos* |  |
 | `c1-l035` | &emsp;*Noßo ſenhor criou todas as couſas.* |  |
-| `c1-l036` | Xinran. *Offerecer, ou dar algua couſa honran-* |  |
+| `c1-l036` | *X*inran. *Offerecer, ou dar algua couſa honran-* |  |
 | `c1-l037` | &emsp;*do a peßoa aquem ſe dà.* S. |  |
 | `c1-l038` | Xinrei. Camino mitama. *Eſpirito, ou alma* |  |
 | `c1-l039` | &emsp;*dos Camis.* S. |  |
@@ -57,9 +57,9 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l041` | &emsp;*ſeus officios.* |  |
 | `c1-l042` | Xinreo. l, xinrio. Camino cocoro. *Cora-* |  |
 | `c1-l043` | &emsp;*ção, ou interior dos Camis.* S. |  |
-| `c1-l044` | Xinri. Macotono cotouari. *Verdadeiro ar-* |  |
+| `c1-l044` | *X*inri. Macotono cotouari. *Verdadeiro ar-* |  |
 | `c1-l045` | &emsp;*rezoamento, ou rezão.* |  |
-| `c1-l046` | Xinri. Bup. Xintai, ritaino coto nari. |  |
+| `c1-l046` | Xinri. Bup. *X*intai, ritaino coto nari. |  |
 | `c1-l047` | Xinrio. *Vide* Xinreo. |  |
 
 ## Column 2 running header
@@ -72,9 +72,9 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `c2-l001` | xinriqi. Camino chicara. *Forças, ou poder* |  |
+| `c2-l001` | *X*inriqi. Camino chicara. *Forças, ou poder* |  |
 | `c2-l002` | &emsp;*dos Camis.* |  |
-| `c2-l003` | Xinriqi. *Força, & efficacia da deuação, ou* |  |
+| `c2-l003` | *X*inriqi. *Força, & efficacia da deuação, ou* |  |
 | `c2-l004` | &emsp;*piedade.* |  |
 | `c2-l005` | Xinrǒ. *Trabalho. Vt,* Xinrǒuo yaſumu- |  |
 | `c2-l006` | &emsp;ru. *Deſcanſar dotrabalho. ¶* Xinrǒuo |  |
@@ -88,13 +88,13 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l014` | &emsp;*não ter deuer, nem conuerſar com alguem.* |  |
 | `c2-l015` | &emsp;*¶* Xinſouo zonjezu ſoro. *No meu cora-* |  |
 | `c2-l016` | &emsp;*ração não ha eſquecimento, nem falta de amor.* |  |
-| `c2-l017` | &emsp;*¶* Xinſono yǒni gozaru. *Auer algũa* |  |
+| `c2-l017` | &emsp;*¶ X*inſono yǒni gozaru. *Auer algũa* |  |
 | `c2-l018` | &emsp;*falta no amor, viſitas, &c.* |  |
-| `c2-l019` | Xinſo. Xitaxiqito, vtoqi. *Amigo, & estranho,* |  |
+| `c2-l019` | *X*inſo. Xitaxiqito, vtoqi. *Amigo, & estranho,* |  |
 | `c2-l020` | &emsp;*ou que não he amigo.* |  |
 | `c2-l021` | Xinsǒ. Cocoroni vomô catachi. *Figuras,* |  |
 | `c2-l022` | &emsp;*ou eſpecies de couſas que hum imagina.* S. |  |
-| `c2-l023` | Xinsǒguiǒ. *Nomes de letras da China, &* |  |
+| `c2-l023` | *X*insǒguiǒ. *Nomes de letras da China, &* |  |
 | `c2-l024` | &emsp;*Iapão diuerſas.* X*in he nome de letras como de* |  |
 | `c2-l025` | &emsp;*forma perfeitas:* ſǒ*, de outras letras mais ſo-* |  |
 | `c2-l026` | &emsp;*menos, & inferiores de todas:* Guiǒ*, ſão as* |  |
@@ -111,10 +111,10 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l037` | &emsp;*quando, como dor destamago, ou doença de* |  |
 | `c2-l038` | &emsp;*lombrigas.* |  |
 | `c2-l039` | Xintei. Cocorono ſoco. *Intimo do coração.* |  |
-| `c2-l040` | Xintô. *Coração, ou interior.* S. |  |
+| `c2-l040` | *X*intô. *Coração, ou interior.* S. |  |
 | `c2-l041` | Xintô. *O queimarſe como ſacrificandoſe por a-* |  |
 | `c2-l042` | &emsp;*mor do Fotoque, como fazião algũs gẽtios vn-* |  |
-| `c2-l043` | &emsp;*tãdoſe primeiro com azeite, &c. ¶* Xintô |  |
+| `c2-l043` | &emsp;*tãdoſe primeiro com azeite, &c. ¶ X*intô |  |
 | `c2-l044` | &emsp;nhǔcai. *O queimarſe, & meterſe no mar* |  |
 | `c2-l045` | &emsp;*ſacrificando a vida aos Fotoques.* |  |
 | `c2-l046` | Xintǒ. Camino michi. *Camis, & couſas* |  |

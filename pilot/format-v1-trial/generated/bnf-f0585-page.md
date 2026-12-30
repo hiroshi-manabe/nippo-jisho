@@ -20,13 +20,13 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c1-l002` | &emsp;*Vt,* Te. l, axiga xibireta. |  |
 | `c1-l003` | Xibirega qiruru. *Eſtar opè dormente, & como* |  |
 | `c1-l004` | &emsp;*tolheito.* |  |
-| `c1-l005` | Xibirinaye, yuru, eta. *Idem.* |  |
+| `c1-l005` | *X*ibirinaye, yuru, eta. *Idem.* |  |
 | `c1-l006` | Xibito. *Homem morto.* |  |
-| `c1-l007` | Xibǒ. Xixi foroburu. *Morte, & deſtruição.* |  |
-| `c1-l008` | Xibǒ. i, Xibacuſa. *Vide ſuprà. ¶* Xibǒ- |  |
+| `c1-l007` | *X*ibǒ. Xixi foroburu. *Morte, & deſtruição.* |  |
+| `c1-l008` | *X*ibǒ. i, Xibacuſa. *Vide ſuprà. ¶* Xibǒ- |  |
 | `c1-l009` | &emsp;majirino fana. *Fullas que eſtão miſturadas* |  |
 | `c1-l010` | &emsp;*com a quella erua grama.* P. |  |
-| `c1-l011` | Xibocufit. Camito, ſumi, fude. *Papel, tinta,* |  |
+| `c1-l011` | *X*ibocufit. Camito, ſumi, fude. *Papel, tinta,* |  |
 | `c1-l012` | &emsp;*& pena.* |  |
 | `c1-l013` | X*i*bomi, u, ôda. *Engelharſe, ou murcharſe* |  |
 | `c1-l014` | &emsp;*como flor, &c.* |  |
@@ -39,7 +39,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c1-l021` | &emsp;*Ter puxos de camaras. ¶* Xiboritara. *Ca-* |  |
 | `c1-l022` | &emsp;*maras de puxos. ¶* Tamoto, l, ſodeuo |  |
 | `c1-l023` | &emsp;xiboru. P. *Chorar muito.* |  |
-| `c1-l024` | Xiboxen. Cofanano jeni. i, Rixen. *Caixas* |  |
+| `c1-l024` | *X*iboxen. Cofanano jeni. i, Rixen. *Caixas* |  |
 | `c1-l025` | &emsp;*que ſe dão à onzena.* |  |
 | `c1-l026` | Xibu. *Çumo de figos verdes de Iapão com que* |  |
 | `c1-l027` | &emsp;*tingem, ou pegão hum papel no outro, &c.* |  |
@@ -55,10 +55,10 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c1-l037` | &emsp;*da. ¶ Item, Trauar na lingua, ou boca.* |  |
 | `c1-l038` | &emsp;*Vt,* Varui chauo nôde cuchiga xibucuru. |  |
 | `c1-l039` | &emsp;*Bebendo ruim Cha ſentir que traua na boca.* |  |
-| `c1-l040` | Xibui. *Couſa que traua, ou engaſga.* |  |
-| `c1-l041` | &emsp;Xibǔ. *Adu.* |  |
+| `c1-l040` | *X*ibui. *Couſa que traua, ou engaſga.* |  |
+| `c1-l041` | &emsp;*X*ibǔ. *Adu.* |  |
 | `c1-l042` | &emsp;Xibuſa. |  |
-| `c1-l043` | Xibuichi. *Das 4. partes a hũa.* |  |
+| `c1-l043` | *X*ibuichi. *Das 4. partes a hũa.* |  |
 | `c1-l044` | Xibunigai. *Couſa que traua, & amarga como* |  |
 | `c1-l045` | &emsp;*as tripas das truitas.* |  |
 | `c1-l046` | Xiburi, ru, utta. *Impedirſe, ou ter difficul-* |  |
@@ -87,7 +87,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c2-l011` | &emsp;*comendo o veado eſta erua lhe caem os cornos.* |  |
 | `c2-l012` | Xicaba. *He hũa particula de eſcritura dos ver-* |  |
 | `c2-l013` | &emsp;*bos, como aßi que, ou ſendo aßi.* |  |
-| `c2-l014` | Xicabane. *Corpo morto.* |  |
+| `c2-l014` | *X*icabane. *Corpo morto.* |  |
 | `c2-l015` | Xicacu, l, xicacuna. *Couſa quadrada.* |  |
 | `c2-l016` | &emsp;*¶* Xicacuna mono. *Idem.* |  |
 | `c2-l017` | Xicai. Yotçuno vmi. *Os quatro mares que* |  |

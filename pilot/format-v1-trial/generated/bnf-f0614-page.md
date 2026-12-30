@@ -35,7 +35,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l019` | &emsp;*mundo, ou nacer nelle. ¶ Item, Subir a* |  |
 | `c1-l020` | &emsp;*algũ grao dos que ha entre os Bonzos. ¶* Xux- |  |
 | `c1-l021` | &emsp;xe ſuru. *Subir a algum deſtes graos.* |  |
-| `c1-l022` | Xuxxen. Funeuo daſu. *Partir a embarcação* |  |
+| `c1-l022` | *X*uxxen. Funeuo daſu. *Partir a embarcação* |  |
 | `c1-l023` | &emsp;*do porto.* |  |
 | `c1-l024` | Xuxxi. Ide tçucayuru. i, Cubǒſamaye mai- |  |
 | `c1-l025` | &emsp;ru. *Ir ao paço do Cubǒ, ou dalgum* Y*acata,* |  |
@@ -44,18 +44,18 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l028` | Xuxxo. Idedocoro. *Lugar donde ſae, ou ſa-* |  |
 | `c1-l029` | &emsp;*io algũa couſa, ou donde ſe tirou algũa au-* |  |
 | `c1-l030` | &emsp;*toridade, &c.* |  |
-| `c1-l031` | Xǔya. Yomoſugara. *Toda anoite. ¶* Xǔ- |  |
+| `c1-l031` | Xǔya. Yomoſugara. *Toda anoite. ¶ X*ǔ- |  |
 | `c1-l032` | &emsp;ya quannen ſuru. *Meditar toda anoije* |  |
 | `c1-l033` | &emsp;*empeſo.* |  |
 | `c1-l034` | Xǔya. Aqino yo. *Noites do Outono.* |  |
 | `c1-l035` | Xuye. Acai coromo. *Veſtido vermelho. S.* |  |
-| `c1-l036` | Xuye. *Ajuntamento de muitos pera conſelho,* |  |
-| `c1-l037` | &emsp;*&c. ¶* Xuyenoza. *Camara, ou ſala,* |  |
-| `c1-l038` | &emsp;*onde ſe faz ajuntamento. ¶* Xuye ſuru, |  |
+| `c1-l036` | *X*uye. *Ajuntamento de muitos pera conſelho,* |  |
+| `c1-l037` | &emsp;*&c. ¶ X*uyenoza. *Camara, ou ſala,* |  |
+| `c1-l038` | &emsp;*onde ſe faz ajuntamento. ¶ X*uye ſuru, |  |
 | `c1-l039` | &emsp;*Fazer tal ajuntamento.* |  |
 | `c1-l040` | Xuyen. Saqe ſacamori. *Beberetes, & ban-* |  |
 | `c1-l041` | &emsp;*quete de vinho.* |  |
-| `c1-l042` | xuyen. Cauoyoxi miyabiyaca nari. i, V- |  |
+| `c1-l042` | *X*uyen. Cauoyoxi miyabiyaca nari. i, V- |  |
 | `c1-l043` | &emsp;tçucuxij coto. *Couſa bella, & fermoſa. S.* |  |
 | `c1-l044` | &emsp;*¶* Xuyen yǔchǒ. *Idem.* |  |
 | `c1-l045` | Xuyen. Yǔtai. *Couſa fermoſa, & gracioſa. S.* |  |
@@ -76,7 +76,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l002` | &emsp;*Quando ſe fazem vermelhas. S.* |  |
 | `c2-l003` | Xuyu. *Inſtante, ou breuißimo eſpaço. S.* |  |
 | `c2-l004` | Xuyǔ. Moromorono tomo. *i, Eſtudãtes. S.* |  |
-| `c2-l005` | Xuzai. Moromorono tçumi. *Todos os peccados.* |  |
+| `c2-l005` | *X*uzai. Moromorono tçumi. *Todos os peccados.* |  |
 | `c2-l006` | Xǔzan. Aqino yama. *Montes, ou matos no* |  |
 | `c2-l007` | &emsp;*tempo do Outono. S.* |  |
 | `c2-l008` | Xuzô. Moromorono ſô. *Todos os religioſos,* |  |

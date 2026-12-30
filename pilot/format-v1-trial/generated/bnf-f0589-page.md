@@ -31,37 +31,37 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c1-l013` | Xigui. *Aue aßi chamada que tem os pes, &* |  |
 | `c1-l014` | &emsp;*o bico comprido.* |  |
 | `c1-l015` | Xigui. *Meliùs,* Iigui. *Succeſso, ou opportu-* |  |
-| `c1-l016` | &emsp;*nidade. ¶* Xiguini yotte mairǒ. *Con-* |  |
+| `c1-l016` | &emsp;*nidade. ¶ X*iguini yotte mairǒ. *Con-* |  |
 | `c1-l017` | &emsp;*forme ao ſucceßo, ou occaſião irei.* |  |
-| `c1-l018` | Xiguino fagayexi. *Certo bailo, ou mudança.* |  |
+| `c1-l018` | *X*iguino fagayexi. *Certo bailo, ou mudança.* |  |
 | `c1-l019` | &emsp;*¶ Item, Certo tempo, ou lição de eſgrima* |  |
 | `c1-l020` | &emsp;*com que fazem cair o competidor, ou inimigo,* |  |
 | `c1-l021` | &emsp;*ou na luta afferrando do braço do outro, & do-* |  |
 | `c1-l022` | &emsp;*brando lho pera de tras.* |  |
-| `c1-l023` | Xiguino famori. *Hum certo modo de concer-* |  |
+| `c1-l023` | *X*iguino famori. *Hum certo modo de concer-* |  |
 | `c1-l024` | &emsp;*tar aquelle paſsaro Xigui aßado aleuantando* |  |
 | `c1-l025` | &emsp;*lhe as aſas.* |  |
-| `c1-l026` | Xigǒ. Cami, fude. *Papel, & pena.* S. |  |
-| `c1-l027` | Xigo. Xiſuru toqi. *Hora da morte. ¶* Xigo- |  |
+| `c1-l026` | *X*igǒ. Cami, fude. *Papel, & pena.* S. |  |
+| `c1-l027` | *X*igo. *X*iſuru toqi. *Hora da morte. ¶ X*igo- |  |
 | `c1-l028` | &emsp;ni nozomu. *Chegar a hora da morte.* |  |
-| `c1-l029` | Xigocu. Itari qiuamaru. *Couſa conſumada.* |  |
+| `c1-l029` | *X*igocu. Itari qiuamaru. *Couſa conſumada.* |  |
 | `c1-l030` | &emsp;*¶* Dǒri xigocude gozaru. *He razão que* |  |
 | `c1-l031` | &emsp;*muito ſatisfaz, enche, ou quadra.* |  |
-| `c1-l032` | Xigocuna. *Idem.* |  |
-| `c1-l033` | Xigocuni. *Adu.* |  |
+| `c1-l032` | *X*igocuna. *Idem.* |  |
+| `c1-l033` | *X*igocuni. *Adu.* |  |
 | `c1-l034` | Xigoqi, u, oita. *Tirar os grãos da eſpiga cor-* |  |
 | `c1-l035` | &emsp;*rendoa com os dedos. Item, Tirar a caſca* |  |
 | `c1-l036` | &emsp;*groſsa do linho canemo na agoa deſta maneira.* |  |
 | `c1-l037` | &emsp;*¶* Fauo xigoqu. *Depenar, ou deſfolhar* |  |
 | `c1-l038` | &emsp;*as penas dos paßaros, ou com que ſe eſcreue.* |  |
-| `c1-l039` | Xigoto. *Seruiço, ou trabalho de mãos.* |  |
+| `c1-l039` | *X*igoto. *Seruiço, ou trabalho de mãos.* |  |
 | `c1-l040` | Xigure. *Chuua do inuerno, ou outono.* |  *(outono* |
 | `c1-l041` | Xigure, ruru, eta. *Chouer no inuerno, ou* |  |
-| `c1-l042` | Xiguan. Cocorozaxi negǒ. *Deſejo, ou võ-* |  |
+| `c1-l042` | *X*iguan. Cocorozaxi negǒ. *Deſejo, ou võ-* |  |
 | `c1-l043` | &emsp;*tade com que hum faz algũa couſa por ſeu* |  |
 | `c1-l044` | &emsp;*merecimento, ou por comprazer a outro, &c.* |  |
-| `c1-l045` | Xiguat. *Quarta Lũa, ou mes de Iapão.* |  |
-| `c1-l046` | Xigi. *Hũa maneira de banco, ou eſcabelo al-* |  |
+| `c1-l045` | *X*iguat. *Quarta Lũa, ou mes de Iapão.* |  |
+| `c1-l046` | *X*igi. *Hũa maneira de banco, ou eſcabelo al-* |  |
 | `c1-l047` | &emsp;*to por onde ſobem a os carros em que vai gẽ-* |  |
 | `c1-l048` | &emsp;*te nobre como Cũgues &c.* |  |
 
@@ -75,20 +75,20 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `c2-l001` | Xij. *Hum peixe.* |  |
-| `c2-l002` | Xi-i. i, Xifǒno yebiſu. *Barbaros de todas* |  |
+| `c2-l001` | *X*ij. *Hum peixe.* |  |
+| `c2-l002` | *X*i-i. i, Xifǒno yebiſu. *Barbaros de todas* |  |
 | `c2-l003` | &emsp;*as 4. partes. i, de todas as partes. ¶* Xi-i, |  |
 | `c2-l004` | &emsp;fachiban. *Idem.* |  |
-| `c2-l005` | Xij, iru, ijta. *Perſuadir com inſtancia como a* |  |
+| `c2-l005` | *X*ij, iru, ijta. *Perſuadir com inſtancia como a* |  |
 | `c2-l006` | &emsp;*beber, &c. Vt,* Saqeuo xijru. *Perſua-* |  |
 | `c2-l007` | &emsp;*dir a beber.* |  |
-| `c2-l008` | Xij. *Certas bolotas pequenas, que ha ẽ Iapão.* |  |
-| `c2-l009` | Xijca. *Verſos, ou cantigas da China, & Iapão.* |  |
+| `c2-l008` | *X*ij. *Certas bolotas pequenas, que ha ẽ Iapão.* |  |
+| `c2-l009` | *X*ijca. *Verſos, ou cantigas da China, & Iapão.* |  |
 | `c2-l010` | Xijda. *Bate vazio, & ſem grão.* |  |
-| `c2-l011` | Xiidaxi, ſu, aita. *Vide* Xidaxi, ſu. |  |
-| `c2-l012` | Xijfô. l, xifǒ. Itatta tacara. i, Sugureta ta- |  |
+| `c2-l011` | *X*iidaxi, ſu, aita. *Vide X*idaxi, ſu. |  |
+| `c2-l012` | *X*ijfô. l, xifǒ. Itatta tacara. i, Sugureta ta- |  |
 | `c2-l013` | &emsp;cara. *Riquezas de muito preço.* |  |
-| `c2-l014` | Xijguen. Itatta cotoba. *Palaura boa, ou pro-* |  |
+| `c2-l014` | *X*ijguen. Itatta cotoba. *Palaura boa, ou pro-* |  |
 | `c2-l015` | &emsp;*ueitoſa, & ſentencioſa* |  |
 | `c2-l016` | Xiijen. Itatta jen. *Virtude aßinalada, ou p-* |  |
 | `c2-l017` | &emsp;*feição da virtude.* |  |
@@ -109,7 +109,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c2-l032` | &emsp;michi. *Doutrina, ou virtude perfeita.* |  |
 | `c2-l033` | Xijtocu. Itatta tocu. *Grandes proueitos, ou* |  |
 | `c2-l034` | &emsp;*virtudes, & dotes.* |  *(do amor.* |
-| `c2-l035` | Xijxet. Fucai taixet. *Grande, & profun-* |  |
+| `c2-l035` | *X*ijxet. Fucai taixet. *Grande, & profun-* |  |
 | `c2-l036` | Xijxi. *Huns bambus fendidos que os tintureiros* |  |
 | `c2-l037` | &emsp;*poem nas cangas, & panos que tingem pera os* |  |
 | `c2-l038` | &emsp;*enteſar, & por ao ſol.* |  |

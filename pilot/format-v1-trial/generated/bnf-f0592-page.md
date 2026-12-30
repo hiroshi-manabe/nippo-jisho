@@ -47,19 +47,19 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l031` | &emsp;*ou compoſtura.* |  |
 | `c1-l032` | &emsp;Xinayacani. |  |
 | `c1-l033` | &emsp;Xinayacaſa. |  |
-| `c1-l034` | Xinbachi. *Meliùs,* Xinbat. *Vide infrà.* |  |
+| `c1-l034` | Xinbachi. *Meliùs, X*inbat. *Vide infrà.* |  |
 | `c1-l035` | Xinbat. i, Caminobachi. *Caſtigo dos camis.* |  |
-| `c1-l036` | &emsp;*Vt,* Xinbat meǒbat. *O meſmo.* |  |
-| `c1-l037` | xinbei. l, xinmai. *Arroz nouo.* |  |
+| `c1-l036` | &emsp;*Vt, X*inbat meǒbat. *O meſmo.* |  |
+| `c1-l037` | *X*inbei. l, xinmai. *Arroz nouo.* |  |
 | `c1-l038` | Xinbeô. *Couſa excellẽte, & louuauel. ¶ Itẽ,* |  |
-| `c1-l039` | &emsp;*Grauidade, & madureza. ¶* Xinbeôna |  |
+| `c1-l039` | &emsp;*Grauidade, & madureza. ¶ X*inbeôna |  |
 | `c1-l040` | &emsp;fito. *Homem graue, & maduro em ſeu* |  |
 | `c1-l041` | &emsp;*modo de tratar.* |  |
-| `c1-l042` | xinbeôni. *Adu. Excellentemente, ou con-* |  |
+| `c1-l042` | *X*inbeôni. *Adu. Excellentemente, ou con-* |  |
 | `c1-l043` | &emsp;*grauidade, & madureza.* |  |
 | `c1-l044` | Xinbô. *Palaura de que os Ienxus dizem mui-* |  |
 | `c1-l045` | &emsp;*tas couſas.* Bupp. |  |
-| `c1-l046` | xiubuchi. Ataraxiqu. l, aratani cocorouo |  |
+| `c1-l046` | *X*iubuchi. Ataraxiqu. l, aratani cocorouo |  |
 | `c1-l047` | &emsp;vocoſu fito. *Homẽ que de nouo ſe rapou, &* |  |
 | `c1-l048` | &emsp;*deixou o mundo.* |  |
 
@@ -73,14 +73,14 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `c2-l001` | Xinbôna. *Vt,* Xinbôna fito. *Peßoa paci-* |  |
+| `c2-l001` | Xinbôna. *Vt, X*inbôna fito. *Peßoa paci-* |  |
 | `c2-l002` | &emsp;*ente no trabalho, & manſa de condição.* |  |
-| `c2-l003` | Xinbot-i. *S.* i. Xinbochi. *Vide ſuprà.* |  |
-| `c2-l004` | Xinbu. Chichi voya. *Pay.* |  |
+| `c2-l003` | Xinbot-i. *S.* i. *X*inbochi. *Vide ſuprà.* |  |
+| `c2-l004` | *X*inbu. Chichi voya. *Pay.* |  |
 | `c2-l005` | Xinbun. *Membros, ou partes, & junturas do* |  |
 | `c2-l006` | &emsp;*corpo. ¶* Gotai xinbun. *Corpo com* |  |
 | `c2-l007` | &emsp;*todos os membros, & junturas.* |  |
-| `c2-l008` | Xinca. *Criado honrado del Rey, poſtoque ſe* |  |
+| `c2-l008` | *X*inca. *Criado honrado del Rey, poſtoque ſe* |  |
 | `c2-l009` | &emsp;*toma ja por criado hõrado de qualquer ſenhor.* |  |
 | `c2-l010` | Xinca. Itomauo vquru. *Porteiro, ou outro* |  |
 | `c2-l011` | &emsp;*religioſo entre os Iẽxus, que tem por officio pro-* |  |
@@ -88,32 +88,32 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l013` | &emsp;*ra outros, &c.* |  |
 | `c2-l014` | Xincan. i, Cocoroni canzuru. *O conſide-* |  |
 | `c2-l015` | &emsp;*rar o interior penetrando, & rumiando pro-* |  |
-| `c2-l016` | &emsp;*fundamente algũa couſa. ¶* Xincanna fi- |  |
+| `c2-l016` | &emsp;*fundamente algũa couſa. ¶ X*incanna fi- |  |
 | `c2-l017` | &emsp;to. *Homem quieto, & aſentado.* |  |
-| `c2-l018` | Xincanni. *Adu. Com quietação, & aßento.* |  |
+| `c2-l018` | *X*incanni. *Adu. Com quietação, & aßento.* |  |
 | `c2-l019` | &emsp;*¶ Item, Com profunda meditação, &c.* |  |
-| `c2-l020` | Xincha. Ataraxij cha. *Cha nouo.* |  |
-| `c2-l021` | Xinchi. *Renda que de nouo dão a alguem.* |  |
-| `c2-l021a` | Xinchin. *Maneira de ſolidão, & quietação.* |  |
-| `c2-l022` | &emsp;*¶* Xinchintaru tocoro. *Lugar ſolitario,* |  |
+| `c2-l020` | *X*incha. Ataraxij cha. *Cha nouo.* |  |
+| `c2-l021` | *X*inchi. *Renda que de nouo dão a alguem.* |  |
+| `c2-l021a` | *X*inchin. *Maneira de ſolidão, & quietação.* |  |
+| `c2-l022` | &emsp;*¶ X*inchintaru tocoro. *Lugar ſolitario,* |  |
 | `c2-l023` | &emsp;*& interior, & quieto. S.* |  |
 | `c2-l024` | Xinchǔ. *Cõmento nouo, ou cõmentar de nouo. S.* |  |
-| `c2-l025` | Xinchǔ. *Hũa eſpecie de latão, ou cobre como* |  |
+| `c2-l025` | *X*inchǔ. *Hũa eſpecie de latão, ou cobre como* |  |
 | `c2-l026` | &emsp;*dourado.* |  |
 | `c2-l027` | Xincǒ. i, Yono fuquru coto. *Alta noite.* |  |
-| `c2-l028` | &emsp;*Vt,* Xincǒni voyobu. *Ser alta noite. S.* |  |
-| `c2-l029` | Xincocu. Caminocuni. *Reino de Camis,* |  |
+| `c2-l028` | &emsp;*Vt, X*incǒni voyobu. *Ser alta noite. S.* |  |
+| `c2-l029` | *X*incocu. Caminocuni. *Reino de Camis,* |  |
 | `c2-l030` | &emsp;*que he Iapão.* |  |
-| `c2-l031` | Xincon. Cocoronone. *Raiz, ou fundo do co-* |  |
+| `c2-l031` | *X*incon. Cocoronone. *Raiz, ou fundo do co-* |  |
 | `c2-l032` | &emsp;*ração. S.* |  |
-| `c2-l033` | Xincu. Caraqi curuximi. *Tormentos, ou* |  |
+| `c2-l033` | *X*incu. Caraqi curuximi. *Tormentos, ou* |  |
 | `c2-l034` | &emsp;*trabalhos.* |  |
 | `c2-l035` | Xincu-i. Mi, cuchi, cocoro. *Obras, pala-* |  |
 | `c2-l036` | &emsp;*uras, & penſamentos. Vt,* Xincu-ino toga. |  |
 | `c2-l037` | &emsp;*Peccados de obra, palaura, & penſamentos.* |  |
-| `c2-l038` | Xincuxen. *Embarcaçoẽs que vinhão antigua-* |  |
+| `c2-l038` | *X*incuxen. *Embarcaçoẽs que vinhão antigua-* |  |
 | `c2-l039` | &emsp;*mente da China.* |  |
-| `c2-l040` | Xindai. *Obras, ou vida que hum faz boa, ou* |  |
+| `c2-l040` | *X*indai. *Obras, ou vida que hum faz boa, ou* |  |
 | `c2-l041` | &emsp;*ma. ¶ Item, Eſtado de qualquer peßoa, ou* |  |
 | `c2-l042` | &emsp;*dominio. ¶* Cono fitouo miga xidai ſu- |  |
 | `c2-l043` | &emsp;ru. *Eſte homem eſtà a meu mandar, ou faço* |  |

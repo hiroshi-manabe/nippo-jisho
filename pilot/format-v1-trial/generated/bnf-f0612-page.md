@@ -20,11 +20,11 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c1-l002` | &emsp;*mavera.* X. |  |
 | `c1-l003` | Xundan. Faru atatacanari. *Quentura da pri-* |  |
 | `c1-l004` | &emsp;*mavera.* S. |  |
-| `c1-l005` | Xunguet. Faruno tçuqi. *Lũa da prima-* |  |
+| `c1-l005` | *X*unguet. Faruno tçuqi. *Lũa da prima-* |  |
 | `c1-l006` | &emsp;*vera.* S. |  |
 | `c1-l007` | Xunicu. Saqe xiximura. *Vinho, & carne.* |  |
 | `c1-l008` | Xunjen. *No principio da primavera.* S. |  |
-| `c1-l009` | Xunji. Faruno toqi. *Tẽpo da primavera.* S. |  |
+| `c1-l009` | *X*unji. Faruno toqi. *Tẽpo da primavera.* S. |  |
 | `c1-l010` | Xunjit. Faruno fi. *Dias da primavera.* S. |  |
 | `c1-l011` | Xunin. Moromorono fito. *Todos os homẽs.* S. |  |
 | `c1-l012` | Xunme. Fayaqi vma. *Caualo ligeiro.* S. *Vt,* |  |
@@ -38,17 +38,17 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c1-l020` | Xunǒ. Tori voſamuru. *O recolher a nouida-* |  |
 | `c1-l021` | &emsp;*de do arroz, &c.* |  |
 | `c1-l022` | Xunpǔ. Faruno caje. *Vento da primavera.* S |  |
-| `c1-l023` | Xunqei. Faruno qei. *Vista da primavera.* S. |  |
-| `c1-l024` | Xunqet. *Homem inſigne.* S. |  |
+| `c1-l023` | *X*unqei. Faruno qei. *Vista da primavera.* S. |  |
+| `c1-l024` | *X*unqet. *Homem inſigne.* S. |  |
 | `c1-l025` | Xunqicu. *Boninas, ou crauos da primavera.* S. |  |
-| `c1-l026` | Xunqua. Faruno fana. *Flores, ou roſas da* |  |
+| `c1-l026` | *X*unqua. Faruno fana. *Flores, ou roſas da* |  |
 | `c1-l027` | &emsp;*primavera.* S. |  |
 | `c1-l028` | Xunrin. Faruno fayaxi. *Aruoredo, ou ca-* |  |
 | `c1-l029` | &emsp;*naueal da primavera.* S. |  |
 | `c1-l030` | Xunsǒ. Faruno cuſa. *Eruas da primavera.* S. |  |
 | `c1-l031` | Xunſui. Faruno mizzu. *Agoa da prima-* |  |
 | `c1-l032` | &emsp;*vera.* S. |  |
-| `c1-l033` | Xunv. Faruſame. *Chuua da primavera.* S. |  |
+| `c1-l033` | *X*unv. Faruſame. *Chuua da primavera.* S. |  |
 | `c1-l034` | Xunvn. Faruno cumo. *Nuuens da prima-* |  |
 | `c1-l035` | &emsp;*vera.* S. |  |
 | `c1-l036` | Xunvǒ. *Posto que ſe pronuncie,* Xunnǒ. Faru |  |
@@ -56,7 +56,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c1-l038` | Xunxet. Faruno yuqi. *Neue da primavera.* S. |  |
 | `c1-l039` | Xunxô. i, Faruno yǔbe. *Crepuſculos noctur-* |  |
 | `c1-l040` | &emsp;*nos da primavera.* S. |  |
-| `c1-l041` | Xunxocu. Faruno iro. *Cor da primavera.* S. |  |
+| `c1-l041` | *X*unxocu. Faruno iro. *Cor da primavera.* S. |  |
 | `c1-l042` | Xunxǔ. l, xunjǔ. Faru, aqi. *Primave-* |  |
 | `c1-l043` | &emsp;*ra, & Outono. ¶ Item, Nome dũ liuro.* |  |
 | `c1-l044` | Xunyǔ. Faru aſobu. *Folguedos da prima-* |  |
@@ -88,7 +88,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c2-l012` | Xǔqicu. Aqino qicu. *Flores, ou boninas que* |  |
 | `c2-l013` | &emsp;*vem no Outono.* |  |
 | `c2-l014` | Xǔqicu. i, Mariuo qeru. *Iugar à pella com* |  |
-| `c2-l015` | &emsp;*os pès. ¶* Xǔqicuno aſobi. *Iogo da pella.* |  |
+| `c2-l015` | &emsp;*os pès. ¶ X*ǔqicuno aſobi. *Iogo da pella.* |  |
 | `c2-l016` | Xuqin. *Cingidouro de Bonzo que traz por ci-* |  |
 | `c2-l017` | &emsp;*ma do Coromo.* |  |
 | `c2-l018` | Xuqiǒ. Sacagurui. *Deſordẽs, & deſatinos q̃* |  |
@@ -107,7 +107,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c2-l031` | Xuradǒ. *Inferno onde os Xuras ſobre ditos an-* |  |
 | `c2-l032` | &emsp;*dão pelejando.* |  |
 | `c2-l033` | Xǔrai. Voſoi qitaru. *Vir como encapellado.* S. |  |
-| `c2-l034` | Xuran. Acai vobaxima. *Balauſtes verme-* |  |
+| `c2-l034` | *X*uran. Acai vobaxima. *Balauſtes verme-* |  |
 | `c2-l035` | &emsp;*lhos, ou pintados.* S. |  |
 | `c2-l036` | Xuren. Tamaſudare. *Esteiras vermelhas, ou* |  |
 | `c2-l037` | &emsp;*pintadas que dependurão pera ver de dentro.* |  |
@@ -116,7 +116,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c2-l040` | &emsp;*&c. ¶* Xuriuo cuuayuru. l, xuriuo ſu- |  |
 | `c2-l041` | &emsp;ru. *Idem.* |  |
 | `c2-l042` | Xuriǒ. *Cabeça, ou principal entre os Bonzos.* |  |
-| `c2-l043` | Xuriqi. Moromorono chicara. *Força de to-* |  |
+| `c2-l043` | *X*uriqi. Moromorono chicara. *Força de to-* |  |
 | `c2-l044` | &emsp;*dos, ou de muitos.* |  |
 | `c2-l045` | Xuriqi. Saqeno chicara. *Força, & vigor* |  |
 | `c2-l046` | &emsp;*do vinho.* |  |

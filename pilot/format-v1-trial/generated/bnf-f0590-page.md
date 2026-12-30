@@ -22,7 +22,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l006` | Xijǔ. Fajime vouari. *Principio, & fim.* |  |
 | `c1-l007` | Xijǔgara. *Paßarinho aßi chamado.* |  |
 | `c1-l008` | Xima. *Ilha.* |  |
-| `c1-l009` | Xima. *Pião do ſombreiro de ſol.* |  |
+| `c1-l009` | *X*ima. *Pião do ſombreiro de ſol.* |  |
 | `c1-l010` | Xima. *Vt,* Xima vǒgonno fadaye. *Pa-* |  |
 | `c1-l011` | &emsp;*lauras pera encarecer a fermoſura do Fotoque.* |  |
 | `c1-l012` | &emsp;Bup. |  |
@@ -95,10 +95,10 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l021` | &emsp;*obra, ou milhor que os outros.* |  |
 | `c2-l022` | Ximauari, u, atta. *Rodear, ou deſcorrer por di-* |  |
 | `c2-l023` | &emsp;*uerſas partes.* |  |
-| `c2-l024` | Ximavori. *Tecedura de peças de muitas cores,* |  |
+| `c2-l024` | *X*imavori. *Tecedura de peças de muitas cores,* |  |
 | `c2-l025` | &emsp;*ou cõ fios de varias cores.* |  |
 | `c2-l026` | Ximazzutai. *O ir de ilha.em ilha nauegando.* |  |
-| `c2-l027` | Xime. l, ximeno curuma, l, fayai curuma. |  |
+| `c2-l027` | *X*ime. l, ximeno curuma, l, fayai curuma. |  |
 | `c2-l028` | &emsp;*Carro ligeiro de quatro caualos.* |  |
 | `c2-l029` | Xime, uru, eta. *Apertar. Vt,* Naua, l, |  |
 | `c2-l030` | &emsp;vouo ximuru. *Apertar a corda, ou cordã.* |  |
@@ -112,7 +112,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l038` | &emsp;*do quando ſe atira com ella.* |  |
 | `c2-l039` | Xime. l, ximenaua. *Corda que està diante* |  |
 | `c2-l040` | &emsp;*do Idolo em que dependurão alguns papeis, &* |  |
-| `c2-l041` | &emsp;*outras couſas. ¶* Ximeuo faru, l, fiqu. |  |
+| `c2-l041` | &emsp;*outras couſas. ¶ X*imeuo faru, l, fiqu. |  |
 | `c2-l042` | &emsp;*Eſtender eſta corda.* |  |
 | `c2-l043` | Ximegui. *Engenho de pao como emprenſa com* |  |
 | `c2-l044` | &emsp;*que ſe eſpreme o azeite.* |  |

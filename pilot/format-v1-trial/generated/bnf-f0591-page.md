@@ -14,25 +14,25 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `c1-l001` | ximeracaxi, ſu, aita. *Molhar hum pouco,* |  |
+| `c1-l001` | *X*imeracaxi, ſu, aita. *Molhar hum pouco,* |  |
 | `c1-l002` | &emsp;*ou fazer humido.* |  |
 | `c1-l003` | Ximeri, ru, etta. *Humedecer a couſa.* |  |
-| `c1-l004` | ximeri. *Humidade.* |  |
-| `c1-l005` | ximete. *Palaura que ſe vſa nas contas i, A-* |  |
+| `c1-l004` | *X*imeri. *Humidade.* |  |
+| `c1-l005` | *X*imete. *Palaura que ſe vſa nas contas i, A-* |  |
 | `c1-l006` | &emsp;*ſomando.* |  |
-| `c1-l007` | ximetçuqe, uru, eta. *Apertando pegar, ou* |  |
+| `c1-l007` | *X*imetçuqe, uru, eta. *Apertando pegar, ou* |  |
 | `c1-l008` | &emsp;*amarrar. ¶* Naguinatauo curano maye- |  |
 | `c1-l009` | &emsp;vani ximetçuqete. *Amarrando a Nãgui-* |  |
 | `c1-l010` | &emsp;*nata no arção da ſella.* |  |
 | `c1-l011` | Ximexi, ſu, eita. *Molhar hum pouco, ou* |  |
 | `c1-l012` | &emsp;*fazer humedecer a couſa.* |  |
-| `c1-l013` | ximexi, ſu, eita. *Enſinar, ou dar conſelho.* |  |
+| `c1-l013` | *X*imexi, ſu, eita. *Enſinar, ou dar conſelho.* |  |
 | `c1-l014` | &emsp;*¶ Item, Dizer, ou falar peßoa honrada.* |  |
 | `c1-l015` | Ximexitamauari, ru, atta. *Falar, ou dizer* |  |
 | `c1-l016` | &emsp;*peßoa honrada.* |  |
 | `c1-l017` | Ximexi voxiye, yuru, eta. *Enſinar.* |  |
 | `c1-l018` | Ximi. *Bicho, ou traça do papel.* |  |
-| `c1-l019` | Ximi, u, ǔda. *Penetrar, ou treſpaſſar, como* |  |
+| `c1-l019` | *X*imi, u, ǔda. *Penetrar, ou treſpaſſar, como* |  |
 | `c1-l020` | &emsp;*vento, frialdade, &c. Vt,* Cajega mini |  |
 | `c1-l021` | &emsp;xǔda. *Penetrou me o vento. ¶* Qemu- |  |
 | `c1-l022` | &emsp;rini ximi fuſubotte. *Treſpaſſando o fumo,* |  |
@@ -48,7 +48,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l032` | &emsp;*contentou a todos, &c.* |  |
 | `c1-l033` | Ximiacu. *Pulſo de quem està pera morrer, ou* |  |
 | `c1-l034` | &emsp;*vizinho à morte.* |  |
-| `c1-l035` | ximin. Yo çuno tami. i, Xi, no, cô, xǒ. |  |
+| `c1-l035` | *X*imin. Yo çuno tami. i, *X*i, no, cô, xǒ. |  |
 | `c1-l036` | &emsp;i, Saburai, nônin, tacumi, aqiǔdo. *Ho-* |  |
 | `c1-l037` | &emsp;*mem honrado, & ſoldado, laurador, official,* |  |
 | `c1-l038` | &emsp;*mercador.* |  |
@@ -96,7 +96,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l022` | &emsp;*de baixo.* |  |
 | `c2-l023` | Ximoguiǒ. *Miyaco de baixo.* |  |
 | `c2-l024` | Ximotçuqi. *Vndecima lũa do anno de Iapão.* |  |
-| `c2-l025` | Ximovotoco. *Homem baixo de ſeruiço.* |  |
+| `c2-l025` | *X*imovotoco. *Homem baixo de ſeruiço.* |  |
 | `c2-l026` | Ximoza. l, ſuyeza. *Lugar, ou aßento baixo* |  |
 | `c2-l027` | &emsp;*ou derradeiro no Zaxiqui.* |  |
 | `c2-l028` | Xin. i, Cocoro. *Coração. ¶ Item, Pauio* |  |
@@ -105,16 +105,16 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l031` | &emsp;*xũs que he hũa ſubstancia como eſpiritual, &c.* |  |
 | `c2-l032` | &emsp;*¶ Item, A principal erua, ou fulla que ſe* |  |
 | `c2-l033` | &emsp;*poem no meo do ramalhete mais alta.* |  |
-| `c2-l034` | Xin. i, Xinca. *Criado do Rey, ou dalgum* |  |
+| `c2-l034` | Xin. i, *X*inca. *Criado do Rey, ou dalgum* |  |
 | `c2-l035` | &emsp;*ſenhor principal.* |  |
-| `c2-l036` | Xin. *Letras da China como impreßas que cor-* |  |
+| `c2-l036` | *X*in. *Letras da China como impreßas que cor-* |  |
 | `c2-l037` | &emsp;*rem em Iapão.* |  |
 | `c2-l038` | Xin. i, Cami. |  |
-| `c2-l039` | xina. *Eſpecie, ou differença de couſas.* |  |
-| `c2-l040` | Xina. *Feição, ou compoſtura. ¶* Xina- |  |
+| `c2-l039` | *X*ina. *Eſpecie, ou differença de couſas.* |  |
+| `c2-l040` | Xina. *Feição, ou compoſtura. ¶ X*ina- |  |
 | `c2-l041` | &emsp;no yoi fito. *Homẽ de boa cõpoſtura, & ar-* |  |
 | `c2-l042` | &emsp;*mação de membros. Diz ſe tambem dos caẽs.* |  |
-| `c2-l043` | Xinabi. l, *potiùs,* Xeuabi, uru, ita. *Mur-* |  |
+| `c2-l043` | Xinabi. l, *potiùs, X*euabi, uru, ita. *Mur-* |  |
 | `c2-l044` | &emsp;*charemſe eruas, flores, &c.* |  |
 | `c2-l045` | Xinadare. *Abas do caparete de Iapão como de* |  |
 | `c2-l046` | &emsp;*ſaya de malha, que decẽ ſobre as orelhas, &* |  |

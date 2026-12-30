@@ -34,7 +34,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l018` | &emsp;*Cami, & não ſe vſa ſe não com o nome de tal* |  |
 | `c1-l019` | &emsp;*Cami. Vt, V. G. o minhoto he de Atago,* |  |
 | `c1-l020` | &emsp;*o veado de Caſuga, &c.* |  |
-| `c1-l021` | Xixei. Xiſuru, iquru. *Morte, & vida.* |  |
+| `c1-l021` | Xixei. *X*iſuru, iquru. *Morte, & vida.* |  |
 | `c1-l022` | &emsp;*Vt,* Xixei mei ari, fǔqi tẽni ari. *A morte,* |  |
 | `c1-l023` | &emsp;*& vida, & a riqueza està no ceo. i, Vem* |  |
 | `c1-l024` | &emsp;*do ceo.* |  |
@@ -53,7 +53,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l037` | Xixi. *Carne, em diferẽça dos oßos. ¶* Xixiga aga- |  |
 | `c1-l038` | &emsp;ru. *Ir crecẽdo a carne dalgũa ferida, chaga, &c.* |  |
 | `c1-l039` | &emsp;*¶* Xixiga feru, l, votçuru. *Emmagre-* |  |
-| `c1-l040` | &emsp;*cer. ¶* Xixiga tçuqu. *Ir engordando.* |  |
+| `c1-l040` | &emsp;*cer. ¶ X*ixiga tçuqu. *Ir engordando.* |  |
 | `c1-l041` | &emsp;*¶* Xixi aſai, l, aſana fito. *Homẽ magro.* |  |
 | `c1-l042` | &emsp;*¶* Xixiga tçuita fito. *Homẽ q̃ engordou.* |  |
 | `c1-l043` | Xixi. Yotçuno yeda. i, Xiſocu. *Quatro* |  |
@@ -82,11 +82,11 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l008` | Xixigaqi. *Cerca, ou ſebe de bambus atraueſa-* |  |
 | `c2-l009` | &emsp;*dos, & encruzados.* |  |
 | `c2-l010` | Xixigari. *Caça de veados, ou porcos monteſes.* |  |
-| `c2-l011` | Xiximai. *Obra de voltear, fazer varios mene-* |  |
+| `c2-l011` | *X*iximai. *Obra de voltear, fazer varios mene-* |  |
 | `c2-l012` | &emsp;*os, & trejeitos veſtindoſe o homẽ como leão.* |  |
 | `c2-l013` | Xiximura. *Carne.* |  |
-| `c2-l014` | Xixinden. *Hũa certa caſa nos paços do* Dairi. |  |
-| `c2-l015` | Xixini botan. *Hũa pintura ou lauor de damaſ-* |  |
+| `c2-l014` | *X*ixinden. *Hũa certa caſa nos paços do* Dairi. |  |
+| `c2-l015` | *X*ixini botan. *Hũa pintura ou lauor de damaſ-* |  |
 | `c2-l016` | &emsp;*cos com certas roſas, & leõis como pintão os* |  |
 | `c2-l017` | &emsp;*Chinas, ou fazem de bastidor.* |  |
 | `c2-l018` | Xixiſari, ru, atta. *Morrer.* |  |
@@ -114,9 +114,9 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l040` | &emsp;*dão como ratos, & bichos q̃ he* Xitxǒ. *A* |  |
 | `c2-l041` | &emsp;*quarta he conuertendoſe de peixe em animal, ou* |  |
 | `c2-l042` | &emsp;*de hũa enimal noutro, que he* Qexǒ. |  |
-| `c2-l043` | Xixu. *Vide* Xijxu. |  |
-| `c2-l044` | Xixu. Xi, ſaqe. *Verſos da China, & vinho.* |  |
-| `c2-l045` | Xixxacu. i, Caxi vxinǒ. l, Cari vxinǒ. |  |
+| `c2-l043` | Xixu. *Vide X*ijxu. |  |
+| `c2-l044` | *X*ixu. Xi, ſaqe. *Verſos da China, & vinho.* |  |
+| `c2-l045` | *X*ixxacu. i, Caxi vxinǒ. l, Cari vxinǒ. |  |
 | `c2-l046` | &emsp;*Perder algũa couſa emprestandoa, ou tomandoa* |  |
 | `c2-l047` | &emsp;*empreſtada.* |  |
 

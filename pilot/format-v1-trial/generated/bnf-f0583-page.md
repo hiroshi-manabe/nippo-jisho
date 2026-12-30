@@ -22,11 +22,11 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c1-l004` | &emsp;*entende.* |  |
 | `c1-l005` | Xetna. *Instante ou breuißimo eſpaço em quan-* |  |
 | `c1-l006` | &emsp;*to ſe corta hum cabelo. Vt,* Xetnano aida. |  |
-| `c1-l007` | Xetni. i, Taixetni. *Com amor. Vt,* Xet- |  |
+| `c1-l007` | *X*etni. i, Taixetni. *Com amor. Vt,* Xet- |  |
 | `c1-l008` | &emsp;ni vomô. *Amar. ¶ Item,* Xiqiri- |  |
 | `c1-l009` | &emsp;ni. *Importunamente. ¶ Item,* Qiǔni, |  |
 | `c1-l010` | &emsp;i, xetxetni. *Apreßadamente.* |  |
-| `c1-l011` | Xetnin tǒ. Fitouo coroſu catana. *Eſpada,* |  |
+| `c1-l011` | *X*etnin tǒ. Fitouo coroſu catana. *Eſpada,* |  |
 | `c1-l012` | &emsp;*que mata homem.* |  |
 | `c1-l013` | Xeto. *Eſtreito de mar onde ha grandes corrẽ-* |  |
 | `c1-l014` | &emsp;*tes da marè.* |  |
@@ -47,7 +47,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c1-l029` | Xetye. l, *potiùs,* Xechiye. *Vide* Xechiye. |  |
 | `c1-l030` | Xetyôxa. *Nome de hum liuro como voca-* |  |
 | `c1-l031` | &emsp;*bulario.* |  |
-| `c1-l032` | Xeua. i, Xeqenni fayaru cotoba. *Palaura* |  |
+| `c1-l032` | Xeua. i, *X*eqenni fayaru cotoba. *Palaura* |  |
 | `c1-l033` | &emsp;*que corre entre o pouo.* |  |
 | `c1-l034` | Xeuaxeuaxij. *Vt,* Xeuaxeuaxij fito. *Ho-* |  |
 | `c1-l035` | &emsp;*mem eſcaſo, & miudo, & enfadonho no ſeu* |  |
@@ -55,15 +55,15 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c1-l037` | &emsp;Xeuaxeuaxiſa. |  |
 | `c1-l038` | &emsp;Xeuaxeuaxǔ. |  |
 | `c1-l039` | Xeuaxij. *Idem.* |  |
-| `c1-l040` | &emsp;Xeuaxiſa. Xeuaxǔ. |  |
-| `c1-l041` | Xeuaxinai. *Idem.* |  |
-| `c1-l042` | Xeuoi, ô, ôta. *Leuar às coſtas. Vt,* Ni- |  |
+| `c1-l040` | &emsp;*X*euaxiſa. Xeuaxǔ. |  |
+| `c1-l041` | *X*euaxinai. *Idem.* |  |
+| `c1-l042` | *X*euoi, ô, ôta. *Leuar às coſtas. Vt,* Ni- |  |
 | `c1-l043` | &emsp;uo xeuô. *Leuar fato às coſtas.* |  |
 | `c1-l044` | Xexecai, ǒ, ǒta. *Eſtar ocupado, ou embara-* |  |
 | `c1-l045` | &emsp;*çado, &c.* X. |  |
 | `c1-l046` | Xexecamaxij. *Eſcaſo, miudo, & frenetico.* |  |
 | `c1-l047` | &emsp;Xexecamaxiſa. |  |
-| `c1-l048` | &emsp;Xexecamaxǔ. |  |
+| `c1-l048` | &emsp;*X*execamaxǔ. |  |
 
 ## Column 2 running header
 
@@ -75,7 +75,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `c2-l001` | Xexeri. *Aue de rio aßi chamada.* |  |
+| `c2-l001` | *X*exeri. *Aue de rio aßi chamada.* |  |
 | `c2-l002` | Xexeri, u, etta. *Comer a pulga, moſquito, ou* |  |
 | `c2-l003` | &emsp;*moſca. Vt,* Nomi, l, faiga xexeru. *Co-* |  |
 | `c2-l004` | &emsp;*mer a pulga, ou moſca correndo, & rodeando* |  |
@@ -102,13 +102,13 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c2-l025` | &emsp;*la, ou manda repartir algũas couſas por Bonzos* |  |
 | `c2-l026` | &emsp;*ou pobres, como quando ſe faz algũm officio, ou* |  |
 | `c2-l027` | &emsp;*exequias por alguem, &c.* |  |
-| `c2-l028` | Xexxa. Tçutanai mono. i, Vare. *Eu, hu-* |  |
+| `c2-l028` | *X*exxa. Tçutanai mono. i, Vare. *Eu, hu-* |  |
 | `c2-l029` | &emsp;*milhando me.* |  |
 | `c2-l030` | Xexxet. l, xexxetni. *Muitas vezes, ou frequẽ-* |  |
-| `c2-l031` | &emsp;*temente. ¶* Xexxetno go inxinuo cuda- |  |
+| `c2-l031` | &emsp;*temente. ¶ X*exxetno go inxinuo cuda- |  |
 | `c2-l032` | &emsp;ſaruru. *Mandais me frequentemente viſitar.* |  |
 | `c2-l033` | Xexxi. *Eu, falando com modestia.* |  |
-| `c2-l034` | Xexxi, ſuru, xita. *Mortificarſe. Vt,* Va- |  |
+| `c2-l034` | *X*exxi, ſuru, xita. *Mortificarſe. Vt,* Va- |  |
 | `c2-l035` | &emsp;gamiuo xeſſuru. |  |
 | `c2-l036` | Xexxin. Tçutanai mi. *Eu, falãdo humilmẽte.* |  |
 | `c2-l037` | Xexxo. i, *Lugar aſpero, ou caminho difficulto-* |  |

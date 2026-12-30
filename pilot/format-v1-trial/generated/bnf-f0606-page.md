@@ -29,14 +29,14 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c1-l011` | &emsp;*comer com alguem.* |  |
 | `c1-l012` | Xǒbat. *O apremiar, & juſtiçar.* |  |
 | `c1-l013` | Xôben. *Ourina. ¶* Xôben ſuru. *Ou-* |  |
-| `c1-l014` | &emsp;*rinar. ¶* Xôbenga tçǔzuru. *Ourinar* |  |
+| `c1-l014` | &emsp;*rinar. ¶ X*ôbenga tçǔzuru. *Ourinar* |  |
 | `c1-l015` | &emsp;*ſẽ difficuldade. ¶* Xôbenga xiburu. *Ou-* |  |
-| `c1-l016` | &emsp;*rinar com difficuldade. ¶* Xôbẽuo taruru. *Ou-* |  |
+| `c1-l016` | &emsp;*rinar com difficuldade. ¶ X*ôbẽuo taruru. *Ou-* |  |
 | `c1-l017` | &emsp;*rinar ſem ſentir como quem tem doença de* |  |
 | `c1-l018` | &emsp;*angurria.* |  |
-| `c1-l019` | Xôbenjo. i, Xôben ſuru tocoro. *Lugar pe-* |  |
+| `c1-l019` | Xôbenjo. i, *X*ôben ſuru tocoro. *Lugar pe-* |  |
 | `c1-l020` | &emsp;*ra ourinar.* |  |
-| `c1-l021` | Xôbi. *Erua, ou flor aßi chamada.* |  |
+| `c1-l021` | *X*ôbi. *Erua, ou flor aßi chamada.* |  |
 | `c1-l022` | Xobiǒ. Moromorono vazzurai. *Todas as* |  |
 | `c1-l023` | &emsp;*doenças.* |  |
 | `c1-l024` | Xôbiǒ. *Hũs preguinhos como belmazes,* l, |  |
@@ -48,14 +48,14 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c1-l030` | Xobon. *O peccar, ou fazer peccados.* |  |
 | `c1-l031` | Xôbu. Cachi maqe. *O vencer, & ſer* |  |
 | `c1-l032` | &emsp;*vencido.* |  |
-| `c1-l033` | Xǒbu. *Erua aßi chamada que nace nas fontes.* |  |
+| `c1-l033` | *X*ǒbu. *Erua aßi chamada que nace nas fontes.* |  |
 | `c1-l034` | Xôbu. l, xôbuno mono. *Quaderninho, ou* |  |
 | `c1-l035` | &emsp;*liuro pequeno.* |  |
 | `c1-l036` | Xǒbucaua. *Pele galante pintada.* |  |
-| `c1-l037` | Xôbuguen. *Pouca renda, ou pouca riqueza,* |  |
+| `c1-l037` | *X*ôbuguen. *Pouca renda, ou pouca riqueza,* |  |
 | `c1-l038` | &emsp;*ou homem de pouca renda, ou riqueza.* |  |
-| `c1-l039` | Xôbun. *Parte pequena, ou couſa pouca.* |  |
-| `c1-l040` | Xǒbun. l, Iǒbũ. *Dizer algũa couſa a el Rey,* |  |
+| `c1-l039` | *X*ôbun. *Parte pequena, ou couſa pouca.* |  |
+| `c1-l040` | *X*ǒbun. l, Iǒbũ. *Dizer algũa couſa a el Rey,* |  |
 | `c1-l041` | &emsp;*ou Cubò, ou Yacata. Vt,* Xǒbunni taſſuru. |  |
 | `c1-l042` | Xǒbunari. *Certa feição de Catana.* |  |
 | `c1-l043` | Xǒbut. Namamono. *Couſa freſca como pei-* |  |
@@ -86,7 +86,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c2-l009` | Xǒcan. Canni yabururu. *Doença que nace* |  |
 | `c2-l010` | &emsp;*de frio.* |  |
 | `c2-l011` | Xôcan. Sora ſora. *Ceo, ou ar ſupremo.* |  |
-| `c2-l012` | Xôcan. l, xôran. Teraxi cagamiru. *O ver* |  |
+| `c2-l012` | *X*ôcan. l, xôran. Teraxi cagamiru. *O ver* |  |
 | `c2-l013` | &emsp;*de Deos, Rey, & principes aos inferiores.* |  |
 | `c2-l014` | Xòcat. *Doença que cauſa grãde ſede, poſto que* |  |
 | `c2-l015` | &emsp;*em Iapão não inchão como là em Europa de hi-* |  |
@@ -100,15 +100,15 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c2-l023` | Xochiiri. *O entrar a primeira vez na ſua* |  |
 | `c2-l024` | &emsp;*herdade.* |  |
 | `c2-l025` | Xochi zaiſan. *Rendas, & riquezas.* |  |
-| `c2-l026` | Xôchô. Chijſai tori. *Paßaro pequeno.* |  |
+| `c2-l026` | *X*ôchô. Chijſai tori. *Paßaro pequeno.* |  |
 | `c2-l027` | Xochô. Moromorono tori. *Todas as aues,* |  |
 | `c2-l028` | Xôchǒ. l, xôchǒno fu. *Tripa, ou cano por* |  |
 | `c2-l029` | &emsp;*onde eſcorre, & dece a ourina à bexiga, ou a* |  |
 | `c2-l030` | &emsp;*meſma bexiga.* |  |
 | `c2-l031` | Xôchǔ. Chijſaqi muxi. *Bicho pequeno.* |  |
-| `c2-l032` | Xochǔ. Fumino vchi. *Dentro na carta.* |  |
-| `c2-l033` | Xǒchǔ. *Vinho que ſe faz ao fogo como vrra-* |  |
-| `c2-l034` | &emsp;*ca, &c. ¶* Xǒchǔ goxiqi. *Lambi-* |  |
+| `c2-l032` | *X*ochǔ. Fumino vchi. *Dentro na carta.* |  |
+| `c2-l033` | *X*ǒchǔ. *Vinho que ſe faz ao fogo como vrra-* |  |
+| `c2-l034` | &emsp;*ca, &c. ¶ X*ǒchǔ goxiqi. *Lambi-* |  |
 | `c2-l035` | &emsp;*que de fazer o vrraca.* |  |
 | `c2-l036` | Xǒchǔ. Tanagocorono vchi. *Dentro da pal-* |  |
 | `c2-l037` | &emsp;*ma da mão.* |  |

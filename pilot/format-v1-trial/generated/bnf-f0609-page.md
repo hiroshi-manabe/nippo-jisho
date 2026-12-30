@@ -30,7 +30,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c1-l012` | &emsp;*Homem de pouca renda, ou ſenhor de peque-* |  |
 | `c1-l013` | &emsp;*no eſtado.* |  |
 | `c1-l014` | Xoxin. *O que he nouo, & aprendiz em al-* |  |
-| `c1-l015` | &emsp;*gũa arte, ou officio. ¶* Xoxinna. *Omeſ-* |  |
+| `c1-l015` | &emsp;*gũa arte, ou officio. ¶ X*oxinna. *Omeſ-* |  |
 | `c1-l016` | &emsp;*mo. ¶* Xoxinna cotouo yǔ. *Dizer cou-* |  |
 | `c1-l017` | &emsp;*ſas em que hum moſtra pouca experiencia, &* |  |
 | `c1-l018` | &emsp;*ſaber.* |  |
@@ -40,18 +40,18 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c1-l022` | &emsp;*Vt,* Xôxô coreuo mǒsǒzu. *Dir vos hei* |  |
 | `c1-l023` | &emsp;*hum pouco disto. ¶* Xôxôna cotode go- |  |
 | `c1-l024` | &emsp;zaranu. *Não he qualquer couſa nẽ pequena.* |  |
-| `c1-l025` | Xoxo. Tocorodocoro. *Lugares, ou todos* |  |
+| `c1-l025` | *X*oxo. Tocorodocoro. *Lugares, ou todos* |  |
 | `c1-l026` | &emsp;*os lugares.* |  |
 | `c1-l027` | Xôxo. Chijſai tocoro. *Lugar pequeno.* |  |
 | `c1-l028` | Xoxǒ. Fajimete vmaruru. *Quando hum lo-* |  |
 | `c1-l029` | &emsp;*go nace.* Bup. |  |
-| `c1-l030` | Xoxǒbainin. *Todos os mercadores.* |  |
+| `c1-l030` | *X*oxǒbainin. *Todos os mercadores.* |  |
 | `c1-l031` | Xoxocu. *Todos os officios mecanicos.* |  |
 | `c1-l032` | Xoxocunin. *Todos os officiaes mecanicos.* |  |
 | `c1-l033` | Xoxǔ. Moromorono xǔ. *Todas as ſeitas.* |  |
 | `c1-l034` | Xoxû. Aqino fajime. *Principio do Outono.* |  |
 | `c1-l035` | Xǒxucu. Foxifoxi. *Estrelas.* |  |
-| `c1-l036` | Xôxun. Cofaru. *Veranico que he às vezes no* |  |
+| `c1-l036` | *X*ôxun. Cofaru. *Veranico que he às vezes no* |  |
 | `c1-l037` | &emsp;*Iǔguachi.* |  |
 | `c1-l038` | Xoxun. Fatçu faru. *Primauera.* |  |
 | `c1-l039` | Xoya. Yoruno fajime. *Principio da noite.* |  |
@@ -75,34 +75,34 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | Physical line | Main position | Far right |
 | --- | --- | --- |
 | `c2-l001` | &emsp;*& tem os liuros, papeis, &c.* |  |
-| `c2-l002` | Xôyen. Matçuno qemuri. *Tinta feita do fu-* |  |
+| `c2-l002` | *X*ôyen. Matçuno qemuri. *Tinta feita do fu-* |  |
 | `c2-l003` | &emsp;*mo de pinheiro.* |  |
-| `c2-l004` | Xôyen. Chijſaqi ſono. *Pequeno jardim, ou* |  |
+| `c2-l004` | *X*ôyen. Chijſaqi ſono. *Pequeno jardim, ou* |  |
 | `c2-l005` | &emsp;*alegrete, ou horta.* |  |
 | `c2-l006` | Xoyô. Mochijru tocoro. *Couſa de neceſſida-* |  |
 | `c2-l007` | &emsp;*de, ou negocio.* |  |
 | `c2-l008` | Xôyô. Sucoxino yô. *Neceſſidade, ou ne-* |  |
 | `c2-l009` | &emsp;*gocio pequeno.* |  |
-| `c2-l010` | Xǒyô. Xǒji mochijru. *Conuidar a alguem* |  |
+| `c2-l010` | *X*ǒyô. Xǒji mochijru. *Conuidar a alguem* |  |
 | `c2-l011` | &emsp;*pera comer em ſua caſa. Vt,* Fitouo xǒ- |  |
-| `c2-l012` | &emsp;yô ſuru. *¶* Xǒyôni mairu. *Vou a conuite.* |  |
+| `c2-l012` | &emsp;yô ſuru. *¶ X*ǒyôni mairu. *Vou a conuite.* |  |
 | `c2-l013` | Xǒyu. *Hum licor que reſponde a vinagre, mas* |  |
 | `c2-l014` | &emsp;*he ſalgado, & ſerue pera temperar o comer que* |  |
 | `c2-l015` | &emsp;*por outro nome ſe chama* Sutate. |  |
 | `c2-l016` | Xǒza. Camino zaxiqi. *Cabeceira do Zaxiqui* |  |
-| `c2-l017` | Xôzai. Sucoxino toga. *Pequeno peccado.* |  |
-| `c2-l018` | Xozai. Moromorono tacara. *Todas as ri* |  |
+| `c2-l017` | *X*ôzai. Sucoxino toga. *Pequeno peccado.* |  |
+| `c2-l018` | *X*ozai. Moromorono tacara. *Todas as ri* |  |
 | `c2-l019` | &emsp;*quezas.* |  |
 | `c2-l020` | Xozai. Moromorono tçumi. *Todos os pec-* |  |
 | `c2-l021` | &emsp;*cados.* |  |
 | `c2-l022` | Xôzaixo. *Lugar pequeno.* |  |
-| `c2-l023` | Xôzan. Chijſaqi yama. *Monte pequeno.* |  |
-| `c2-l024` | Xôzocu. Conuſubito. *Ladrãoſinho.* |  |
+| `c2-l023` | *X*ôzan. Chijſaqi yama. *Monte pequeno.* |  |
+| `c2-l024` | *X*ôzocu. Conuſubito. *Ladrãoſinho.* |  |
 | `c2-l025` | Xǒzocu. *Ornamento, ou veſtidos que ſaẽ nas* |  |
 | `c2-l026` | &emsp;*feſtas, &c. ¶ Item, O concerto do gaui-* |  |
 | `c2-l027` | &emsp;*ão, ou ſalcão. i, Tudo o que poem ao gauião* |  |
 | `c2-l028` | &emsp;*por ornato, como caſcauel, piozes, &c.* |  |
-| `c2-l029` | Xozon. Zonzuru tocoro. i, Zonbun. *Pare* |  |
+| `c2-l029` | *X*ozon. Zonzuru tocoro. i, Zonbun. *Pare* |  |
 | `c2-l030` | &emsp;*cer, ou vontade. ¶* Xozonuo mǒſu. *Di-* |  |
 | `c2-l031` | &emsp;*zer ſeu parecer. ¶* Xozonno foca. *Fo-* |  |
 | `c2-l032` | &emsp;*ra do que cuidaua.* |  |
@@ -123,7 +123,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c2-l036` | &emsp;*Perſuadir a outro que beba.* |  |
 | `c2-l037` | Xǔ. Aruji. *Senhor. Vt,* Fitouo xǔto ta- |  |
 | `c2-l038` | &emsp;nomu. *Fazerſe criado dalguem.* |  |
-| `c2-l039` | Xǔ. *Seita. Vt,* Iǒdǒxǔ. *Seita chamada* |  |
+| `c2-l039` | *X*ǔ. *Seita. Vt,* Iǒdǒxǔ. *Seita chamada* |  |
 | `c2-l040` | &emsp;Iǒdǒ. Tendaixǔ. *Seita chamada,* Ten- |  |
 | `c2-l041` | &emsp;dai, &c. |  |
 | `c2-l042` | Xu. *Vermelhão. ¶* Xuni majiuareba, acǒ |  |

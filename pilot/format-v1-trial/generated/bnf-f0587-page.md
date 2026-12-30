@@ -83,16 +83,16 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c2-l006` | Xicqi. *Humidade, ou vapor.* |  |
 | `c2-l007` | Xicqiacu. *Perda dalgũa couſa.* S. |  |
 | `c2-l008` | Xicqua. *O deſbaratar, ou deſtruir cõ fogo.* |  |
-| `c2-l009` | Xicu. Xiſuru curuximi. *Tormento da morte.* |  |
-| `c2-l010` | Xicuma. *Hum animal aßi chamado como vſo.* |  |
-| `c2-l011` | Xicuuaxe, ſuru, eta. *Encaixar algũa couſa* |  |
+| `c2-l009` | Xicu. *X*iſuru curuximi. *Tormento da morte.* |  |
+| `c2-l010` | *X*icuma. *Hum animal aßi chamado como vſo.* |  |
+| `c2-l011` | *X*icuuaxe, ſuru, eta. *Encaixar algũa couſa* |  |
 | `c2-l012` | &emsp;*como hum pao em outro.* |  |
 | `c2-l013` | Xicuxicu. *Adu. Vt,* Xicuxicuto naqu. |  |
 | `c2-l014` | &emsp;*Chorar com a voz ſumida, & brandamente.* |  |
 | `c2-l015` | Xida. *Hũa erua. No Ximo ſe diz,* Suda, |  |
 | `c2-l016` | &emsp;l, moronuqi. |  |
 | `c2-l017` | Xidai. i, Gi, ſui, qua, fǔ. *Quatro elementos.* |  |
-| `c2-l018` | Xidai. *Ordem, & concerto, ou gouerno.* |  |
+| `c2-l018` | *X*idai. *Ordem, & concerto, ou gouerno.* |  |
 | `c2-l019` | &emsp;*¶ Item, Adu. Como, conforme, ou ſegũ-* |  |
 | `c2-l020` | &emsp;*do. Vt,* Sonata xidai. *Como quiſerdes.* |  |
 | `c2-l021` | &emsp;*¶* Deqixidai. *Conforme ao que ſe acabar.* |  |
@@ -101,26 +101,26 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c2-l024` | &emsp;*terias de que ſe compoem as couſas. Vt,* Go, |  |
 | `c2-l025` | &emsp;ſui, fù, qua, qi, fo, tçuchi, cane, |  |
 | `c2-l026` | &emsp;mizzu. |  |
-| `c2-l027` | Xidaini. *Pouco & pouco, ou deuagar.* |  |
-| `c2-l028` | Xidaiteitô. *Ordem, & concerto como de hum* |  |
+| `c2-l027` | *X*idaini. *Pouco & pouco, ou deuagar.* |  |
+| `c2-l028` | *X*idaiteitô. *Ordem, & concerto como de hum* |  |
 | `c2-l029` | &emsp;*Zaxiqui, ou conuite bem ordenado, & con-* |  |
 | `c2-l030` | &emsp;*certado: ou ordem, & gouerno com que ſe ad-* |  |
 | `c2-l031` | &emsp;*ministra algũa caſa, Republica, &c.* |  |
-| `c2-l032` | Xidaixidaini. *Pouco & pouco, ou deuagar.* |  |
-| `c2-l033` | Xidan. i, Xixǒto danna. *Mestre, & fre-* |  |
+| `c2-l032` | *X*idaixidaini. *Pouco & pouco, ou deuagar.* |  |
+| `c2-l033` | Xidan. i, *X*ixǒto danna. *Mestre, & fre-* |  |
 | `c2-l034` | &emsp;*gueſes.* |  |
-| `c2-l035` | Xidaqe. *Feitores que ſe mandão com o fato,* |  |
+| `c2-l035` | *X*idaqe. *Feitores que ſe mandão com o fato,* |  |
 | `c2-l036` | &emsp;*ou fazenda.* |  |
-| `c2-l037` | Xidare, ruru, eta. *Estarem dependurados os* |  |
+| `c2-l037` | *X*idare, ruru, eta. *Estarem dependurados os* |  |
 | `c2-l038` | &emsp;*ramos como estão os dos ſalgueiros, &c.* |  |
-| `c2-l039` | Xidariyanagui. *Salgueiro de ramos derruba-* |  |
+| `c2-l039` | *X*idariyanagui. *Salgueiro de ramos derruba-* |  |
 | `c2-l040` | &emsp;*dos, & pendurados te baixo.* |  |
-| `c2-l041` | Xidaxi. *O dar de comer a gẽte que lhe encar-* |  |
+| `c2-l041` | *X*idaxi. *O dar de comer a gẽte que lhe encar-* |  |
 | `c2-l042` | &emsp;*regão, ou poẽ em caſa por algũa pena, ou ne-* |  |
-| `c2-l043` | &emsp;*ceßidade. ¶* Xidaxiuo ſuru. *Idem.* |  |
-| `c2-l044` | &emsp;*¶* Xidaxiuo ſaſuru. *Fazer ministrar o* |  |
+| `c2-l043` | &emsp;*ceßidade. ¶ X*idaxiuo ſuru. *Idem.* |  |
+| `c2-l044` | &emsp;*¶ X*idaxiuo ſaſuru. *Fazer ministrar o* |  |
 | `c2-l045` | &emsp;*neceßario a esta gente.* |  |
-| `c2-l046` | Xidaxi, ſu, aita. l, xi idaxi, ſu. *Fazer,* |  |
+| `c2-l046` | *X*idaxi, ſu, aita. l, xi idaxi, ſu. *Fazer,* |  |
 | `c2-l047` | &emsp;*ou aleuantar como briga, reuoltas, &c.* |  |
 
 ## Printed page number

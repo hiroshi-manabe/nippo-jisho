@@ -47,7 +47,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l031` | &emsp;riouo cuuayuru, l, meguraſu. *Conſiderar bẽ.* |  |
 | `c1-l032` | Xiriǒ. Vomoi facaru. *O medir com a razão,* |  |
 | `c1-l033` | &emsp;*ou conjecturar.* |  |
-| `c1-l034` | Xiriǒ. i, Bǒrei. *Alma perdida. ¶* Xiriǒ- |  |
+| `c1-l034` | Xiriǒ. i, Bǒrei. *Alma perdida. ¶* xiriǒ- |  |
 | `c1-l035` | &emsp;ga tçuita. *Ter entrado o demonio no corpo* |  |
 | `c1-l036` | &emsp;*dalguem dizendo que he algũa peßoa defunta.* |  |
 | `c1-l037` | Xiriǒ. Vatacuxino chiguiǒ. *Renda de peſ-* |  |
@@ -56,8 +56,8 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l040` | Xiritçucuxi, ſu, uita. *Saber tudo.* |  |
 | `c1-l041` | Xirivaqe, uru, eta. *Diſcernir com o enten-* |  |
 | `c1-l042` | &emsp;*dimento.* |  |
-| `c1-l043` | Xirivaqimaye, yuru, eta. *Idem.* |  |
-| `c1-l044` | Xirivma. *Vt,* Xirivmani noru. *Caualgar nas ã* |  |
+| `c1-l043` | *X*irivaqimaye, yuru, eta. *Idem.* |  |
+| `c1-l044` | *X*irivma. *Vt,* Xirivmani noru. *Caualgar nas ã* |  |
 | `c1-l045` | &emsp;*cas do caualo indo outro na ſella. ¶ Itẽ, per met.* |  |
 | `c1-l046` | &emsp;Fitono cotobano xirivmani noru. *Repe-* |  |
 | `c1-l047` | &emsp;*tir ſem propoſito o que o outro.* |  |
@@ -96,27 +96,27 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l022` | &emsp;*a fortaleza. i, Renderſe. ¶* Xirono caco- |  |
 | `c2-l023` | &emsp;miuo ſuru. *Guarecer, & fortalecer por dẽtro a* |  |
 | `c2-l024` | &emsp;*fortaleza.* |  |
-| `c2-l025` | Xiro. *Preço, ou valia da couſa.* |  |
+| `c2-l025` | *X*iro. *Preço, ou valia da couſa.* |  |
 | `c2-l026` | Xirô. *Aduer. De branco.* |  |
-| `c2-l027` | Xirô. i, Aqiracani. *Claramente.* |  |
+| `c2-l027` | *X*irô. i, Aqiracani. *Claramente.* |  |
 | `c2-l028` | xiroazzuqi. *Feijoens brancos.* |  |
-| `c2-l029` | Xirobone. *Paos brancos do abano.* |  |
+| `c2-l029` | *X*irobone. *Paos brancos do abano.* |  |
 | `c2-l030` | Xirocane. *Prata.* |  |
-| `c2-l031` | Xirocaneya. *Caſa do ouriues, ou o meſmo* |  |
+| `c2-l031` | *X*irocaneya. *Caſa do ouriues, ou o meſmo* |  |
 | `c2-l032` | &emsp;*ouriues de prata.* |  |
-| `c2-l033` | xirocanezaicu. *Ouriues de prata.* |  |
+| `c2-l033` | *X*irocanezaicu. *Ouriues de prata.* |  |
 | `c2-l034` | Xirocauarague. *Cor de caualo branco que tem* |  |
 | `c2-l035` | &emsp;*a teſta, & rabo preto.* |  |
-| `c2-l036` | Xiroco. *Minino aluarinho, ou todo branco.* |  |
+| `c2-l036` | *X*iroco. *Minino aluarinho, ou todo branco.* |  |
 | `c2-l037` | Xirocu. *Quatro, & ſeis nos dados.* |  |
 | `c2-l038` | Xirocura. *Sella branca.* |  |
 | `c2-l039` | Xirogamaye. *Cerca da fortaleza. ¶* Xi- |  |
 | `c2-l040` | &emsp;rogamayeuo ſuru. *Cercar a fortaleza com* |  |
 | `c2-l041` | &emsp;*trãqueiras, &c.* |  |
-| `c2-l042` | Xirogaxira. *Comballas brancas de q̃ vſão os ſol-* |  |
+| `c2-l042` | *X*irogaxira. *Comballas brancas de q̃ vſão os ſol-* |  |
 | `c2-l043` | &emsp;*dados no capacete, & nos autos na cabeça* |  |
 | `c2-l044` | &emsp;*do diabo.* |  |
-| `c2-l045` | Xirogi. *Campo branco dalgũa peça, aba-* |  |
+| `c2-l045` | *X*irogi. *Campo branco dalgũa peça, aba-* |  |
 | `c2-l046` | &emsp;*no, &c.* |  |
 | `c2-l047` | Xirogoma. *Iergelim brãco.* |  |
 

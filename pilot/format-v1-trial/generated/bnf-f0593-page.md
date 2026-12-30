@@ -14,7 +14,7 @@ Scope: `full_dictionary_text_and_furniture`
 
 | Physical line | Main position | Far right |
 | --- | --- | --- |
-| `c1-l001` | Xindairi. Ataraxij dairi. *Paços nouos.* |  |
+| `c1-l001` | *X*indairi. Ataraxij dairi. *Paços nouos.* |  |
 | `c1-l002` | Xindan. i, Taitǒ. *China.* |  |
 | `c1-l003` | Xinden. i, Camino iye. *Caſa, ou ermida* |  |
 | `c1-l004` | &emsp;*dos Camis.* |  |
@@ -36,7 +36,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l020` | Xinen. Cocorozaxi vomô. *O cuidar, ou a-* |  |
 | `c1-l021` | &emsp;*mar algũa couſa determinada.* |  |
 | `c1-l022` | Xinen. Toxino fajime. *Principio do anno.* |  |
-| `c1-l023` | xingan. l, xinguen. Cocorono manaco. |  |
+| `c1-l023` | *X*ingan. l, xinguen. Cocorono manaco. |  |
 | `c1-l024` | &emsp;*Vista interior. ¶* Xinganuo aqiramuru. |  |
 | `c1-l025` | &emsp;*Aclarar os olhos interiores.* |  |
 | `c1-l026` | Xingi. *Diſpoſição, ou fundamento que ha* |  |
@@ -60,7 +60,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l044` | Xinguen. Cocorono manaco. *Olhos interio-* |  |
 | `c1-l045` | Xingui. Macoto. itçauari. *Verdade, &* |  |
 | `c1-l046` | &emsp;*mentira. S.* |  |
-| `c1-l047` | xingui. Ataraxij coto. *Couſa noua. Vt,* |  |
+| `c1-l047` | *X*ingui. Ataraxij coto. *Couſa noua. Vt,* |  |
 
 ## Column 2 running header
 
@@ -78,7 +78,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l004` | Xinguiǒ. Mino catachi. *Corpo, ou figura* |  |
 | `c2-l005` | &emsp;*corporal.* |  |
 | `c2-l006` | Xin-i. Icari. *Agastamento, ou colera.* |  |
-| `c2-l007` | Xini, uru, xinda. *Morrer. ¶* Xinica- |  |
+| `c2-l007` | Xini, uru, xinda. *Morrer. ¶ X*inica- |  |
 | `c2-l008` | &emsp;caru. *Estar morrendo, ou lidando cõ a mor-* |  |
 | `c2-l009` | &emsp;*te. ¶* Yaqixinuru. *Morrer queimado.* |  |
 | `c2-l010` | &emsp;*¶* Vobore xinuru. *Morrer afogado.* |  |
@@ -97,7 +97,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l023` | Xinji, zuru, ita. *Dar, ou offerecer falando* |  |
 | `c2-l024` | &emsp;*corteſmente.* |  |
 | `c2-l025` | Xinji, zuru, ita. *Crer.* |  |
-| `c2-l026` | Xinjin. *Deuação, & piedade. ¶* Xinjin- |  |
+| `c2-l026` | Xinjin. *Deuação, & piedade. ¶ X*injin- |  |
 | `c2-l027` | &emsp;uo moyouoſu. l, vocoſu. *Excitarſe, ou* |  |
 | `c2-l028` | &emsp;*mouerſe a deuação. ¶* Xinjin qimoni mei- |  |
 | `c2-l029` | &emsp;zuru. *Sentir grande deuação que penetra tè* |  |

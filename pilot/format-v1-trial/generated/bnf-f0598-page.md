@@ -16,7 +16,7 @@ Scope: `full_dictionary_text_and_furniture`
 | --- | --- | --- |
 | `c1-l001` | &emsp;*daixùs. ¶ Item, Estas meditações.* |  |
 | `c1-l002` | Xiquat. Xixi yomigayeru. *Morrẽdo reſuſcitar.* |  |
-| `c1-l003` | Xira aua. *Eſcuma branca. ¶* Xira auauo |  |
+| `c1-l003` | *X*ira aua. *Eſcuma branca. ¶ X*ira auauo |  |
 | `c1-l004` | &emsp;camu. *Eſcumar o caualo pella boca.* |  |
 | `c1-l005` | Xira axigue. *Cor de caualo todo branco tiran-* |  |
 | `c1-l006` | &emsp;*do os pès que ſão pretos.* |  |
@@ -24,7 +24,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l008` | Xira aye. *Iguaria feita de eruas, ou outras cou* |  |
 | `c1-l009` | &emsp;*ſas desfeitas, & temperadas de maneira que* |  |
 | `c1-l010` | &emsp;*fiquem de cor branca.* |  |
-| `c1-l011` | xirabe, uru, eta. l, xirame, uru. *Tempe* |  |
+| `c1-l011` | *X*irabe, uru, eta. l, xirame, uru. *Tempe* |  |
 | `c1-l012` | &emsp;*rar inſtrumentos de cordas, ou outro qualquer* |  |
 | `c1-l013` | &emsp;*instrumento, como tabaquinho, &c. Vt,* |  |
 | `c1-l014` | &emsp;Biua, l, tçuzzumiuo xiraburu. *Tempe-* |  |
@@ -34,7 +34,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l018` | Xiraboxi. *Trutas ſecas ſem ſal que ſe guardão* |  |
 | `c1-l019` | Xiracabe. *Parede branca, ou cayada.* |  |
 | `c1-l020` | Xiracami. *Papel branco.* |  *(da.* |
-| `c1-l021` | Xiracaua. *Pelle de veado cortida ſem ſer afuma-* |  |
+| `c1-l021` | *X*iracaua. *Pelle de veado cortida ſem ſer afuma-* |  |
 | `c1-l022` | Xiracubo. l, xiracumo. *Tinha que nace na ca-* |  |
 | `c1-l023` | &emsp;*beça, ou bustellas brancas.* |  |
 | `c1-l024` | Xiracumo. *Nuuem branca.* |  |
@@ -59,8 +59,8 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l043` | &emsp;*dar pancadas em alguem. Vt,* Fitouo xi- |  |
 | `c1-l044` | &emsp;raguru. |  |
 | `c1-l045` | Xiraguicu. *Flores, ou boninas brancas.* |  |
-| `c1-l046` | Xiraito. *Seda em fio, ou retros branco.* |  |
-| `c1-l047` | Xiramacaxi, ſu, aita. *Embotar, ou danar o* |  |
+| `c1-l046` | *X*iraito. *Seda em fio, ou retros branco.* |  |
+| `c1-l047` | *X*iramacaxi, ſu, aita. *Embotar, ou danar o* |  |
 
 ## Column 2 running header
 
@@ -80,13 +80,13 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l006` | Xirami, mu, ǒda. *Danarſe o fio da Catana.* |  |
 | `c2-l007` | &emsp;*¶* Catanano faga xirǒda. *Estar o fio, ou* |  |
 | `c2-l008` | &emsp;*o corte da Catana boto.* |  |
-| `c2-l009` | Xirami, mu, ǒda. *Fazerſe anoite clara quã-* |  |
+| `c2-l009` | *X*irami, mu, ǒda. *Fazerſe anoite clara quã-* |  |
 | `c2-l010` | &emsp;*do rompe amenhãa. Vt,* Yoga, l, tenga |  |
 | `c2-l011` | &emsp;xirǒda. *¶ Item, Moſtrarem os inimigos* |  |
 | `c2-l012` | &emsp;*algũ medo, ou menos brio q̃ primeiro. Vt,* Te- |  |
 | `c2-l013` | &emsp;qiga xirǒda. |  |
-| `c2-l014` | Xirami. *Pioulho.* |  |
-| `c2-l015` | Xiramivatari, ru, atta. *Eſclarecer amenhãa* |  |
+| `c2-l014` | *X*irami. *Pioulho.* |  |
+| `c2-l015` | *X*iramivatari, ru, atta. *Eſclarecer amenhãa* |  |
 | `c2-l016` | &emsp;*de todo, ou per todas as partes.* |  |
 | `c2-l017` | Xiran. *Hũa erua cheiroſa.* |  |
 | `c2-l018` | Xiranami. *Ondas brancas. ¶ Item, Toma-* |  |

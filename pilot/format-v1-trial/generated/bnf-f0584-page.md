@@ -104,7 +104,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c2-l019` | &emsp;*mais da qui a hum pouco.* |  |
 | `c2-l020` | Xibamecaxi, ſu, aita. l, *potiùs,* Xibatataqu. |  |
 | `c2-l021` | &emsp;*Peſtanejar muito apertando os olhos. Vt,* |  |
-| `c2-l022` | &emsp;Meuo xibamecaſu. |  |
+| `c2-l022` | &emsp;Meuo *X*ibamecaſu. |  |
 | `c2-l023` | Xibanaqi, qu, aita. *Cantar a miudo dalgũs* |  |
 | `c2-l024` | &emsp;*paßaros dagoa, como Chidori, &c.* P. |  |
 | `c2-l025` | Xibaracu. *Adu. Por hum pouco de tempo,* |  |

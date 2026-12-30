@@ -27,9 +27,9 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l011` | Xuſo. *Certa dignidade entre os Bonzos.* |  |
 | `c1-l012` | Xuſo. i, Norô. *Imprecações, & maldições* |  |
 | `c1-l013` | &emsp;*que fazem os Bõzos pera fazer mal a alguem.* |  |
-| `c1-l014` | &emsp;*Vt,* Xuſo ſuru. |  |
+| `c1-l014` | &emsp;*Vt, X*uſo ſuru. |  |
 | `c1-l015` | Xǔsǒ. Aqino cuſa. *Eruas do Outono. S.* |  |
-| `c1-l016` | Xǔſo. Vrei vttayuru. *O queixarſe com triſte-* |  |
+| `c1-l016` | *X*ǔſo. Vrei vttayuru. *O queixarſe com triſte-* |  |
 | `c1-l017` | &emsp;*za. ¶ Item, Petição.* |  |
 | `c1-l018` | Xuſocu. Te, axi. *Mãos, & pès.* |  |
 | `c1-l019` | Xuſon. *Mal, ou doença cauſada com vinho.* |  |
@@ -50,12 +50,12 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l034` | &emsp;*do ſol, & lũa. ¶ Item, per met. O na-* |  |
 | `c1-l035` | &emsp;*cer, & morrer.* |  |
 | `c1-l036` | Xutchǒ. Ide faru. *Partirſe pera a guerra.* |  |
-| `c1-l037` | Xutçǔ. Fare itamu. *Inchar, & doer. S.* |  |
+| `c1-l037` | *X*utçǔ. Fare itamu. *Inchar, & doer. S.* |  |
 | `c1-l038` | Xutden. Matoiuo izzuru. *Palaura do Bupp*ô*.* |  |
 | `c1-l039` | &emsp;*i, O ſer liure de embaraços, & ataduras de pec* |  |
 | `c1-l040` | &emsp;*cados, que impedem o fazerſe hum Fotoque, ou* |  |
 | `c1-l041` | &emsp;*perfeito.* |  |
-| `c1-l042` | Xǔtei. *O que ſegue, ou profeſſa algũa ſeita.* |  |
+| `c1-l042` | *X*ǔtei. *O que ſegue, ou profeſſa algũa ſeita.* |  |
 | `c1-l043` | Xutei. *Senhor da caſa.* |  |
 | `c1-l044` | Xǔten. Aqino ſora. *Ar, ou ceo do Outono.* |  |
 | `c1-l045` | Xutgin. Ginni izzuru. i, Gindachi. *O par-* |  |
@@ -87,10 +87,10 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l012` | &emsp;*¶ Item, Deſpenſeiro entre os Ienxùs.* |  |
 | `c2-l013` | Xuto. *Cabeças, ou principaes dos Tendaixùs,* |  |
 | `c2-l014` | &emsp;*&* X*ingonjus.* |  |
-| `c2-l015` | Xǔto. *Sogro.* |  |
+| `c2-l015` | *X*ǔto. *Sogro.* |  |
 | `c2-l016` | Xutocu. Saqeno tocu. *Proueitos, & virtu-* |  |
 | `c2-l017` | &emsp;*des do vinho.* |  |
-| `c2-l018` | Xûtome. *Sogra.* |  |
+| `c2-l018` | *X*ûtome. *Sogra.* |  |
 | `c2-l019` | Xutrai. Ide qitaru. *O vir, ou acontecer, ou* |  |
 | `c2-l020` | &emsp;*fazerſe algua couſa.* |  |
 | `c2-l021` | Xutri. Ide fanaruru. *Apartarſe ſaindo.* |  |
@@ -100,7 +100,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l025` | Xuttçu. Minatouo izzuru. *Sair do porto.* |  |
 | `c2-l026` | Xuttô. Caxirauo idaſu. *O ſair diante do ſe-* |  |
 | `c2-l027` | &emsp;*nhor. ¶ Per met. Ser priuado, & cabido* |  |
-| `c2-l028` | &emsp;*diante do ſenhor. ¶* Xuttôxa, l, xuttô- |  |
+| `c2-l028` | &emsp;*diante do ſenhor. ¶ X*uttôxa, l, xuttô- |  |
 | `c2-l029` | &emsp;nin. *Homem que priua muito, & tem en-* |  |
 | `c2-l030` | &emsp;*trada diante do ſenhor.* |  |
 | `c2-l031` | Xǔv. Aqino ame. *Chuua do Outono. S.* |  |
@@ -110,7 +110,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l035` | Xǔvon. Arujino megumi. *Beneficios do* |  |
 | `c2-l036` | &emsp;*ſenhor.* |  |
 | `c2-l037` | Xuxa. Toru, ſutçuru. *O tomar, & deixar. S.* |  |
-| `c2-l038` | Xuxei. Moromorono foxi. *Todas as eſ-* |  |
+| `c2-l038` | *X*uxei. Moromorono foxi. *Todas as eſ-* |  |
 | `c2-l039` | &emsp;*trelas. S.* |  |
 | `c2-l040` | Xǔxi. Aqi faruru. *Tẽpo claro do Outono. S.* |  |
 | `c2-l041` | Xuxeqi. Teno ato. *A mão, ou letra de ca-* |  |

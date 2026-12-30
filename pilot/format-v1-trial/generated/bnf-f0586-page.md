@@ -33,7 +33,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c1-l015` | &emsp;*de porco montes.* |  |
 | `c1-l016` | Xicarizzuye. *Vara que ſerue pera enſinar, &* |  |
 | `c1-l017` | &emsp;*domar o caualo.* |  |
-| `c1-l018` | Xicarubei. l, xicarubexij. *Couſa conuenien-* |  |
+| `c1-l018` | *X*icarubei. l, xicarubexij. *Couſa conuenien-* |  |
 | `c1-l019` | &emsp;*te, ou boa. ¶* Xicarubei fito. *Peßoa* |  |
 | `c1-l020` | &emsp;*honrada, ou homem de bem. ¶* Xicarubei |  |
 | `c1-l021` | &emsp;mono. *Peßoa, ou homem de bem falando* |  |
@@ -59,7 +59,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c1-l041` | &emsp;nu. *Não ſe ſabe bem de certo.* |  |
 | `c1-l042` | Xicaxinagara. *Por derradeiro, ou por todas* |  |
 | `c1-l043` | &emsp;*as vias, ou acerca de tudo o que eſta dito, &c.* |  |
-| `c1-l044` | &emsp;*Vt,* Xicaxinagara Coyetuo fedatçuruni ni |  |
+| `c1-l044` | &emsp;*Vt, X*icaxinagara Coyetuo fedatçuruni ni |  |
 | `c1-l045` | &emsp;tari. *Reſumindo o que tenho dito, a verda* |  |
 | `c1-l046` | &emsp;*de he, que eſtamos alongados, & deſunidos* |  |
 | `c1-l047` | &emsp;*aßi como eſtes dous reinos, Go, & Yes, que* |  |
@@ -78,7 +78,7 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c2-l002` | Xiccai. Minacotogotocu. *Tudo, ou todos.* |  |
 | `c2-l003` | Xicchi. *Quatro, & às nos dados.* |  |
 | `c2-l004` | Xicchin. Nanatçuno tacara. *Sete riquezas,* |  |
-| `c2-l005` | &emsp;*ou peças nomeadas. ¶* Xicchinmanbô. |  |
+| `c2-l005` | &emsp;*ou peças nomeadas. ¶ X*icchinmanbô. |  |
 | `c2-l006` | &emsp;*Todas as riquezas, & peças ricas.* |  |
 | `c2-l007` | Xiccǒ. Vruxi, nicaua. *Certo verniz, & co-* |  |
 | `c2-l008` | &emsp;*la, ou grude feito destas duas couſas. ¶* Xic- |  |
@@ -86,41 +86,41 @@ Lexical cross-check after scan reading: [Entry Words Data of Nippojisho](https:/
 | `c2-l010` | &emsp;*com eſte grude.* |  |
 | `c2-l011` | Xiccui. *Galagala.* |  |
 | `c2-l012` | Xichi. l, nanatçu. *Sete.* |  |
-| `c2-l013` | Xichi. Yotçuno chiye. *Quatro maneiras de* |  |
+| `c2-l013` | *X*ichi. Yotçuno chiye. *Quatro maneiras de* |  |
 | `c2-l014` | &emsp;*ſciencia, ou ſaber.* Buppô. |  |
-| `c2-l015` | Xichi. *Penhor, ou reſens: poſto que quando ſe* |  |
+| `c2-l015` | *X*ichi. *Penhor, ou reſens: poſto que quando ſe* |  |
 | `c2-l016` | &emsp;*toma por reſens cõmummente ſe diz,* Fitoji- |  |
-| `c2-l017` | &emsp;chi. *¶* Xichiuo daſu, l, toru. *Dar,* |  |
+| `c2-l017` | &emsp;chi. *¶ X*ichiuo daſu, l, toru. *Dar,* |  |
 | `c2-l018` | &emsp;*ou tomar penhor, ou reſens. ¶* Cunijichi, |  |
 | `c2-l019` | &emsp;tocorojichi. *Reſens que ſe tomão de algum* |  |
 | `c2-l020` | &emsp;*reino, ou lugar em troco dalgum deuedor, ho-* |  |
 | `c2-l021` | &emsp;*micida, &c. daquelle reino, ou lugar.* |  |
 | `c2-l022` | Xichibut. *Vt,* Quacono xichibut. *Hũs* |  |
 | `c2-l023` | &emsp;*ſete Fotoques, que forão ante do* X*aca.* |  |
-| `c2-l024` | Xichicu. l, xichicudaqe. *Bambus pretos.* |  |
-| `c2-l025` | Xichicu. Itotaqe. *Armonia, ou deſcante de* |  |
+| `c2-l024` | *X*ichicu. l, xichicudaqe. *Bambus pretos.* |  |
+| `c2-l025` | *X*ichicu. Itotaqe. *Armonia, ou deſcante de* |  |
 | `c2-l026` | &emsp;*instrumentos muſicos como viola, crauo, & frau* |  |
-| `c2-l027` | &emsp;*ta. ¶* Xichicu reorit. *Muſica, & ar-* |  |
+| `c2-l027` | &emsp;*ta. ¶ X*ichicu reorit. *Muſica, & ar-* |  |
 | `c2-l028` | &emsp;*monia de varias vozes entoadas, & instru-* |  |
 | `c2-l029` | &emsp;*mentos.* |  *(nino.* |
-| `c2-l030` | Xichidataixi. *Nome de* X*aca quando era mi-* |  |
-| `c2-l031` | Xichidǒ. Nanatçuno michi. *Sete partes, ou* |  |
+| `c2-l030` | *X*ichidataixi. *Nome de* X*aca quando era mi-* |  |
+| `c2-l031` | *X*ichidǒ. Nanatçuno michi. *Sete partes, ou* |  |
 | `c2-l032` | &emsp;*partidas do Miyaco pera diuerſos reinos.* |  |
-| `c2-l033` | Xichidoiri. Aru cauaraqeno taguy. *Certa fei* |  |
+| `c2-l033` | *X*ichidoiri. Aru cauaraqeno taguy. *Certa fei* |  |
 | `c2-l034` | &emsp;*ção de teſto grande por onde ſe bebe vinho.* |  |
-| `c2-l035` | Xichifa. *Palaura que corre no jogo dos dados* |  |
+| `c2-l035` | *X*ichifa. *Palaura que corre no jogo dos dados* |  |
 | `c2-l036` | &emsp;*pera enuidar o reſto, ou apostar de hum lanço a* |  |
 | `c2-l037` | &emsp;*recuperar o perdido, ou perder muito. ¶* Xi- |  |
 | `c2-l038` | &emsp;chifanicaquru. l, xichifagaqeuo ſuru. l, |  |
 | `c2-l039` | &emsp;xichifani ſuru. *He aparar, ou enuidar* |  |
 | `c2-l040` | &emsp;*deſta maneira. ¶ Diz ſe tambem per met.* |  |
 | `c2-l041` | &emsp;*por auenturarſe em hũa viagem, ou em mer-* |  |
-| `c2-l042` | &emsp;*cancia. Vt,* Xichifanixite. l, caqete va- |  |
+| `c2-l042` | &emsp;*cancia. Vt, X*ichifanixite. l, caqete va- |  |
 | `c2-l043` | &emsp;taru. *Nauegar arriſcando a vida, ou auẽ-* |  |
 | `c2-l044` | &emsp;*turando a fazenda, &c.* |  |
-| `c2-l045` | Xichiguen, Xichininno qenjin. *Huns ſe-* |  |
+| `c2-l045` | *X*ichiguen, Xichininno qenjin. *Huns ſe-* |  |
 | `c2-l046` | &emsp;*te ſabios da China.* |  |
-| `c2-l047` | Xichigoſan. *Banquete eſplendido, no qual ſe* |  |
+| `c2-l047` | *X*ichigoſan. *Banquete eſplendido, no qual ſe* |  |
 
 ## Printed catchword
 
