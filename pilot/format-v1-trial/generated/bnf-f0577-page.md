@@ -89,8 +89,8 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l014` | Xen. l, môxen. *Alcatifa, ou feltro. ¶* Xen- |  |
 | `c2-l015` | &emsp;uo xiqu. *Eſtender no chão eſta alcatifa, ou* |  |
 | `c2-l016` | &emsp;*tapete.* |  |
-| `c2-l017` | Xen. *Fecho como torno, ou prego q̃ ſe mete atra* |  |
-| `c2-l018` | &emsp;*ueſado pera ter mão em algũa couſa, como o pre* |  |
+| `c2-l017` | Xen. *Fecho como torno, ou prego q̃ fe mete atra* |  |
+| `c2-l018` | &emsp;*ueſado pera ter mão em algũa cousa, como o pre* |  |
 | `c2-l019` | &emsp;*guinho de pao, que ſe mete no pião do ſõbreiro.* |  |
 | `c2-l020` | Xen. *Certo inſtrumento que ſerue de alimpar* |  |
 | `c2-l021` | &emsp;*o ferro, ou outro metal, tomandoo com ambas* |  |
@@ -119,7 +119,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l044` | &emsp;*ſe pollo meſmo filho da primeira molher. ¶* A- |  |
 | `c2-l045` | &emsp;reua xenbaragia. *Aquelle he filho da pri-* |  |
 | `c2-l046` | &emsp;*meira molher.* |  |
-| `c2-l047` | Xenban iri. *Vide* Xenban. |  |
+| `c2-l047` | *X*enban iri. *Vide X*enban. |  |
 
 ## Printed page number
 

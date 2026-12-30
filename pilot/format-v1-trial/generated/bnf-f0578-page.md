@@ -20,17 +20,17 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l004` | &emsp;*quaes inuocão mil vezes o nome de Amida.* |  |
 | `c1-l005` | Xenbô. *Hum liuro por onde rezão os Bonzos* |  |
 | `c1-l006` | &emsp;*com hũa, certa toada.* |  |
-| `c1-l007` | Xenca. i, Xenninno iye. *Caſa dehuns cer-* |  |
+| `c1-l007` | *X*enca. i, *X*enninno iye. *Caſa dehuns cer-* |  |
 | `c1-l008` | &emsp;*tos homens que na China dizem morarem nos* |  |
 | `c1-l009` | &emsp;*montes, & deſertos milhares dannos fazendo* |  |
 | `c1-l010` | &emsp;*milagres, &c. S.* |  |
-| `c1-l011` | xencata. *Remedio. ¶* Xencatanamida. |  |
-| `c1-l012` | &emsp;*Lagrimas irremediaueis. ¶* Xencatanai. |  |
+| `c1-l011` | *X*encata. *Remedio. ¶ X*encata namida. |  |
+| `c1-l012` | &emsp;*Lagrimas irremediaueis. ¶ X*encatanai. |  |
 | `c1-l013` | &emsp;*Não auer remedio, nem que fazer, &c.* |  |
 | `c1-l014` | xenchi. Aſai chiye. *Pouco ſaber. ¶* xen- |  |
 | `c1-l015` | &emsp;chi tanſaino fito. *Homem de pouco ſaber.* |  |
 | `c1-l016` | xenchin. *Fretes.* |  |
-| `c1-l017` | Xenchǔ. Funeno vchi. *Dentro na ẽbarcação.* |  |
+| `c1-l017` | Xenchǔ. *F*uneno vchi. *Dentro na ẽbarcação.* |  |
 | `c1-l018` | xencǒ. *Piuetes da China.* |  |
 | `c1-l019` | xencǒ. *Vt,* Xencǒ xenpi. *Pay morto, &* |  |
 | `c1-l020` | &emsp;*mãy morta.* |  |
@@ -51,12 +51,12 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l035` | &emsp;*da. Item, Mercador, ou bufurinheiro que* |  |
 | `c1-l036` | &emsp;*leua eſta caixa às costas.* |  |
 | `c1-l037` | xendachi. l, xendat. *Cabeça, & guia dos* |  |
-| `c1-l038` | &emsp;Y*amabuxis quando vão em romaria à ſerra.* |  |
+| `c1-l038` | &emsp;*Yamabuxis quando vão em romaria à ſerra.* |  |
 | `c1-l039` | &emsp;*¶ Item, per met. Guia, ou o que vai diã-* |  |
-| `c1-l040` | &emsp;*te moſtrando o cuminho: mas não he muito pro* |  |
+| `c1-l040` | &emsp;*te moſtrando o caminho: mas não he muito pro* |  |
 | `c1-l041` | &emsp;*prio, nem vſado neste ſegundo ſentido.* |  |
 | `c1-l042` | Xendacu. Arai, arǒ. *O lauar roupa, veſti-* |  |
-| `c1-l043` | &emsp;*do, &c. ¶* Qirumonouo xendacu ſu- |  |
+| `c1-l043` | &emsp;*do, &c. ¶ Q*irumonouo xendacu ſu- |  |
 | `c1-l044` | &emsp;ru. *Lauar os veſtidos.* |  |
 | `c1-l045` | Xendacunin. *Lauandeiro.* |  |
 | `c1-l046` | xendai. Saqino yo. *Idade, ou tempo paſſa-* |  |
@@ -101,21 +101,21 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l026` | &emsp;*rada, & nobre: principalmente ſe diz de Bõ* |  |
 | `c2-l027` | &emsp;*zos, ou religioſos de dignidade, & nome. Vt,* |  |
 | `c2-l028` | &emsp;Goxengue atta, l, naſareta. |  |
-| `c2-l029` | Xenguen. Izzumi, minamoto. *Fonte dagoa.* |  |
+| `c2-l029` | Xenguen. Izzumi minamoto. *Fonte dagoa.* |  |
 | `c2-l030` | Xenguen. Saqino cotoba. *Palauras ditas* |  |
 | `c2-l031` | &emsp;*dantes. S.* |  |
 | `c2-l032` | Xengui. Facari, ru. i, Dancǒ. *Conſulta.* |  |
-| `c2-l033` | Xengodai. l, xendai. *Falando com algũa hõ-* |  |
-| `c2-l034` | &emsp;*ra. Videſuprà,* Xendai. |  |
+| `c2-l033` | Xengodai. *l*, xendai. *Falando com algũa hõ-* |  |
+| `c2-l034` | &emsp;*ra. Vide ſuprà,* Xendai. |  |
 | `c2-l035` | xenguri. *O mandar gente diante, & logo ou-* |  |
 | `c2-l036` | &emsp;*tra de tras, & outra apos aquella, &c. Vt,* |  |
 | `c2-l037` | &emsp;Ninjuuo xengurini ſuru, l, yaru. *Man-* |  |
 | `c2-l038` | &emsp;*dar gente deſta maneira.* |  |
-| `c2-l039` | Xenguat. Saqino tçuqi. *O mes paſſado.* |  |
+| `c2-l039` | Xenguat. *S*aqino tçuqi. *O mes paſſado.* |  |
 | `c2-l040` | Xengin. *Vanguarda, ou exercito q̃ vai diãte.* |  |
 | `c2-l041` | Xengiǒ. Tatacaino ba. *Campo da batalha.* |  |
 | `c2-l042` | Xengio. Arai nozoqu. *Lauar bem.* |  |
-| `c2-l043` | Xen ichi. *Couſa neceßaria, ou em que conſiste* |  |
+| `c2-l043` | Xen ichi. *Couſa neceßaria, ou em que conſiſte* |  |
 | `c2-l044` | &emsp;*o negocio.* |  |
 | `c2-l045` | Xenindǒ. l, *potiùs,* Xenuondǒ. *Hũ dos* |  |
 | `c2-l046` | &emsp;*ſete caminhos, ou partidas que ha do Miaco pe* |  |
