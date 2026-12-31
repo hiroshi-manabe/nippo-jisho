@@ -42,7 +42,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l026` | &emsp;*aparẽtes que fazem hũs, certos homẽs como er-* |  |
 | `c1-l027` | &emsp;*mitãos da China.* |  |
 | `c1-l028` | *X*enman. *Milhares, & contos.* |  |
-| `c1-l029` | Xen mei. Teivǒno vôxe. *Mandado, ou re-* |  |
+| `c1-l029` | *X*en mei. Teivǒno vôxe. *Mandado, ou re-* |  |
 | `c1-l030` | &emsp;*cado do Rey.* |  |
 | `c1-l031` | *X*enmeǒ. *Vt,* Xenmeǒuo fucumuru. *In-* |  |
 | `c1-l032` | &emsp;*culcar algũa couſa a alguem, ou encarecer lha,* |  |
@@ -58,9 +58,9 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l042` | *X*ennǒ. *Rendimento das terras que ja ſe pagou* |  |
 | `c1-l043` | &emsp;*a outro ſenhor paßado. ou ao preſente nos ãnos* |  |
 | `c1-l044` | &emsp;*a tras, ou tempo paßado.* |  |
-| `c1-l045` | Xenpacu. i, Chimata. *Encruzilhada. ¶ Itẽ,* |  |
+| `c1-l045` | *X*enpacu. i, Chimata. *Encruzilhada. ¶ Itẽ,* |  |
 | `c1-l046` | &emsp;*Limite de cãpos, ou chão.* |  |
-| `c1-l047` | Xenpen. *O mudarſe muitas vezes, ou de va-* |  |
+| `c1-l047` | *X*enpen. *O mudarſe muitas vezes, ou de va-* |  |
 
 ## Column 2 running header
 
@@ -87,13 +87,13 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l013` | &emsp;*tro remedio: ajuntaſe lhe eſte verbo,* Tçuqi, |  |
 | `c2-l014` | &emsp;uru. *Vt, X*enpǒ tçuqita. *Não ha re-* |  |
 | `c2-l015` | &emsp;*medio, nem que poder mais fazer.* |  |
-| `c2-l016` | Xenqen. Cauoyoxicauoyoxi. i, Itçucuxij- |  |
+| `c2-l016` | *X*enqen. Cauoyoxicauoyoxi. i, Itçucuxij- |  |
 | `c2-l017` | &emsp;coto. *Couſa fermoſa.* |  |
 | `c2-l018` | *X*enqen tanjǒ. *Idem.* |  |
 | `c2-l019` | *X*enqi. Mayeno fatto. *Ley antigua, ou cuſ-* |  |
 | `c2-l020` | &emsp;*tume paßado.* |  |
 | `c2-l021` | *X*enqi. *Doença dos teſticulos como eriſipula,* |  |
-| `c2-l022` | &emsp;*ou inchação. ¶ X*enqiuo furu. T*er eſta doẽça.* |  |
+| `c2-l022` | &emsp;*ou inchação. ¶ X*enqiuo furu. *Ter eſta doẽça.* |  |
 | `c2-l023` | *X*enqiacu. Arǒ. *O lauar. ¶* Ginniuo |  |
 | `c2-l024` | &emsp;xenqiacuſu. *Purificar ou ouuidos immundos* |  |
 | `c2-l025` | &emsp;*como cõ algũa boa doutrina, ou prègação, &c.* |  |
