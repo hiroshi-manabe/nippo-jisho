@@ -34,22 +34,22 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l018` | *X*entai. *Vt, X*entai banpǒ. *Mil graças, &* |  |
 | `c1-l019` | &emsp;*fermoſura do roſto. S.* |  |
 | `c1-l020` | *X*ente. *Mão no iogo, ou o jugar de mão.* |  |
-| `c1-l021` | &emsp;*¶ Item, O cortar, ou dar primeiro no animi-* |  |
+| `c1-l021` | &emsp;*¶ Item, O cortar, ou dar primeiro no inimi-* |  |
 | `c1-l022` | &emsp;*go, ou na eſgrima, &c. Vt, X*enteuo |  |
 | `c1-l023` | &emsp;ſuru. *Começar, ou ſair primeiro com o golpe,* |  |
 | `c1-l024` | &emsp;*ou mão do jogo, &c.* |  |
-| `c1-l025` | *X*entei. Saqino micado. *Rey paſſado.* |  |
+| `c1-l025` | *X*entei. Saq*i*no micado. *Rey paſſado.* |  |
 | `c1-l026` | *X*enten. Meguri, u. *Volta, ou reuolução par-* |  |
 | `c1-l027` | &emsp;*ticularmente do ceo.* |  |
-| `c1-l028` | *X*entô. Dairino inqio jo. *Paços onde ſe a-* |  |
+| `c1-l028` | *X*entô. Dai*r*ino inq*i*o *j*o. *Paços onde ſe a-* |  |
 | `c1-l029` | &emsp;*poſentou o Rey velho.* |  |
 | `c1-l030` | *X*entô. *X*enno tomoxibi. *Muitos lumes, ou* |  |
 | `c1-l031` | &emsp;*candeas. S.* |  |
 | `c1-l032` | *X*entǒ. *Banhos feitos em caſa, õde ſe lauão pagã-* |  |
 | `c1-l033` | &emsp;*do algũa couſa, como caixas, &c. ¶ X*entǒu o |  |
 | `c1-l034` | &emsp;taqu. *Aparelhar estes banhos aquẽtãdo agoa.* |  |
-| `c1-l035` | &emsp;*&c. ¶ X*entǒni iru. *Entrar nestes banhos.* |  |
-| `c1-l036` | *X*ento. Miyaco vtçuxi. *O mudar o Miyaco* |  |
+| `c1-l035` | &emsp;*&c. ¶ X*entǒ*n*i iru. *Entrar nestes banhos.* |  |
+| `c1-l036` | *X*ento. Miyaco vt*ç*uxi. *O mudar o Miyaco* |  |
 | `c1-l037` | &emsp;*pera outro lugar. S.* |  |
 | `c1-l038` | *X*envǒ. Mayeno teivǒ: *Rey paßado: mas* |  |
 | `c1-l039` | &emsp;*pronunciaſe, X*ennǒ. |  |
@@ -78,8 +78,8 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l004` | *X*enxei. *X*emino coye. *Voz de cigarra.* |  |
 | `c2-l005` | *X*enxei. *X*enno coye. *Muitas vozes.* |  |
 | `c2-l006` | *X*enxi. Mayeno xixǒ. *Mestre paßado.* |  |
-| `c2-l007` | *X*enxǒ. *X*enno ſauari. *Muitos impedimen-* |  |
-| `c2-l008` | &emsp;*tos. Vt, X*enxǒ bangue. *O meſmo.* |  |
+| `c2-l007` | *X*enxǒ. *Xe*nno ſauari. *Muitos impedimen-* |  |
+| `c2-l008` | &emsp;*tos. Vt, X*enxǒ bangue. *O* m*eſmo.* |  |
 | `c2-l009` | *X*enxǔ. *Palaura com que ſe ſaudão os Iapões* |  |
 | `c2-l010` | &emsp;*no Xǒguachi, & noutras feſtas como quẽ diz,* |  |
 | `c2-l011` | &emsp;*viuais milhares de annos. ¶ X*enxǔ ban- |  |
@@ -99,21 +99,21 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l025` | &emsp;*tas ouelhas.* |  |
 | `c2-l026` | *X*enzacu. l, xenſacu. Fori vgatçu. i, Yera- |  |
 | `c2-l027` | &emsp;bu. *O examinar bem, & inquirir.* |  |
-| `c2-l028` | *X*enzai. *Pateo, ou lugar de alegretes que eſtá* |  |
+| `c2-l028` | *X*enzai. *Pateo, ou lugar de alegretes que eſtà* |  |
 | `c2-l029` | &emsp;*na dianteira da caſa.* |  |
 | `c2-l030` | *X*enzairacu. i, *X*ennenno tanoximi. *Mui-* |  |
 | `c2-l031` | &emsp;*tos prazeres, & paßa tempos.* |  |
-| `c2-l032` | Xenzo. l, xenſo. *Ante paßados.* |  |
+| `c2-l032` | Xenzo. l, x*e*nſo. *Ante paßados.* |  |
 | `c2-l033` | Xenzuri. l, Iiin. *Pollução feita por ſuas mãos.* |  |
-| `c2-l034` | &emsp;*¶* Xen zuriuo caqu. *Ter pollução.* |  |
+| `c2-l034` | &emsp;*¶* Xenzuriuo caqu. *Ter pollução.* |  |
 | `c2-l035` | Xenzurutocoroua. i, *Em concluſão das razõ-* |  |
 | `c2-l036` | &emsp;*es, ou finalmente.* |  |
 | `c2-l037` | Xeppa. *Hũas chapas de metal, prata, ou ou-* |  |
-| `c2-l038` | &emsp;*ro, que ha nas guardas da Catana no interior, ou* |  |
+| `c2-l038` | &emsp;*ro, que hà nas guardas da Catana no interior, ou* |  |
 | `c2-l039` | &emsp;*parte mais vizinha aos punhos, & ao ferro da* |  |
 | `c2-l040` | &emsp;*Catana.* |  |
-| `c2-l041` | Xeppacu. i, Toxino cure. *Fim do anno.* |  |
-| `c2-l042` | Xeppô. Noriuo tocu. *Pregação da ley, ou* |  |
+| `c2-l041` | Xeppacu. i, *T*oxino cure. *Fim do anno.* |  |
+| `c2-l042` | Xeppô. Noriuo toqu. *Pregação da ley, ou* |  |
 | `c2-l043` | &emsp;*doutrina.* |  |
 | `c2-l044` | Xeppu. Tçutanaqi votoco. *Eu baixo falãdo* |  |
 | `c2-l045` | &emsp;*com humildade.* |  |
