@@ -17,7 +17,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l001` | Xeqenja. *Homem mundano, ou metido ẽ cõ-* |  |
 | `c1-l002` | &emsp;*primentos, & tratos do mundo.* |  |
 | `c1-l003` | Xeqi. *O tomar, ou impedir os caminhos. ¶ Itẽ,* |  |
-| `c1-l004` | &emsp;*Pußo onde ſe tomão portagens, & não deixão* |  |
+| `c1-l004` | &emsp;*Paßo onde ſe tomão portagens, & não deixão* |  |
 | `c1-l005` | &emsp;*paßar liuremente. ¶ Item, Os meſmos que* |  |
 | `c1-l006` | &emsp;*tomão portagem. ¶ Item, As vezes ſe to* |  |
 | `c1-l007` | &emsp;*ma pella portagem, ou preço que ſe paga, ajũ-* |  |
@@ -34,26 +34,26 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l018` | &emsp;Michiuo xequ. *Tapar os caminhos.* |  |
 | `c1-l019` | &emsp;*¶* Yuqi qino fitouo xequ. *Prohibir os q̃* |  |
 | `c1-l020` | &emsp;*vão, & vem. ¶* Touo xequ. *Fechar a* |  |
-| `c1-l021` | &emsp;*porta.* X*. ¶* Fitoni xecaruru. *Eſtar* |  |
+| `c1-l021` | &emsp;*porta. X. ¶* Fitoni xecaruru. *Eſtar* |  |
 | `c1-l022` | &emsp;*apertado da gente, quando be muita. ¶* Mu- |  |
-| `c1-l023` | &emsp;nega xequ. X*. Estar com algũa dor in-* |  |
+| `c1-l023` | &emsp;nega xequ. *X. Estar com algũa dor in-* |  |
 | `c1-l024` | &emsp;*tenſa dos peitos, ou do eſtamago.* |  |
 | `c1-l025` | *X*eqiague, ru, eta. *Vt,* Mune xeqiaguru. |  |
 | `c1-l026` | &emsp;*Apertarſe, ou aluoroçarſe o eſtamago, ou* |  |
 | `c1-l027` | &emsp;*peito, como quem quer vomitar, &c. Vt,* |  |
 | `c1-l028` | &emsp;Atçuſamo tayegatainiyotte, munemo |  |
 | `c1-l029` | &emsp;xeqiaguru cocochixite, axemo namidamo |  |
-| `c1-l030` | &emsp;araſôte nagareta. Feiq. *Lib. i. Por quan-* |  |
+| `c1-l030` | &emsp;araſôte nagareta. Feiq. *Lib.* i. *Por quan-* |  |
 | `c1-l031` | &emsp;*to a calma era inſofriuel, o peito eſtando co-* |  |
 | `c1-l032` | &emsp;*mo oprimido, corria o ſuor, & as lagrimas à* |  |
 | `c1-l033` | &emsp;*porfia.* |  |
 | `c1-l034` | *X*eqiai, ǒ, ǒta. *Eſtar muita gente junta aper-* |  |
 | `c1-l035` | &emsp;*tada hũa com outra.* |  |
 | `c1-l036` | *X*eqibacu. *Grande paz, & quietação.* |  |
-| `c1-l037` | Xeqiban. Ixinoban. *Lagem, ou pedra larga* |  |
+| `c1-l037` | *X*eqiban. Ixinoban. *Lagem, ou pedra larga* |  |
 | `c1-l038` | &emsp;*como taboa.* |  |
-| `c1-l039` | Xeqibiǒ. Ixino biǒbu. *Hũa pedra laurada,* |  |
-| `c1-l040` | &emsp;*e burnida que ſe poem aleuantada no Zaxiqui,* |  |
+| `c1-l039` | *X*eqibiǒ. Ixino biǒbu. *Hũa pedra laurada,* |  |
+| `c1-l040` | &emsp;*e burnida que ſe poem aleuantada no* Z*axiqui,* |  |
 | `c1-l041` | &emsp;*ſobre hũs pès de madeira.* |  |
 | `c1-l042` | Xeqibune. *Embarcação de coſairos.* |  |
 | `c1-l043` | Xeqicaſanari, u, atta. *Eſtar muita gẽte hũa* |  |
@@ -82,7 +82,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l008` | &emsp;*o bafo dagoa quente.* |  |
 | `c2-l009` | Xeqifeqi. Ixino cabe. *Parede de pedra. S.* |  |
 | `c2-l010` | *X*eqifuſagari, ru, atta. *Taparſe, ou abafar* |  |
-| `c2-l011` | &emsp;*o peito, &c. Vt,* Munega xeqifuſaga- |  |
+| `c2-l011` | &emsp;*o peito, &c. Vt, M*unega xeqifuſaga- |  |
 | `c2-l012` | &emsp;ru. *Eſtar o coração, ou peito abafado, &* |  |
 | `c2-l013` | &emsp;*fechado com algũa paixão, triſteza, &c.* |  |
 | `c2-l014` | *X*eqigacu. Firoi manabi. *Grande eſtudo,* |  |
@@ -113,12 +113,12 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l039` | &emsp;*portos por onde ſe paßa.* |  |
 | `c2-l040` | *X*eqiqua. Ixinofi. *Fogo de pederneira. ¶ X*e- |  |
 | `c2-l041` | &emsp;qiqua denquano gotocu. *Como fogo que* |  |
-| `c2-l042` | &emsp;*ſe fere da pederneira, ou como relampago. i,* |  |
+| `c2-l042` | &emsp;*ſe fere da pederneira, ou como relampago.* i*,* |  |
 | `c2-l043` | &emsp;*Em hum breuißimo eſpaço, ou em hũ inſtante.* |  |
 | `c2-l044` | *X*eqiqua. Ixino fana. i, caqi. *Oſtraszinhas* |  |
 | `c2-l045` | &emsp;*das pedras.* |  |
 | `c2-l046` | *X*eqiquan. Ixinoquan. *Sepultura de pedra.* |  |
-| `c2-l047` | *X*eqirei. *Paßarinho aßi chamado como gruela.* |  |
+| `c2-l047` | *X*eqirei. *Paßarinho aßi chamado como aruela.* |  |
 
 ## Printed page number
 

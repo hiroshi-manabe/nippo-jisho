@@ -22,7 +22,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l006` | &emsp;qitçuqete vô. *Ir apos algũa gente, meten-* |  |
 | `c1-l007` | &emsp;*doa em aperto, ou não a deixando deſcanſar,* |  |
 | `c1-l008` | &emsp;*&c. ¶ X*eqitçuqete monouo yǔ. *Dizer* |  |
-| `c1-l009` | &emsp;*algũa couſa importunamẽte, ou fazendo força.* |  |
+| `c1-l009` | &emsp;*algũa couſa importunamẽte, ou fazendo ſorça.* |  |
 | `c1-l010` | *X*eqitǒ. Ixino tǒ. *Hum certo marco de pedra* |  |
 | `c1-l011` | &emsp;*como eſtatua, que poem ſobre as ſepulturas os* |  |
 | `c1-l012` | &emsp;*gentios.* |  |
@@ -41,7 +41,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c1-l025` | &emsp;votoſu. *Derrubar a enchente, ou corrente* |  |
 | `c1-l026` | &emsp;*dagoa a ponte.* |  |
 | `c1-l027` | *X*eqiut. *Deſejos, ou penſamentos acumulados* |  |
-| `c1-l028` | &emsp;*com que hum apetece, ou eſta embebido em al-* |  |
+| `c1-l028` | &emsp;*com que hum apetece, ou eſtà embebido em al-* |  |
 | `c1-l029` | &emsp;*gũa couſa. S.* |  |
 | `c1-l030` | *X*eqixen. Xeqino reôſocu. *Dinheiro de cobre* |  |
 | `c1-l031` | &emsp;*que ſe paga nos paßos onde ha guardas. Vt,* |  |
@@ -93,12 +93,12 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l019` | &emsp;*uernar, & menear a caſa.* |  |
 | `c2-l020` | Xetbun. Toqiuo vacatçu. *Cabo de hum an-* |  |
 | `c2-l021` | &emsp;*no, quando fazem hũas ceremonias os gentios* |  |
-| `c2-l022` | &emsp;*de lotar o diabo fora cõ Mames torrados q̃ lan-* |  |
+| `c2-l022` | &emsp;*de botar o diabo fora cõ Mames torrados q̃ lan-* |  |
 | `c2-l023` | &emsp;*ção dentro de caſa, & bradando que ſe ſaya fo* |  |
 | `c2-l024` | &emsp;*ra o Voni, ou diabo, & que venha o Cami da* |  |
 | `c2-l025` | &emsp;*riqueza, & bonança. A propria palaura he,* |  |
 | `c2-l026` | &emsp;Xechibun. |  |
-| `c2-l027` | *X*etbut. *Hum dos cinco peccados graues entre* |  |
+| `c2-l027` | *X*etbut. *Hun dos cinco peccados graues entre* |  |
 | `c2-l028` | &emsp;*os Iapões. ſ. Matar Fotoque. S.* |  |
 | `c2-l029` | *X*etchin. *Latrinas. Vide X*ecchin. |  |
 | `c2-l030` | Xetchǔ. *Vide* Xecchǔ. |  |
@@ -113,7 +113,7 @@ Scope: `full_dictionary_text_and_furniture`
 | `c2-l039` | Xetgai. Coroxi, ſu. *O matar, ou matança.* |  |
 | `c2-l040` | Xetgainin. *Matador.* |  |
 | `c2-l041` | Xetgi. Voſame motçu. *Ter, ou tomar, &* |  |
-| `c2-l042` | &emsp;*poßuir como reino, mundo, &c. S.* |  |
+| `c2-l042` | &emsp;*poßu*i*r como reino, mundo, &c. S.* |  |
 | `c2-l043` | *X*et guet qua. Yuqi, tçuqi, fana. *Neue,* |  |
 | `c2-l044` | &emsp;*lũa, flores.* |  |
 | `c2-l045` | Xetjǒ. Yuqino vye. *Em cima da neue.* |  |
